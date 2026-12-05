@@ -87,8 +87,8 @@ function bindRecipeModal(f){
   };
   $('#rmPrint').onclick = () => printRecipe(f, openServings);
   $('#rmEdit').onclick = () => { closeModal('recipeModal'); editFood(f.id); };
-  const shop = $('#rmShop');
-  if(shop) shop.onclick = () => { closeModal('recipeModal'); openShoppingFor([{ foodId:f.id, qty:1 }]); };
+  const shopBtn = $('#rmShop');
+  if(shopBtn) shopBtn.onclick = () => { closeModal('recipeModal'); openShoppingFor([{ foodId:f.id, qty:1 }]); };
   const del = $('#rmDel');
   if(del) del.onclick = () => deleteFood(f.id);
 }

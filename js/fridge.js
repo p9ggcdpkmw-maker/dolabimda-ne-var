@@ -67,8 +67,17 @@ function renderPantry(){
   $('#pantryCount').textContent = pantry.length ? `${pantry.length} ürün` : '';
 }
 
+function renderFridgeChips(){
+  const w = $('#fridgeChips'); if(!w) return;
+  w.innerHTML = fridge.length
+    ? fridge.slice(0, 40).map(it => `<span class="ing-chip">${esc(it)}</span>`).join('') + (fridge.length > 40 ? `<span class="muted">+${fridge.length - 40}</span>` : '')
+    : '<span class="muted">Kilerde ürün yok. Önce ürün ekle.</span>';
+  $('#fridgeCount').textContent = fridge.length ? `(${fridge.length} ürün)` : '';
+}
+
 function renderFridge(){
   renderPantry();
+  renderFridgeChips();
   const left = QUICK.filter(q => !pantry.some(p => normIng(p.name) === normIng(q)));
   $('#quickAdd').innerHTML = left.length ? '<div class="muted" style="margin:14px 0 6px">Hızlı ekle:</div>' + left.map(q => `<button type="button" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') : '';
   if(typeof renderShop === 'function') renderShop();
@@ -156,6 +165,7 @@ function initFridge(){
     pantry = []; shop = shop.filter(s => !s.auto); savePantry(); saveShop(); syncFridge();
     afterFridgeChange(); toast('Kiler boşaltıldı.');
   });
+  $('#goPantryBtn').addEventListener('click', () => { window.scrollTo({ top:0, behavior:'smooth' }); $('#pName').focus(); });
   $('#sOnlyCookable').addEventListener('change', renderFridgeRecipes);
   renderFridge(); renderFridgeRecipes();
 }

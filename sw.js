@@ -1,5 +1,5 @@
 /* Dolabımda Ne Var — servis çalışanı (çevrimdışı kullanım) */
-const VERSION = 'dnv-v8';
+const VERSION = 'dnv-v12';
 const CORE = [
  "./",
  "css/style.css",
