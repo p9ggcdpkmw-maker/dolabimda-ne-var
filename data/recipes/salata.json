@@ -1,0 +1,875 @@
+[
+ {
+  "id": "coban-salata",
+  "name": "Çoban Salata",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 110,
+  "price": 45,
+  "prepTime": 8,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Sebzeleri küçük küpler halinde doğrayın.",
+   "Zeytinyağı, limon ve tuzla karıştırın.",
+   "Soğuk servis edin."
+  ],
+  "tip": "Soğanı tuzla ovarak acılığını giderin."
+ },
+ {
+  "id": "mevsim-salata",
+  "name": "Mevsim Salata",
+  "cat": "Salata",
+  "cuisine": "Akdeniz",
+  "cal": 120,
+  "price": 50,
+  "prepTime": 8,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Marulu yıkayıp koparın.",
+   "Domates ve salatalığı doğrayın.",
+   "Sosla karıştırıp hemen servis edin."
+  ],
+  "tip": "Salatayı servisten hemen önce karıştırın."
+ },
+ {
+  "id": "gavurdagi-salatasi",
+  "name": "Gavurdağı Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 160,
+  "price": 65,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "ceviz",
+    "amount": "0.25 su bardağı"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Tüm malzemeyi ince ince doğrayın.",
+   "Cevizi ekleyin.",
+   "Nar ekşisi ve zeytinyağı ile karıştırın."
+  ],
+  "tip": "Salatayı buzdolabında dinlendirmek lezzetini artırır."
+ },
+ {
+  "id": "kisir",
+  "name": "Kısır",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 55,
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "ince bulgur",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "1 demet"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "3 dal"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Bulguru sıcak suyla ıslatıp 15 dakika bekletin.",
+   "Salça ve zeytinyağı ekleyip yoğurun.",
+   "İnce doğranmış yeşillikleri ekleyin.",
+   "Limon ve nar ekşisi ile tatlandırın."
+  ],
+  "tip": "Marul yaprağı üzerinde servis edin."
+ },
+ {
+  "id": "piyaz",
+  "name": "Piyaz",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 55,
+  "prepTime": 10,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "kuru fasulye",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "sirke",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "haşlanmış yumurta",
+    "amount": "2 adet"
+   }
+  ],
+  "steps": [
+   "Fasulyeyi haşlayıp soğutun.",
+   "Soğan ve maydanozu doğrayın.",
+   "Sirke ve zeytinyağı ile karıştırın.",
+   "Yumurtalarla servis edin."
+  ],
+  "tip": "Fasulyeyi sıcakken sosla karıştırın; lezzeti emer."
+ },
+ {
+  "id": "patates-salatasi",
+  "name": "Patates Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "3 dal"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Patatesleri haşlayıp küp doğrayın.",
+   "Yeşil soğan ve maydanoz ekleyin.",
+   "Zeytinyağı ve limonla karıştırın."
+  ],
+  "tip": "Patatesleri sıcakken sosla buluşturun."
+ },
+ {
+  "id": "havuc-salatasi",
+  "name": "Havuç Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "havuç",
+    "amount": "3 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "ceviz",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Havuçları rendeleyin.",
+   "Yoğurt ve sarımsağı karıştırın.",
+   "Havuçlarla birleştirip cevizle servis edin."
+  ],
+  "tip": "Havucu zeytinyağında hafif sotelemek tadını artırır."
+ },
+ {
+  "id": "rus-salatasi",
+  "name": "Rus Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 60,
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "2 adet"
+   },
+   {
+    "name": "bezelye",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "turşu",
+    "amount": "3 adet"
+   },
+   {
+    "name": "mayonez",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Sebzeleri haşlayıp küçük küpler yapın.",
+   "Turşuyu ince doğrayıp ekleyin.",
+   "Mayonez ve yoğurtla karıştırın."
+  ],
+  "tip": "Soğuk servis edin."
+ },
+ {
+  "id": "sezar-salata",
+  "name": "Sezar Salata",
+  "cat": "Salata",
+  "cuisine": "Amerikan",
+  "cal": 330,
+  "price": 95,
+  "prepTime": 15,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tavuk göğsü",
+    "amount": "150 gram"
+   },
+   {
+    "name": "parmesan",
+    "amount": "30 gram"
+   },
+   {
+    "name": "ekmek",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Ekmeği küp doğrayıp kızartın.",
+   "Tavuğu pişirip dilimleyin.",
+   "Marulu sos ile karıştırın.",
+   "Tavuk, kruton ve parmesanla servis edin."
+  ],
+  "tip": "Sosu servis anında ekleyin."
+ },
+ {
+  "id": "ton-balikli-salata",
+  "name": "Ton Balıklı Salata",
+  "cat": "Salata",
+  "cuisine": "Akdeniz",
+  "cal": 240,
+  "price": 95,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "ton balığı",
+    "amount": "1 kutu"
+   },
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "mısır",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Marul, domates ve mısırı karıştırın.",
+   "Ton balığını süzüp ekleyin.",
+   "Zeytinyağı ve limonla servis edin."
+  ],
+  "tip": "Ton balığının suyunu iyi süzün."
+ },
+ {
+  "id": "akdeniz-salatasi",
+  "name": "Akdeniz Salatası",
+  "cat": "Salata",
+  "cuisine": "Akdeniz",
+  "cal": 240,
+  "price": 85,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytin",
+    "amount": "10 adet"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "80 gram"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Domates ve salatalığı doğrayın.",
+   "Peynir ve zeytinleri ekleyin.",
+   "Zeytinyağı ve kekikle servis edin."
+  ],
+  "tip": "Peyniri en son ekleyin."
+ },
+ {
+  "id": "yesil-salata",
+  "name": "Yeşil Salata",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 70,
+  "price": 30,
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "roka",
+    "amount": "1 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Yeşillikleri yıkayıp kurulayın.",
+   "Limon, zeytinyağı ve tuzla hafifçe karıştırın.",
+   "Hemen servis edin."
+  ],
+  "tip": "Yaprakları kurulayın; sos daha iyi tutunur."
+ },
+ {
+  "id": "roka-salatasi",
+  "name": "Roka Salatası",
+  "cat": "Salata",
+  "cuisine": "Akdeniz",
+  "cal": 130,
+  "price": 45,
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "roka",
+    "amount": "2 demet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "parmesan",
+    "amount": "20 gram"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Rokaları yıkayıp doğrayın.",
+   "Domatesi ekleyin.",
+   "Zeytinyağı ve limon ile karıştırın, parmesan serpin."
+  ],
+  "tip": "Rokanın acılığı için sosu hafif tutun."
+ },
+ {
+  "id": "mercimek-salatasi",
+  "name": "Mercimek Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "yeşil mercimek",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Mercimeği haşlayıp süzün.",
+   "Soğan ve maydanozu ekleyin.",
+   "Zeytinyağı, limon ve baharatla karıştırın."
+  ],
+  "tip": "Mercimeği fazla pişirmeyin; dağılır."
+ },
+ {
+  "id": "nohutlu-salata",
+  "name": "Nohutlu Salata",
+  "cat": "Salata",
+  "cuisine": "Akdeniz",
+  "cal": 260,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "nohut",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Haşlanmış nohudu süzün.",
+   "Sebzeleri doğrayıp karıştırın.",
+   "Zeytinyağı ve limonla servis edin."
+  ],
+  "tip": "Konserve nohudu yıkayarak kullanın."
+ },
+ {
+  "id": "kozlenmis-patlican-salatasi",
+  "name": "Közlenmiş Patlıcan Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 130,
+  "price": 55,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Patlıcanları közleyip soyun.",
+   "Doğrayıp sarımsak ekleyin.",
+   "Zeytinyağı, limon ve maydanozla karıştırın."
+  ],
+  "tip": "Közleme dumanlı tat verir."
+ },
+ {
+  "id": "coban-salata-peynirli",
+  "name": "Çoban Salata Peynirli",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 60,
+  "prepTime": 8,
+  "cookTime": 0,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "80 gram"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tüm sebzeleri doğrayın.",
+   "Peyniri ufalayıp ekleyin.",
+   "Zeytinyağı ile karıştırıp servis edin."
+  ],
+  "tip": "Peynirin tuzu yeterliyse ekstra tuz eklemeyin."
+ },
+ {
+  "id": "semizotu-salatasi",
+  "name": "Semizotu Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 110,
+  "price": 35,
+  "prepTime": 8,
+  "cookTime": 0,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "semizotu",
+    "amount": "1 demet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Semizotunu yıkayıp doğrayın.",
+   "Yoğurt ve sarımsağı karıştırın.",
+   "Birleştirip zeytinyağı gezdirin."
+  ],
+  "tip": "Soğuk servis edin."
+ },
+ {
+  "id": "kuskus-salatasi",
+  "name": "Kuskus Salatası",
+  "cat": "Salata",
+  "cuisine": "Orta Doğu",
+  "cal": 260,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "kuskus",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "1 adet"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tutam"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Kuskusu sıcak suyla demleyin.",
+   "Doğranmış sebzeleri ekleyin.",
+   "Zeytinyağı, limon ve nane ile karıştırın."
+  ],
+  "tip": "Kuskusu çatalla ayırın."
+ }
+]
