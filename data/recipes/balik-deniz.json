@@ -1,0 +1,627 @@
+[
+ {
+  "id": "hamsi-tava",
+  "name": "Hamsi Tava",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 120,
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 3,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "hamsi",
+    "amount": "500 gram"
+   },
+   {
+    "name": "mısır unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Hamsileri temizleyip yıkayın.",
+   "Mısır ununa bulayın.",
+   "Kızgın yağda iki yüzünü altın rengi olana kadar kızartın.",
+   "Limonla servis edin."
+  ],
+  "tip": "Yağ yeterince kızgın olsun; balık yağ çekmesin."
+ },
+ {
+  "id": "hamsi-bugulama",
+  "name": "Hamsi Buğulama",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 240,
+  "price": 110,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "hamsi",
+    "amount": "500 gram"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Tavaya zeytinyağı ve sarımsağı koyun.",
+   "Dilimlenmiş domatesleri yerleştirin.",
+   "Hamsileri üzerine dizin.",
+   "Kapağı kapatıp 15 dakika pişirin."
+  ],
+  "tip": "Kapağı çok açmayın."
+ },
+ {
+  "id": "hamsi-pilavi",
+  "name": "Hamsi Pilavı",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 130,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Zor",
+  "tags": [
+   "Şefin Seçimi"
+  ],
+  "ingredients": [
+   {
+    "name": "hamsi",
+    "amount": "400 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "kuş üzümü",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tutam"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinci ılık suda bekletin.",
+   "Soğanı yağda kavurup pirinç, kuş üzümü ve baharatı ekleyin.",
+   "Tencereye pilavı ve hamsileri sırayla dizin.",
+   "Üstüne sıcak su ekleyip pişirin ve demlendirin."
+  ],
+  "tip": "Hamsileri pilava dikkatli yerleştirin."
+ },
+ {
+  "id": "levrek-izgara",
+  "name": "Levrek Izgara",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 240,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "levrek",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Balıkları temizleyip tuzlayın.",
+   "Zeytinyağı ve kekik sürün.",
+   "Izgarada her yüzünü 6-7 dakika pişirin.",
+   "Limonla servis edin."
+  ],
+  "tip": "Izgarayı önceden ısıtın; balık yapışmasın."
+ },
+ {
+  "id": "cipura-firinda",
+  "name": "Çipura Fırında",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 230,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "çipura",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Balıkları temizleyip tuzlayın.",
+   "Tepsiye sebzeleri dizin.",
+   "Balıkları üstüne yerleştirip zeytinyağı gezdirin.",
+   "200 derecede 25 dakika pişirin."
+  ],
+  "tip": "Karnına limon ve defne yaprağı koyun."
+ },
+ {
+  "id": "somon-izgara",
+  "name": "Somon Izgara",
+  "cat": "Balık & Deniz",
+  "cuisine": "Akdeniz",
+  "cal": 360,
+  "price": 290,
+  "prepTime": 5,
+  "cookTime": 12,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "somon",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "1 tutam"
+   }
+  ],
+  "steps": [
+   "Somonu tuz ve karabiberle baharatlayın.",
+   "Zeytinyağı sürülmüş tavada derili tarafı aşağıda 5 dakika pişirin.",
+   "Çevirip 3-4 dakika daha pişirin.",
+   "Limon ve dereotuyla servis edin."
+  ],
+  "tip": "Somonu fazla pişirmeyin; kurur."
+ },
+ {
+  "id": "balik-ekmek",
+  "name": "Balık Ekmek",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 140,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 1,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "balık filetosu",
+    "amount": "150 gram"
+   },
+   {
+    "name": "ekmek",
+    "amount": "1 adet"
+   },
+   {
+    "name": "marul",
+    "amount": "2 yaprak"
+   },
+   {
+    "name": "soğan",
+    "amount": "0.25 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Balığı baharatlayıp tavada pişirin.",
+   "Ekmeği ikiye açıp hafif ısıtın.",
+   "Balığı, marul ve soğanı yerleştirin.",
+   "Limon sıkıp servis edin."
+  ],
+  "tip": "Taze ekmek kullanın."
+ },
+ {
+  "id": "palamut-izgara",
+  "name": "Palamut Izgara",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 120,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "palamut",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Balığı temizleyip tuzlayın.",
+   "Zeytinyağı sürün.",
+   "Izgarada iki yüzünü pişirin.",
+   "Limonla servis edin."
+  ],
+  "tip": "Palamut yağlı bir balıktır; fazla yağ gerekmez."
+ },
+ {
+  "id": "karides-guvec",
+  "name": "Karides Güveç",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 310,
+  "price": 220,
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "karides",
+    "amount": "300 gram"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kaşar",
+    "amount": "60 gram"
+   }
+  ],
+  "steps": [
+   "Tereyağında sarımsağı ve biberi çevirin.",
+   "Domates ve karidesleri ekleyin.",
+   "Güvece alıp kaşar serpin.",
+   "220 derecede kaşar kızarana kadar pişirin."
+  ],
+  "tip": "Karidesi uzun süre pişirmeyin."
+ },
+ {
+  "id": "kalamar-tava",
+  "name": "Kalamar Tava",
+  "cat": "Balık & Deniz",
+  "cuisine": "Akdeniz",
+  "cal": 390,
+  "price": 180,
+  "prepTime": 15,
+  "cookTime": 8,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kalamar",
+    "amount": "300 gram"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Kalamarları halka doğrayıp kurulayın.",
+   "Una bulayın.",
+   "Kızgın yağda 2-3 dakika kızartın.",
+   "Limonla servis edin."
+  ],
+  "tip": "Fazla kızartırsanız lastiksi olur."
+ },
+ {
+  "id": "ton-baligi-izgara",
+  "name": "Ton Balığı Izgara",
+  "cat": "Balık & Deniz",
+  "cuisine": "Akdeniz",
+  "cal": 320,
+  "price": 260,
+  "prepTime": 5,
+  "cookTime": 8,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "ton balığı",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "karabiber",
+    "amount": "1 tutam"
+   }
+  ],
+  "steps": [
+   "Balığı baharatlayın.",
+   "Çok sıcak tavada her yüzünü 2-3 dakika mühürleyin.",
+   "Limonla servis edin."
+  ],
+  "tip": "İçi pembe kalırsa lezzetlidir."
+ },
+ {
+  "id": "balik-corbasi",
+  "name": "Balık Çorbası",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 120,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "balık",
+    "amount": "500 gram"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Balığı soğan ve sebzelerle haşlayın.",
+   "Balığı çıkarıp kılçıklarını ayıklayın.",
+   "Sebzeleri ezip balığı ekleyin.",
+   "Yumurta ve limonlu terbiyeyle bağlayın."
+  ],
+  "tip": "Kılçıkları iyice ayıklayın."
+ },
+ {
+  "id": "midye-tava",
+  "name": "Midye Tava",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 140,
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "midye",
+    "amount": "20 adet"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "bira",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Una bira ve tuz ekleyip akışkan hamur yapın.",
+   "Midyeleri hamura bulayıp kızgın yağda kızartın.",
+   "Tarator sos ile servis edin."
+  ],
+  "tip": "Taze midye kullanın."
+ },
+ {
+  "id": "hamsili-ekmek",
+  "name": "Hamsili Ekmek",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 400,
+  "price": 90,
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "hamsi",
+    "amount": "300 gram"
+   },
+   {
+    "name": "mısır unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "2 dal"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Hamsileri temizleyin ve kılçıksız açın.",
+   "Mısır unu, soğan ve yeşil soğanla hamur yapın.",
+   "Hamura hamsileri dizin.",
+   "Tavada veya fırında pişirin."
+  ],
+  "tip": "Karadeniz mutfağının sevilen yemeğidir."
+ },
+ {
+  "id": "sardalya-izgara",
+  "name": "Sardalya Izgara",
+  "cat": "Balık & Deniz",
+  "cuisine": "Akdeniz",
+  "cal": 240,
+  "price": 90,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "sardalya",
+    "amount": "6 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Balıkları temizleyip tuzlayın.",
+   "Zeytinyağı ve kekik sürün.",
+   "Izgarada iki yüzünü 4-5 dakika pişirin."
+  ],
+  "tip": "Küçük balıklar çabuk pişer."
+ }
+]

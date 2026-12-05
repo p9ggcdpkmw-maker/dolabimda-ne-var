@@ -1597,5 +1597,596 @@
    "Limon sıkıp servis edin."
   ],
   "tip": "Çok pişirilirse kurur."
+ },
+ {
+  "id": "sis-kebap",
+  "name": "Şiş Kebap",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 230,
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu eti",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   }
+  ],
+  "steps": [
+   "Eti kuşbaşı doğrayıp soğan suyu, yoğurt ve zeytinyağıyla 2 saat marine edin.",
+   "Şişlere dizin.",
+   "Kızgın ızgarada her yüzünü 4-5 dakika pişirin.",
+   "Közlenmiş biber ve domatesle servis edin."
+  ],
+  "tip": "Eti şişe sıkıştırmayın; eşit pişsin."
+ },
+ {
+  "id": "kuzu-pirzola",
+  "name": "Kuzu Pirzola",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 350,
+  "prepTime": 15,
+  "cookTime": 12,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu pirzola",
+    "amount": "600 gram"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   }
+  ],
+  "steps": [
+   "Pirzolaları kekik, sarımsak ve zeytinyağıyla marine edin.",
+   "Izgara veya tavayı iyice ısıtın.",
+   "Her yüzünü 4-5 dakika pişirin.",
+   "Pişince 5 dakika dinlendirip servis edin."
+  ],
+  "tip": "Tuzu pişirmeden hemen önce ekleyin."
+ },
+ {
+  "id": "terbiyeli-kofte",
+  "name": "Terbiyeli Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 125,
+  "prepTime": 20,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kıyma, pirinç, soğan ve baharatla köfte harcı yapıp yuvarlayın.",
+   "Kaynayan suya köfteleri bırakıp 25 dakika pişirin.",
+   "Yumurta, un ve limonla terbiye hazırlayın.",
+   "Terbiyeyi ılıtarak çorbaya ekleyip karıştırın ve kaynatın."
+  ],
+  "tip": "Terbiyeyi doğrudan sıcak yemeğe dökmeyin; kesilir."
+ },
+ {
+  "id": "eksili-kofte",
+  "name": "Ekşili Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 370,
+  "price": 120,
+  "prepTime": 25,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Köfte harcını hazırlayıp yuvarlayın.",
+   "Doğranmış havuç ve patatesi suda kaynatın.",
+   "Köfteleri ekleyip 25 dakika pişirin.",
+   "Limon suyu ve nane ekleyip son bir taşım kaynatın."
+  ],
+  "tip": "Limonu pişirmenin sonunda ekleyin."
+ },
+ {
+  "id": "yuvalama",
+  "name": "Yuvalama",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 130,
+  "prepTime": 45,
+  "cookTime": 40,
+  "servings": 5,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "200 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nohut",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Kıyma ve pirinçle sert bir harç yoğurup fındık büyüklüğünde toplar yapın.",
+   "Topları una bulayarak sallayıp kat kat büyütün.",
+   "Nohutla birlikte suda haşlayın.",
+   "Yoğurt ve yumurta terbiyesini ekleyin, nanelü tereyağı gezdirin."
+  ],
+  "tip": "Köfteleri un içinde sallayarak büyütün."
+ },
+ {
+  "id": "keskek",
+  "name": "Keşkek",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 150,
+  "prepTime": 20,
+  "cookTime": 180,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "aşurelik buğday",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "kuzu eti",
+    "amount": "400 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Buğdayı bir gece ıslatın.",
+   "Eti buğdayla birlikte yumuşayana kadar uzun süre haşlayın.",
+   "Eti kemiklerinden ayırıp buğdayla birlikte dövün veya ezin.",
+   "Tereyağında pul biber yakıp üzerine gezdirin."
+  ],
+  "tip": "Çok kıvamlıysa az sıcak su ekleyin."
+ },
+ {
+  "id": "beyti",
+  "name": "Beyti",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 580,
+  "price": 220,
+  "prepTime": 25,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Zor",
+  "tags": [
+   "Şefin Seçimi"
+  ],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "lavaş",
+    "amount": "4 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "domates sosu",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Kıymayı baharatlayıp yoğurun, şişe sarın ve pişirin.",
+   "Köfteyi lavaşa sarıp dilimleyin.",
+   "Tepsiye dizin, domates sosu ve tereyağı gezdirin.",
+   "Yoğurt ve sarımsakla servis edin."
+  ],
+  "tip": "Lavaşı çok ıslatmayın."
+ },
+ {
+  "id": "cokertme-kebabi",
+  "name": "Çökertme Kebabı",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 560,
+  "price": 210,
+  "prepTime": 25,
+  "cookTime": 25,
+  "servings": 3,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "dana eti",
+    "amount": "300 gram"
+   },
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Patatesleri çok ince çıtır çıtır kızartın.",
+   "Eti ince dilimleyip tereyağında kavurun.",
+   "Tabağa patatesi, üstüne etleri dizin.",
+   "Sarımsaklı yoğurtla servis edin."
+  ],
+  "tip": "Patatesleri sıcakken servis edin."
+ },
+ {
+  "id": "kokorec",
+  "name": "Kokoreç",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 580,
+  "price": 170,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 3,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kuzu bağırsağı",
+    "amount": "300 gram"
+   },
+   {
+    "name": "ciğer",
+    "amount": "100 gram"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "ekmek",
+    "amount": "2 adet"
+   }
+  ],
+  "steps": [
+   "Bağırsakları bol suyla yıkayıp temizleyin.",
+   "Ciğeri ve işlenmiş organları küp doğrayıp baharatlayın.",
+   "Bağırsağa sararak şişe geçirin.",
+   "Kor ateşte çevirerek 40 dakika pişirip doğrayın ve ekmekle servis edin."
+  ],
+  "tip": "Bağırsakların temizliği çok önemlidir."
+ },
+ {
+  "id": "ciger-tava",
+  "name": "Ciğer Tava",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 320,
+  "price": 140,
+  "prepTime": 15,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "ciğer",
+    "amount": "300 gram"
+   },
+   {
+    "name": "un",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Ciğeri ince doğrayıp suda bekletin ve süzün.",
+   "Una bulayın.",
+   "Kızgın yağda 2-3 dakika kızartın.",
+   "Soğan ve pul biberle servis edin."
+  ],
+  "tip": "Fazla pişirirseniz sertleşir."
+ },
+ {
+  "id": "kadinbudu-kofte",
+  "name": "Kadınbudu Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 460,
+  "price": 135,
+  "prepTime": 30,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kıyma, haşlanmış pirinç ve soğanla harç yapın.",
+   "Uzun köfteler şekillendirip una bulayın.",
+   "Çırpılmış yumurtaya batırıp kızgın yağda kızartın."
+  ],
+  "tip": "Köfteleri kızartmadan önce dinlendirin."
+ },
+ {
+  "id": "hindistan-cevizli-tavuk-korisi",
+  "name": "Hindistan Cevizli Tavuk Körisi",
+  "cat": "Ana Yemek",
+  "cuisine": "Hint",
+  "cal": 480,
+  "price": 165,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "500 gram"
+   },
+   {
+    "name": "hindistan cevizi sütü",
+    "amount": "1 kutu"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "3 diş"
+   },
+   {
+    "name": "köri",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Soğan ve sarımsağı kavurun.",
+   "Köriyi ekleyip 1 dakika çevirin.",
+   "Tavukları ekleyip mühürleyin, hindistan cevizi sütünü dökün.",
+   "20 dakika pişirin, pirinç pilavıyla servis edin."
+  ],
+  "tip": "Köriyi yağda kavurmak aromasını açar."
+ },
+ {
+  "id": "tavuklu-fajita",
+  "name": "Tavuklu Fajita",
+  "cat": "Ana Yemek",
+  "cuisine": "Meksika",
+  "cal": 450,
+  "price": 140,
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "400 gram"
+   },
+   {
+    "name": "biber",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "lavaş",
+    "amount": "4 adet"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Tavukları ince şeritler halinde kesip baharatlayın.",
+   "Soğan ve biberi şeritleyin.",
+   "Yüksek ateşte tavuğu, ardından sebzeleri pişirin.",
+   "Limon sıkıp lavaşa sararak servis edin."
+  ],
+  "tip": "Yüksek ateş çıtır doku verir."
  }
 ]

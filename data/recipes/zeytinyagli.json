@@ -784,5 +784,155 @@
    "Kısık ateşte pişirin."
   ],
   "tip": "Pişerken suyunu çektirin."
+ },
+ {
+  "id": "pilaki",
+  "name": "Pilaki",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 240,
+  "price": 70,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "barbunya",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğan, havuç ve patatesi zeytinyağında çevirin.",
+   "Haşlanmış barbunya ve şekeri ekleyin.",
+   "Su ekleyip 30 dakika pişirin.",
+   "Soğuk servis edin."
+  ],
+  "tip": "Üzerine limon dilimleri ve maydanoz koyun."
+ },
+ {
+  "id": "saksuka",
+  "name": "Şakşuka",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 220,
+  "price": 75,
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "3 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Patlıcan ve biberi küp doğrayıp kızartın.",
+   "Sarımsağı yağda çevirip domatesi ekleyin.",
+   "Sosu 10 dakika pişirin.",
+   "Kızartmaları sosla birleştirin, soğuk veya ılık servis edin."
+  ],
+  "tip": "Patlıcanları kâğıt havluda yağından arındırın."
+ },
+ {
+  "id": "turlu",
+  "name": "Türlü",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 75,
+  "prepTime": 20,
+  "cookTime": 45,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kabak",
+    "amount": "2 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "bamya",
+    "amount": "100 gram"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Sebzeleri iri doğrayıp tencereye dizin.",
+   "Domatesi ekleyip az su koyun.",
+   "Kısık ateşte 40 dakika pişirin."
+  ],
+  "tip": "Sebzeleri karıştırmayın; tencereyi sallayın."
  }
 ]

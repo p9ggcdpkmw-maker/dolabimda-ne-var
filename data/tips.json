@@ -1,0 +1,302 @@
+[
+ {
+  "id": 1,
+  "cat": "Saklama",
+  "text": "Domatesi buzdolabına koymak aromasını azaltır; oda sıcaklığında, güneş görmeyen yerde saklayın."
+ },
+ {
+  "id": 2,
+  "cat": "Saklama",
+  "text": "Patatesi soğanla aynı yerde tutmayın; birbirlerini çabuk bozarlar. Serin ve karanlık bir yer seçin."
+ },
+ {
+  "id": 3,
+  "cat": "Saklama",
+  "text": "Muzu diğer meyvelerden ayrı tutun; saldığı etilen gazı komşu meyveleri çabuk olgunlaştırır."
+ },
+ {
+  "id": 4,
+  "cat": "Saklama",
+  "text": "Maydanoz ve dereotunu sapları suda olacak şekilde bir bardakta saklarsanız daha uzun taze kalır."
+ },
+ {
+  "id": 5,
+  "cat": "Saklama",
+  "text": "Bayat ekmeği atmayın; galeta unu yapın, köfte harcında kullanın veya yumurtalı ekmek yapın."
+ },
+ {
+  "id": 6,
+  "cat": "Saklama",
+  "text": "Dilimlenmiş ekmeği dondurucuda saklayıp ihtiyaç kadarını tost makinesinde çıkarabilirsiniz."
+ },
+ {
+  "id": 7,
+  "cat": "Saklama",
+  "text": "Baharatları ısıdan ve ışıktan uzak, kapalı kavanozlarda saklayın; ocağın üstündeki raf uygun değil."
+ },
+ {
+  "id": 8,
+  "cat": "Saklama",
+  "text": "Zeytinyağını serin ve karanlık yerde, kapağı kapalı tutun; ışık ve sıcak tadını bozar."
+ },
+ {
+  "id": 9,
+  "cat": "Saklama",
+  "text": "Bal kristalleşirse bozulmamıştır; kavanozu ılık suya koyup bekletmek yeterlidir."
+ },
+ {
+  "id": 10,
+  "cat": "Saklama",
+  "text": "Mantarı yıkayıp saklamayın; kullanmadan önce nemli bezle silin, kâğıt torbada saklayın."
+ },
+ {
+  "id": 11,
+  "cat": "Saklama",
+  "text": "Yumurtanın taze olup olmadığını anlamak için bir bardak suya bırakın; dibe yatıyorsa tazedir, yüzüyorsa eskidir."
+ },
+ {
+  "id": 12,
+  "cat": "Güvenlik",
+  "text": "Buzdolabı 4 derece veya altında, dondurucu eksi 18 derecede olmalı."
+ },
+ {
+  "id": 13,
+  "cat": "Güvenlik",
+  "text": "Pişmiş yemeği oda sıcaklığında 2 saatten fazla bekletmeyin; kısa sürede soğutup buzdolabına koyun."
+ },
+ {
+  "id": 14,
+  "cat": "Güvenlik",
+  "text": "Çiğ et ve tavuk için ayrı kesme tahtası kullanın; sebze ve ekmekle temas ettirmeyin."
+ },
+ {
+  "id": 15,
+  "cat": "Güvenlik",
+  "text": "Çiğ tavuğu yıkamayın; su damlacıkları bakteriyi çevreye yayabilir. Pişirmek bakteriyi zaten yok eder."
+ },
+ {
+  "id": 16,
+  "cat": "Güvenlik",
+  "text": "Tavuk en kalın yerinde 74, kıyma 71 derece iç sıcaklığa ulaşınca güvenle pişmiş sayılır."
+ },
+ {
+  "id": 17,
+  "cat": "Güvenlik",
+  "text": "Pişmiş pilavı uzun süre ortamda bekletmeyin; hızla soğutup buzdolabına alın."
+ },
+ {
+  "id": 18,
+  "cat": "Güvenlik",
+  "text": "Yemeğe başlamadan önce ve çiğ etle uğraştıktan sonra ellerinizi en az 20 saniye sabunla yıkayın."
+ },
+ {
+  "id": 19,
+  "cat": "Güvenlik",
+  "text": "Dondurulmuş eti oda sıcaklığında değil buzdolabında çözdürün; daha güvenli ve eşit çözülür."
+ },
+ {
+  "id": 20,
+  "cat": "Pişirme",
+  "text": "Eti ocağa koymadan önce 20-30 dakika oda sıcaklığında bekletin; daha eşit pişer."
+ },
+ {
+  "id": 21,
+  "cat": "Pişirme",
+  "text": "Pişen eti hemen kesmeyin; 5-10 dakika dinlendirirseniz suyunu içinde tutar."
+ },
+ {
+  "id": 22,
+  "cat": "Pişirme",
+  "text": "Eti kesmeden önce liflerin yönüne bakın ve liflere ters kesin; daha yumuşak olur."
+ },
+ {
+  "id": 23,
+  "cat": "Pişirme",
+  "text": "Fırını yemeği koymadan önce ısıtın; süreler ve kabarma buna göre hesaplanır."
+ },
+ {
+  "id": 24,
+  "cat": "Pişirme",
+  "text": "Makarnayı bol ve tuzlu suda haşlayın, süzmeden önce bir kepçe suyunu ayırın; sosu bağlamada işe yarar."
+ },
+ {
+  "id": 25,
+  "cat": "Pişirme",
+  "text": "Pirinci pişirmeden önce ılık tuzlu suda bekletip yıkamak taneli pilav verir."
+ },
+ {
+  "id": 26,
+  "cat": "Pişirme",
+  "text": "Pilavı pişince hemen servis etmeyin; kapağın altına bir bez koyup 10 dakika demlendirin."
+ },
+ {
+  "id": 27,
+  "cat": "Pişirme",
+  "text": "Kuru fasulye, nohut ve barbunyayı gece boyunca ıslatın; hem daha çabuk hem daha yumuşak pişer."
+ },
+ {
+  "id": 28,
+  "cat": "Pişirme",
+  "text": "Kırmızı mercimek ıslatma gerektirmez; iyice yıkayıp köpüğünü alarak pişirin."
+ },
+ {
+  "id": 29,
+  "cat": "Pişirme",
+  "text": "Salçayı yağda birkaç dakika kavurun; çiğ tadı gider, rengi ve aroması açılır."
+ },
+ {
+  "id": 30,
+  "cat": "Pişirme",
+  "text": "Soğanı kısık ateşte uzun süre kavurursanız doğal tatlılığı çıkar; yüksek ateş acılaştırır."
+ },
+ {
+  "id": 31,
+  "cat": "Pişirme",
+  "text": "Sarımsağı yakmayın; yanınca acılaşır. Yağa en son ekleyip kısa süre çevirin."
+ },
+ {
+  "id": 32,
+  "cat": "Pişirme",
+  "text": "Tuzu bir seferde değil, az az ekleyip tadarak ayarlayın; fazlasını geri almak zordur."
+ },
+ {
+  "id": 33,
+  "cat": "Pişirme",
+  "text": "Domatesin kabuğunu kolay soymak için çarpı kesip 30 saniye kaynar suda bekletin."
+ },
+ {
+  "id": 34,
+  "cat": "Pişirme",
+  "text": "Patatesi haşlarken soğuk suyla başlayın; içi ve dışı birlikte pişer."
+ },
+ {
+  "id": 35,
+  "cat": "Pişirme",
+  "text": "Yeşil sebzeyi haşladıktan sonra buzlu suya alırsanız rengi canlı kalır."
+ },
+ {
+  "id": 36,
+  "cat": "Pişirme",
+  "text": "Kızartma yağı hazır mı diye bir parça ekmek atın; hemen cızırdıyorsa yağ yeterince sıcaktır."
+ },
+ {
+  "id": 37,
+  "cat": "Pişirme",
+  "text": "Köfte harcını fazla yoğurmayın ve pişirmeden önce buzdolabında dinlendirin."
+ },
+ {
+  "id": 38,
+  "cat": "Pişirme",
+  "text": "Maya ılık suyla çalışır; çok sıcak su mayayı öldürür, çok soğuk su uyutur."
+ },
+ {
+  "id": 39,
+  "cat": "Pişirme",
+  "text": "Kek ve poğaça gibi hamur işlerinin fırın kapağını ilk 15-20 dakika açmayın; kabarması çöker."
+ },
+ {
+  "id": 40,
+  "cat": "Pişirme",
+  "text": "Yufka ve hamur işi hamurlarını kurumaması için nemli bezle örtün."
+ },
+ {
+  "id": 41,
+  "cat": "Pişirme",
+  "text": "Kızarmış veya haşlanmış yumurtayı soğuk suya alırsanız kabuğu kolay soyulur."
+ },
+ {
+  "id": 42,
+  "cat": "Pişirme",
+  "text": "Türk kahvesini soğuk suyla, kısık ateşte pişirin ve taşmadan hemen alın; köpüğü korunur."
+ },
+ {
+  "id": 43,
+  "cat": "Pişirme",
+  "text": "Çayı iki kat demlikte, ikinci kattaki suyu kaynayınca kısık ateşte 15-20 dakika demleyin."
+ },
+ {
+  "id": 44,
+  "cat": "Pişirme",
+  "text": "Mantarı kalabalık tavaya atmayın; bol yerde ve yüksek ateşte soteleyin ki su salıp haşlanmasın."
+ },
+ {
+  "id": 45,
+  "cat": "Pişirme",
+  "text": "Limonu sıkmadan önce tezgâhta avucunuzla yuvarlayın; daha çok su verir."
+ },
+ {
+  "id": 46,
+  "cat": "Tasarruf",
+  "text": "Haftalık menü planı yapmak, hem alışveriş maliyetini hem gıda israfını azaltır."
+ },
+ {
+  "id": 47,
+  "cat": "Tasarruf",
+  "text": "Mevsiminde alınan sebze ve meyve hem daha ucuz hem daha lezzetlidir."
+ },
+ {
+  "id": 48,
+  "cat": "Tasarruf",
+  "text": "Sebze kabuklarını ve saplarını biriktirip sebze suyu yapabilirsiniz."
+ },
+ {
+  "id": 49,
+  "cat": "Tasarruf",
+  "text": "Olgunlaşmış muzları atmayın; kek, pankek veya yulafa katın."
+ },
+ {
+  "id": 50,
+  "cat": "Tasarruf",
+  "text": "Kuru baklagiller konservelerden daha ucuzdur; bir kerede haşlayıp porsiyonlayarak dondurabilirsiniz."
+ },
+ {
+  "id": 51,
+  "cat": "Tasarruf",
+  "text": "Yemeği bir kerede fazla yapıp porsiyonlayarak dondurmak hem zaman hem enerji kazandırır."
+ },
+ {
+  "id": 52,
+  "cat": "Tasarruf",
+  "text": "Alışverişe buzdolabını kontrol ederek çıkın; elinizdekini bu sitede Buzdolabı sekmesine yazıp menü önerisi alın."
+ },
+ {
+  "id": 53,
+  "cat": "Sağlık",
+  "text": "Sebzeyi buharda veya az suda pişirmek vitamin kaybını azaltır."
+ },
+ {
+  "id": 54,
+  "cat": "Sağlık",
+  "text": "Sofraya tuzluğu koymamak, tuz tüketimini azaltmanın kolay bir yoludur."
+ },
+ {
+  "id": 55,
+  "cat": "Sağlık",
+  "text": "Tabağın yarısını sebze ve salatayla doldurmak dengeli beslenmeye yardımcı olur."
+ },
+ {
+  "id": 56,
+  "cat": "Sağlık",
+  "text": "Yoğurt ve ayran gibi fermente süt ürünleri günlük menüde yer alabilir."
+ },
+ {
+  "id": 57,
+  "cat": "Sağlık",
+  "text": "Bol su içmeyi unutmayın; yemeklerin yanında şekerli içecek yerine su veya ayran tercih edin."
+ },
+ {
+  "id": 58,
+  "cat": "Sağlık",
+  "text": "Sofrada çeşit azsa da renk çeşitliliği önemlidir; farklı renkte sebzeler farklı besinler sağlar."
+ },
+ {
+  "id": 59,
+  "cat": "Sağlık",
+  "text": "Yavaş yemek tokluk hissini fark etmenizi kolaylaştırır; her lokmayı iyi çiğneyin."
+ },
+ {
+  "id": 60,
+  "cat": "Sağlık",
+  "text": "Alerjisi olan kişiler için etiket seçeneklerini kullanın; tariflerdeki malzemeleri her zaman kendiniz de kontrol edin."
+ }
+]

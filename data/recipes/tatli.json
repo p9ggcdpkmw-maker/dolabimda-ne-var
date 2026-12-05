@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "baklava",
+  "name": "Baklava",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 220,
+  "prepTime": 90,
+  "cookTime": 40,
+  "servings": 16,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "baklavalık yufka",
+    "amount": "40 yaprak"
+   },
+   {
+    "name": "ceviz",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "250 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Şeker, su ve limonla şerbeti 10 dakika kaynatıp soğutun.",
+   "Her yufkayı eritilmiş tereyağıyla yağlayarak tepsiye 20 kat dizin.",
+   "Cevizi serpip kalan yufkaları aynı şekilde üstüne dizin.",
+   "Dilimleyip 180 derecede 40 dakika altın rengi pişirin.",
+   "Fırından çıkar çıkmaz soğuk şerbeti gezdirin ve dinlendirin."
+  ],
+  "tip": "Sıcak baklavaya soğuk şerbet, soğuk baklavaya sıcak şerbet dökün."
+ },
+ {
+  "id": "kunefe",
+  "name": "Künefe",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 130,
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "tel kadayıf",
+    "amount": "250 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "100 gram"
+   },
+   {
+    "name": "künefe peyniri",
+    "amount": "250 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "antep fıstığı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Şeker ve suyu 10 dakika kaynatıp şerbet yapın.",
+   "Kadayıfı eritilmiş tereyağıyla ovalayarak ufalayın.",
+   "Yarısını tepsiye bastırın, peyniri serip kalanıyla kapatın.",
+   "İki yüzünü altın rengi olana kadar pişirin.",
+   "Sıcak şerbeti dökün, fıstıkla servis edin."
+  ],
+  "tip": "Peynir tuzsuz ve lastiksi olmalı; tuzlu peynirin tuzunu çekin."
+ },
+ {
+  "id": "sutlac",
+  "name": "Sütlaç",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "1 litre"
+   },
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinci suda yumuşayana kadar haşlayın.",
+   "Sütü ekleyip kaynatın.",
+   "Şekeri ve suda açılmış nişastayı ekleyip 15 dakika karıştırarak pişirin.",
+   "Kaselere paylaştırın, fırında üzerini kızartın veya soğutun."
+  ],
+  "tip": "Dibi tutmaması için sürekli karıştırın."
+ },
+ {
+  "id": "firin-sutlac",
+  "name": "Fırın Sütlaç",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 310,
+  "price": 75,
+  "prepTime": 10,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "1 litre"
+   },
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "yumurta sarısı",
+    "amount": "1 adet"
+   },
+   {
+    "name": "nişasta",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinci haşlayıp sütle pişirin.",
+   "Şeker ve nişastayı ekleyip koyulaştırın.",
+   "Yumurta sarısını az sıcak sütle açıp karışıma ekleyin.",
+   "Kaselere bölüp 220 derece fırında üstü kızarana kadar pişirin."
+  ],
+  "tip": "Fırın tepsisine su koymak üstünü yanmaktan korur."
+ },
+ {
+  "id": "kazandibi",
+  "name": "Kazandibi",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 340,
+  "price": 75,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "1 litre"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tencereye tereyağı ve 2 yemek kaşığı şeker koyup karamelize edin.",
+   "Süt, kalan şeker, un ve nişastayı pürüzsüz olana kadar çırpın.",
+   "Karışımı ocakta sürekli karıştırarak koyulaştırın.",
+   "Karamelin üzerine dökün, dibi hafif yanana kadar pişirip soğutun.",
+   "Rulo yaparak servis edin."
+  ],
+  "tip": "Karameli koyu kızartın; kazandibi böyle kazandibi olur."
+ },
+ {
+  "id": "revani",
+  "name": "Revani",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 80,
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 12,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "irmik",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   }
+  ],
+  "steps": [
+   "Yumurta ve şekeri köpürene kadar çırpın.",
+   "Yoğurt, irmik, un ve kabartma tozunu ekleyin.",
+   "Yağlanmış tepsiye dökün, 180 derecede 35 dakika pişirin.",
+   "Şeker, su ve limonla şerbet kaynatıp soğuyunca sıcak kekin üzerine dökün."
+  ],
+  "tip": "Şerbeti sıcak kek ile ılık arasında buluşturun."
+ },
+ {
+  "id": "asure",
+  "name": "Aşure",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 340,
+  "price": 110,
+  "prepTime": 60,
+  "cookTime": 60,
+  "servings": 10,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "buğday",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "nohut",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuru fasulye",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuru kayısı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuru üzüm",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "ceviz",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Buğday, nohut ve fasulyeyi bir gece ıslatıp yumuşayana kadar haşlayın.",
+   "Doğranmış kuru meyveleri ekleyip 15 dakika pişirin.",
+   "Şekeri ekleyip erimesini sağlayın ve 10 dakika daha kaynatın.",
+   "Kaselere paylaştırıp ceviz ve nar ile süsleyin."
+  ],
+  "tip": "Üzerine tarçın serpmek tadını güzelleştirir."
+ },
+ {
+  "id": "lokma",
+  "name": "Lokma",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 60,
+  "prepTime": 90,
+  "cookTime": 15,
+  "servings": 8,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 su bardağı"
+   }
+  ],
+  "steps": [
+   "Un, maya, tuz ve ılık suyla akışkan hamuru hazırlayıp 1 saat mayalandırın.",
+   "Şeker ve 1.5 su bardağı sudan soğuk şerbet yapın.",
+   "Kızgın yağa kaşıkla hamur bırakıp çevirerek kızartın.",
+   "Sıcak lokmaları soğuk şerbete atıp 1 dakika bekletin."
+  ],
+  "tip": "Yağ kızgın ama dumansız olsun."
+ },
+ {
+  "id": "tulumba",
+  "name": "Tulumba",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 430,
+  "price": 70,
+  "prepTime": 20,
+  "cookTime": 20,
+  "servings": 8,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "2 su bardağı"
+   }
+  ],
+  "steps": [
+   "Suyu yağ ve tuzla kaynatıp unu ekleyerek top hamur yapın.",
+   "Ilıyınca yumurtaları tek tek ekleyip yoğurun.",
+   "Hamuru yıldız ağızlı torbaya doldurup kızgın yağa sıkın ve kesin.",
+   "Altın renginde kızartıp soğuk şerbete atın."
+  ],
+  "tip": "Tulumbaları şerbette fazla bekletmeyin."
+ },
+ {
+  "id": "sekerpare",
+  "name": "Şekerpare",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 65,
+  "prepTime": 25,
+  "cookTime": 25,
+  "servings": 20,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "tereyağı",
+    "amount": "125 gram"
+   },
+   {
+    "name": "pudra şekeri",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "irmik",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "fındık",
+    "amount": "20 adet"
+   }
+  ],
+  "steps": [
+   "Tereyağı, pudra şekeri ve yumurtayı karıştırın.",
+   "İrmik ve unu ekleyip yumuşak hamur yapın.",
+   "Yuvarlayıp ortasına fındık koyarak bastırın.",
+   "175 derecede 25 dakika pişirin.",
+   "Soğuk şerbeti sıcak şekerpareye dökün."
+  ],
+  "tip": "Hamur kolay şekil alsın diye buzdolabında dinlendirmeyin."
+ },
+ {
+  "id": "irmik-helvasi",
+  "name": "İrmik Helvası",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 55,
+  "prepTime": 5,
+  "cookTime": 20,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "irmik",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "100 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "süt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "çam fıstığı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tereyağında fıstıkla irmiği kokusu çıkana kadar kavurun.",
+   "Süt, şeker ve su karışımını ayrı kapta ısıtın.",
+   "Sıcak karışımı irmiğe ekleyip karıştırın.",
+   "Kapağı kapatıp 10 dakika demlendirin."
+  ],
+  "tip": "Süt ve irmik ısıları farklı olursa helva topaklanmaz."
+ },
+ {
+  "id": "kabak-tatlisi",
+  "name": "Kabak Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 50,
+  "prepTime": 20,
+  "cookTime": 35,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "balkabağı",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "ceviz",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tahin",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kabağı dilimleyip tencereye dizin.",
+   "Üzerine şekeri serip bir gece bekletin.",
+   "Kısık ateşte kapağı kapalı 30 dakika pişirin.",
+   "Ceviz ve tahinle servis edin."
+  ],
+  "tip": "Su eklemeyin; kabak kendi suyunu salar."
+ },
+ {
+  "id": "ayva-tatlisi",
+  "name": "Ayva Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 60,
+  "prepTime": 15,
+  "cookTime": 50,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "ayva",
+    "amount": "2 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "karanfil",
+    "amount": "3 adet"
+   },
+   {
+    "name": "kaymak",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Ayvaları soyup çekirdeklerini çıkararak yarım ya da dilim doğrayın.",
+   "Tencereye dizip şeker, su ve karanfil ekleyin.",
+   "Kapağı kapalı kısık ateşte 45 dakika pişirin.",
+   "Soğuyunca kaymakla servis edin."
+  ],
+  "tip": "Çekirdekleri de tencereye koyarsanız renk güzelleşir."
+ },
+ {
+  "id": "gullac",
+  "name": "Güllaç",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 250,
+  "price": 75,
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "güllaç yaprağı",
+    "amount": "10 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 litre"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "ceviz",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "gül suyu",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Süt, şeker ve gül suyunu ılıtın.",
+   "Tepsiye iki yaprağı ılık sütle ıslatarak yerleştirin.",
+   "Ceviz serip aynı işlemi tekrarlayın.",
+   "Kalan sütle ıslatıp soğutarak 4 saat dinlendirin."
+  ],
+  "tip": "Sütü kaynatmayın; ılık olsun."
+ },
+ {
+  "id": "supangle",
+  "name": "Supangle",
+  "cat": "Tatlı",
+  "cuisine": "Fransız",
+  "cal": 360,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kakao",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "çikolata",
+    "amount": "50 gram"
+   }
+  ],
+  "steps": [
+   "Süt, şeker, un, nişasta ve kakaoyu çırparak ocağa alın.",
+   "Koyulaşana kadar karıştırarak pişirin.",
+   "Çikolatayı ekleyip eritin.",
+   "Kaselere dökün ve soğutun."
+  ],
+  "tip": "Karıştırmayı bırakmayın; topaklanır."
+ },
+ {
+  "id": "tavuk-gogsu",
+  "name": "Tavuk Göğsü",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 310,
+  "price": 75,
+  "prepTime": 20,
+  "cookTime": 30,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "1 litre"
+   },
+   {
+    "name": "tavuk göğsü",
+    "amount": "100 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "pirinç unu",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tavuk göğsünü haşlayıp lif lif didikleyin ve defalarca suda yıkayın.",
+   "Süt ve şekeri kaynatın.",
+   "Pirinç unu, nişasta ve didik tavuğu ekleyin.",
+   "Koyulaşana kadar pişirip kaselere dökün, soğutun."
+  ],
+  "tip": "Tavuk kokusu kalmaması için didik tavuğu iyice yıkayın."
+ },
+ {
+  "id": "keskul",
+  "name": "Keşkül",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 80,
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "badem",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yumurta sarısı",
+    "amount": "2 adet"
+   },
+   {
+    "name": "nişasta",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Bademi çekip süt ve şekerle ısıtın.",
+   "Nişasta ve yumurta sarısını karıştırıp ılık sütle açın.",
+   "Karışımı ocakta koyulaşana kadar pişirin.",
+   "Kaselere paylaştırın ve soğutun."
+  ],
+  "tip": "Kaynama noktasına gelince ocaktan alın."
+ },
+ {
+  "id": "elmali-turta",
+  "name": "Elmalı Turta",
+  "cat": "Tatlı",
+  "cuisine": "Amerikan",
+  "cal": 360,
+  "price": 85,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 8,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "125 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "elma",
+    "amount": "4 adet"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Un, tereyağı, şeker ve yumurtayla hamuru yoğurup 30 dakika dinlendirin.",
+   "Elmaları rendeleyip tarçın ve şekerle az pişirin.",
+   "Hamurun yarısını kalıba yayıp harcı koyun.",
+   "Kalan hamuru üstüne serip 180 derecede 40 dakika pişirin."
+  ],
+  "tip": "Elma suyunu iyice çektirin."
+ },
+ {
+  "id": "kek",
+  "name": "Kek",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 55,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 10,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   }
+  ],
+  "steps": [
+   "Yumurta ve şekeri köpürene kadar çırpın.",
+   "Süt ve yağı ekleyin.",
+   "Un ve kabartma tozunu yavaşça katın.",
+   "Yağlı kalıpta 175 derecede 40 dakika pişirin."
+  ],
+  "tip": "Pişmeden fırın kapağını açmayın."
+ },
+ {
+  "id": "browni",
+  "name": "Browni",
+  "cat": "Tatlı",
+  "cuisine": "Amerikan",
+  "cal": 450,
+  "price": 90,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 9,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "çikolata",
+    "amount": "150 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "100 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "ceviz",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Çikolata ve tereyağını benmaride eritin.",
+   "Şeker ve yumurtaları ekleyin.",
+   "Un ve cevizi katın.",
+   "175 derecede 25 dakika pişirin."
+  ],
+  "tip": "İçi hafif nemli çıksın diye fazla pişirmeyin."
+ },
+ {
+  "id": "meyveli-salata",
+  "name": "Meyveli Salata",
+  "cat": "Tatlı",
+  "cuisine": "Akdeniz",
+  "cal": 140,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "elma",
+    "amount": "1 adet"
+   },
+   {
+    "name": "muz",
+    "amount": "1 adet"
+   },
+   {
+    "name": "portakal",
+    "amount": "1 adet"
+   },
+   {
+    "name": "çilek",
+    "amount": "100 gram"
+   },
+   {
+    "name": "bal",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Meyveleri yıkayıp küçük doğrayın.",
+   "Karıştırıp bal gezdirin.",
+   "Soğuk servis edin."
+  ],
+  "tip": "Elma ve muzu servis anında doğrayın."
+ },
+ {
+  "id": "sutlu-nuriye",
+  "name": "Sütlü Nuriye",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 120,
+  "prepTime": 30,
+  "cookTime": 15,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "baklavalık yufka",
+    "amount": "30 yaprak"
+   },
+   {
+    "name": "süt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "150 gram"
+   },
+   {
+    "name": "ceviz",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Yufkaları yağlayarak tepsiye dizin ve ceviz serpin.",
+   "Dilimleyip fırında kızarana kadar pişirin.",
+   "Süt ve şekerle şerbet yapıp soğutun.",
+   "Pişen tatlının üzerine dökün."
+  ],
+  "tip": "Şerbeti ılık dökün."
+ }
+]

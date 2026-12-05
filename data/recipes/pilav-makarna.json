@@ -810,5 +810,53 @@
    "5 dakika bekleyip çatalla ayırın."
   ],
   "tip": "Kaynar suyu eşit oranda kullanın."
+ },
+ {
+  "id": "pad-thai",
+  "name": "Pad Thai",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Uzak Doğu",
+  "cal": 520,
+  "price": 150,
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç eriştesi",
+    "amount": "200 gram"
+   },
+   {
+    "name": "karides",
+    "amount": "150 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "fıstık",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "soya sosu",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "3 dal"
+   }
+  ],
+  "steps": [
+   "Erişteyi ılık suda yumuşatın.",
+   "Karidesi yüksek ateşte pişirin, yumurtayı ekleyip karıştırın.",
+   "Erişte ve soya sosunu ekleyin.",
+   "Fıstık ve yeşil soğanla servis edin."
+  ],
+  "tip": "Erişteyi fazla haşlamayın; tavada pişmeye devam eder."
  }
 ]

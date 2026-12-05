@@ -442,45 +442,6 @@
   "tip": "Kabağın suyunu iyice sıkın."
  },
  {
-  "id": "borek-sigara",
-  "name": "Börek Sigara",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 230,
-  "price": 60,
-  "prepTime": 15,
-  "cookTime": 15,
-  "servings": 6,
-  "difficulty": "Orta",
-  "tags": [
-   "Vejetaryen"
-  ],
-  "ingredients": [
-   {
-    "name": "yufka",
-    "amount": "3 adet"
-   },
-   {
-    "name": "beyaz peynir",
-    "amount": "200 gram"
-   },
-   {
-    "name": "maydanoz",
-    "amount": "1 demet"
-   },
-   {
-    "name": "sıvı yağ",
-    "amount": "1 su bardağı"
-   }
-  ],
-  "steps": [
-   "Peynir ve maydanozu karıştırın.",
-   "Yufkayı üçgen kesip sarın.",
-   "Kızgın yağda kızartın."
-  ],
-  "tip": "Uçlarını yumurta ile yapıştırın."
- },
- {
   "id": "sogan-halkasi",
   "name": "Soğan Halkası",
   "cat": "Başlangıç",
@@ -572,45 +533,6 @@
   "tip": "Midyeleri taze alın."
  },
  {
-  "id": "sigara-boregi-peynirli",
-  "name": "Sigara Böreği Peynirli",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 220,
-  "price": 55,
-  "prepTime": 15,
-  "cookTime": 15,
-  "servings": 6,
-  "difficulty": "Orta",
-  "tags": [
-   "Vejetaryen"
-  ],
-  "ingredients": [
-   {
-    "name": "yufka",
-    "amount": "2 adet"
-   },
-   {
-    "name": "beyaz peynir",
-    "amount": "200 gram"
-   },
-   {
-    "name": "dereotu",
-    "amount": "0.5 demet"
-   },
-   {
-    "name": "sıvı yağ",
-    "amount": "1 su bardağı"
-   }
-  ],
-  "steps": [
-   "Peynir ve dereotunu karıştırın.",
-   "Yufkaya sarın.",
-   "Yağda kızartın."
-  ],
-  "tip": "Kağıt havluda süzdürün."
- },
- {
   "id": "cig-kofte",
   "name": "Çiğ Köfte",
   "cat": "Başlangıç",
@@ -659,5 +581,101 @@
    "Yeşillikle servis edin."
   ],
   "tip": "Ne kadar yoğurulursa o kadar lezzetli olur."
+ },
+ {
+  "id": "mercimek-koftesi",
+  "name": "Mercimek Köftesi",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 50,
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "kırmızı mercimek",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "ince bulgur",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "3 dal"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Mercimeği haşlayıp bulguru ekleyin, kapağı kapatıp bekletin.",
+   "Soğanı salçayla kavurup karışıma ekleyin.",
+   "Yeşillikleri ve baharatları ekleyip yoğurun.",
+   "Köfte şekli verin, marul ve limonla servis edin."
+  ],
+  "tip": "Ellerinizi ıslatarak şekil verin."
+ },
+ {
+  "id": "patates-ezmesi",
+  "name": "Patates Ezmesi",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Patatesleri haşlayıp ezin.",
+   "Yoğurt ve sarımsağı ekleyin.",
+   "Zeytinyağı ve dereotuyla karıştırın."
+  ],
+  "tip": "Patatesleri soğumadan ezin."
  }
 ]

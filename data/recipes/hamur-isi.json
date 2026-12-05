@@ -873,5 +873,57 @@
    "Süt-yumurta döküp pişirin."
   ],
   "tip": "Pırasanın suyunu iyice çektirin."
+ },
+ {
+  "id": "etli-ekmek",
+  "name": "Etli Ekmek",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 430,
+  "price": 110,
+  "prepTime": 40,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "1 demet"
+   }
+  ],
+  "steps": [
+   "Hamuru yoğurup mayalandırın.",
+   "Kıyma, soğan, biber, domates ve maydanozu çekip baharatlayın.",
+   "Hamuru uzun ve ince açıp harcı yayın.",
+   "Çok sıcak fırında 8-10 dakika pişirin."
+  ],
+  "tip": "Harcı ince yayın; hamur çıtır çıksın."
  }
 ]
