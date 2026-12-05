@@ -178,17 +178,24 @@ function openShoppingFor(items){
   $('#shopBody').innerHTML = `
     <h2 style="font-size:20px;margin-bottom:6px">🛒 Alışveriş Listesi</h2>
     <div class="muted" style="margin-bottom:18px">${fridge.length
-      ? `Buzdolabındaki ${fridge.length} malzemeyle karşılaştırıldı. `
-      : 'Buzdolabına malzeme eklemediğin için tüm malzemeler listelendi. '}
+      ? `Kilerdeki ${fridge.length} ürünle karşılaştırıldı. `
+      : 'Kilere ürün eklemediğin için tüm malzemeler listelendi. '}
       ${miss.length ? `${miss.length} malzeme gerekli.` : 'Hiçbir malzeme eksik değil! 🎉'}</div>
     ${miss.length ? `<div class="shop-group"><h4>Alınacaklar</h4><ul>${miss.map(m =>
       `<li><span>${esc(m.display)}</span><small>${esc([...new Set(m.dishes)].join(', '))}</small></li>`).join('')}</ul></div>`
       : '<div class="empty"><span class="big">✅</span>Her şey hazır.</div>'}
     <div class="recipe-actions">
-      ${miss.length ? '<button type="button" class="btn sm" id="shopPrint">🖨️ Yazdır</button><button type="button" class="btn ghost sm" id="shopCopy">📋 Kopyala</button>' : ''}
+      ${miss.length ? '<button type="button" class="btn sm" id="shopSave">✅ Alışveriş listeme ekle</button><button type="button" class="btn ghost sm" id="shopPrint">🖨️ Yazdır</button><button type="button" class="btn ghost sm" id="shopCopy">📋 Kopyala</button>' : ''}
     </div>`;
   openModal('shopModal');
   if(!miss.length) return;
+  $('#shopSave').onclick = () => {
+    let n = 0;
+    miss.forEach(x => { if(addShop(x.display)) n++; });
+    renderShop();
+    closeModal('shopModal');
+    toast(n ? `${n} ürün alışveriş listene eklendi ✓` : 'Hepsi zaten listede.');
+  };
   $('#shopPrint').onclick = () => printShoppingList(miss);
   $('#shopCopy').onclick = () => {
     const txt = miss.map(m => '• ' + m.display).join('\n');
