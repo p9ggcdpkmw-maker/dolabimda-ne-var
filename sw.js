@@ -1,5 +1,5 @@
 /* Dolabımda Ne Var — servis çalışanı (çevrimdışı kullanım) */
-const VERSION = 'dnv-v10';
+const VERSION = 'dnv-v15';
 const CORE = [
  "./",
  "css/style.css",
@@ -23,6 +23,7 @@ const CORE = [
  "index.html",
  "js/app.js",
  "js/backup.js",
+ "js/catalog.js",
  "js/config.js",
  "js/cook.js",
  "js/data.js",

@@ -18,6 +18,7 @@ function fmtDate(s){
 }
 
 /* Arama için: küçük harf + Türkçe karakterleri sadeleştir (corba = çorba) */
+function normIng(s){ return fold(s).replace(/[.,;()]/g, ' ').replace(/\s+/g, ' '); }
 function fold(s){
   return String(s ?? '').toLocaleLowerCase('tr-TR').replace(/ı/g, 'i')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();

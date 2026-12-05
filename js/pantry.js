@@ -129,3 +129,6 @@ function loadPantry(){
   }
   syncFridge();
 }
+
+function findCatalogExact(q){ return matchCatalogExact(q); }
+function catalogTermsFor(name){ const c = matchCatalogExact(name); return c ? c.tokens.join(' ') : normIng(name); }

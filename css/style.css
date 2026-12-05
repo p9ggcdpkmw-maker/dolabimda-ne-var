@@ -332,3 +332,17 @@ label.check{display:flex; align-items:center; gap:8px; font-size:13px; font-weig
 .c-ctl input{width:84px; padding:8px; border:1px solid var(--line); border-radius:10px; background:var(--input)}
 .c-ctl select{padding:8px; border:1px solid var(--line); border-radius:10px; background:var(--input)}
 @media(max-width:520px){ .p-row{flex-wrap:wrap} .p-ctl{margin-left:auto} .c-row{flex-direction:column; align-items:stretch} }
+
+/* ---------- CANLI ÖNERİ & REYON ---------- */
+.pantry-add-wrap{position:relative; margin-bottom:12px}
+.pantry-add-wrap .pantry-add{margin-bottom:0}
+.p-suggest{position:absolute; left:0; right:0; top:calc(100% + 4px); z-index:40; background:var(--card); border:1px solid var(--accent); border-radius:12px; box-shadow:var(--shadow); max-height:280px; overflow-y:auto}
+.ps-item{display:flex; justify-content:space-between; align-items:center; gap:10px; padding:10px 12px; border-bottom:1px solid var(--line); cursor:pointer}
+.ps-item:last-child{border-bottom:0}
+.ps-item:hover{background:var(--accent-soft)}
+.ps-item small{display:block; font-size:12px; color:var(--muted)}
+.ps-act{font-size:12px; font-weight:700; color:var(--accent-2); white-space:nowrap}
+.ps-item.has{opacity:.65}
+.ps-item.has .ps-act{color:var(--ok)}
+.p-aisles-wrap{background:var(--soft); border-radius:12px; padding:10px 12px; margin-bottom:14px}
+.quick-add button.in-pantry{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-2); font-weight:700}
