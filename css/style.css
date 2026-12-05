@@ -277,3 +277,58 @@ label.check{display:flex; align-items:center; gap:8px; font-size:13px; font-weig
   .totals{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none !important; transition:none !important}}
+
+
+/* ---------- KİLER ---------- */
+.pantry-summary{display:flex; gap:10px; margin-bottom:14px}
+.pantry-summary:empty{display:none}
+.pantry-summary div{flex:1; background:var(--soft); border-radius:12px; padding:10px; text-align:center}
+.pantry-summary b{display:block; font-size:22px; line-height:1.1}
+.pantry-summary span{font-size:12px; color:var(--muted)}
+.pantry-summary .warn b{color:var(--amber)}
+.pantry-summary .bad b{color:var(--danger)}
+.pantry-add{display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap}
+.pantry-add input,.pantry-add select{padding:11px 12px; border:1px solid var(--line); border-radius:12px; background:var(--input); outline:none; min-width:0}
+.pantry-add input#pName{flex:1 1 160px}
+.pantry-add input#pQty{width:80px}
+.pantry-add input:focus,.pantry-add select:focus{border-color:var(--accent); box-shadow:0 0 0 4px var(--accent-soft)}
+.pantry-filter{display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap}
+.p-group{margin-bottom:14px}
+.p-group h4{font-size:13px; color:var(--muted); margin:0 0 6px; text-transform:uppercase; letter-spacing:.4px}
+.p-group h4 small{background:var(--soft); border-radius:999px; padding:1px 8px; margin-left:4px}
+.p-row{display:flex; align-items:center; gap:10px; padding:9px 12px; border:1px solid var(--line); border-radius:12px; background:var(--card); margin-bottom:6px}
+.p-row.low{border-color:#ecd49a; background:color-mix(in srgb,var(--amber) 8%,var(--card))}
+.p-row.out{border-color:#efc2bf; background:color-mix(in srgb,var(--danger) 8%,var(--card))}
+.p-main{flex:1; min-width:0}
+.p-main b{font-size:15px}
+.p-sub{font-size:12px; color:var(--muted)}
+.st{font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; margin-left:8px}
+.st-low{background:#fbefd2; color:#8a5d0c}
+.st-out{background:#fadbd9; color:#a3302a}
+.lvl{display:flex; gap:3px}
+.lvl i{width:9px; height:20px; border-radius:3px; background:var(--line)}
+.lvl i.on.ok{background:var(--ok)}
+.lvl i.on.low{background:var(--amber)}
+.lvl-text{font-weight:700; font-size:14px; min-width:70px; text-align:right}
+.p-ctl{display:flex; gap:4px}
+.p-ctl button{width:34px; height:34px; border-radius:10px; border:1px solid var(--line); background:var(--card); font-weight:800; font-size:16px; color:var(--ink)}
+.p-ctl button:hover{border-color:var(--accent); color:var(--accent)}
+.p-ctl .p-more{font-size:13px}
+
+/* ---------- ALIŞVERİŞ ---------- */
+.tab-badge{display:inline-block; min-width:18px; padding:0 6px; margin-left:4px; border-radius:999px; background:var(--danger); color:#fff; font-size:11px; font-weight:800; text-align:center}
+.tab.active .tab-badge{background:#fff; color:var(--accent-2)}
+.s-row{display:flex; align-items:center; gap:12px; padding:11px 12px; border:1px solid var(--line); border-radius:12px; background:var(--card); margin-bottom:6px; cursor:pointer}
+.s-row input{width:20px; height:20px; accent-color:var(--accent)}
+.s-name{flex:1; font-size:15px}
+.s-tag{margin-left:8px; font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--accent-soft); color:var(--accent-2)}
+.s-row.done{opacity:.55}
+.s-row.done .s-name{text-decoration:line-through}
+.s-row .p-more{border:0; background:transparent; color:var(--muted); font-size:15px; padding:4px 8px}
+
+/* ---------- YEMEK YAPTIM ---------- */
+.c-row{display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--line)}
+.c-ctl{display:flex; align-items:center; gap:6px}
+.c-ctl input{width:84px; padding:8px; border:1px solid var(--line); border-radius:10px; background:var(--input)}
+.c-ctl select{padding:8px; border:1px solid var(--line); border-radius:10px; background:var(--input)}
+@media(max-width:520px){ .p-row{flex-wrap:wrap} .p-ctl{margin-left:auto} .c-row{flex-direction:column; align-items:stretch} }

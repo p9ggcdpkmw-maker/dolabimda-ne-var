@@ -1,5 +1,5 @@
 /* Veri: tarifleri yükleme, kayıt ve ortak durum */
-const KEYS = { user:'dnv_user', favs:'dnv_favs', menus:'dnv_menus', fridge:'dnv_fridge', theme:'dnv_theme' };
+const KEYS = { user:'dnv_user', favs:'dnv_favs', menus:'dnv_menus', fridge:'dnv_fridge', theme:'dnv_theme', pantry:'dnv_pantry', shop:'dnv_shop' };
 
 const store = {
   read(key, def){
@@ -67,6 +67,7 @@ async function loadData(){
   fridge = arr(store.read(KEYS.fridge, [])).map(String);
   try{ await loadBase(); }catch(e){ loadError = e; console.error(e); }
   try{ tips = arr(await fetchJSON('data/tips.json')); }catch(e){ tips = []; }
+  loadPantry();
 }
 
 const saveUser   = () => store.write(KEYS.user, userFoods);

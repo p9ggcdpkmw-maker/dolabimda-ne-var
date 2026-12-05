@@ -56,6 +56,7 @@ function openRecipe(id){
     </div>
     ${f.tip ? `<div class="recipe-tip"><b>💡 Püf noktası:</b> ${esc(f.tip)}</div>` : ''}
     <div class="recipe-actions">
+      <button type="button" class="btn sm" id="rmCook">🍳 Yemek yaptım</button>
       <button type="button" class="btn sm" id="rmAdd">➕ Menüye Ekle</button>
       <button type="button" class="btn ghost sm" id="rmFav">${isFav ? '⭐ Favoride' : '☆ Favori'}</button>
       <button type="button" class="btn ghost sm" id="rmPrint">🖨️ Yazdır</button>
@@ -77,6 +78,7 @@ function bindRecipeModal(f){
   $('#srvInc').onclick = () => setSrv(openServings + 1);
   $('#srvInput').onchange = e => setSrv(parseFloat(e.target.value));
 
+  $('#rmCook').onclick = () => { closeModal('recipeModal'); openCook(f.id, openServings); };
   $('#rmAdd').onclick = () => { addToMenu(f.id); toast('Menüye eklendi ✓'); };
   $('#rmFav').onclick = () => {
     const on = toggleFav(f.id);

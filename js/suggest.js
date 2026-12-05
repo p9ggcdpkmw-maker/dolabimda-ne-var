@@ -117,7 +117,7 @@ function loadSuggestion(r, saveNow){
 
 function initSuggest(){
   $('#suggestBtn').addEventListener('click', () => {
-    if(!fridge.length){ toast('Önce buzdolabına malzeme ekle.'); $('#fridgeInput').focus(); return; }
+    if(!fridge.length){ toast('Önce buzdolabına malzeme ekle.'); switchTab('fridge'); $('#pName').focus(); return; }
     const out = suggestMenus();
     renderSuggestions(out);
     if(out.results.length) $('#sugResults').scrollIntoView({ behavior:'smooth', block:'start' });

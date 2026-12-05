@@ -57,5 +57,5 @@ const printRecipe = (f, servings) => printHTML(buildPrintRecipe(f, servings));
 function printShoppingList(miss){
   printHTML(`<div class="p-shop"><h1>Alışveriş Listesi</h1>
     <div class="p-recipe-meta">${esc(fmtDate(today()))}</div><h3>Alınacaklar</h3>
-    <ul>${miss.map(m => `<li>${esc(m.display)} <em style="color:#888;font-size:11px">— ${esc([...new Set(m.dishes)].join(', '))}</em></li>`).join('')}</ul></div>`);
+    <ul>${miss.map(m => `<li>${esc(m.display)}${m.dishes.length ? ` <em style="color:#888;font-size:11px">— ${esc([...new Set(m.dishes)].join(', '))}</em>` : ''}</li>`).join('')}</ul></div>`);
 }

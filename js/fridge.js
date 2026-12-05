@@ -30,25 +30,57 @@ function foodMatch(food, list){
   return { score: matched.length / ings.length, missing, matched, noIng:false };
 }
 
-function renderFridge(){
-  const wrap = $('#fridgeChips');
-  wrap.innerHTML = fridge.length
-    ? fridge.map((it, i) => `<span class="ing-chip">${esc(it)}<button type="button" data-fdel="${i}" aria-label="Kaldır">✕</button></span>`).join('')
-    : '<span class="muted">Henüz malzeme yok. Aşağıdan hızlıca ekleyebilirsin.</span>';
-  $('#fridgeCount').textContent = fridge.length ? `${fridge.length} malzeme` : '';
-  const left = QUICK.filter(q => !fridge.some(f => normIng(f) === normIng(q)));
-  $('#quickAdd').innerHTML = left.map(q => `<button type="button" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('');
+let pFilter = 'all';
+
+function pantryRowHTML(p){
+  const st = stockState(p);
+  const badge = st === 'out' ? '<span class="st st-out">Bitti</span>' : st === 'low' ? '<span class="st st-low">Azalıyor</span>' : '';
+  const bar = p.unit === 'seviye'
+    ? `<div class="lvl">${[1,2,3,4].map(i => `<i class="${p.qty >= i ? 'on ' + st : ''}"></i>`).join('')}</div>`
+    : `<div class="lvl-text">${esc(fmtStock(p))}</div>`;
+  return `<div class="p-row ${st}">
+    <div class="p-main"><b>${esc(p.name)}</b>${badge}<div class="p-sub">${p.unit === 'seviye' ? esc(fmtStock(p)) : ''}</div></div>
+    ${bar}
+    <div class="p-ctl">
+      <button type="button" data-pdec="${p.id}" aria-label="Azalt">−</button>
+      <button type="button" data-pinc="${p.id}" aria-label="Artır">+</button>
+      <button type="button" class="p-more" data-pdel="${p.id}" aria-label="Sil" title="Kilerden sil">🗑️</button>
+    </div></div>`;
 }
 
-function addFridge(v){
-  v = String(v || '').trim();
-  if(!v) return false;
-  if(fridge.some(f => normIng(f) === normIng(v))){ toast(`"${v}" zaten ekli.`); return false; }
-  fridge.push(v);
-  return true;
+function renderPantry(){
+  const list = pantry.filter(p => pFilter === 'all' || stockState(p) === pFilter);
+  const box = $('#pantryList');
+  if(!pantry.length){
+    box.innerHTML = '<div class="empty"><span class="big">🧊</span>Kilerin boş. Yukarıdan ürün ekle ya da aşağıdaki hızlı düğmelere bas.</div>';
+  }else if(!list.length){
+    box.innerHTML = '<div class="empty"><span class="big">👍</span>Bu filtrede ürün yok.</div>';
+  }else{
+    box.innerHTML = PANTRY_CATS.map(c => {
+      const items = list.filter(p => p.cat === c); if(!items.length) return '';
+      return `<div class="p-group"><h4>${PANTRY_EMOJI[c]} ${esc(c)} <small>${items.length}</small></h4>${items.map(pantryRowHTML).join('')}</div>`;
+    }).join('');
+  }
+  const low = pantry.filter(p => stockState(p) === 'low').length, out = pantry.filter(p => stockState(p) === 'out').length;
+  $('#pantrySummary').innerHTML = pantry.length
+    ? `<div><b>${pantry.length}</b><span>ürün</span></div><div class="${low ? 'warn' : ''}"><b>${low}</b><span>azalıyor</span></div><div class="${out ? 'bad' : ''}"><b>${out}</b><span>bitti</span></div>` : '';
+  $('#pantryCount').textContent = pantry.length ? `${pantry.length} ürün` : '';
 }
+
+function renderFridge(){
+  renderPantry();
+  const left = QUICK.filter(q => !pantry.some(p => normIng(p.name) === normIng(q)));
+  $('#quickAdd').innerHTML = left.length ? '<div class="muted" style="margin:14px 0 6px">Hızlı ekle:</div>' + left.map(q => `<button type="button" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') : '';
+  if(typeof renderShop === 'function') renderShop();
+}
+
+function refreshPantryViews(){
+  renderFridge(); renderFridgeRecipes();
+  if(typeof renderShop === 'function') renderShop();
+}
+
 function afterFridgeChange(){
-  saveFridge(); renderFridge(); fridgeShown = 12; renderFridgeRecipes();
+  renderFridge(); fridgeShown = 12; renderFridgeRecipes();
 }
 
 /* Elindekilerle yapılabilecek tarifler */
@@ -82,27 +114,47 @@ function renderFridgeRecipes(){
 }
 
 function initFridge(){
-  const add = () => {
-    const inp = $('#fridgeInput');
-    let any = false;
-    inp.value.split(',').forEach(p => { if(addFridge(p)) any = true; });
-    inp.value = ''; inp.focus();
-    if(any) afterFridgeChange();
+  const addNew = () => {
+    const name = $('#pName').value.trim(); if(!name) return;
+    const unit = $('#pUnit').value;
+    const qtyBox = $('#pQty');
+    const o = { unit };
+    if(unit !== 'seviye'){ o.qty = parseFloat(qtyBox.value) || 1; o.full = o.qty; }
+    else o.qty = 4;
+    const added = addPantry(name, o);
+    $('#pName').value = ''; $('#pName').focus();
+    if(added){ afterFridgeChange(); toast(`${added.name} kilere eklendi ✓`); }
   };
-  $('#fridgeAddBtn').addEventListener('click', add);
-  $('#fridgeInput').addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); add(); } });
-  $('#fridgeChips').addEventListener('click', e => {
-    const b = e.target.closest('[data-fdel]'); if(!b) return;
-    fridge.splice(+b.dataset.fdel, 1); afterFridgeChange();
+  $('#pAddBtn').addEventListener('click', addNew);
+  $('#pName').addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); addNew(); } });
+  $('#pUnit').addEventListener('change', e => {
+    const q = $('#pQty'); q.hidden = e.target.value === 'seviye';
+    q.value = e.target.value === 'kg' || e.target.value === 'lt' ? 1 : 2;
+  });
+  $('#pFilter').addEventListener('click', e => {
+    const b = e.target.closest('[data-pf]'); if(!b) return;
+    pFilter = b.dataset.pf;
+    $$('#pFilter .chip').forEach(x => x.classList.toggle('on', x === b));
+    renderPantry();
+  });
+  $('#pantryList').addEventListener('click', e => {
+    const t = e.target.closest('button'); if(!t) return;
+    if(t.dataset.pinc){ changeQty(t.dataset.pinc, 1); afterFridgeChange(); }
+    else if(t.dataset.pdec){ changeQty(t.dataset.pdec, -1); afterFridgeChange(); }
+    else if(t.dataset.pdel){
+      const p = pantry.find(x => x.id === t.dataset.pdel);
+      if(p && confirm(`"${p.name}" kilerden silinsin mi?`)){ removePantry(p.id); afterFridgeChange(); }
+    }
   });
   $('#quickAdd').addEventListener('click', e => {
     const b = e.target.closest('[data-qadd]'); if(!b) return;
-    if(addFridge(b.dataset.qadd)) afterFridgeChange();
+    if(addPantry(b.dataset.qadd)) afterFridgeChange();
   });
   $('#fridgeClearBtn').addEventListener('click', () => {
-    if(!fridge.length) return;
-    if(!confirm('Buzdolabı listesi temizlensin mi?')) return;
-    fridge = []; afterFridgeChange(); toast('Liste temizlendi.');
+    if(!pantry.length) return;
+    if(!confirm('Kilerdeki tüm ürünler silinsin mi? (Alışveriş listen korunur.)')) return;
+    pantry = []; shop = shop.filter(s => !s.auto); savePantry(); saveShop(); syncFridge();
+    afterFridgeChange(); toast('Kiler boşaltıldı.');
   });
   $('#sOnlyCookable').addEventListener('change', renderFridgeRecipes);
   renderFridge(); renderFridgeRecipes();

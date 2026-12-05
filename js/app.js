@@ -6,6 +6,8 @@ async function start(){
   initTips();
   initRecipes();
   initFridge();
+  initShop();
+  initCook();
   initSuggest();
   initMenu();
   initForm();

@@ -38,7 +38,8 @@
     <div class="tabs-inner">
       <button class="tab active" data-view="home">🏠 Ana Sayfa</button>
       <button class="tab" data-view="recipes">📖 Tarifler</button>
-      <button class="tab" data-view="fridge">🧊 Buzdolabı</button>
+      <button class="tab" data-view="fridge">🧊 Kiler</button>
+      <button class="tab" data-view="shop">🛒 Alışveriş <span class="tab-badge" id="shopBadge" hidden>0</span></button>
       <button class="tab" data-view="menu">📋 Menü Oluştur</button>
       <button class="tab" data-view="saved">🗂️ Menülerim</button>
     </div>
@@ -134,23 +135,58 @@
       </div>
     </section>
 
+    <!-- ============ ALIŞVERİŞ ============ -->
+    <section class="view" id="view-shop">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>🛒 Alışveriş Listem</h2>
+          <span class="muted" id="shopCount"></span>
+        </div>
+        <div class="panel-body">
+          <p class="muted" style="margin-bottom:12px">Kilerde biten veya azalan ürünler buraya kendiliğinden eklenir. Markette işaretle, eve gelince "Aldım" de, kilerin dolsun.</p>
+          <div class="add-row" style="margin-bottom:14px">
+            <input id="sName" placeholder="Listeye elle ekle: deterjan, ekmek...">
+            <button class="btn" id="sAddBtn" type="button">Ekle</button>
+          </div>
+          <div id="shopList"></div>
+          <div class="row" style="margin-top:14px">
+            <button class="btn sm" id="shopBuyAll" type="button">✅ İşaretlileri kilere ekle</button>
+            <button class="btn ghost sm" id="shopCopyBtn" type="button">📋 Kopyala</button>
+            <button class="btn ghost sm" id="shopShareBtn" type="button">📤 Paylaş</button>
+            <button class="btn ghost sm" id="shopPrintBtn" type="button">🖨️ Yazdır</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ 3. BUZDOLABI ============ -->
     <section class="view" id="view-fridge">
       <div class="builder" style="margin-bottom:18px">
-        <div class="panel">
+        <div class="panel pantry-panel">
           <div class="panel-head">
-            <h2>🧊 Buzdolabındakiler</h2>
-            <span class="muted" id="fridgeCount"></span>
+            <h2>🧊 Kilerim</h2>
+            <span class="muted" id="pantryCount"></span>
           </div>
           <div class="panel-body">
-            <div class="add-row" style="margin-bottom:14px">
-              <input id="fridgeInput" placeholder="Malzeme yaz: domates, yumurta, peynir...">
-              <button class="btn" id="fridgeAddBtn">Ekle</button>
+            <div class="pantry-summary" id="pantrySummary"></div>
+            <div class="pantry-add">
+              <input id="pName" placeholder="Ürün adı: kıyma, süt, makarna..." autocomplete="off">
+              <select id="pUnit" aria-label="Birim">
+                <option value="seviye">Seviye (Az/Çok)</option><option value="adet">Adet</option>
+                <option value="kg">Kilo</option><option value="lt">Litre</option><option value="paket">Paket</option>
+              </select>
+              <input type="number" id="pQty" min="0" step="0.5" value="1" aria-label="Miktar" hidden>
+              <button class="btn" id="pAddBtn" type="button">Ekle</button>
             </div>
-            <div class="ing-chips" id="fridgeChips"></div>
+            <div class="pantry-filter" id="pFilter">
+              <button type="button" class="chip on" data-pf="all">Hepsi</button>
+              <button type="button" class="chip" data-pf="low">⚠️ Azalanlar</button>
+              <button type="button" class="chip" data-pf="out">🛒 Bitenler</button>
+            </div>
+            <div id="pantryList"></div>
             <div class="quick-add" id="quickAdd"></div>
             <div class="row" style="margin-top:14px">
-              <button class="btn ghost sm" id="fridgeClearBtn">🧹 Tümünü temizle</button>
+              <button class="btn ghost sm" id="fridgeClearBtn" type="button">🧹 Kileri boşalt</button>
             </div>
           </div>
         </div>
@@ -191,6 +227,13 @@
         </div>
       </div>
 
+      <div class="card pad" style="margin-bottom:16px">
+        <div class="row spread">
+          <div><b>Kilerdekiler</b> <span class="muted" id="fridgeCount"></span>
+            <div class="ing-chips" id="fridgeChips" style="margin-top:8px"></div></div>
+          <button class="btn ghost sm" id="goPantryBtn" type="button">🧊 Kileri düzenle</button>
+        </div>
+      </div>
       <div id="fridgeRecipes"></div>
       <div id="sugResults"></div>
     </section>
@@ -287,6 +330,14 @@
   </div>
 </div>
 
+<!-- YEMEK YAPTIM MODAL -->
+<div class="modal" id="cookModal">
+  <div class="modal-content">
+    <button class="modal-close" id="cookClose" aria-label="Kapat">✕</button>
+    <div id="cookBody"></div>
+  </div>
+</div>
+
 <!-- ALIŞVERİŞ MODAL -->
 <div class="modal" id="shopModal">
   <div class="modal-content">
@@ -347,12 +398,15 @@
 <script src="js/config.js"></script>
 <script src="js/utils.js"></script>
 <script src="js/ui.js"></script>
+<script src="js/pantry.js"></script>
 <script src="js/data.js"></script>
 <script src="js/tips.js"></script>
 <script src="js/recipes.js"></script>
 <script src="js/recipe-modal.js"></script>
 <script src="js/recipe-form.js"></script>
 <script src="js/fridge.js"></script>
+<script src="js/shoplist.js"></script>
+<script src="js/cook.js"></script>
 <script src="js/suggest.js"></script>
 <script src="js/menu.js"></script>
 <script src="js/print.js"></script>
