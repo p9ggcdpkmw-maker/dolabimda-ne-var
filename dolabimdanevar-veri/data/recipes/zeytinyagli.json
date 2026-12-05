@@ -1,0 +1,788 @@
+[
+ {
+  "id": "zeytinyagli-taze-fasulye",
+  "name": "Zeytinyağlı Taze Fasulye",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 150,
+  "price": 60,
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "taze fasulye",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Fasulyelerin uçlarını ayıklayıp doğrayın.",
+   "Soğanı zeytinyağında kavurun.",
+   "Fasulye ve rendelenmiş domatesi ekleyin.",
+   "Az su ile kısık ateşte 35 dakika pişirin.",
+   "Oda sıcaklığında servis edin."
+  ],
+  "tip": "Kapağı çok açmayın; rengi solar."
+ },
+ {
+  "id": "zeytinyagli-enginar",
+  "name": "Zeytinyağlı Enginar",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 110,
+  "prepTime": 20,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "enginar",
+    "amount": "4 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Enginarları limonlu suda temizleyin.",
+   "Zeytinyağı, havuç ve patatesi tencereye dizin.",
+   "Enginarları ters yerleştirin.",
+   "Limonlu su ekleyip 30 dakika pişirin.",
+   "Dereotuyla servis edin."
+  ],
+  "tip": "Enginarları limonlu suda tutun; kararmasın."
+ },
+ {
+  "id": "zeytinyagli-barbunya",
+  "name": "Zeytinyağlı Barbunya",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 220,
+  "price": 65,
+  "prepTime": 10,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "barbunya",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğan ve havucu zeytinyağında kavurun.",
+   "Domates ve barbunyayı ekleyin.",
+   "Su ekleyip 40 dakika pişirin."
+  ],
+  "tip": "Barbunyayı önceden ıslatmak süreyi kısaltır."
+ },
+ {
+  "id": "zeytinyagli-yaprak-sarma",
+  "name": "Zeytinyağlı Yaprak Sarma",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 240,
+  "price": 95,
+  "prepTime": 45,
+  "cookTime": 50,
+  "servings": 8,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "asma yaprağı",
+    "amount": "40 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "3 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurup pirinç ve baharatları ekleyin.",
+   "Yaprakları haşlayıp harçtan koyarak sarın.",
+   "Tencereye dizip su ve limon ekleyin.",
+   "Üzerine tabak koyup 45 dakika pişirin."
+  ],
+  "tip": "Sarmaları sıkı sarın; açılmasın."
+ },
+ {
+  "id": "zeytinyagli-pirasa",
+  "name": "Zeytinyağlı Pırasa",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pırasa",
+    "amount": "4 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Pırasaları halka doğrayıp yıkayın.",
+   "Zeytinyağında havuçla çevirin.",
+   "Pirinç ve su ekleyip 25 dakika pişirin."
+  ],
+  "tip": "Pırasanın kumunu iyi yıkayın."
+ },
+ {
+  "id": "zeytinyagli-kereviz",
+  "name": "Zeytinyağlı Kereviz",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 130,
+  "price": 55,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kereviz",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "2 adet"
+   },
+   {
+    "name": "portakal",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Kerevizi küp doğrayıp limonlu suda bekletin.",
+   "Zeytinyağında soğan ve havuçla çevirin.",
+   "Portakal suyu ve su ekleyip pişirin."
+  ],
+  "tip": "Portakal suyu lezzeti dengeler."
+ },
+ {
+  "id": "zeytinyagli-ispanak",
+  "name": "Zeytinyağlı Ispanak",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "ıspanak",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Pirinç ve ıspanağı ekleyin.",
+   "Az su ile 20 dakika pişirin."
+  ],
+  "tip": "Fazla su eklemeyin; ıspanak su salar."
+ },
+ {
+  "id": "zeytinyagli-biber-dolmasi",
+  "name": "Zeytinyağlı Biber Dolması",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 85,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "dolmalık biber",
+    "amount": "8 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı kavurup pirinç ve baharatları ekleyin.",
+   "Biberleri iç harçla doldurun.",
+   "Tencereye dizip su ekleyin.",
+   "40 dakika pişirin."
+  ],
+  "tip": "Biberleri 3/4 doldurun."
+ },
+ {
+  "id": "zeytinyagli-kabak-dolmasi",
+  "name": "Zeytinyağlı Kabak Dolması",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 80,
+  "prepTime": 40,
+  "cookTime": 45,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "6 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Kabakların iç kısmını oyun.",
+   "Pirinç, soğan ve baharatlarla iç harcı hazırlayın.",
+   "Kabakları doldurup dizin.",
+   "Su ile 40 dakika pişirin."
+  ],
+  "tip": "Kabak kabuğunu çok kalın bırakmayın."
+ },
+ {
+  "id": "zeytinyagli-domates-dolmasi",
+  "name": "Zeytinyağlı Domates Dolması",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 220,
+  "price": 85,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "domates",
+    "amount": "8 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Domateslerin üstünü kesip içini boşaltın.",
+   "Soğan, pirinç ve baharatla harç yapın.",
+   "Domatesleri doldurup fırın veya tencerede pişirin."
+  ],
+  "tip": "Domateslerin içini suyuyla birlikte harca ekleyin."
+ },
+ {
+  "id": "imam-bayildi",
+  "name": "İmam Bayıldı",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 95,
+  "prepTime": 25,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "3 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "3 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Patlıcanları alacalı soyup kızartın.",
+   "Soğan, sarımsak ve domatesi kavurarak iç harcı yapın.",
+   "Patlıcanları yarıp harcı doldurun.",
+   "Tepsiye dizip su ekleyerek fırında pişirin."
+  ],
+  "tip": "Soğuk servis daha lezzetlidir."
+ },
+ {
+  "id": "zeytinyagli-borulce",
+  "name": "Zeytinyağlı Börülce",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 55,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "börülce",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Börülceyi haşlayın.",
+   "Zeytinyağında soğanı kavurun.",
+   "Börülce ve su ekleyip pişirin.",
+   "Limon ve dereotu ekleyin."
+  ],
+  "tip": "Dereotunu en sona ekleyin."
+ },
+ {
+  "id": "zeytinyagli-bamya",
+  "name": "Zeytinyağlı Bamya",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 65,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "bamya",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Bamyaları sirke ile bekletip yıkayın.",
+   "Soğanı kavurup domatesi ekleyin.",
+   "Bamyaları ekleyip 25 dakika pişirin."
+  ],
+  "tip": "Sirkeli suda bekletmek salyayı azaltır."
+ },
+ {
+  "id": "zeytinyagli-pazi-sarma",
+  "name": "Zeytinyağlı Pazı Sarma",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 220,
+  "price": 75,
+  "prepTime": 40,
+  "cookTime": 40,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "pazı",
+    "amount": "1 demet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Pazı yapraklarını haşlayın.",
+   "Pirinç harcını hazırlayın.",
+   "Yapraklara koyup sarın.",
+   "Su ile pişirin."
+  ],
+  "tip": "Damarları ince kesin."
+ },
+ {
+  "id": "zeytinyagli-kabak-cicegi-dolmasi",
+  "name": "Zeytinyağlı Kabak Çiçeği Dolması",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 200,
+  "price": 120,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak çiçeği",
+    "amount": "12 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinç harcını hazırlayın.",
+   "Çiçekleri içini yıkayıp hafifçe doldurun.",
+   "Dizip su ile pişirin."
+  ],
+  "tip": "Çiçekleri çok doldurmayın; yırtılabilir."
+ },
+ {
+  "id": "zeytinyagli-lahana-sarma",
+  "name": "Zeytinyağlı Lahana Sarma",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 70,
+  "prepTime": 40,
+  "cookTime": 45,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "lahana",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Lahana yapraklarını haşlayın.",
+   "Harç ile sarın.",
+   "Dizip su ekleyin.",
+   "40 dakika pişirin."
+  ],
+  "tip": "Kalın damarları inceltin."
+ },
+ {
+  "id": "ayse-kadin-fasulye",
+  "name": "Ayşe Kadın Fasulye",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 150,
+  "price": 55,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "taze fasulye",
+    "amount": "500 gram"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Fasulyeleri ince doğrayın.",
+   "Soğan ve sarımsağı kavurun.",
+   "Fasulye ve domatesi ekleyin.",
+   "Kısık ateşte pişirin."
+  ],
+  "tip": "Pişerken suyunu çektirin."
+ }
+]

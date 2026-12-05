@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "files": [
+  {
+   "file": "kahvalti.json",
+   "cat": "Kahvaltılık",
+   "count": 16
+  },
+  {
+   "file": "corba.json",
+   "cat": "Çorba",
+   "count": 17
+  },
+  {
+   "file": "ana-yemek.json",
+   "cat": "Ana Yemek",
+   "count": 37
+  },
+  {
+   "file": "zeytinyagli.json",
+   "cat": "Zeytinyağlı",
+   "count": 17
+  },
+  {
+   "file": "salata.json",
+   "cat": "Salata",
+   "count": 19
+  },
+  {
+   "file": "baslangic-meze.json",
+   "cat": "Başlangıç",
+   "count": 15
+  },
+  {
+   "file": "pilav-makarna.json",
+   "cat": "Pilav & Makarna",
+   "count": 19
+  },
+  {
+   "file": "hamur-isi.json",
+   "cat": "Hamur İşi",
+   "count": 19
+  },
+  {
+   "file": "ekmek-unlu.json",
+   "cat": "Ekmek / Unlu",
+   "count": 10
+  }
+ ]
+}
