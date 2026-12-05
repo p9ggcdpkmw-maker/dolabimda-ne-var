@@ -1,0 +1,97 @@
+/* Tarif penceresi */
+let openId = null;
+let openServings = 1;
+
+function ingListHTML(f, k){
+  return f.ingredients.map(i => {
+    const state = !fridge.length ? '' : (ingAvailable(i.name, fridge) ? 'have' : 'miss');
+    const mark = state === 'have' ? '✅ ' : state === 'miss' ? '🛒 ' : '';
+    const amt = scaleAmount(i.amount, k);
+    return `<li>${mark}<b>${esc(i.name)}</b>${amt ? ` <span class="ing-amt">— ${esc(amt)}</span>` : ''}</li>`;
+  }).join('');
+}
+
+function openRecipe(id){
+  const f = getFood(id); if(!f) return;
+  openId = id; openServings = f.servings;
+  const img = f.photo ? `<div class="recipe-photo"><img src="${esc(f.photo)}" alt=""></div>`
+                      : `<div class="recipe-photo-placeholder">${CAT_EMOJI[f.cat] || '🍴'}</div>`;
+  const isFav = favs.has(f.id);
+  const hasMissing = fridge.length && f.ingredients.some(i => !ingAvailable(i.name, fridge));
+
+  $('#recipeBody').innerHTML = `
+    <div class="recipe-header">
+      ${img}
+      <div class="recipe-header-info">
+        <span class="badge">${esc(f.cat)}</span> <span class="badge">${esc(f.cuisine)}</span>
+        <h2>${esc(f.name)}</h2>
+        <div class="recipe-tags">${f.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+        ${f.source ? `<div class="muted" style="margin-top:8px">Kaynak: ${esc(f.source)}</div>` : ''}
+      </div>
+    </div>
+    <div class="recipe-meta-grid">
+      <div><span>Hazırlık</span><b>${fmtTime(f.prepTime)}</b></div>
+      <div><span>Pişirme</span><b>${fmtTime(f.cookTime)}</b></div>
+      <div><span>Toplam</span><b>${fmtTime(totalTime(f))}</b></div>
+      <div><span>Zorluk</span><b>${esc(f.difficulty)}</b></div>
+      <div><span>Kalori</span><b>${Math.round(f.cal)} kcal</b></div>
+      <div><span>Fiyat</span><b>${money(f.price)}</b></div>
+    </div>
+    <div class="recipe-section">
+      <h3>🧾 Malzemeler</h3>
+      <div class="servings-ctl">
+        <span class="muted">Porsiyon:</span>
+        <div class="qty">
+          <button type="button" id="srvDec" aria-label="Azalt">−</button>
+          <input type="number" id="srvInput" min="1" max="99" value="${openServings}">
+          <button type="button" id="srvInc" aria-label="Artır">+</button>
+        </div>
+      </div>
+      ${f.ingredients.length ? `<ul id="ingList">${ingListHTML(f, 1)}</ul>` : '<p class="muted">Malzeme listesi girilmemiş.</p>'}
+      ${fridge.length ? '<p class="muted" style="margin-top:8px">✅ buzdolabında var · 🛒 eksik</p>' : ''}
+    </div>
+    <div class="recipe-section">
+      <h3>👨‍🍳 Yapılışı</h3>
+      ${f.steps.length ? `<ol>${f.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '<p class="muted">Bu tarif için adım eklenmemiş.</p>'}
+    </div>
+    ${f.tip ? `<div class="recipe-tip"><b>💡 Püf noktası:</b> ${esc(f.tip)}</div>` : ''}
+    <div class="recipe-actions">
+      <button type="button" class="btn sm" id="rmAdd">➕ Menüye Ekle</button>
+      <button type="button" class="btn ghost sm" id="rmFav">${isFav ? '⭐ Favoride' : '☆ Favori'}</button>
+      <button type="button" class="btn ghost sm" id="rmPrint">🖨️ Yazdır</button>
+      <button type="button" class="btn ghost sm" id="rmEdit">${f.user ? '✏️ Düzenle' : '📝 Kopyala ve düzenle'}</button>
+      ${hasMissing ? '<button type="button" class="btn ghost sm" id="rmShop">🛒 Eksikleri listele</button>' : ''}
+      ${f.user ? '<button type="button" class="btn danger sm" id="rmDel">🗑️ Sil</button>' : ''}
+    </div>`;
+  openModal('recipeModal');
+  bindRecipeModal(f);
+}
+
+function bindRecipeModal(f){
+  const setSrv = n => {
+    openServings = Math.min(99, Math.max(1, Math.round(n) || 1));
+    $('#srvInput').value = openServings;
+    const l = $('#ingList'); if(l) l.innerHTML = ingListHTML(f, openServings / f.servings);
+  };
+  $('#srvDec').onclick = () => setSrv(openServings - 1);
+  $('#srvInc').onclick = () => setSrv(openServings + 1);
+  $('#srvInput').onchange = e => setSrv(parseFloat(e.target.value));
+
+  $('#rmAdd').onclick = () => { addToMenu(f.id); toast('Menüye eklendi ✓'); };
+  $('#rmFav').onclick = () => {
+    const on = toggleFav(f.id);
+    $('#rmFav').textContent = on ? '⭐ Favoride' : '☆ Favori';
+    refreshLists();
+  };
+  $('#rmPrint').onclick = () => printRecipe(f, openServings);
+  $('#rmEdit').onclick = () => { closeModal('recipeModal'); editFood(f.id); };
+  const shop = $('#rmShop');
+  if(shop) shop.onclick = () => { closeModal('recipeModal'); openShoppingFor([{ foodId:f.id, qty:1 }]); };
+  const del = $('#rmDel');
+  if(del) del.onclick = () => deleteFood(f.id);
+}
+
+function initRecipeModal(){
+  $('#recipeClose').addEventListener('click', () => closeModal('recipeModal'));
+  $('#recipeModal').addEventListener('click', e => { if(e.target.id === 'recipeModal') closeModal('recipeModal'); });
+}

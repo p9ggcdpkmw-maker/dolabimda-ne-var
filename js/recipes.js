@@ -1,0 +1,203 @@
+/* Tarif listesi, arama, filtreler ve ana sayfa */
+const rf = { q:'', cat:'all', cuisine:'all', diff:'all', time:0, sort:'name', tag:'', favOnly:false };
+let shown = PAGE_SIZE;
+
+function ingNames(f){ return f.ingredients.map(i => i.name); }
+
+function matches(f){
+  if(rf.cat !== 'all' && f.cat !== rf.cat) return false;
+  if(rf.cuisine !== 'all' && f.cuisine !== rf.cuisine) return false;
+  if(rf.diff !== 'all' && f.difficulty !== rf.diff) return false;
+  if(rf.time && (totalTime(f) === 0 || totalTime(f) > rf.time)) return false;
+  if(rf.tag && !f.tags.includes(rf.tag)) return false;
+  if(rf.favOnly && !favs.has(f.id)) return false;
+  if(rf.q){
+    const hay = fold([f.name, f.cat, f.cuisine, ...ingNames(f), ...f.tags].join(' '));
+    if(!fold(rf.q).split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function sortFoods(list){
+  const by = {
+    name:  (a, b) => a.name.localeCompare(b.name, 'tr'),
+    time:  (a, b) => (totalTime(a) || 999) - (totalTime(b) || 999),
+    cal:   (a, b) => a.cal - b.cal,
+    price: (a, b) => a.price - b.price
+  }[rf.sort];
+  return list.sort(by);
+}
+
+function foodCard(f){
+  const img = f.photo ? `<img src="${esc(f.photo)}" alt="${esc(f.name)}" loading="lazy">` : (CAT_EMOJI[f.cat] || '🍴');
+  const t = totalTime(f);
+  const isFav = favs.has(f.id);
+  const ings = ingNames(f).join(', ');
+  return `
+  <article class="food-card">
+    <div class="img" data-open="${esc(f.id)}">
+      ${img}
+      ${t ? `<span class="img-badge">⏱️ ${fmtTime(t)}</span>` : ''}
+      <button type="button" class="fav-btn ${isFav ? 'on' : ''}" data-fav="${esc(f.id)}" aria-label="Favori" title="Favorilere ekle / çıkar">${isFav ? '⭐' : '☆'}</button>
+    </div>
+    <div class="body">
+      <div class="row" style="gap:6px">
+        <span class="badge">${esc(f.cat)}</span>
+        <span class="diff-badge ${DIFF_CLASS[f.difficulty]}">${esc(f.difficulty)}</span>
+        ${f.user ? '<span class="tag">Benim</span>' : ''}
+      </div>
+      <h3 data-open="${esc(f.id)}">${esc(f.name)}</h3>
+      <div class="meta">
+        <span>🔥 <b>${Math.round(f.cal)}</b> kcal</span>
+        <span>💰 <b>${money(f.price)}</b></span>
+        <span>👥 <b>${f.servings}</b></span>
+      </div>
+      ${f.tags.length ? `<div class="tagline">${f.tags.slice(0, 3).map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}
+      <div class="ing-line" title="${esc(ings)}">🧾 ${esc(ings) || 'malzeme yok'}</div>
+      <div class="card-actions">
+        <button type="button" class="btn ghost sm" data-open="${esc(f.id)}">📖 Tarif</button>
+        <button type="button" class="btn ghost sm" data-addmenu="${esc(f.id)}" title="Menüye ekle">➕ Menü</button>
+      </div>
+    </div>
+  </article>`;
+}
+
+/* Kartlardaki tüm tıklamalar tek yerden */
+document.addEventListener('click', e => {
+  const fav = e.target.closest('[data-fav]');
+  if(fav){
+    e.preventDefault(); e.stopPropagation();
+    const on = toggleFav(fav.dataset.fav);
+    toast(on ? 'Favorilere eklendi ⭐' : 'Favorilerden çıkarıldı');
+    refreshLists();
+    return;
+  }
+  const add = e.target.closest('[data-addmenu]');
+  if(add){ addToMenu(add.dataset.addmenu); toast('Menüye eklendi ✓'); return; }
+  const open = e.target.closest('[data-open]');
+  if(open && !e.target.closest('#recipeModal')) openRecipe(open.dataset.open);
+});
+
+function renderRecipes(){
+  const list = sortFoods(allFoods().filter(matches));
+  const wrap = $('#rList');
+  $('#rCount').textContent = `${list.length} / ${allFoods().length} tarif`;
+  if(loadError && !allFoods().length){
+    wrap.innerHTML = `<div class="empty" style="grid-column:1/-1"><span class="big">⚠️</span>Tarifler yüklenemedi.<br><small>Siteyi bir web sunucusu üzerinden açın (GitHub Pages gibi). Dosyaya çift tıklayarak açarsanız tarayıcı veri dosyalarını okumaz.</small></div>`;
+    $('#rMore').hidden = true;
+    return;
+  }
+  if(!list.length){
+    wrap.innerHTML = `<div class="empty" style="grid-column:1/-1"><span class="big">🔍</span>Aramanla eşleşen tarif yok.<br><small>Aşağıdan internette arayabilir veya kendi tarifini ekleyebilirsin.</small></div>`;
+    $('#rMore').hidden = true;
+    return;
+  }
+  wrap.innerHTML = list.slice(0, shown).map(foodCard).join('');
+  $('#rMore').hidden = list.length <= shown;
+  $('#rMore').textContent = `Daha fazla göster (${list.length - shown} tarif daha)`;
+}
+
+function renderFilters(){
+  const foods = allFoods();
+  const cats = CATS.filter(c => foods.some(f => f.cat === c));
+  const cuis = CUISINES.filter(c => foods.some(f => f.cuisine === c));
+  const opt = a => a.map(x => `<option value="${esc(x)}">${esc(x)}</option>`).join('');
+  const fill = (id, head, arr, keep) => {
+    const s = $(id), p = s.value;
+    s.innerHTML = `<option value="all">${head}</option>${opt(arr)}`;
+    s.value = arr.includes(p) ? p : 'all';
+  };
+  fill('#rCat', 'Tüm kategoriler', cats);
+  fill('#rCuisine', 'Tüm mutfaklar', cuis);
+  fill('#pickCat', 'Tümü', cats);
+  $('#fCat').innerHTML = opt(CATS);
+  $('#fCuisine').innerHTML = opt(CUISINES);
+  const present = TAGS.filter(t => foods.some(f => f.tags.includes(t)));
+  $('#rTags').innerHTML = present.map(t =>
+    `<button type="button" class="chip ${rf.tag === t ? 'on' : ''}" data-rtag="${esc(t)}">${esc(t)}</button>`).join('');
+}
+
+function refreshLists(){
+  renderRecipes(); renderHome(); renderPickers();
+  if(typeof renderFridgeRecipes === 'function') renderFridgeRecipes();
+}
+
+/* ---------- Ana sayfa ---------- */
+function pickDaily(n){
+  const foods = allFoods().filter(f => f.steps.length);
+  if(!foods.length) return [];
+  const out = [], seen = new Set(), day = dayNumber();
+  for(let i = 0; out.length < Math.min(n, foods.length) && i < n * 20; i++){
+    const f = foods[(day * 7919 + i * 104729) % foods.length];
+    if(!seen.has(f.id)){ seen.add(f.id); out.push(f); }
+  }
+  return out;
+}
+
+function renderHome(){
+  const foods = allFoods();
+  const turk = foods.filter(f => f.cuisine === 'Türk').length;
+  $('#heroStats').textContent = foods.length
+    ? `${foods.length} tarif hazır · ${turk} tanesi Türk mutfağından`
+    : 'Tarifler yükleniyor...';
+  $('#footStats').textContent = foods.length ? `${foods.length} tarif` : '';
+
+  $('#catTiles').innerHTML = CATS.filter(c => foods.some(f => f.cat === c)).map(c => {
+    const n = foods.filter(f => f.cat === c).length;
+    return `<button type="button" class="cat-tile" data-gocat="${esc(c)}">
+      <span class="em">${CAT_EMOJI[c]}</span><b>${esc(c)}</b><small>${n} tarif</small></button>`;
+  }).join('');
+
+  $('#homeFeatured').innerHTML = pickDaily(6).map(foodCard).join('');
+  const fl = foods.filter(f => favs.has(f.id));
+  $('#homeFavWrap').hidden = !fl.length;
+  $('#homeFavs').innerHTML = fl.slice(0, 6).map(foodCard).join('');
+}
+
+function goRecipes(patch = {}){
+  Object.assign(rf, { q:'', cat:'all', cuisine:'all', diff:'all', time:0, tag:'', favOnly:false }, patch);
+  syncFilterControls(); shown = PAGE_SIZE;
+  renderRecipes(); renderFilters();
+  switchTab('recipes');
+}
+
+function syncFilterControls(){
+  $('#rSearch').value = rf.q; $('#rCat').value = rf.cat; $('#rCuisine').value = rf.cuisine;
+  $('#rDiff').value = rf.diff; $('#rTime').value = String(rf.time); $('#rSort').value = rf.sort;
+  $('#rFavOnly').classList.toggle('on', rf.favOnly);
+}
+
+function randomRecipe(){
+  const foods = allFoods().filter(f => f.steps.length);
+  if(!foods.length){ toast('Henüz tarif yok.'); return; }
+  openRecipe(foods[Math.floor(Math.random() * foods.length)].id);
+}
+
+function initRecipes(){
+  const upd = () => { shown = PAGE_SIZE; renderRecipes(); };
+  $('#rSearch').addEventListener('input', debounce(e => { rf.q = e.target.value; upd(); }));
+  const bind = (id, key, conv = v => v) => $(id).addEventListener('change', e => { rf[key] = conv(e.target.value); upd(); });
+  bind('#rCat', 'cat'); bind('#rCuisine', 'cuisine'); bind('#rDiff', 'diff');
+  bind('#rTime', 'time', Number); bind('#rSort', 'sort');
+  $('#rTags').addEventListener('click', e => {
+    const b = e.target.closest('[data-rtag]'); if(!b) return;
+    rf.tag = rf.tag === b.dataset.rtag ? '' : b.dataset.rtag;
+    renderFilters(); upd();
+  });
+  $('#rFavOnly').addEventListener('click', () => { rf.favOnly = !rf.favOnly; syncFilterControls(); upd(); });
+  $('#rReset').addEventListener('click', () => {
+    Object.assign(rf, { q:'', cat:'all', cuisine:'all', diff:'all', time:0, sort:'name', tag:'', favOnly:false });
+    syncFilterControls(); renderFilters(); upd();
+  });
+  $('#rMore').addEventListener('click', () => { shown += PAGE_SIZE; renderRecipes(); });
+
+  const heroGo = () => { const q = $('#heroSearch').value.trim(); goRecipes({ q }); };
+  $('#heroSearchBtn').addEventListener('click', heroGo);
+  $('#heroSearch').addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); heroGo(); } });
+  $('#randomBtn').addEventListener('click', randomRecipe);
+  $('#goFridgeBtn').addEventListener('click', () => switchTab('fridge'));
+  $('#catTiles').addEventListener('click', e => {
+    const b = e.target.closest('[data-gocat]'); if(b) goRecipes({ cat:b.dataset.gocat });
+  });
+  renderFilters(); renderRecipes(); renderHome();
+}
