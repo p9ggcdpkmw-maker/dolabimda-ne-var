@@ -1,5 +1,5 @@
 /* Dolabımda Ne Var — servis çalışanı (çevrimdışı kullanım) */
-const VERSION = 'dnv-v15';
+const VERSION = 'dnv-v17';
 const CORE = [
  "./",
  "css/style.css",
@@ -22,6 +22,8 @@ const CORE = [
  "icons/icon-maskable-512.png",
  "index.html",
  "js/app.js",
+ "js/auth.js",
+ "js/kitchen.js",
  "js/backup.js",
  "js/catalog.js",
  "js/config.js",
