@@ -1,0 +1,1305 @@
+[
+  {
+    "id": "pacanga-boregi",
+    "name": "Paçanga Böreği",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 340,
+    "price": 85,
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Şefin Seçimi"
+    ],
+    "ingredients": [
+      {
+        "name": "yufka",
+        "amount": "2 adet"
+      },
+      {
+        "name": "pastırma",
+        "amount": "100 gram"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "150 gram"
+      },
+      {
+        "name": "domates",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yeşil biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "0.5 su bardağı"
+      }
+    ],
+    "steps": [
+      "Yufkaları dörde bölün.",
+      "Pastırma, rendelenmiş kaşar peyniri, kabuksuz doğranmış domates ve biberi karıştırın.",
+      "Yufkaların geniş kısmına harçtan koyup sigara böreğiten biraz daha kalın sarın.",
+      "Kızgın yağda veya fırında altın rengi olana kadar pişirip sıcak servis edin."
+    ],
+    "tip": "Domatesin çekirdekli sulu kısmını çıkarırsanız börek dağılmaz."
+  },
+  {
+    "id": "icli-kofte",
+    "name": "Haşlama / Kızartma İçli Köfte",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 390,
+    "price": 110,
+    "prepTime": 40,
+    "cookTime": 15,
+    "servings": 6,
+    "difficulty": "Zor",
+    "tags": [
+      "Şefin Seçimi"
+    ],
+    "ingredients": [
+      {
+        "name": "ince bulgur",
+        "amount": "500 gram"
+      },
+      {
+        "name": "dana kıyma",
+        "amount": "400 gram"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "3 adet"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "100 gram"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "biber salçası",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Kıymayı ince doğranmış soğan ve tereyağıyla kavurun, ceviz ve baharat ekleyip soğutun.",
+      "İnce bulguru ılık su ve salçayla macun kıvamına gelene kadar yoğurun.",
+      "Yumurta büyüklüğünde parçalar alıp parmakla incelterek açın, kıymalı harcı doldurup kapatın.",
+      "Kaynar tuzlu suda haşlayarak veya kızgın yağda kızartarak servis edin."
+    ],
+    "tip": "İç harcın tamamen soğuk ve donmuş kıvamda olması köftenin çatlamasını önler."
+  },
+  {
+    "id": "karides-guvec",
+    "name": "Tereyağlı Karides Güveç",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 285,
+    "price": 165,
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "karides",
+        "amount": "500 gram"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "3 diş"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "yeşil biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      }
+    ],
+    "steps": [
+      "Güveç veya tavada tereyağını eritip sarımsak ve biberleri soteleyin.",
+      "Karidesleri ve küp doğranmış domatesleri ekleyip 5 dakika pişirin.",
+      "Üzerine rendelenmiş kaşar peyniri serpip 200 derece fırında peynir kızarana kadar fırınlayın."
+    ],
+    "tip": "Karidesleri fazla pişirmeyin, aksi halde sertleşir."
+  },
+  {
+    "id": "kasarli-mantar-dolmasi",
+    "name": "Fırında Kaşarlı Mantar",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 195,
+    "price": 65,
+    "prepTime": 10,
+    "cookTime": 18,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "mantar",
+        "amount": "400 gram"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "120 gram"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      }
+    ],
+    "steps": [
+      "Mantarların saplarını çıkarıp nemli bezle temizleyin.",
+      "Fırın kabına dizip içlerine az tuz, sarımsak ve fındık kadar tereyağı koyun.",
+      "190 derece fırında 12 dakika pişirip üzerlerine kaşar peyniri ekleyin ve eriyene kadar 5 dakika daha tutun."
+    ],
+    "tip": "Mantarları yıkamak yerine silerseniz su salmaz."
+  },
+  {
+    "id": "mucver",
+    "name": "Fırında Kabak Mücveri",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 180,
+    "price": 45,
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Fit / Sağlıklı",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "kabak",
+        "amount": "3 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "beyaz peynir",
+        "amount": "100 gram"
+      },
+      {
+        "name": "dereotu",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "taze soğan",
+        "amount": "3 adet"
+      },
+      {
+        "name": "buğday unu",
+        "amount": "3 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Kabakları rendeleyip suyunu iyice sıkın.",
+      "Yumurta, ezilmiş beyaz peynir, ince kıyılmış dereotu, taze soğan ve unu ekleyip karıştırın.",
+      "Yağlı kağıt serili tepsiye kaşıkla paylaştırıp 190 derecede kızarana kadar pişirin."
+    ],
+    "tip": "Kabakların suyunu çok iyi sıkmak mücverin cıvık olmasını engeller."
+  },
+  {
+    "id": "hellimli-sucuk-sis",
+    "name": "Fırında Sucuklu Patates Köftesi",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 310,
+    "price": 75,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [],
+    "ingredients": [
+      {
+        "name": "patates",
+        "amount": "3 adet"
+      },
+      {
+        "name": "sucuk",
+        "amount": "150 gram"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Haşlanmış patatesleri ezip küp doğranmış sucuk, rendelenmiş kaşar ve yumurtayla yoğurun.",
+      "Ceviz büyüklüğünde toplar yapıp 200 derece fırında 20 dakika kızartın."
+    ],
+    "tip": "Sıcak servis edin."
+  },
+  {
+    "id": "sigara-boregi",
+    "name": "Çıtır Peynirli Kalem Böreği",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 270,
+    "price": 55,
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "yufka",
+        "amount": "2 adet"
+      },
+      {
+        "name": "beyaz peynir",
+        "amount": "200 gram"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "0.5 su bardağı"
+      }
+    ],
+    "steps": [
+      "Yufkaları 8 üçgen parçaya kesin.",
+      "Ezilmiş beyaz peynir ve ince kıyılmış maydanozu karıştırın.",
+      "Geniş kenara harç koyup kenarlarını içe katlayarak sıkıca sarın, uçlarını suyla yapıştırıp pişirin."
+    ],
+    "tip": "Sardığınız börekleri 15 dakika buzdolabında dinlendirirseniz yağ çekmez."
+  },
+  {
+    "id": "arnavut-cigeri",
+    "name": "Arnavut Ciğeri",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 360,
+    "price": 130,
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Yüksek Protein"
+    ],
+    "ingredients": [
+      {
+        "name": "dana / kuzu ciğer",
+        "amount": "500 gram"
+      },
+      {
+        "name": "buğday unu",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "patates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
+      }
+    ],
+    "steps": [
+      "Ciğerin zarını soyup kuşbaşı doğrayın ve süzgeçte kanını süzdürün (yıkamayın).",
+      "Una bulayıp fazla ununu silkeleyin, kızgın yağda sadece 2-3 dakika pişirin.",
+      "Küp kızarmış patates ve sumaklı soğan piyazıyla karıştırıp servis edin."
+    ],
+    "tip": "Ciğer suyla yıkanırsa sertleşir; tuz ve baharatı piştikten sonra ekleyin."
+  },
+  {
+    "id": "bruschetta",
+    "name": "Domatesli ve Fesleğenli Bruschetta",
+    "cat": "Ara Sıcak",
+    "cuisine": "İtalyan",
+    "cal": 165,
+    "price": 40,
+    "prepTime": 10,
+    "cookTime": 5,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Hafif"
+    ],
+    "ingredients": [
+      {
+        "name": "ekmek",
+        "amount": "4 dilim"
+      },
+      {
+        "name": "domates",
+        "amount": "3 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Ekmek dilimlerini fırında veya tavada kızartıp üzerlerine ortadan kesilmiş sarımsak sürün.",
+      "Kabukları soyulup küçük doğranmış domatesleri zeytinyağı ve tuzla harmanlayın.",
+      "Kızarmış ekmeklerin üzerine paylaştırıp bekletmeden servis edin."
+    ],
+    "tip": "Domateslerin çekirdek yataklarını çıkarırsanız ekmekler yumuşamaz."
+  },
+  {
+    "id": "arancini",
+    "name": "Arancini (Peynir Dolgulu Pirinç Topları)",
+    "cat": "Ara Sıcak",
+    "cuisine": "İtalyan",
+    "cal": 330,
+    "price": 70,
+    "prepTime": 20,
+    "cookTime": 12,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "pirinç",
+        "amount": "1.5 su bardağı"
+      },
+      {
+        "name": "mozzarella / dil peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "parmesan / eski kaşar",
+        "amount": "50 gram"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "mısır unu / galeta unu",
+        "amount": "1 su bardağı"
+      }
+    ],
+    "steps": [
+      "Haşlanmış ve soğumuş pirince parmesan ve 1 yumurta ekleyip yoğurun.",
+      "Avuç içinde açıp ortasına bir küp mozzarella koyarak top haline getirin.",
+      "Önce çırpılmış yumurtaya sonra galeta ununa bulayıp fırında veya yağda altın rengi olana dek pişirin."
+    ],
+    "tip": "Kalan pilavları değerlendirmek için mükemmel bir İtalyan ara sıcağıdır."
+  },
+  {
+    "id": "quesadilla",
+    "name": "Tavuklu ve Kaşarlı Quesadilla",
+    "cat": "Ara Sıcak",
+    "cuisine": "Meksika",
+    "cal": 380,
+    "price": 95,
+    "prepTime": 10,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein"
+    ],
+    "ingredients": [
+      {
+        "name": "lavaş / tortilla",
+        "amount": "2 adet"
+      },
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "200 gram"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "1 adet"
+      },
+      {
+        "name": "dondurulmuş mısır",
+        "amount": "0.5 su bardağı"
+      }
+    ],
+    "steps": [
+      "Jülyen doğranmış tavuk göğsü ve kapya biberi baharatlarla soteleyin.",
+      "Tavaya bir lavaş serip yarısına kaşar, tavuklu harç ve mısır koyup ikiye katlayın.",
+      "İki yüzünü peynir eriyip lavaş çıtırlaşana kadar kızartıp üçgen dilimleyin."
+    ],
+    "tip": "Yanında yoğurt veya avokado sosla servis edebilirsiniz."
+  },
+  {
+    "id": "gyoza-manti",
+    "name": "Çıtır Tavuklu Asya Mantısı (Gyoza)",
+    "cat": "Ara Sıcak",
+    "cuisine": "Uzak Doğu",
+    "cal": 290,
+    "price": 85,
+    "prepTime": 25,
+    "cookTime": 12,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Yüksek Protein"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "250 gram"
+      },
+      {
+        "name": "lahana",
+        "amount": "0.25 adet"
+      },
+      {
+        "name": "taze soğan",
+        "amount": "2 adet"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "buğday unu",
+        "amount": "1.5 su bardağı"
+      }
+    ],
+    "steps": [
+      "İnce çekilmiş tavuk, çok ince kıyılmış lahana, taze soğan ve soya sosunu yoğurun.",
+      "Hamuru küçük daireler halinde açıp harcı koyarak pileli kapatın.",
+      "Tavada altını kızartıp yarım çay bardağı sıcak su ekleyerek kapağı kapalı şekilde buharda pişirin."
+    ],
+    "tip": "Önce kızartıp sonra suyla buharlaştırmak dışını çıtır, içini sulu yapar."
+  },
+  {
+    "id": "samosa",
+    "name": "Baharatlı Patatesli ve Bezelyeli Samosa",
+    "cat": "Ara Sıcak",
+    "cuisine": "Hint",
+    "cal": 260,
+    "price": 50,
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "yufka",
+        "amount": "2 adet"
+      },
+      {
+        "name": "patates",
+        "amount": "3 adet"
+      },
+      {
+        "name": "bezelye",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "1 tatlı kaşığı"
+      }
+    ],
+    "steps": [
+      "Haşlanmış patatesleri küp doğrayın; kavrulmuş soğan, haşlanmış bezelye ve köri ile harmanlayın.",
+      "Yufkaları şeritler halinde kesip üçgen muska şeklinde sarın.",
+      "Fırında üzerine az zeytinyağı sürerek 190 derecede kızartın."
+    ],
+    "tip": "Yanında naneli yoğurt sosuyla harika uyum sağlar."
+  },
+  {
+    "id": "sogan-corbasi-graten",
+    "name": "Karamelize Soğan Graten",
+    "cat": "Ara Sıcak",
+    "cuisine": "Fransız",
+    "cal": 240,
+    "price": 60,
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "kuru soğan",
+        "amount": "4 adet"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "ekmek",
+        "amount": "4 dilim"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      }
+    ],
+    "steps": [
+      "Piyazlık doğranmış soğanları tereyağında kısık ateşte 25 dakika karamelize olana dek kavurun.",
+      "Güveç kaplarına paylaştırıp üzerine kızarmış ekmek dilimi ve bol kaşar peyniri koyup fırında eritin."
+    ],
+    "tip": "Soğanların yanmadan karamelize olması için sabırla kısık ateşte pişirin."
+  },
+  {
+    "id": "firinda-baharatli-nohut",
+    "name": "Fırında Çıtır Baharatlı Nohut",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 210,
+    "price": 35,
+    "prepTime": 5,
+    "cookTime": 25,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz",
+      "Yüksek Protein",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "nohut",
+        "amount": "2 su bardağı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      }
+    ],
+    "steps": [
+      "Haşlanmış nohutları kağıt havluyla iyice kurulayın.",
+      "Zeytinyağı, toz biber, kimyon ve tuzla harmanlayıp tepsiye yayın.",
+      "200 derece fırında 25 dakika çıtırlaşana kadar fırınlayın."
+    ],
+    "tip": "Nohutların kabuklarını soyup kurularsanız çok daha çıtır olur."
+  },
+  {
+    "id": "firinda-karnabahar-kanat",
+    "name": "Fırında Soslu Çıtır Karnabahar",
+    "cat": "Ara Sıcak",
+    "cuisine": "Amerikan",
+    "cal": 175,
+    "price": 45,
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "karnabahar",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "buğday unu",
+        "amount": "2 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Karnabaharı çiçeklerine ayırın.",
+      "Yoğurt, zeytinyağı, un ve baharatları çırpıp karnabaharları sosa bulayın.",
+      "200 derece fırında 25 dakika üzeri kızarana kadar pişirin."
+    ],
+    "tip": "Kızartma yapmadan çıtır sebze atıştırmalığı elde edersiniz."
+  },
+  {
+    "id": "peynirli-kabak-sarma",
+    "name": "Fırında Lor Peynirli Kabak Ruloları",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 160,
+    "price": 55,
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "kabak",
+        "amount": "2 adet"
+      },
+      {
+        "name": "lor peyniri",
+        "amount": "150 gram"
+      },
+      {
+        "name": "dereotu",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "30 gram"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Kabakları uzunlamasına ince şeritler halinde dilimleyip tost makinesinde veya fırında 5 dakika yumuşatın.",
+      "Lor peyniri, kıyılmış dereotu ve cevizi karıştırıp şeritlerin ucuna koyarak rulo sarın.",
+      "190 derece fırında 10 dakika ısıtıp servis edin."
+    ],
+    "tip": "Hem şık bir davet başlangıcı hem de düşük kalorili bir ara öğündür."
+  },
+  {
+    "id": "patates-kroket",
+    "name": "Fırında Kaşarlı Patates Kroket",
+    "cat": "Ara Sıcak",
+    "cuisine": "Fransız",
+    "cal": 250,
+    "price": 50,
+    "prepTime": 20,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "patates",
+        "amount": "4 adet"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "80 gram"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      },
+      {
+        "name": "mısır unu / galeta unu",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Haşlanmış patatesleri sıcakken tereyağı ve kaşar peyniriyle ezin.",
+      "Silindir şekli verip önce yumurtaya sonra galeta ununa bulayın.",
+      "200 derece fırında altın sarısı olana kadar 20 dakika pişirin."
+    ],
+    "tip": "Harcı şekillendirmeden önce 15 dakika soğutursanız kolay şekil alır."
+  },
+  {
+    "id": "hellim-izgara",
+    "name": "Izgara Peynir ve Köz Kapya Biber",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 240,
+    "price": 75,
+    "prepTime": 5,
+    "cookTime": 8,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Yüksek Protein"
+    ],
+    "ingredients": [
+      {
+        "name": "kaşar peyniri",
+        "amount": "200 gram"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "limon",
+        "amount": "0.5 adet"
+      }
+    ],
+    "steps": [
+      "Dilimlenmiş peyniri ve biberleri yağsız döküm veya teflon tavada iki yüzü kızarana dek pişirin.",
+      "Zeytinyağı ve limon gezdirip sıcak servis edin."
+    ],
+    "tip": "Tavayı iyice ısıtırsanız peynir dağılmadan mühürlenir."
+  },
+  {
+    "id": "firinda-baharatli-patates-elma",
+    "name": "Fırında Kekikli Elma Dilim Patates",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 210,
+    "price": 35,
+    "prepTime": 10,
+    "cookTime": 30,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "patates",
+        "amount": "4 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      }
+    ],
+    "steps": [
+      "Patatesleri kabuklarıyla yıkayıp elma dilim doğrayın.",
+      "Zeytinyağı, ezilmiş sarımsak, kekik ve toz biberle harmanlayın.",
+      "200 derece fırında 30 dakika dışı çıtır olana dek pişirin."
+    ],
+    "tip": "Dilimleri pişirmeden önce 15 dakika soğuk suda bekletip kurularsanız dışı ekstra çıtır olur."
+  },
+  {
+    "id": "peynirli-irnik-kroket",
+    "name": "Fırında Peynirli İrmik Topları",
+    "cat": "Ara Sıcak",
+    "cuisine": "İtalyan",
+    "cal": 245,
+    "price": 50,
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "irmik / nişasta",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "süt",
+        "amount": "2 su bardağı"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Süt ve irmiği koyulaşana kadar pişirip tereyağı, yumurta sarısı ve rendelenmiş kaşarı ekleyin.",
+      "Soğuyunca ceviz büyüklüğünde yuvarlayıp 200 derece fırında 15 dakika kızartın."
+    ],
+    "tip": "Üzerine domates sosu gezdirerek servis edebilirsiniz."
+  },
+  {
+    "id": "kalamar-tava-ev-usulu",
+    "name": "Fırında / Tavada Çıtır Deniz Halkaları",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 310,
+    "price": 160,
+    "prepTime": 20,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Yüksek Protein"
+    ],
+    "ingredients": [
+      {
+        "name": "karides",
+        "amount": "400 gram"
+      },
+      {
+        "name": "buğday unu (beyaz un)",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "mısır unu / galeta unu",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      }
+    ],
+    "steps": [
+      "Deniz ürünlerini limon suyuyla marine edin.",
+      "Mısır unu ve beyaz un karışımına bulayıp pişirin.",
+      "Sarımsaklı süzme yoğurt sosla sıcak servis edin."
+    ],
+    "tip": "Yüksek ısıda kısa süre pişirmek yumuşak kalmasını sağlar."
+  },
+  {
+    "id": "avci-boregi",
+    "name": "Kıymalı ve Bulgurlu Avcı Böreği",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 340,
+    "price": 95,
+    "prepTime": 25,
+    "cookTime": 20,
+    "servings": 6,
+    "difficulty": "Orta",
+    "tags": [
+      "Şefin Seçimi"
+    ],
+    "ingredients": [
+      {
+        "name": "yufka",
+        "amount": "3 adet"
+      },
+      {
+        "name": "dana kıyma",
+        "amount": "250 gram"
+      },
+      {
+        "name": "ince bulgur (köftelik)",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "2 adet"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "50 gram"
+      },
+      {
+        "name": "mısır unu / galeta unu",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      }
+    ],
+    "steps": [
+      "Kıyma ve soğanı kavurup ıslatılmış ince bulgur ve cevizi ekleyin.",
+      "Yufkaları dörde bölüp harçla rulo sarın.",
+      "Önce yumurtaya sonra galeta ununa bulayıp 190 derece fırında kızartın."
+    ],
+    "tip": "İçindeki ince bulgur ve ceviz böreğe içli köfte lezzeti katar."
+  },
+  {
+    "id": "kasarli-pide-dilimleri",
+    "name": "Evde Pratik Sarımsaklı ve Kaşarlı Ekmek Dilimleri",
+    "cat": "Ara Sıcak",
+    "cuisine": "İtalyan",
+    "cal": 220,
+    "price": 40,
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "ekmek / pide",
+        "amount": "6 adet"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "3 diş"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "120 gram"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.25 demet"
+      }
+    ],
+    "steps": [
+      "Oda sıcaklığındaki tereyağını ezilmiş sarımsak ve ince kıyılmış maydanozla karıştırıp ekmeklere sürün.",
+      "Üzerine kaşar peyniri serpip 200 derece fırında 8-10 dakika kızartın."
+    ],
+    "tip": "Çorbaların ve makarnaların yanında harika bir eşlikçidir."
+  },
+  {
+    "id": "firinda-ispanakli-mantar",
+    "name": "Ispanak ve Lor Dolgulu Fırın Mantar",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 155,
+    "price": 55,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "mantar",
+        "amount": "400 gram"
+      },
+      {
+        "name": "ıspanak",
+        "amount": "200 gram"
+      },
+      {
+        "name": "lor peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "İnce doğranmış ıspanağı sarımsakla 3 dakika soteleyip lor peyniriyle karıştırın.",
+      "Temizlenmiş mantar çanaklarının içine harcı doldurun.",
+      "190 derece fırında 20 dakika pişirin."
+    ],
+    "tip": "Porsiyon başı 155 kcal ile diyet menülerine çok uygundur."
+  },
+  {
+    "id": "meksika-nachos-firin",
+    "name": "Fırında Kıymalı ve Peynirli Tortilla Cipsi (Nachos)",
+    "cat": "Ara Sıcak",
+    "cuisine": "Meksika",
+    "cal": 365,
+    "price": 95,
+    "prepTime": 10,
+    "cookTime": 12,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [],
+    "ingredients": [
+      {
+        "name": "lavaş / tortilla",
+        "amount": "3 adet"
+      },
+      {
+        "name": "dana kıyma",
+        "amount": "200 gram"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "dondurulmuş mısır",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "domates",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Lavaşları üçgen cips şeklinde kesip fırında 5 dakika kıtırlaştırın.",
+      "Üzerine kavrulmuş kıyma, mısır, küp domates ve kaşar peyniri yayıp 7 dakika daha fırınlayın."
+    ],
+    "tip": "Ev yapımı lavaş cipsi hazır paketli cipslere göre çok daha az yağlıdır."
+  },
+  {
+    "id": "humus-pastirmali",
+    "name": "Tereyağlı Pastırmalı Sıcak Humus",
+    "cat": "Ara Sıcak",
+    "cuisine": "Orta Doğu",
+    "cal": 295,
+    "price": 90,
+    "prepTime": 10,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Glutensiz",
+      "Yüksek Protein",
+      "Şefin Seçimi"
+    ],
+    "ingredients": [
+      {
+        "name": "nohut",
+        "amount": "2 su bardağı"
+      },
+      {
+        "name": "tahin & pekmez",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "pastırma",
+        "amount": "80 gram"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Haşlanmış nohut, tahin, limon suyu ve sarımsağı pürüzsüz olana dek çekip güveç kabına yayın.",
+      "Üzerine tereyağında hafifçe çevrilmiş pastırma dilimlerini yerleştirip 190 derece fırında 8 dakika ısıtın."
+    ],
+    "tip": "Sıcak bazlama veya pide ile servis edin."
+  },
+  {
+    "id": "firinda-kabak-cubuklari",
+    "name": "Galeta Unlu Çıtır Fırın Kabak Çubukları",
+    "cat": "Ara Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 165,
+    "price": 40,
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "kabak",
+        "amount": "2 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      },
+      {
+        "name": "mısır unu / galeta unu",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "parmesan / eski kaşar",
+        "amount": "40 gram"
+      }
+    ],
+    "steps": [
+      "Kabakları parmak kalınlığında çubuklar halinde doğrayın.",
+      "Önce çırpılmış yumurtaya, sonra rendelenmiş peynir ve galeta unu karışımına bulayın.",
+      "200 derece fırında 20 dakika altın rengi olana dek pişirin."
+    ],
+    "tip": "Patates kızartmasına sağlıklı ve hafif bir alternatiftir."
+  },
+  {
+    "id": "peynirli-su-boregi-tava",
+    "name": "Tavada Pratik Yalancı Su Böreği",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 290,
+    "price": 65,
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "yufka",
+        "amount": "2 adet"
+      },
+      {
+        "name": "beyaz peynir",
+        "amount": "150 gram"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "süt",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      }
+    ],
+    "steps": [
+      "Yufkaları şeritler halinde kesin.",
+      "Süt ve yumurtayı çırpıp yufkaların yarısını sosa bulayarak yağlanmış tavaya yayın.",
+      "Araya peynirli maydanozlu harç koyup kalan soslu yufkayla kapatın ve kısık ateşte iki yüzünü kızartın."
+    ],
+    "tip": "Tavanın kapağını kapalı tutarsanız içi su böreği gibi yumuşacık pişer."
+  },
+  {
+    "id": "soya-soslu-mantar-sote",
+    "name": "Sarımsaklı ve Soya Soslu Karamelize Mantar",
+    "cat": "Ara Sıcak",
+    "cuisine": "Uzak Doğu",
+    "cal": 140,
+    "price": 55,
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "mantar",
+        "amount": "400 gram"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "3 diş"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "taze soğan",
+        "amount": "2 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Mantarları ikiye bölüp kızgın tavada suyunu salıp çekene dek yüksek ateşte soteleyin.",
+      "Sarımsak ve soya sosunu ekleyip 2 dakika parlatın.",
+      "Üzerine ince kıyılmış taze soğan serpip servis edin."
+    ],
+    "tip": "Mantarları tavaya attıktan sonra ilk 3 dakika hiç karıştırmazsanız suyunu salmadan kızarır."
+  }
+]

@@ -162,10 +162,16 @@ function buildShoppingList(items){
   const need = new Map();
   items.forEach(it => {
     const f = getFood(it.foodId); if(!f) return;
+    const k = it.qty || 1;
     f.ingredients.forEach(ing => {
-      if(isPantry(ing.name) || ingAvailable(ing.name, fridge)) return;
+      if(isPantry(ing.name)) return;
+      const chk = typeof checkIngredientSufficiency === 'function'
+        ? checkIngredientSufficiency(ing, k)
+        : { status: ingAvailable(ing.name, fridge) ? 'ok' : 'miss' };
+      if(chk.status === 'ok') return;
       const key = normIng(ing.name);
-      if(!need.has(key)) need.set(key, { display:ing.name, dishes:[] });
+      const disp = chk.status === 'partial' ? `${ing.name} (${chk.deficitLabel})` : ing.name;
+      if(!need.has(key)) need.set(key, { display: disp, rawName: ing.name, dishes:[] });
       need.get(key).dishes.push(f.name);
     });
   });
@@ -191,7 +197,7 @@ function openShoppingFor(items){
   if(!miss.length) return;
   $('#shopSave').onclick = () => {
     let n = 0;
-    miss.forEach(x => { if(addShop(x.display)) n++; });
+    miss.forEach(x => { if(addShop(x.rawName || x.display)) n++; });
     renderShop();
     closeModal('shopModal');
     toast(n ? `${n} ürün alışveriş listene eklendi ✓` : 'Hepsi zaten listede.');

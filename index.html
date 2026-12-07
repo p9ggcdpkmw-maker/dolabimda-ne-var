@@ -30,6 +30,7 @@
           <select id="kitchenSwitcher" class="k-select" aria-label="Aktif Mutfak Seçimi" title="Aktif Mutfağı Değiştir"></select>
           <button type="button" class="icon-top" id="kitchenManageBtn" title="Mutfaklar, Davet Kodu ve Aktarım Geçmişi" aria-label="Mutfak Yönetimi">🏠</button>
         </div>
+        <button type="button" class="btn ghost-top sm" id="syncStatusBtn" title="Senkronizasyon ve Çevrimdışı İşlem Kuyruğu">☁️ Senkron</button>
         <button type="button" class="btn ghost-top sm" id="authBtn" title="Hesabım / Giriş / Kayıt">👤 Giriş / Kayıt</button>
         <button class="icon-top" id="themeBtn" title="Karanlık / aydınlık tema" aria-label="Tema değiştir">🌙</button>
         <button class="btn sm" id="installBtn" hidden>📲 Uygulamayı Yükle</button>
@@ -357,7 +358,7 @@
   </main>
 
   <footer class="foot">
-    <span id="footStats"></span> · Fiyat ve kaloriler tahminidir. Alerjiniz varsa malzemeleri her zaman kontrol edin.
+    <span id="footStats"></span> · Besin değerleri, kaloriler ve fiyatlar tahminidir. Alerjiniz varsa malzemeleri her zaman kontrol edin.
   </footer>
 </div>
 
@@ -495,6 +496,14 @@
   </div>
 </div>
 
+<!-- ÇEVRİMDIŞI SENKRONİZASYON VE KUYRUK MODAL (v19) -->
+<div class="modal" id="syncModal">
+  <div class="modal-content">
+    <button class="modal-close" id="syncClose" aria-label="Kapat">✕</button>
+    <div id="syncBody"></div>
+  </div>
+</div>
+
 <div id="printArea"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -505,6 +514,7 @@
 <script src="js/data.js"></script>
 <script src="js/auth.js"></script>
 <script src="js/kitchen.js"></script>
+<script src="js/sync.js"></script>
 <script src="js/pantry.js"></script>
 <script src="js/tips.js"></script>
 <script src="js/recipes.js"></script>

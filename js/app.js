@@ -5,6 +5,7 @@ async function start(){
   await loadData();
   if(typeof initAuth === 'function') initAuth();
   if(typeof initKitchen === 'function') initKitchen();
+  if(typeof initSync === 'function') initSync();
   initTips();
   initRecipes();
   initFridge();

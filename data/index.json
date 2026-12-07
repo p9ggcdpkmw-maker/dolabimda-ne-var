@@ -1,6 +1,6 @@
 {
- "version": 2,
- "total": 238,
+ "version": 19,
+ "total": 321,
  "files": [
   {
    "file": "kahvalti.json",
@@ -15,7 +15,7 @@
   {
    "file": "ana-yemek.json",
    "cat": "Ana Yemek",
-   "count": 50
+   "count": 55
   },
   {
    "file": "zeytinyagli.json",
@@ -30,7 +30,7 @@
   {
    "file": "baslangic-meze.json",
    "cat": "Başlangıç",
-   "count": 15
+   "count": 20
   },
   {
    "file": "pilav-makarna.json",
@@ -61,6 +61,16 @@
    "file": "balik-deniz.json",
    "cat": "Balık & Deniz",
    "count": 15
+  },
+  {
+   "file": "ara-sicak.json",
+   "cat": "Ara Sıcak",
+   "count": 30
+  },
+  {
+   "file": "saglikli-fit.json",
+   "cat": "Salata",
+   "count": 43
   }
  ]
 }

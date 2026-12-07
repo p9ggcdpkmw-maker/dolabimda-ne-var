@@ -4,10 +4,18 @@ let openServings = 1;
 
 function ingListHTML(f, k){
   return f.ingredients.map(i => {
-    const state = !fridge.length ? '' : (ingAvailable(i.name, fridge) ? 'have' : 'miss');
-    const mark = state === 'have' ? '✅ ' : state === 'miss' ? '🛒 ' : '';
     const amt = scaleAmount(i.amount, k);
-    return `<li>${mark}<b>${esc(i.name)}</b>${amt ? ` <span class="ing-amt">— ${esc(amt)}</span>` : ''}</li>`;
+    if(!fridge.length){
+      return `<li><b>${esc(i.name)}</b>${amt ? ` <span class="ing-amt">— ${esc(amt)}</span>` : ''}</li>`;
+    }
+    const chk = typeof checkIngredientSufficiency === 'function'
+      ? checkIngredientSufficiency(i, k)
+      : { status: ingAvailable(i.name, fridge) ? 'ok' : 'miss' };
+    const mark = chk.status === 'ok' ? '✅ ' : chk.status === 'partial' ? '⚠️ ' : '🛒 ';
+    const subNote = chk.status === 'partial'
+      ? ` <small style="color:var(--amber);font-weight:700">(${esc(chk.haveText)} · ${esc(chk.deficitLabel)})</small>`
+      : '';
+    return `<li>${mark}<b>${esc(i.name)}</b>${amt ? ` <span class="ing-amt">— ${esc(amt)}</span>` : ''}${subNote}</li>`;
   }).join('');
 }
 
@@ -17,7 +25,7 @@ function openRecipe(id){
   const img = f.photo ? `<div class="recipe-photo"><img src="${esc(f.photo)}" alt=""></div>`
                       : `<div class="recipe-photo-placeholder">${CAT_EMOJI[f.cat] || '🍴'}</div>`;
   const isFav = favs.has(f.id);
-  const hasMissing = fridge.length && f.ingredients.some(i => !ingAvailable(i.name, fridge));
+  const hasMissing = fridge.length && f.ingredients.some(i => (typeof checkIngredientSufficiency === 'function' ? checkIngredientSufficiency(i, 1).status !== 'ok' : !ingAvailable(i.name, fridge)));
 
   $('#recipeBody').innerHTML = `
     <div class="recipe-header">
@@ -48,7 +56,7 @@ function openRecipe(id){
         </div>
       </div>
       ${f.ingredients.length ? `<ul id="ingList">${ingListHTML(f, 1)}</ul>` : '<p class="muted">Malzeme listesi girilmemiş.</p>'}
-      ${fridge.length ? '<p class="muted" style="margin-top:8px">✅ buzdolabında var · 🛒 eksik</p>' : ''}
+      ${fridge.length ? '<p class="muted" style="margin-top:8px">✅ yeterli miktarda var · ⚠️ miktarı yetersiz · 🛒 eksik</p>' : ''}
     </div>
     <div class="recipe-section">
       <h3>👨‍🍳 Yapılışı</h3>

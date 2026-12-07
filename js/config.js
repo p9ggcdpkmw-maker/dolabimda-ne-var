@@ -9,7 +9,7 @@ const CAT_EMOJI = {
 };
 
 const CUISINES = ['Türk','İtalyan','Akdeniz','Uzak Doğu','Meksika','Fransız','Amerikan','Hint','Orta Doğu','Diğer'];
-const TAGS = ['Vejetaryen','Vegan','Glutensiz','Laktozsuz','Acı','Hafif','Şefin Seçimi','Yeni','Alerjen'];
+const TAGS = ['Yüksek Protein','Düşük Kalori','Fit / Sağlıklı','Sağlıklı Kase','Vejetaryen','Vegan','Glutensiz','Laktozsuz','Acı','Hafif','Şefin Seçimi','Yeni','Alerjen'];
 const DIFFS = ['Kolay','Orta','Zor'];
 const DIFF_CLASS = { 'Kolay':'diff-easy', 'Orta':'diff-medium', 'Zor':'diff-hard' };
 

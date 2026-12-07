@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "tavuklu-kinoa-kasesi",
+    "name": "Izgara Tavuklu ve Avokadolu Protein Kasesi",
+    "cat": "Salata",
+    "cuisine": "Akdeniz",
+    "cal": 385,
+    "price": 115,
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Glutensiz",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "300 gram"
+      },
+      {
+        "name": "aşurelik buğday / kinoa / chia",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "avokado",
+        "amount": "1 adet"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "marul / kıvırcık",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Kinoayı veya haşlanmış buğdayı süzüp kaselerin tabanına paylaştırın.",
+      "Tavuk göğsünü baharatlarla ızgara tavada pişirip dilimleyin.",
+      "Dilimlenmiş avokado, çeri domates ve yeşillikleri kaseye dizin.",
+      "Zeytinyağı ve limon sosu gezdirerek servis edin."
+    ],
+    "tip": "Tahmini besin değeri: Porsiyon başı ~38g protein, 385 kcal."
+  },
+  {
+    "id": "somonlu-fit-kase",
+    "name": "Fırın Somonlu ve Brokolili Sağlıklı Kase",
+    "cat": "Balık & Deniz",
+    "cuisine": "Uzak Doğu",
+    "cal": 410,
+    "price": 185,
+    "prepTime": 10,
+    "cookTime": 18,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "somon fileto",
+        "amount": "300 gram"
+      },
+      {
+        "name": "pirinç",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "brokoli",
+        "amount": "1 adet"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Somonu 200 derece fırında 15 dakika pişirin.",
+      "Brokoli çiçeklerini 5 dakika buharda diri kalacak şekilde haşlayın.",
+      "Haşlanmış pirinç, brokoli, jülyen havuç ve somonu kasede birleştirip az soya sosuyla servis edin."
+    ],
+    "tip": "Tahmini besin değeri: Porsiyon başı ~34g protein, Omega-3 açısından zengin."
+  },
+  {
+    "id": "ton-balikli-nohut-kasesi",
+    "name": "Ton Balıklı ve Nohutlu Akdeniz Protein Kasesi",
+    "cat": "Salata",
+    "cuisine": "Akdeniz",
+    "cal": 340,
+    "price": 95,
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Düşük Kalori",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "ton balığı (konserve)",
+        "amount": "1 paket"
+      },
+      {
+        "name": "nohut",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "salatalık",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "1 adet"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Haşlanmış nohut, doğranmış salatalık, kapya biber ve maydanozu karıştırın.",
+      "Üzerine yağı süzülmüş ton balığını ekleyin.",
+      "Limon suyu ile tatlandırıp pişirme gerektirmeden 5 dakikada hazırlayın."
+    ],
+    "tip": "Tahmini besin değeri: Porsiyon başı ~31g protein, 340 kcal."
+  },
+  {
+    "id": "meksika-fasulyeli-burrito-kase",
+    "name": "Meksika Usulü Kıymalı Fit Burrito Kasesi",
+    "cat": "Ana Yemek",
+    "cuisine": "Meksika",
+    "cal": 420,
+    "price": 135,
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "dana kıyma",
+        "amount": "300 gram"
+      },
+      {
+        "name": "pilavlık bulgur",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "dondurulmuş mısır",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "marul / kıvırcık",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "3 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Yağsız dana kıymayı kimyon ve biberle kavurun.",
+      "Haşlanmış bulgur, mısır, doğranmış marul ve domatesle kaseleri hazırlayın.",
+      "Üzerine sıcak kıymayı ve 1 kaşık süzme/ev yoğurdunu ekleyip servis edin."
+    ],
+    "tip": "Tahmini besin değeri: Porsiyon başı ~32g protein, 420 kcal."
+  },
+  {
+    "id": "yesil-mercimekli-fit-salata",
+    "name": "Yeşil Mercimekli ve Lor Peynirli Fit Kase",
+    "cat": "Salata",
+    "cuisine": "Türk",
+    "cal": 295,
+    "price": 55,
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "yeşil mercimek",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "lor peyniri",
+        "amount": "150 gram"
+      },
+      {
+        "name": "dereotu / roka / taze nane",
+        "amount": "1 adet"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "40 gram"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "nar ekşisi & sirke",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Haşlanıp soğutulmuş yeşil mercimeği ince kıyılmış yeşilliklerle harmanlayın.",
+      "Üzerine bol lor peyniri ve kırılmış ceviz içi serpin.",
+      "Zeytinyağı ve nar ekşisi gezdirip servis edin."
+    ],
+    "tip": "Bitkisel ve süt proteini bir arada; uzun süre tok tutar (tahmini 22g protein)."
+  },
+  {
+    "id": "firinda-sebze-yataginda-tavuk",
+    "name": "Sebze Yatağında Fırın Tavuk Göğsü",
+    "cat": "Ana Yemek",
+    "cuisine": "Akdeniz",
+    "cal": 310,
+    "price": 105,
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Düşük Kalori",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "500 gram"
+      },
+      {
+        "name": "kabak",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "brokoli",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      }
+    ],
+    "steps": [
+      "Sebzeleri iri doğrayıp fırın tepsisine yayın.",
+      "Dilimlenmiş tavuk göğsünü kekik, sarımsak ve zeytinyağıyla marine edip sebzelerin üzerine dizin.",
+      "200 derece fırında 30 dakika pişirin."
+    ],
+    "tip": "Tahmini besin değeri: Porsiyon başı ~39g protein, sadece 310 kcal."
+  },
+  {
+    "id": "hindi-sote-sebzeli",
+    "name": "Renkli Biberli Yüksek Proteinli Hindi Sote",
+    "cat": "Ana Yemek",
+    "cuisine": "Türk",
+    "cal": 280,
+    "price": 125,
+    "prepTime": 10,
+    "cookTime": 18,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Düşük Kalori",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "hindi fileto",
+        "amount": "500 gram"
+      },
+      {
+        "name": "yeşil biber (sivri / çarliston)",
+        "amount": "3 adet"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "mantar",
+        "amount": "200 gram"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Jülyen doğranmış hindi etini yüksek ateşte suyunu salıp çekene kadar soteleyin.",
+      "Dilimlenmiş mantar ve biberleri ekleyip 8 dakika daha kavurun.",
+      "Kekik ve karabiberle tatlandırıp sıcak servis edin."
+    ],
+    "tip": "Hindi fileto en düşük yağlı ve en yüksek proteinli et kaynaklarından biridir (~41g protein)."
+  },
+  {
+    "id": "yulafli-protein-omlet",
+    "name": "Yulaflı ve Lor Peynirli Sporcu Omleti",
+    "cat": "Kahvaltılık",
+    "cuisine": "Türk",
+    "cal": 315,
+    "price": 45,
+    "prepTime": 5,
+    "cookTime": 7,
+    "servings": 1,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Düşük Kalori",
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "yumurta",
+        "amount": "3 adet"
+      },
+      {
+        "name": "yulaf ezmesi",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "lor peyniri",
+        "amount": "50 gram"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.25 demet"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 tatlı kaşığı"
+      }
+    ],
+    "steps": [
+      "Yumurta, yulaf ezmesi, lor peyniri ve kıyılmış maydanozu kasede çırpın.",
+      "Az tereyağı sürülmüş tavada kısık ateşte kapağı kapalı olarak iki yüzünü pişirin."
+    ],
+    "tip": "Tahmini besin değeri: ~26g protein, 315 kcal."
+  },
+  {
+    "id": "cottage-avokado-tost",
+    "name": "Avokadolu ve Haşlanmış Yumurtalı Fit Kahvaltı Tabağı",
+    "cat": "Kahvaltılık",
+    "cuisine": "Akdeniz",
+    "cal": 290,
+    "price": 60,
+    "prepTime": 10,
+    "cookTime": 8,
+    "servings": 1,
+    "difficulty": "Kolay",
+    "tags": [
+      "Fit / Sağlıklı",
+      "Düşük Kalori",
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "avokado",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "beyaz peynir",
+        "amount": "50 gram"
+      },
+      {
+        "name": "domates",
+        "amount": "1 adet"
+      },
+      {
+        "name": "salatalık",
+        "amount": "1 adet"
+      },
+      {
+        "name": "ekmek / pide",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Yumurtaları kayısı kıvamında (6-7 dakika) haşlayın.",
+      "Yarım avokadoyu limon ve tuzla ezip kızarmış tam buğday ekmeğinin üzerine sürün.",
+      "Dilimlenmiş yumurta, peynir ve söğüş sebzelerle servis edin."
+    ],
+    "tip": "Sağlıklı yağlar ve kaliteli protein ile kan şekerini dengeler."
+  },
+  {
+    "id": "chiali-meyveli-yogurt-kasesi",
+    "name": "Yulaflı, Cevizli ve Çilekli Fit Yoğurt Kasesi",
+    "cat": "Kahvaltılık",
+    "cuisine": "Akdeniz",
+    "cal": 265,
+    "price": 55,
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 1,
+    "difficulty": "Kolay",
+    "tags": [
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Düşük Kalori",
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "süzme yoğurt",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "yulaf ezmesi",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "çilek",
+        "amount": "100 gram"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "20 gram"
+      },
+      {
+        "name": "bal",
+        "amount": "1 tatlı kaşığı"
+      }
+    ],
+    "steps": [
+      "Süzme yoğurdu kaseye alın.",
+      "Üzerine yulaf ezmesi, dilimlenmiş çilek ve ceviz içini dizin.",
+      "1 tatlı kaşığı bal gezdirip servis edin."
+    ],
+    "tip": "Tatlı krizlerini bastıran yüksek proteinli sağlıklı ara öğün veya kahvaltı."
+  },
+  {
+    "id": "tikka-masala-tavuk",
+    "name": "Tavuk Tikka Masala (Hint Usulü Soslu Tavuk)",
+    "cat": "Ana Yemek",
+    "cuisine": "Hint",
+    "cal": 395,
+    "price": 120,
+    "prepTime": 20,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Yüksek Protein",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "600 gram"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "4 yemek kaşığı"
+      },
+      {
+        "name": "domates sosu / püresi",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "3 diş"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Kuşbaşı tavukları yoğurt, sarımsak ve köri/baharatlarla 15 dakika marine edip yüksek ateşte mühürleyin.",
+      "Ayrı tavada soğan, zencefil ve domates püresini pişirip sos yapın.",
+      "Tavukları sosa ekleyip 10 dakika kısık ateşte özdeşleştirin."
+    ],
+    "tip": "Krema yerine süzme yoğurt kullanarak kalorisini düşürüp proteinini artırabilirsiniz."
+  },
+  {
+    "id": "chana-masala-nohut",
+    "name": "Chana Masala (Hint Usulü Baharatlı Nohut Yemeği)",
+    "cat": "Ana Yemek",
+    "cuisine": "Hint",
+    "cal": 285,
+    "price": 55,
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "nohut",
+        "amount": "2.5 su bardağı"
+      },
+      {
+        "name": "domates",
+        "amount": "3 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "3 diş"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "İnce doğranmış soğan, sarımsak ve zencefil/köriyi zeytinyağında kavurun.",
+      "Rendelenmiş domatesleri ekleyip koyulaşana kadar pişirin.",
+      "Haşlanmış nohutları ve yarım bardak sıcak suyu ekleyip 15 dakika kaynatın."
+    ],
+    "tip": "Üzerine taze kişniş veya maydanoz ve limon sıkarak servis edin."
+  },
+  {
+    "id": "teriyaki-soslu-tavuk",
+    "name": "Sebzeli ve Susamlı Asya Usulü Tavuk Sote",
+    "cat": "Ana Yemek",
+    "cuisine": "Uzak Doğu",
+    "cal": 350,
+    "price": 115,
+    "prepTime": 15,
+    "cookTime": 12,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "500 gram"
+      },
+      {
+        "name": "brokoli",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "bal",
+        "amount": "1 tatlı kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      }
+    ],
+    "steps": [
+      "Tavukları yüksek ateşte wok veya geniş tavada soteleyin.",
+      "İnce doğranmış havuç ve küçük brokoli çiçeklerini ekleyip 5 dakika diri kalacak şekilde kavurun.",
+      "Soya sosu, sarımsak ve 1 tatlı kaşığı bal karışımını döküp 2 dakika karamelize edin."
+    ],
+    "tip": "Az tuzlu soya sosu kullanırsanız ayrıca tuz eklemenize gerek kalmaz."
+  },
+  {
+    "id": "ratatouille-fransiz",
+    "name": "Ratatouille (Fransız Usulü Fırın Sebze)",
+    "cat": "Zeytinyağlı",
+    "cuisine": "Fransız",
+    "cal": 175,
+    "price": 65,
+    "prepTime": 20,
+    "cookTime": 35,
+    "servings": 4,
+    "difficulty": "Orta",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "patlıcan",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kabak",
+        "amount": "2 adet"
+      },
+      {
+        "name": "domates",
+        "amount": "4 adet"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "3 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "3 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Fırın kabının tabanına kavrulmuş soğan, sarımsak ve 1 rendelenmiş domatesten sos yayın.",
+      "Patlıcan, kabak ve domatesleri ince yuvarlak halkalar halinde doğrayıp sırayla yan yana dizin.",
+      "Üzerine zeytinyağı ve kekik gezdirip 190 derece fırında 35 dakika pişirin."
+    ],
+    "tip": "Çok düşük kalorili ve görsel olarak sofranın yıldızı olan bir Fransız klasiğidir."
+  },
+  {
+    "id": "tavuklu-fajita",
+    "name": "Meksika Usulü Izgara Tavuk Fajita",
+    "cat": "Ana Yemek",
+    "cuisine": "Meksika",
+    "cal": 360,
+    "price": 120,
+    "prepTime": 15,
+    "cookTime": 12,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "500 gram"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "yeşil biber (sivri / çarliston)",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "2 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Tavuk, soğan ve biberleri uzun jülyen şeritler halinde doğrayın.",
+      "Önce tavukları yüksek ateşte kızartıp kenara alın, aynı tavada soğan ve biberleri hafif diri kalacak şekilde soteleyin.",
+      "Tavukları tekrar ekleyip limon suyu ve kimyonla 1 dakika çevirip servis edin."
+    ],
+    "tip": "Lavaşsız tüketildiğinde tamamen glutensiz ve düşük karbonhidratlı bir öğündür."
+  },
+  {
+    "id": "italyan-minestrone-corbasi",
+    "name": "Minestrone (İtalyan Sebze ve Fasulye Çorbası)",
+    "cat": "Çorba",
+    "cuisine": "İtalyan",
+    "cal": 190,
+    "price": 50,
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Fit / Sağlıklı",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "kuru fasulye",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "kabak",
+        "amount": "1 adet"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kereviz / enginar",
+        "amount": "1 adet"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "makarna (burgu / penne)",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Küp doğranmış havuç, kereviz ve kabağı zeytinyağında soteleyin.",
+      "Rendelenmiş domates, sıcak su ve haşlanmış kuru fasulyeyi ekleyip 15 dakika kaynatın.",
+      "Yarım bardak küçük makarna ekleyip 8 dakika daha pişirin."
+    ],
+    "tip": "Bol lifli ve doyurucu olduğu için tek başına hafif bir akşam yemeği yerine geçer."
+  },
+  {
+    "id": "firinda-kabak-spagetti-bolonez",
+    "name": "Kabak Spagetti Üzerinde Fit Kıymalı Bolonez",
+    "cat": "Ana Yemek",
+    "cuisine": "İtalyan",
+    "cal": 275,
+    "price": 110,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "kabak",
+        "amount": "3 adet"
+      },
+      {
+        "name": "dana kıyma",
+        "amount": "300 gram"
+      },
+      {
+        "name": "domates sosu / püresi",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Soğan, sarımsak ve dana kıymayı kavurup domates sosuyla 15 dakika pişirin.",
+      "Kabakları ince uzun şeritler halinde doğrayıp tavada sadece 3 dakika soteleyin.",
+      "Kabak şeritlerinin üzerine sıcak kıymalı bolonez sosu dökerek servis edin."
+    ],
+    "tip": "Makarna yerine kabak kullanarak porsiyon başı ~250 kalori tasarruf edersiniz."
+  },
+  {
+    "id": "firinda-sebze-koftesi-fit",
+    "name": "Yulaflı ve Kırmızı Mercimekli Fit Sebze Köftesi",
+    "cat": "Ana Yemek",
+    "cuisine": "Türk",
+    "cal": 230,
+    "price": 45,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Fit / Sağlıklı",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "kırmızı mercimek",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "yulaf ezmesi",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kabak",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      }
+    ],
+    "steps": [
+      "Haşlanmış kırmızı mercimeği rendelenmiş ve suyu sıkılmış kabak, havuç, yulaf ve yumurtayla yoğurun.",
+      "Köfte şekli verip yağlı kağıt serili tepsiye dizin.",
+      "190 derece fırında 20 dakika pişirin."
+    ],
+    "tip": "Sarımsaklı yoğurtla servis edildiğinde tam bir protein öğünü olur."
+  },
+  {
+    "id": "izgara-levrek-roka-salatasi",
+    "name": "Izgara Levrek ve Bol Yeşillikli Fit Tabak",
+    "cat": "Balık & Deniz",
+    "cuisine": "Akdeniz",
+    "cal": 320,
+    "price": 165,
+    "prepTime": 10,
+    "cookTime": 18,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "levrek",
+        "amount": "2 adet"
+      },
+      {
+        "name": "dereotu / roka / taze nane",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Levrekleri zeytinyağı ve limonla yağlayıp 200 derece fırında veya ızgarada 18 dakika pişirin.",
+      "Yanında bol roka, kırmızı soğan halkaları ve limonla servis edin."
+    ],
+    "tip": "Porsiyon başı ~36g saf protein ve sadece 320 kcal."
+  },
+  {
+    "id": "firinda-cipura-sebzeli",
+    "name": "Sebzeli Kağıtta Fırın Çipura",
+    "cat": "Balık & Deniz",
+    "cuisine": "Türk",
+    "cal": 330,
+    "price": 165,
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "çipura",
+        "amount": "2 adet"
+      },
+      {
+        "name": "patates",
+        "amount": "1 adet"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Yağlı kağıt üzerine ince dilimlenmiş patates, havuç ve soğanları dizin.",
+      "Üzerine temizlenmiş çipurayı ve limon dilimlerini koyup kağıdı paket gibi kapatın.",
+      "200 derece fırında 25 dakika kendi buharında pişirin."
+    ],
+    "tip": "Kağıtta buharda piştiği için ekstra yağ gerektirmez."
+  },
+  {
+    "id": "tavuklu-sezar-kase-fit",
+    "name": "Ev Yapımı Yoğurt Soslu Fit Tavuk Sezar Salata",
+    "cat": "Salata",
+    "cuisine": "Amerikan",
+    "cal": 335,
+    "price": 95,
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "300 gram"
+      },
+      {
+        "name": "marul / kıvırcık",
+        "amount": "1 adet"
+      },
+      {
+        "name": "parmesan / eski kaşar",
+        "amount": "40 gram"
+      },
+      {
+        "name": "ekmek / pide",
+        "amount": "1 adet"
+      },
+      {
+        "name": "süzme yoğurt",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      },
+      {
+        "name": "limon",
+        "amount": "0.5 adet"
+      }
+    ],
+    "steps": [
+      "Tavuk göğsünü ızgarada pişirip dilimleyin; 1 dilim ekmeği küp doğrayıp fırında kıtırlaştırın.",
+      "Mayonez yerine süzme yoğurt, sarımsak, limon ve az zeytinyağını çırparak hafif Sezar sos hazırlayın.",
+      "Doğranmış marul, tavuk ve parmesanla birleştirip servis edin."
+    ],
+    "tip": "Klasik mayonezli Sezar salataya göre %50 daha az kalorilidir."
+  },
+  {
+    "id": "karabugdayli-tavuk-kasesi",
+    "name": "Buğdaylı, Köz Biberli ve Tavuklu Fit Kase",
+    "cat": "Salata",
+    "cuisine": "Türk",
+    "cal": 360,
+    "price": 95,
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "300 gram"
+      },
+      {
+        "name": "aşurelik buğday / kinoa / chia",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Haşlanmış buğday, doğranmış köz kapya biber ve maydanozu karıştırın.",
+      "Üzerine baharatlı ızgara tavuk dilimlerini yerleştirin."
+    ],
+    "tip": "Kompleks karbonhidrat ve yüksek protein dengesiyle antrenman sonrası için idealdir."
+  },
+  {
+    "id": "firinda-kofteli-bulgur-kasesi",
+    "name": "Fırın Köfteli ve Yoğurtlu Anadolu Protein Kasesi",
+    "cat": "Ana Yemek",
+    "cuisine": "Türk",
+    "cal": 410,
+    "price": 125,
+    "prepTime": 15,
+    "cookTime": 18,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase"
+    ],
+    "ingredients": [
+      {
+        "name": "dana kıyma",
+        "amount": "400 gram"
+      },
+      {
+        "name": "pilavlık bulgur",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "süzme yoğurt",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "yeşil biber (sivri / çarliston)",
+        "amount": "2 adet"
+      }
+    ],
+    "steps": [
+      "Yağsız dana kıymadan ceviz büyüklüğünde misket köfteler yapıp fırında 18 dakika pişirin.",
+      "Kaseye haşlanmış bulgur, süzme yoğurt, közlenmiş domates-biber ve fırın köfteleri dizin."
+    ],
+    "tip": "Geleneksel köfte-pilav ikilisinin fırınlanmış fit kase uyarlamasıdır."
+  },
+  {
+    "id": "ispanakli-yumurtali-fit-tava",
+    "name": "Sarımsaklı Ispanak Yatağında Göz Yumurta",
+    "cat": "Kahvaltılık",
+    "cuisine": "Türk",
+    "cal": 240,
+    "price": 45,
+    "prepTime": 10,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "ıspanak",
+        "amount": "500 gram"
+      },
+      {
+        "name": "yumurta",
+        "amount": "3 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Soğan ve sarımsağı zeytinyağında çevirip doğranmış ıspanakları ekleyin ve suyunu çekene dek kavurun.",
+      "Ispanakların ortasında yuvalar açıp yumurtaları kırın, kapağı kapalı olarak pişirin."
+    ],
+    "tip": "Demir ve protein açısından çok zengin, düşük kalorili bir öğündür."
+  },
+  {
+    "id": "semizotlu-nohutlu-yogurt-kasesi",
+    "name": "Nohutlu ve Cevizli Semizotu Salatası",
+    "cat": "Salata",
+    "cuisine": "Türk",
+    "cal": 245,
+    "price": 50,
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "semizotu",
+        "amount": "1 adet"
+      },
+      {
+        "name": "süzme yoğurt",
+        "amount": "1.5 su bardağı"
+      },
+      {
+        "name": "nohut",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "30 gram"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Yıkanıp ayıklanmış semizotunu sarımsaklı süzme yoğurtla karıştırın.",
+      "Üzerine haşlanmış nohut, ceviz içi ve zeytinyağı ekleyip servis edin."
+    ],
+    "tip": "Semizotu bitkisel Omega-3 deposudur; nohutla birleşince tam öğün olur."
+  },
+  {
+    "id": "brokoli-corbasi-fit",
+    "name": "Kremasız Sütlü Fit Brokoli Çorbası",
+    "cat": "Çorba",
+    "cuisine": "Akdeniz",
+    "cal": 135,
+    "price": 45,
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "brokoli",
+        "amount": "1 adet"
+      },
+      {
+        "name": "patates",
+        "amount": "1 adet"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "süt",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Doğranmış brokoli, patates, havuç ve soğanı üzerini geçecek sıcak suyla 18 dakika haşlayın.",
+      "Blenderdan geçirip 1 bardak süt ve zeytinyağı ekleyerek 2 dakika daha kaynatın."
+    ],
+    "tip": "Ağır krema yerine süt ve 1 küçük patates kullanarak ipeksi kıvam elde edilir."
+  },
+  {
+    "id": "kabak-detoks-corbasi",
+    "name": "Dereotlu ve Naneli Hafif Kabak Çorbası",
+    "cat": "Çorba",
+    "cuisine": "Türk",
+    "cal": 115,
+    "price": 35,
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "kabak",
+        "amount": "3 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "dereotu / roka / taze nane",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "süt",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Küp doğranmış kabak, soğan ve sarımsağı zeytinyağında 3 dakika çevirip sıcak su ekleyin.",
+      "Kabaklar yumuşayınca blenderdan geçirin, süt ve ince kıyılmış dereotu ekleyip servis edin."
+    ],
+    "tip": "Porsiyonu sadece 115 kcal; akşam öğünleri için son derece hafiftir."
+  },
+  {
+    "id": "firinda-elmali-yulaf-lapasi",
+    "name": "Fırında Elmalı ve Tarçınlı Fit Yulaf Keki",
+    "cat": "Tatlı",
+    "cuisine": "Akdeniz",
+    "cal": 220,
+    "price": 40,
+    "prepTime": 10,
+    "cookTime": 22,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Fit / Sağlıklı",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "yulaf ezmesi",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "süt",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "elma",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "20 gram"
+      },
+      {
+        "name": "bal",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Yulaf ezmesi, süt, yumurta, bal ve tarçını karıştırıp fırın kabına dökün.",
+      "Üzerine küp doğranmış elma ve ceviz serpip 185 derece fırında 22 dakika pişirin."
+    ],
+    "tip": "Rafine şeker içermez; hem kahvaltıda hem sağlıklı tatlı olarak tüketilebilir."
+  },
+  {
+    "id": "muzlu-kakaolu-fit-pankek",
+    "name": "Şekersiz Muzlu ve Yulaflı Protein Pankek",
+    "cat": "Kahvaltılık",
+    "cuisine": "Amerikan",
+    "cal": 275,
+    "price": 40,
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Fit / Sağlıklı",
+      "Yüksek Protein"
+    ],
+    "ingredients": [
+      {
+        "name": "muz",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "yulaf ezmesi",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "süt",
+        "amount": "0.25 su bardağı"
+      },
+      {
+        "name": "kabartma tozu & vanilin",
+        "amount": "0.5 paket"
+      }
+    ],
+    "steps": [
+      "Olgun muzu çatalla ezip yumurta, yulaf ve sütle pürüzsüz olana dek karıştırın.",
+      "Yapışmaz tavada küçük daireler halinde iki yüzünü pişirin."
+    ],
+    "tip": "Un ve şeker kullanmadan muzun doğal tatlılığıyla hazırlanır."
+  },
+  {
+    "id": "firinda-baharatli-tavuk-baget-fit",
+    "name": "Yoğurt Soslu Derisiz Fırın Tavuk Baget",
+    "cat": "Ana Yemek",
+    "cuisine": "Türk",
+    "cal": 310,
+    "price": 105,
+    "prepTime": 10,
+    "cookTime": 35,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk but / baget",
+        "amount": "1 kg"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "domates salçası",
+        "amount": "1 tatlı kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Bagetlerin derisini çıkarıp üzerine bıçakla çizikler atın.",
+      "Yoğurt, salça, sarımsak ve baharatlarla marine edip 200 derece fırında 35 dakika pişirin."
+    ],
+    "tip": "Tavuğun derisini çıkarmak doymuş yağ oranını %60 azaltır."
+  },
+  {
+    "id": "mantar-sote-tavuklu-fit",
+    "name": "Mantarlı ve Biberli Yüksek Proteinli Tavuk Kavurma",
+    "cat": "Ana Yemek",
+    "cuisine": "Türk",
+    "cal": 290,
+    "price": 110,
+    "prepTime": 10,
+    "cookTime": 18,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "500 gram"
+      },
+      {
+        "name": "mantar",
+        "amount": "300 gram"
+      },
+      {
+        "name": "yeşil biber (sivri / çarliston)",
+        "amount": "2 adet"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Tavukları yüksek ateşte soteleyip doğranmış mantar ve biberleri ekleyin.",
+      "Küp domates ve kekik ekleyip suyunu çekene kadar pişirin."
+    ],
+    "tip": "Porsiyon başı 38 gram protein ve düşük karbonhidrat içerir."
+  },
+  {
+    "id": "kirmizi-fasulyeli-meksika-salatasi",
+    "name": "Mısırlı, Kapya Biberli ve Peynirli Meksika Salatası",
+    "cat": "Salata",
+    "cuisine": "Meksika",
+    "cal": 240,
+    "price": 60,
+    "prepTime": 10,
+    "cookTime": 0,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase"
+    ],
+    "ingredients": [
+      {
+        "name": "barbunya / börülce",
+        "amount": "1.5 su bardağı"
+      },
+      {
+        "name": "dondurulmuş mısır",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "kapya biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "dereotu / roka / taze nane",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "beyaz peynir",
+        "amount": "80 gram"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Haşlanmış barbunya/fasulye, mısır, doğranmış köz kapya biber ve yeşillikleri karıştırın.",
+      "Üzerine küp beyaz peynir ekleyip limon-zeytinyağı sosuyla servis edin."
+    ],
+    "tip": "Buzdolabında 2 gün tazeliğini korur; işe/okula götürmek için idealdir."
+  },
+  {
+    "id": "firinda-sebze-mucver-fit",
+    "name": "Fırında Karnabahar ve Brokoli Mücveri",
+    "cat": "Ana Sıcak",
+    "cuisine": "Akdeniz",
+    "cal": 195,
+    "price": 55,
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "brokoli",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "karnabahar",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "80 gram"
+      },
+      {
+        "name": "yulaf ezmesi",
+        "amount": "4 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Brokoli ve karnabaharı 6 dakika haşlayıp çatalla küçük parçalara ezin.",
+      "Yumurta, rendelenmiş kaşar ve yulafla karıştırıp tepsiye yayın.",
+      "190 derece fırında 25 dakika pişirip dilimleyin."
+    ],
+    "tip": "Un yerine yulaf kullanıldığı için glisemik indeksi düşüktür."
+  },
+  {
+    "id": "zeytinyagli-enginar-kasesi",
+    "name": "Bezelyeli ve Dereotlu Zeytinyağlı Enginar Kasesi",
+    "cat": "Zeytinyağlı",
+    "cuisine": "Türk",
+    "cal": 185,
+    "price": 85,
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "kereviz / enginar",
+        "amount": "4 adet"
+      },
+      {
+        "name": "bezelye",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "havuç",
+        "amount": "1 adet"
+      },
+      {
+        "name": "patates",
+        "amount": "1 adet"
+      },
+      {
+        "name": "dereotu / roka / taze nane",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "3 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Küp doğranmış havuç, patates ve bezelyeyi haşlayın.",
+      "Enginar çanaklarını limonlu su ve zeytinyağıyla yumuşayana dek pişirin.",
+      "İçlerine garnitürü doldurup bol dereotuyla soğuk servis edin."
+    ],
+    "tip": "Karaciğer dostu, en hafif zeytinyağlılardan biridir."
+  },
+  {
+    "id": "tahinli-nohutlu-akdeniz-salatasi",
+    "name": "Tahin Soslu Ilık Nohut ve Ispanak Kasesi",
+    "cat": "Salata",
+    "cuisine": "Orta Doğu",
+    "cal": 310,
+    "price": 60,
+    "prepTime": 10,
+    "cookTime": 8,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase"
+    ],
+    "ingredients": [
+      {
+        "name": "nohut",
+        "amount": "1.5 su bardağı"
+      },
+      {
+        "name": "ıspanak",
+        "amount": "250 gram"
+      },
+      {
+        "name": "tahin & pekmez",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      }
+    ],
+    "steps": [
+      "Haşlanmış nohutları tavada kimyonla 5 dakika ısıtın.",
+      "Taze körpe ıspanak yapraklarının üzerine ılık nohutları koyun.",
+      "Tahin, limon suyu, sarımsak ve 2 kaşık ılık suyla çırpılmış sosu gezdirin."
+    ],
+    "tip": "Demir emilimini C vitamini (limon) ile maksimuma çıkaran sağlıklı kase."
+  },
+  {
+    "id": "firinda-somon-kuskonmaz-limon",
+    "name": "Limonlu ve Sarımsaklı Fırın Somon",
+    "cat": "Balık & Deniz",
+    "cuisine": "İtalyan",
+    "cal": 365,
+    "price": 190,
+    "prepTime": 5,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "somon fileto",
+        "amount": "400 gram"
+      },
+      {
+        "name": "kabak",
+        "amount": "2 adet"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Somon filetoları ve jülyen doğranmış kabakları fırın tepsisine dizin.",
+      "Sarımsak, zeytinyağı ve limon dilimleri ekleyip 200 derecede 15 dakika pişirin."
+    ],
+    "tip": "Sadece 20 dakikada hazır olan yüksek kaliteli protein öğünü."
+  },
+  {
+    "id": "tavuklu-sebzeli-kisir-kase",
+    "name": "Izgara Tavuklu ve Nar Ekşili Fit Bulgur Kasesi",
+    "cat": "Salata",
+    "cuisine": "Türk",
+    "cal": 370,
+    "price": 95,
+    "prepTime": 15,
+    "cookTime": 12,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Fit / Sağlıklı",
+      "Sağlıklı Kase"
+    ],
+    "ingredients": [
+      {
+        "name": "tavuk göğsü (fileto)",
+        "amount": "250 gram"
+      },
+      {
+        "name": "ince bulgur (köftelik)",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "salatalık",
+        "amount": "1 adet"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "nar ekşisi & sirke",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "İnce bulguru sıcak suyla ıslatıp doğranmış yeşillik, domates, salatalık ve nar ekşisiyle kısır gibi harmanlayın.",
+      "Üzerine ızgara tavuk göğsü dilimleri dizerek tam bir ana öğün kasesine dönüştürün."
+    ],
+    "tip": "Klasik kısıra tavuk göğsü ekleyerek protein değerini 35 grama çıkarabilirsiniz."
+  },
+  {
+    "id": "yumurtali-peynirli-avokado-salata",
+    "name": "Yumurtalı, Beyaz Peynirli ve Cevizli Yeşil Salata",
+    "cat": "Salata",
+    "cuisine": "Akdeniz",
+    "cal": 285,
+    "price": 65,
+    "prepTime": 10,
+    "cookTime": 8,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "beyaz peynir",
+        "amount": "80 gram"
+      },
+      {
+        "name": "marul / kıvırcık",
+        "amount": "1 adet"
+      },
+      {
+        "name": "ceviz içi",
+        "amount": "30 gram"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Marul ve domatesleri doğrayıp kaseye alın.",
+      "Üzerine küp beyaz peynir, ceviz içi ve dilimlenmiş haşlanmış yumurtaları ekleyin."
+    ],
+    "tip": "Düşük karbonhidratlı (Keto/Low-Carb) beslenenler için idealdir."
+  },
+  {
+    "id": "firinda-yogurtlu-karnabahar-graten-fit",
+    "name": "Un ve Kremasız Fit Karnabahar Graten",
+    "cat": "Ana Yemek",
+    "cuisine": "Türk",
+    "cal": 225,
+    "price": 65,
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Düşük Kalori",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "karnabahar",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "100 gram"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Karnabaharı çiçeklerine ayırıp 8 dakika diri kalacak şekilde haşlayın ve fırın kabına dizin.",
+      "Beşamel sos yerine yoğurt, yumurta ve zeytinyağını çırpıp üzerine dökün.",
+      "Kaşar peyniri serpip 195 derecede 25 dakika kızartın."
+    ],
+    "tip": "Unlu beşamel sos kullanmadığınız için hem glutensiz hem çok daha hafiftir."
+  },
+  {
+    "id": "kiyma-soteli-humus-kasesi",
+    "name": "Kıymalı ve Sıcak Nohutlu Orta Doğu Protein Kasesi",
+    "cat": "Ana Yemek",
+    "cuisine": "Orta Doğu",
+    "cal": 415,
+    "price": 130,
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Glutensiz",
+      "Sağlıklı Kase"
+    ],
+    "ingredients": [
+      {
+        "name": "dana kıyma",
+        "amount": "300 gram"
+      },
+      {
+        "name": "nohut",
+        "amount": "2 su bardağı"
+      },
+      {
+        "name": "tahin & pekmez",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "süzme yoğurt",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "maydanoz",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "limon",
+        "amount": "1 adet"
+      }
+    ],
+    "steps": [
+      "Nohutun yarısını tahin, yoğurt ve limonla ezip kase tabanına yayın.",
+      "Üzerine kalan tane nohutları ve baharatlarla kavrulmuş dana kıymayı ekleyin."
+    ],
+    "tip": "Ekmeksiz tüketildiğinde 36 gram protein içeren doyurucu bir kasedir."
+  },
+  {
+    "id": "zencefilli-havuc-mercimek-corbasi",
+    "name": "Zencefilli ve Havuçlu Kırmızı Mercimek Çorbası",
+    "cat": "Çorba",
+    "cuisine": "Hint",
+    "cal": 195,
+    "price": 40,
+    "prepTime": 10,
+    "cookTime": 22,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz",
+      "Fit / Sağlıklı"
+    ],
+    "ingredients": [
+      {
+        "name": "kırmızı mercimek",
+        "amount": "1.5 su bardağı"
+      },
+      {
+        "name": "havuç",
+        "amount": "2 adet"
+      },
+      {
+        "name": "kuru soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "soya sosu / köri / zencefil",
+        "amount": "1 tatlı kaşığı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "2 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Soğan, sarımsak, doğranmış havuç ve kırmızı mercimeği zeytinyağında 2 dakika çevirin.",
+      "Sıcak su ve zencefil/köri ekleyip 20 dakika kaynatın ve pürüzsüz olana dek çekin."
+    ],
+    "tip": "Bağışıklık güçlendirici ve metabolizma hızlandırıcı bir çorbadır."
+  },
+  {
+    "id": "ton-balikli-avokadolu-sandvic-fit",
+    "name": "Yoğurtlu Ton Balığı ve Avokado Salatası",
+    "cat": "Salata",
+    "cuisine": "Amerikan",
+    "cal": 310,
+    "price": 105,
+    "prepTime": 8,
+    "cookTime": 0,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Yüksek Protein",
+      "Düşük Kalori",
+      "Fit / Sağlıklı",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "ton balığı (konserve)",
+        "amount": "1 paket"
+      },
+      {
+        "name": "avokado",
+        "amount": "1 adet"
+      },
+      {
+        "name": "süzme yoğurt",
+        "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "dereotu / roka / taze nane",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "limon",
+        "amount": "0.5 adet"
+      }
+    ],
+    "steps": [
+      "Yağı süzülmüş ton balığını küp doğranmış avokado, süzme yoğurt ve ince kıyılmış dereotuyla karıştırın.",
+      "Limon suyu ekleyip marul yaprakları içinde servis edin."
+    ],
+    "tip": "Mayonez yerine avokado ve süzme yoğurt kullanılarak hazırlanır."
+  },
+  {
+    "id": "kاكaolu-chia-yulaf-puding",
+    "name": "Şekersiz Kakaolu ve Muzlu Fit Yulaf Puding",
+    "cat": "Tatlı",
+    "cuisine": "Akdeniz",
+    "cal": 210,
+    "price": 40,
+    "prepTime": 5,
+    "cookTime": 5,
+    "servings": 2,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Fit / Sağlıklı",
+      "Düşük Kalori"
+    ],
+    "ingredients": [
+      {
+        "name": "süt",
+        "amount": "1.5 su bardağı"
+      },
+      {
+        "name": "yulaf ezmesi",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "çikolata / kakao",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "muz",
+        "amount": "1 adet"
+      },
+      {
+        "name": "bal",
+        "amount": "1 tatlı kaşığı"
+      }
+    ],
+    "steps": [
+      "Süt, yulaf ezmesi ve kakaoyu kısık ateşte 5 dakika kıvam alana dek pişirin.",
+      "Ocaktan alıp ezilmiş muz ve 1 tatlı kaşığı bal ekleyerek kaselere paylaştırın."
+    ],
+    "tip": "Porsiyonu sadece 210 kcal olan sağlıklı çikolatalı tatlı alternatifidir."
+  }
+]
