@@ -101,3 +101,51 @@ Her aşamada: değişen dosyalar listelenir, migration etkisi açıklanır, 390 
 
 ## 7. Kapsam dışı (bu planda yok)
 Yeni özellik eklenmiyor: harcama analizi, otomatik sipariş, gelişmiş raporlar, ev başına rol/yetki değişikliği yok. Kullanıcı kategorisi yalnızca ad + simge; kategori senkronu `state_json` içinde yapılır.
+
+---
+
+# 8. EK: Ortak barkod ve ürün kataloğu (plan — onay bekliyor, kod yazılmadı)
+
+> Bu ek, §2'deki "D1 şeması değişmez" kararını **değiştirir**: ortak katalog sunucuda durmak zorunda olduğundan **yalnızca ekleyen** (yeni tablolar) bir `0003` migration gerekir. Mevcut tablolara dokunulmaz, hiçbir veri silinmez/dönüştürülmez; geri alma = yeni tabloları bırakmak.
+
+## 8.1 Barkod kimliği
+- Desteklenen: EAN-13, EAN-8, UPC-A (12), UPC-E (8, UPC-A'ya açılır), ITF-14/GTIN-14. Hepsi kontrol hanesiyle doğrulanır; yanlış haneli barkod katalogda kayıt oluşturamaz.
+- Kanonik anahtar: **GTIN-14** (sola sıfırla doldurulmuş). `8690000000005`, `08690000000005` ve UPC-A karşılığı aynı kayda çıkar.
+- Barkod **ürünün ticari tanımına** bağlıdır, mağazaya değil: katalogda mağaza/fiyat/raf alanı yoktur. Aynı barkod hangi markette okunursa okunsun aynı kayıt gelir.
+- Farklı gramaj/ambalaj/çeşit **farklı GTIN**'dir → doğal olarak ayrı kayıt. Aynı marka+ad+net miktar farklı GTIN'de görülürse **birleştirilmez**, yalnızca "olası kopya" olarak işaretlenir.
+- **Menşei:** GS1 önek ülkesi üretim ülkesi değil, barkodu kaydettiren firmanın ülkesidir. Barkoddan ülke **çıkarılmaz ve gösterilmez**. Kaynağı bildirdiyse (ör. Open Food Facts "origins") ayrı, "bildirilen" etiketli, kaynak adıyla gösterilir ve hiçbir filtre/karar buna dayanmaz.
+
+## 8.2 Arama sırası (istemci)
+1. Cihaz önbelleği (çevrimdışı) → 2. **Ortak katalog** (`GET /api/catalog/:gtin`) → 3. **Open Food Facts v3** (mevcut istemci kodu) → 4. elle tanımlama formu.
+Ürün 1–3'te bulunduysa ad/marka/gramaj **sorulmaz**; yalnızca miktar (+ gıdada SKT onayı) istenir. Hiçbir ürün onaysız stoğa eklenmez (mevcut kural).
+Open Food Facts'ten gelen sonuç, kullanıcı onayladığında kataloğa `kaynak=off` ile yazılır (aşağıda lisans notu).
+
+## 8.3 Veri modeli (yeni D1 tabloları — evlerle HİÇBİR ilişkisi yok)
+| Tablo | Alanlar |
+|---|---|
+| `catalog_products` | `gtin14` (UNIQUE), `name`, `brand`, `net_qty`, `net_unit`, `package_type`, `image_url`, `group_id`, `category`, `source` (`off`/`user`/`seed`), `status` (`unverified`/`community`/`verified`/`disputed`), `origin_reported` (isteğe bağlı, kaynaklı), `rev`, `created_at`, `updated_at` |
+| `catalog_revisions` | `product_id`, `rev`, `fields_json`, `source`, `editor_ref` (iç kullanıcı kimliği; **hiçbir API yanıtında yok**), `created_at` — denetim ve geri alma |
+| `catalog_confirmations` | `product_id`, `rev`, `user_ref` — bağımsız doğrulama sayımı (kullanıcı başına 1) |
+| `catalog_reports` | `product_id`, `user_ref`, `reason` — hatalı/şüpheli bildirimi |
+Özel ev verisi (miktar, alış tarihi, SKT, tüketim geçmişi, saklama konumu, alışveriş) **bu tablolarda yoktur ve istek gövdesinde kabul edilmez**. Stoktaki ürün katalogdan yalnızca `gtin` + o andaki ad/marka **kopyası** tutar → katalog sonradan değişse bile bir evin stoğu etkilenmez.
+
+## 8.4 Katkı, doğrulama ve çelişki yönetimi
+- **Okuma:** herkese açık (kimlik gerekmez, IP hız sınırı). **Yazma:** yalnızca e-postası doğrulanmış oturum + günlük kota + giriş doğrulaması (uzunluk, HTML/URL temizliği, geçerli GTIN/birim).
+- **Yinelenen engeli:** `gtin14` UNIQUE; aynı barkodla ikinci "yeni ürün" yerine mevcut kaydı düzeltme önerisine yönlendirilir (yarış durumunda DB kısıtı kazanır).
+- **Durum makinesi:** `unverified` (tek katkıcı) → `community` (≥ 2 bağımsız kullanıcı aynı alanları onaylar) → `verified` (Open Food Facts ile alan bazında uyumlu **ve** çelişkisiz, ya da yönetici). Çelişen düzeltme gelirse kayıt `disputed` olur ve **güvenilir sayılmaz**; arayüzde "Doğrulanmadı / Çelişkili" etiketiyle gösterilir ve eklemeden önce kullanıcı onayı ister.
+- **Düzeltme:** kayıt sahibinin kendi `unverified` kaydı doğrudan güncellenir; başkasının veya `community/verified` kayıt **öneri** olarak revizyona yazılır, yalnızca yeterli onayla uygulanır. Her revizyon geri alınabilir.
+- **Şüpheli sinyaller:** OFF ile net miktar/marka çelişkisi, kısa sürede çok sayıda düzeltme, aynı kullanıcının kendi kaydını "onaylaması" (sayılmaz), çok sayıda rapor → `disputed`.
+- **Gizlilik:** katkıcının kimliği başka kullanıcıya gösterilmez (yanıtlarda `editor_ref` yok); katalog tabloları `kitchens`/`kitchen_ops` ile bağlı değildir; testte şema ve yanıtlar bunun için taranır.
+
+## 8.5 Karar gerektiren noktalar
+1. **ODbL (Open Food Facts) lisansı:** OFF verisini kendi kataloğumuza kopyalamak türetilmiş veritabanı oluşturur; atıf ve **aynı lisansla paylaşım** yükümlülüğü doğabilir. Seçenekler: (a) OFF sonuçlarını kataloğa **yazmadan** yalnızca canlı sorgulayıp cihazda önbellekle (lisans riski en düşük; ortak katalog yalnızca kullanıcı katkılarını ve elle girilenleri içerir) — **önerim**; (b) OFF'tan kopyala ama atıf + ODbL uyumunu üstlen. Hukuki görüş benim yerime geçmez.
+2. **Ürün görseli:** kullanıcı fotoğrafı yüklemek telif/moderasyon/depolama (R2, yeni kaynak) sorumluluğu getirir. Önerim: ilk sürümde katalogda yalnızca OFF'un görsel **bağlantısı** (atıflı) olsun; kullanıcının kendi fotoğrafı yalnızca **kendi evinde** (özel) kalsın.
+3. **Kim katkı verebilir:** doğrulanmış e-postalı herkes mi, yoksa ilk aşamada yalnızca öneri + yönetici onayı mı? Önerim: herkes önerir, `community` eşiği 2 bağımsız onay.
+4. Misafir (hesapsız) kullanıcı katalogdan **okuyabilir**, katkı veremez.
+5. Kamera ile barkod okuma bugün tarayıcının `BarcodeDetector`'ına bağlı (Chrome/Android'de var, iOS Safari'de yok). iOS için ek bir okuyucu kütüphanesi gerekir (bundle büyür); ilk aşamada iOS'ta elle barkod girişi kalır — gerçek cihazda doğrulayamadığım bir noktadır.
+
+## 8.6 Aşamalandırma (§6'ya eklenir)
+- **F2** (veri modeli) içinde: stok ürününe `barcode` alanı + barkod normalleştirme/doğrulama saf fonksiyonları (`kitchen-core.js`, birim testli).
+- **F4a Katalog altyapısı:** `0003` migration (yalnızca yeni tablolar), Worker uçları, durum makinesi, hız sınırı. Testler: GTIN dönüşümleri, yinelenen engeli (yarış), doğrulama/çelişki geçişleri, **gizlilik testi** (A'nın evi/alışverişi B'ye ve katalog yanıtlarına hiçbir yoldan sızmıyor; yanıtlarda `editor_ref` yok).
+- **F4b Tara akışı:** katalog → OFF → elle; tanınan üründe yalnızca miktar/SKT sorusu; çelişkili kayıtta uyarı.
+- Test edilemeyecekler (şimdiden): gerçek telefon kamerasıyla barkod okuma, canlı OFF'un tüm ürünlerdeki alan kalitesi, gerçek Cloudflare D1 yükü.
