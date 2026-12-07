@@ -7,11 +7,11 @@ const KEYS = {
   theme: 'dnv_theme',           // Kişisel tema tercihi
   pantry: 'dnv_pantry',         // Aktif mutfağın stokları (varsayılan yedek anahtar)
   shop: 'dnv_shop',             // Aktif mutfağın alışveriş listesi (varsayılan yedek anahtar)
-  accounts: 'dnv_accounts',     // Kayıtlı kullanıcı hesapları (Yerel + Bulut önbellek)
-  session: 'dnv_session',       // Aktif oturum: { userId, token, email, displayName, platformRole }
+  accounts: 'dnv_accounts',     // (v20 kalıntısı: yalnızca okunmaz, silinmez — kullanıcı verisi korunur)
+  session: 'dnv_session',       // Aktif oturum: { id, email, displayName, accessToken, refreshToken, accessExp, ... } (misafirde jeton yok)
   kitchens: 'dnv_kitchens',     // Mutfaklar ve üyelikler listesi
   activeKitchen: 'dnv_active_kitchen', // Seçili mutfak ID'si
-  invites: 'dnv_invites',       // Oluşturulan davet kodları ve bağlantıları
+  invites: 'dnv_invites',       // (v20 kalıntısı; davetler artık sunucuda — silinmez)
   transfers: 'dnv_transfers'    // Mutfaklar arası ürün aktarım geçmişi (log)
 };
 
@@ -25,6 +25,12 @@ const store = {
     catch(e){ toast('Depolama dolu. Bazı fotoğrafları silin.'); return false; }
   }
 };
+
+/* Eski sürümlerin kök (mutfaksız) anahtarları yalnızca varsayılan misafir mutfağı için geçerli yedektir */
+function isRootFallbackKitchen(){
+  const kid = typeof getActiveKitchenId === 'function' ? getActiveKitchenId() : null;
+  return !kid || kid === 'k-personal-default';
+}
 
 /* Aktif mutfağa özel izole depolama anahtarı üretir */
 function kitchenScopedKey(baseKey, kitchenId = null){
@@ -88,8 +94,9 @@ function loadKitchenMenus(kitchenId = null){
   if(raw !== null){
     menus = arr(raw);
   }else{
-    // İlk geçişte kök dnv_menus verisini ilk mutfağa taşı
-    menus = arr(store.read(KEYS.menus, []));
+    // Eski sürümün kök anahtarı yalnızca varsayılan misafir mutfağına bir kez devralınır; diğer mutfaklar boş başlar (izolasyon)
+    const kid = kitchenId || (typeof getActiveKitchenId === 'function' ? getActiveKitchenId() : null);
+    menus = (!kid || kid === 'k-personal-default') ? arr(store.read(KEYS.menus, [])) : [];
     store.write(kKey, menus);
   }
 }
@@ -110,7 +117,7 @@ async function loadData(){
   userFoods = arr(savedUserFoods).map(f => ({ ...normalizeFood(f), user:true }));
   favs = new Set(arr(savedFavs));
   loadKitchenMenus();
-  fridge = arr(store.read(kitchenScopedKey(KEYS.fridge), store.read(KEYS.fridge, []))).map(String);
+  fridge = arr(store.read(kitchenScopedKey(KEYS.fridge), isRootFallbackKitchen() ? store.read(KEYS.fridge, []) : [])).map(String);
 
   try{ await loadBase(); }catch(e){ loadError = e; console.error(e); }
   try{ tips = arr(await fetchJSON('data/tips.json')); }catch(e){ tips = []; }
@@ -128,13 +135,11 @@ const saveFavs = () => {
   return store.write(KEYS.favs, [...favs]);
 };
 const saveMenus = () => {
-  store.write(kitchenScopedKey(KEYS.menus), menus);
-  return store.write(KEYS.menus, menus);
+  const ok = store.write(kitchenScopedKey(KEYS.menus), menus);
+  if(typeof trackKitchenChange === 'function') trackKitchenChange();
+  return ok;
 };
-const saveFridge = () => {
-  store.write(kitchenScopedKey(KEYS.fridge), fridge);
-  return store.write(KEYS.fridge, fridge);
-};
+const saveFridge = () => store.write(kitchenScopedKey(KEYS.fridge), fridge);
 
 function toggleFav(id){
   favs.has(id) ? favs.delete(id) : favs.add(id);

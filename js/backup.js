@@ -4,7 +4,8 @@ function exportBackup(){
   const user = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
   const data = {
     app: 'dolabimda-ne-var',
-    version: 17,
+    version: 21,
+    appVersion: typeof APP_VERSION !== 'undefined' ? APP_VERSION : '',
     exported: new Date().toISOString(),
     kitchen: activeK ? { id: activeK.id, name: activeK.name, type: activeK.type } : null,
     exportedBy: user ? user.displayName : 'Kullanıcı',
@@ -66,7 +67,8 @@ function importBackup(file){
       if(!Array.isArray(list)) throw new Error('Geçersiz yedek dosyası.');
       const activeK = typeof getActiveKitchen === 'function' ? getActiveKitchen() : null;
       const kLabel = activeK ? `"${activeK.name}" mutfağının` : 'Mevcut mutfağının';
-      if(!confirm(`${kLabel} stokları, menüleri ve kişisel tariflerin bu yedekle değiştirilecek. Devam edilsin mi?`)) return;
+      const shared = activeK && activeK.remote && activeK.type === 'shared' ? ' DİKKAT: Bu ortak mutfaktır; değişiklik tüm üyelere eşitlenir.' : '';
+      if(!confirm(`${kLabel} stokları, menüleri ve kişisel tariflerin bu yedekle değiştirilecek.${shared} Devam edilsin mi?`)) return;
 
       userFoods = list.map(f => ({ ...normalizeFood(f), user:true }));
       favs = new Set(Array.isArray(d.favs) ? d.favs.map(String) : []);

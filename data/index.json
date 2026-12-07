@@ -1,6 +1,6 @@
 {
  "version": 2,
- "total": 238,
+ "total": 311,
  "files": [
   {
    "file": "kahvalti.json",
@@ -61,6 +61,16 @@
    "file": "balik-deniz.json",
    "cat": "Balık & Deniz",
    "count": 15
+  },
+  {
+   "file": "ara-sicak.json",
+   "cat": "Ara Sıcak",
+   "count": 30
+  },
+  {
+   "file": "saglikli-fit.json",
+   "cat": "Fit / Sağlıklı",
+   "count": 43
   }
  ]
 }

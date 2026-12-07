@@ -1,73 +1,87 @@
 -- ============================================================================
--- DOLABIMDA NE VAR (v20) — CLOUDFLARE D1 (SQLite) VERİTABANI ŞEMASI
--- Not: RADAR projesinden tamamen ayrı bir Cloudflare hesabında ve ayrı D1
--- veritabanında çalıştırılmalıdır.
+-- DOLABIMDA NE VAR (v21) — CLOUDFLARE D1 (SQLite) TAM ŞEMA (SIFIR KURULUM İÇİN)
+--
+-- * Yeni kurulum: bu dosyayı bir kez çalıştırın:
+--     npx wrangler d1 execute dnv_db --remote --file=./schema.sql
+-- * v20'den yükseltme: bu dosyayı DEĞİL, migrations/0002_v21_secure_auth_sync.sql dosyasını çalıştırın.
+-- * RADAR projesinden tamamen ayrı bir Cloudflare hesabında / ayrı D1 veritabanında çalıştırılmalıdır.
 -- ============================================================================
-
 PRAGMA foreign_keys = ON;
 
--- 1. KULLANICILAR (users)
+-- 1. KULLANICILAR
+--    password_hash/password_salt: PBKDF2-SHA256 çıktısı ve tuzu (base64). pw_iter > 0 → PBKDF2 yineleme sayısı.
 CREATE TABLE IF NOT EXISTS users (
   id TEXT PRIMARY KEY,
   email TEXT NOT NULL UNIQUE,
   name TEXT NOT NULL,
   password_hash TEXT NOT NULL,
   password_salt TEXT NOT NULL,
+  pw_iter INTEGER NOT NULL DEFAULT 0,
   email_verified INTEGER NOT NULL DEFAULT 0,
-  verify_code TEXT,
-  reset_code TEXT,
-  reset_expires_at TEXT,
-  role TEXT NOT NULL DEFAULT 'member', -- 'platform_admin' | 'member'
+  role TEXT NOT NULL DEFAULT 'member',           -- 'platform_admin' (PLATFORM_ADMIN_EMAILS ile belirlenir) | 'member'
   created_at TEXT NOT NULL,
   updated_at TEXT NOT NULL
 );
 
-CREATE INDEX IF NOT EXISTS idx_users_email ON users(email);
-
--- 2. OTURUMLAR (user_sessions)
+-- 2. OTURUMLAR: jetonların kendisi değil SHA-256 özetleri saklanır
 CREATE TABLE IF NOT EXISTS user_sessions (
-  token TEXT PRIMARY KEY,
+  id TEXT PRIMARY KEY,
   user_id TEXT NOT NULL,
+  access_hash TEXT NOT NULL UNIQUE,
+  refresh_hash TEXT NOT NULL UNIQUE,
+  prev_refresh_hash TEXT,
+  prev_valid_until TEXT,
+  access_expires_at TEXT NOT NULL,
+  refresh_expires_at TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  last_used_at TEXT NOT NULL,
+  user_agent TEXT,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_sessions_user ON user_sessions(user_id);
+CREATE INDEX IF NOT EXISTS idx_sessions_prev_refresh ON user_sessions(prev_refresh_hash);
+
+-- 3. E-POSTA DOĞRULAMA / ŞİFRE SIFIRLAMA KODLARI (yalnızca HMAC özeti saklanır)
+CREATE TABLE IF NOT EXISTS auth_codes (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL,
+  purpose TEXT NOT NULL,                         -- 'verify' | 'reset'
+  code_hash TEXT NOT NULL,
   expires_at TEXT NOT NULL,
+  attempts INTEGER NOT NULL DEFAULT 0,
   created_at TEXT NOT NULL,
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
+CREATE INDEX IF NOT EXISTS idx_codes_user ON auth_codes(user_id, purpose);
 
-CREATE INDEX IF NOT EXISTS idx_sessions_user ON user_sessions(user_id);
-
--- 3. MUTFAKLAR (kitchens)
+-- 4. MUTFAKLAR: state_json kanonik mutfak durumudur (js/kitchen-core.js); version her yazımda artar
 CREATE TABLE IF NOT EXISTS kitchens (
   id TEXT PRIMARY KEY,
   name TEXT NOT NULL,
-  type TEXT NOT NULL DEFAULT 'personal', -- 'personal' | 'shared'
+  type TEXT NOT NULL DEFAULT 'personal',         -- 'personal' | 'shared'
   owner_id TEXT NOT NULL,
-  invite_code TEXT UNIQUE,
-  invite_expires_at TEXT,
-  require_approval INTEGER NOT NULL DEFAULT 0,
-  state_json TEXT, -- Senkronize stok, alışveriş listesi, menü, geçmiş ve özel tarif özeti
+  state_json TEXT NOT NULL DEFAULT '{}',
+  version INTEGER NOT NULL DEFAULT 0,
   updated_at TEXT NOT NULL,
   created_at TEXT NOT NULL,
   FOREIGN KEY (owner_id) REFERENCES users(id) ON DELETE CASCADE
 );
-
 CREATE INDEX IF NOT EXISTS idx_kitchens_owner ON kitchens(owner_id);
-CREATE INDEX IF NOT EXISTS idx_kitchens_invite ON kitchens(invite_code);
 
--- 4. MUTFAK ÜYELERİ (kitchen_members)
+-- 5. MUTFAK ÜYELERİ
 CREATE TABLE IF NOT EXISTS kitchen_members (
   kitchen_id TEXT NOT NULL,
   user_id TEXT NOT NULL,
-  role TEXT NOT NULL DEFAULT 'member', -- 'kitchen_admin' | 'member'
-  status TEXT NOT NULL DEFAULT 'active', -- 'active' | 'pending'
+  role TEXT NOT NULL DEFAULT 'member',           -- 'kitchen_admin' | 'member'
+  status TEXT NOT NULL DEFAULT 'active',         -- 'active' | 'pending'
   joined_at TEXT NOT NULL,
   PRIMARY KEY (kitchen_id, user_id),
   FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE,
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
-
 CREATE INDEX IF NOT EXISTS idx_km_user ON kitchen_members(user_id);
 
--- 5. DAVETLER (kitchen_invites)
+-- 6. DAVET KODLARI
 CREATE TABLE IF NOT EXISTS kitchen_invites (
   code TEXT PRIMARY KEY,
   kitchen_id TEXT NOT NULL,
@@ -75,109 +89,30 @@ CREATE TABLE IF NOT EXISTS kitchen_invites (
   expires_at TEXT NOT NULL,
   max_uses INTEGER NOT NULL DEFAULT 10,
   uses_count INTEGER NOT NULL DEFAULT 0,
+  requires_approval INTEGER NOT NULL DEFAULT 1,
+  revoked INTEGER NOT NULL DEFAULT 0,
   created_at TEXT NOT NULL,
   FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
 );
+CREATE INDEX IF NOT EXISTS idx_invites_kitchen ON kitchen_invites(kitchen_id);
 
--- 6. STANDART ÜRÜN KATALOĞU & ÖZEL BARKODLAR (product_catalog)
-CREATE TABLE IF NOT EXISTS product_catalog (
-  id TEXT PRIMARY KEY,
-  kitchen_id TEXT, -- NULL ise genel katalog, dolu ise mutfağa özel barkod/ürün
-  barcode TEXT,
-  name TEXT NOT NULL,
-  cat TEXT NOT NULL,
-  storage TEXT NOT NULL DEFAULT 'fridge', -- 'fridge' | 'pantry'
-  default_unit TEXT NOT NULL DEFAULT 'adet',
-  net_weight REAL,
-  net_unit TEXT,
-  expiry_policy TEXT NOT NULL DEFAULT 'optional',
-  date_type TEXT NOT NULL DEFAULT 'TETT',
-  updated_at TEXT NOT NULL
-);
-
-CREATE INDEX IF NOT EXISTS idx_catalog_barcode ON product_catalog(barcode);
-
--- 7. MUTFAK STOK KALEMLERİ (inventory_items)
-CREATE TABLE IF NOT EXISTS inventory_items (
-  id TEXT PRIMARY KEY,
+-- 7. İŞLEM KAYDI: aynı işlemin (opId) ikinci kez uygulanmasını engeller (idempotency)
+CREATE TABLE IF NOT EXISTS kitchen_ops (
   kitchen_id TEXT NOT NULL,
-  name TEXT NOT NULL,
-  norm_name TEXT NOT NULL,
-  cat TEXT NOT NULL,
-  storage TEXT NOT NULL DEFAULT 'fridge', -- 'fridge' | 'pantry'
-  qty REAL NOT NULL DEFAULT 0,
-  unit TEXT NOT NULL,
-  pkg_net REAL,
-  pkg_unit TEXT,
-  threshold REAL,
-  date_type TEXT DEFAULT 'TETT',
-  expiry TEXT,
-  updated_by TEXT,
-  updated_at TEXT NOT NULL,
-  FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
-);
-
-CREATE INDEX IF NOT EXISTS idx_inv_kitchen ON inventory_items(kitchen_id);
-
--- 8. ÜRÜN STOK PARTİLERİ / SKT TAKİBİ (inventory_batches)
-CREATE TABLE IF NOT EXISTS inventory_batches (
-  id TEXT PRIMARY KEY,
-  item_id TEXT NOT NULL,
-  kitchen_id TEXT NOT NULL,
-  qty REAL NOT NULL DEFAULT 0,
-  unit TEXT NOT NULL,
-  pkg_net REAL,
-  pkg_unit TEXT,
-  expiry TEXT,
-  date_type TEXT DEFAULT 'TETT',
-  added_at TEXT NOT NULL,
-  updated_at TEXT NOT NULL,
-  FOREIGN KEY (item_id) REFERENCES inventory_items(id) ON DELETE CASCADE,
-  FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
-);
-
-CREATE INDEX IF NOT EXISTS idx_batches_item ON inventory_batches(item_id);
-CREATE INDEX IF NOT EXISTS idx_batches_kitchen_exp ON inventory_batches(kitchen_id, expiry);
-
--- 9. ALIŞVERİŞ LİSTESİ (shopping_list_items)
-CREATE TABLE IF NOT EXISTS shopping_list_items (
-  id TEXT PRIMARY KEY,
-  kitchen_id TEXT NOT NULL,
-  name TEXT NOT NULL,
-  cat TEXT NOT NULL,
-  qty REAL DEFAULT 1,
-  unit TEXT DEFAULT 'adet',
-  urgent INTEGER NOT NULL DEFAULT 0,
-  checked INTEGER NOT NULL DEFAULT 0,
-  updated_at TEXT NOT NULL,
-  FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
-);
-
-CREATE INDEX IF NOT EXISTS idx_shop_kitchen ON shopping_list_items(kitchen_id);
-
--- 10. MUTFAKLAR ARASI ÜRÜN AKTARIM KAYITLARI (transfer_logs)
-CREATE TABLE IF NOT EXISTS transfer_logs (
-  id TEXT PRIMARY KEY,
+  op_id TEXT NOT NULL,
   user_id TEXT NOT NULL,
-  from_kitchen_id TEXT NOT NULL,
-  to_kitchen_id TEXT NOT NULL,
-  mode TEXT NOT NULL, -- 'copy' | 'move'
-  item_name TEXT NOT NULL,
-  qty REAL NOT NULL,
-  unit TEXT NOT NULL,
-  batch_count INTEGER NOT NULL DEFAULT 1,
-  created_at TEXT NOT NULL
-);
-
-CREATE INDEX IF NOT EXISTS idx_transfers_from ON transfer_logs(from_kitchen_id);
-CREATE INDEX IF NOT EXISTS idx_transfers_to ON transfer_logs(to_kitchen_id);
-
--- 11. HAFTALIK MENÜ, PİŞİRME GEÇMİŞİ VE ÖZEL TARİFLER (kitchen_collections)
-CREATE TABLE IF NOT EXISTS kitchen_collections (
-  kitchen_id TEXT NOT NULL,
-  collection_type TEXT NOT NULL, -- 'menu' | 'cooked' | 'custom_recipes' | 'usage_stats'
-  payload_json TEXT NOT NULL,
-  updated_at TEXT NOT NULL,
-  PRIMARY KEY (kitchen_id, collection_type),
+  type TEXT NOT NULL,
+  ok INTEGER NOT NULL DEFAULT 1,
+  error TEXT,
+  applied_at TEXT NOT NULL,
+  PRIMARY KEY (kitchen_id, op_id),
   FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_ops_applied ON kitchen_ops(applied_at);
+
+-- 8. HIZ SINIRI SAYAÇLARI (kaba kuvvet ve kötüye kullanım önleme)
+CREATE TABLE IF NOT EXISTS rate_limits (
+  key TEXT PRIMARY KEY,
+  count INTEGER NOT NULL,
+  reset_at INTEGER NOT NULL
 );

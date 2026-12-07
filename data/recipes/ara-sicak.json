@@ -48,7 +48,7 @@
     "tip": "Domatesin çekirdekli sulu kısmını çıkarırsanız börek dağılmaz."
   },
   {
-    "id": "icli-kofte",
+    "id": "icli-kofte-haslama-kizartma",
     "name": "Haşlama / Kızartma İçli Köfte",
     "cat": "Ara Sıcak",
     "cuisine": "Türk",
@@ -96,7 +96,7 @@
     "tip": "İç harcın tamamen soğuk ve donmuş kıvamda olması köftenin çatlamasını önler."
   },
   {
-    "id": "karides-guvec",
+    "id": "tereyagli-karides-guvec",
     "name": "Tereyağlı Karides Güveç",
     "cat": "Ara Sıcak",
     "cuisine": "Türk",
@@ -185,7 +185,7 @@
     "tip": "Mantarları yıkamak yerine silerseniz su salmaz."
   },
   {
-    "id": "mucver",
+    "id": "firinda-kabak-mucveri",
     "name": "Fırında Kabak Mücveri",
     "cat": "Ara Sıcak",
     "cuisine": "Türk",
@@ -270,7 +270,7 @@
     "tip": "Sıcak servis edin."
   },
   {
-    "id": "sigara-boregi",
+    "id": "citir-peynirli-kalem-boregi",
     "name": "Çıtır Peynirli Kalem Böreği",
     "cat": "Ara Sıcak",
     "cuisine": "Türk",

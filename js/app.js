@@ -15,8 +15,11 @@ async function start(){
   initMenu();
   initForm();
   initBackup();
+  if(typeof initSync === 'function') initSync();
   initOnline();
   initRecipeModal();
+  const fv = document.getElementById('footVer');
+  if(fv && typeof APP_VERSION !== 'undefined') fv.textContent = ' · Sürüm ' + APP_VERSION;
   if(loadError) toast('Tarifler yüklenemedi. Siteyi bir web sunucusundan açın.');
   if('serviceWorker' in navigator){
     navigator.serviceWorker.register('sw.js').catch(() => {});

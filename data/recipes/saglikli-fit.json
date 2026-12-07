@@ -691,7 +691,7 @@
     "tip": "Çok düşük kalorili ve görsel olarak sofranın yıldızı olan bir Fransız klasiğidir."
   },
   {
-    "id": "tavuklu-fajita",
+    "id": "tavuklu-fajita-fit",
     "name": "Meksika Usulü Izgara Tavuk Fajita",
     "cat": "Ana Yemek",
     "cuisine": "Meksika",
@@ -1557,7 +1557,7 @@
   {
     "id": "firinda-sebze-mucver-fit",
     "name": "Fırında Karnabahar ve Brokoli Mücveri",
-    "cat": "Ana Sıcak",
+    "cat": "Ara Sıcak",
     "cuisine": "Akdeniz",
     "cal": 195,
     "price": 55,

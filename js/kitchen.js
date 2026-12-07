@@ -1,9 +1,8 @@
-/* Çoklu Mutfak (Ortak & Kişisel), Davet Sistemi, Rol Yetkileri ve Mutfaklar Arası Ürün Aktarımı (v17)
- * - Ortak Mutfak ('shared') ve Kişisel Mutfak ('personal') ayrımı
- * - Her mutfağın stok, alışveriş listesi ve menü verileri birbirinden tamamen izoledir.
- * - Davet bağlantısı ve davet kodu oluşturma, süre belirleme, iptal etme, katılma isteklerini onaylama, üye çıkarma.
- * - Mutfaklar arası ürün Kopyalama ('copy') ve Taşıma ('move'):
- *   miktar, birim, paket/net ağırlık, SKT ve stok partileri korunur, aktarım geçmişi (log) tutulur.
+/* Çoklu Mutfak (Ortak & Kişisel), Davetler, Roller ve Mutfaklar Arası Aktarım (v21)
+ * - Hesaplı kullanıcıda mutfaklar, üyelikler ve davetler SUNUCUDA tutulur (yetki kontrolü Worker'da); burada yalnızca önbellek vardır.
+ * - Misafir (hesapsız) modda yalnızca bu cihaza özel kişisel mutfak vardır; ortak mutfak ve davet hesap gerektirir.
+ * - Her mutfağın stok / alışveriş / menü verisi birbirinden izoledir (kitchenScopedKey).
+ * - Aktarım: 'copy' kaynağı değiştirmez, 'move' kaynaktan düşer; yetersiz stokta ikisi de engellenir.
  */
 let activeKitchenId = null;
 
@@ -11,165 +10,220 @@ function getAllKitchens(){
   const list = store.read(KEYS.kitchens, []);
   return Array.isArray(list) ? list : [];
 }
-
-function saveAllKitchens(list){
-  return store.write(KEYS.kitchens, list);
-}
-
-function getAllInvites(){
-  const list = store.read(KEYS.invites, []);
-  return Array.isArray(list) ? list : [];
-}
-
-function saveAllInvites(list){
-  return store.write(KEYS.invites, list);
-}
-
+function saveAllKitchens(list){ return store.write(KEYS.kitchens, list); }
 function getAllTransfers(){
   const list = store.read(KEYS.transfers, []);
   return Array.isArray(list) ? list : [];
 }
+function saveAllTransfers(list){ return store.write(KEYS.transfers, list); }
 
-function saveAllTransfers(list){
-  return store.write(KEYS.transfers, list);
-}
-
-/* Kullanıcının aktif üye olduğu mutfakları döndürür (Başkasının mutfağına izinsiz erişilemez!) */
+/* Kullanıcının aktif üye olduğu mutfaklar (başkasının mutfağına izinsiz erişilemez; asıl denetim sunucudadır) */
 function getUserAccessibleKitchens(userId = null){
-  const uidToCheck = userId || (getCurrentUser() ? getCurrentUser().id : 'u-local-owner');
+  const cu = getCurrentUser();
+  const uidToCheck = userId || (cu ? cu.id : GUEST_ID);
   return getAllKitchens().filter(k =>
-    Array.isArray(k.members) && k.members.some(m => m.userId === uidToCheck && m.status === 'active')
-  );
+    !k.accessLost && Array.isArray(k.members) && k.members.some(m => m.userId === uidToCheck && m.status === 'active'));
 }
-
-/* Kullanıcının belirli bir mutfaktaki rolünü döndürür ('kitchen_admin' | 'member' | null) */
 function getUserKitchenRole(kitchenId, userId = null){
-  const uidToCheck = userId || (getCurrentUser() ? getCurrentUser().id : 'u-local-owner');
+  const cu = getCurrentUser();
+  const uidToCheck = userId || (cu ? cu.id : GUEST_ID);
   const k = getAllKitchens().find(x => x.id === kitchenId);
   if(!k || !Array.isArray(k.members)) return null;
   const mem = k.members.find(m => m.userId === uidToCheck && m.status === 'active');
   return mem ? mem.role : null;
 }
-
-function getActiveKitchenId(){
-  return activeKitchenId;
-}
-
+function getActiveKitchenId(){ return activeKitchenId; }
 function getActiveKitchen(){
   const list = getUserAccessibleKitchens();
   return list.find(k => k.id === activeKitchenId) || list[0] || null;
 }
+function getPendingJoins(){
+  const cu = getCurrentUser(); if(!cu || cu.isGuest) return [];
+  return getAllKitchens().filter(k => k.remote && (k.members || []).some(m => m.userId === cu.id && m.status === 'pending'));
+}
 
-/* Kullanıcı ilk kez girdiğinde Kişisel Mutfağını oluştur ve mevcut v15/v16 verilerini içine bağla */
+/* Açılışta etkin mutfağı seç; misafir için varsayılan yerel kişisel mutfağı oluştur */
 function ensureUserKitchens(user){
   if(!user || !user.id) return;
   let all = getAllKitchens();
-  let accessible = all.filter(k => Array.isArray(k.members) && k.members.some(m => m.userId === user.id && m.status === 'active'));
+  let accessible = all.filter(k => !k.accessLost && Array.isArray(k.members) && k.members.some(m => m.userId === user.id && m.status === 'active'));
 
   if(!accessible.length){
+    // Misafir: yerel kişisel mutfak. Hesaplı ama mutfaklar henüz sunucudan alınamadıysa: geçici yerel kişisel mutfak (sunucu mutfağı gelince o seçilir).
     const personalId = user.isGuest ? 'k-personal-default' : 'k-personal-' + user.id;
     const personalKitchen = {
       id: personalId,
       name: user.isGuest ? 'Kişisel Mutfağım' : `${user.displayName} — Kişisel Mutfak`,
       type: 'personal',
       ownerId: user.id,
-      members: [{
-        userId: user.id,
-        displayName: user.displayName,
-        email: user.email,
-        role: 'kitchen_admin',
-        status: 'active',
-        joinedAt: new Date().toISOString()
-      }],
+      members: [{ userId:user.id, displayName:user.displayName, email:user.email, role:'kitchen_admin', status:'active', joinedAt:new Date().toISOString() }],
       createdAt: new Date().toISOString()
     };
-    all.push(personalKitchen);
-    saveAllKitchens(all);
-    accessible = [personalKitchen];
+    if(!all.some(k => k.id === personalId)){ all.push(personalKitchen); saveAllKitchens(all); }
+    else{ const ex = all.find(k => k.id === personalId); ex.members = personalKitchen.members; ex.accessLost = false; saveAllKitchens(all); }
+    accessible = [all.find(k => k.id === personalId)];
 
-    // Eğer kök dnv_pantry verisi varsa ve bu mutfağın henüz özel anahtarı yoksa kopyala
-    const rootPantry = store.read(KEYS.pantry, null);
-    const scopedPantryKey = `${KEYS.pantry}__${personalId}`;
-    if(rootPantry && store.read(scopedPantryKey, null) === null){
-      store.write(scopedPantryKey, rootPantry);
-      store.write(`${KEYS.shop}__${personalId}`, store.read(KEYS.shop, []));
-      store.write(`${KEYS.menus}__${personalId}`, store.read(KEYS.menus, []));
+    // v16–v17'den kalan kök anahtarlar yalnızca varsayılan misafir mutfağına bir kez taşınır
+    if(user.isGuest){
+      const rootPantry = store.read(KEYS.pantry, null);
+      const scopedPantryKey = `${KEYS.pantry}__${personalId}`;
+      if(rootPantry && store.read(scopedPantryKey, null) === null){
+        store.write(scopedPantryKey, rootPantry);
+        store.write(`${KEYS.shop}__${personalId}`, store.read(KEYS.shop, []));
+        store.write(`${KEYS.menus}__${personalId}`, store.read(KEYS.menus, []));
+      }
     }
   }
-
   const savedActive = store.read(KEYS.activeKitchen, null);
-  if(savedActive && accessible.some(k => k.id === savedActive)){
-    activeKitchenId = savedActive;
-  }else{
-    activeKitchenId = accessible[0].id;
-    store.write(KEYS.activeKitchen, activeKitchenId);
-  }
+  if(savedActive && accessible.some(k => k.id === savedActive)) activeKitchenId = savedActive;
+  else{ activeKitchenId = accessible[0].id; store.write(KEYS.activeKitchen, activeKitchenId); }
 }
 
-/* Misafir oturumdan gerçek hesaba geçildiğinde kişisel mutfağı yeni kullanıcıya devret */
-function migrateGuestKitchenToUser(guestId, newUser){
+/* v17–v20 yerel hesabın mutfaklarını, bu cihazın misafir sahibine bağla (veri kaybolmaz) */
+function rebindLegacyKitchensToGuest(legacyUserId){
   const all = getAllKitchens();
   all.forEach(k => {
-    if(k.ownerId === guestId) k.ownerId = newUser.id;
-    if(k.id === 'k-personal-default' && k.type === 'personal'){
-      k.name = `${newUser.displayName} — Kişisel Mutfak`;
-    }
-    (k.members || []).forEach(m => {
-      if(m.userId === guestId){
-        m.userId = newUser.id;
-        m.displayName = newUser.displayName;
-        m.email = newUser.email;
-      }
-    });
+    if(k.remote) return;
+    if(k.ownerId === legacyUserId) k.ownerId = GUEST_ID;
+    (k.members || []).forEach(m => { if(m.userId === legacyUserId){ m.userId = GUEST_ID; m.displayName = 'Mutfağım (Kişisel)'; m.email = 'kisisel@dolabimda.local'; } });
+    // aynı kullanıcı birden fazla kez üye görünmesin
+    const seen = new Set();
+    k.members = (k.members || []).filter(m => { const key = m.userId; if(seen.has(key)) return false; seen.add(key); return true; });
   });
   saveAllKitchens(all);
 }
 
-/* Yeni Mutfak Oluştur (Ortak Mutfak veya Kişisel Mutfak) */
-function createKitchen({ name, type = 'shared' }){
+/* ---------- sunucu ↔ yerel mutfak listesi ---------- */
+async function refreshKitchensFromServer(){
+  const user = getCurrentUser();
+  if(!user || user.isGuest || !apiEnabled()) return;
+  const d = await apiRequest('/api/kitchens');
+  const serverList = Array.isArray(d.kitchens) ? d.kitchens : [];
+  const prevRemote = new Map(getAllKitchens().filter(k => k.remote).map(k => [k.id, k]));
+  const local = getAllKitchens().filter(k => !k.remote);
+  const out = [...local];
+  const seen = new Set();
+  serverList.forEach(sk => {
+    seen.add(sk.id);
+    const prev = prevRemote.get(sk.id);
+    if(sk.status !== 'active'){
+      out.push({ id:sk.id, name:sk.name, type:sk.type, remote:true, ownerId:'', createdAt: prev ? prev.createdAt : new Date().toISOString(),
+        members:[{ userId:user.id, displayName:user.displayName, email:user.email, role:'member', status:sk.status }] });
+      return;
+    }
+    out.push({ id:sk.id, name:sk.name, type:sk.type, remote:true, ownerId:sk.ownerId, rev:sk.rev,
+      createdAt: prev ? prev.createdAt : new Date().toISOString(), invites: sk.invites || [],
+      members: (sk.members || []).map(m => ({ userId:m.userId, displayName:m.displayName, email:m.email || '', role:m.role, status:m.status, joinedAt:m.joinedAt })) });
+  });
+  // Sunucuda artık görünmeyen (çıkarılmış) mutfaklar: bekleyen işlem varsa veri cihazda korunur ama erişim kapatılır
+  prevRemote.forEach((k, id) => {
+    if(seen.has(id)) return;
+    if(typeof pendingCountFor === 'function' && pendingCountFor(id) > 0) out.push(Object.assign({}, k, { accessLost:true, members:[] }));
+    else purgeKitchenCache(id);
+  });
+  saveAllKitchens(out);
+  // Etkin mutfak hâlâ geçerli mi?
+  if(typeof ensureUserKitchens === 'function') ensureUserKitchens(user);
+  if(typeof renderTopBarKitchenAndAuth === 'function') renderTopBarKitchenAndAuth();
+}
+
+function purgeKitchenCache(kid){
+  [KEYS.pantry, KEYS.shop, KEYS.menus, KEYS.fridge].forEach(b => localStorage.removeItem(`${b}__${kid}`));
+  ['dnv_sbase__', 'dnv_squeue__', 'dnv_srej__'].forEach(b => localStorage.removeItem(b + kid));
+}
+
+/* Çıkış / oturum kaybında sunucu mutfaklarını listeden kaldır. Bekleyen işlemi olmayanların yerel önbelleği de silinir. */
+function detachRemoteKitchens(){
+  const all = getAllKitchens();
+  all.filter(k => k.remote).forEach(k => {
+    if(typeof pendingCountFor === 'function' && pendingCountFor(k.id) > 0) return;     // gönderilmemiş işlem varsa önbellek korunur
+    purgeKitchenCache(k.id);
+  });
+  saveAllKitchens(all.filter(k => !k.remote));
+  store.write(KEYS.activeKitchen, null);
+  activeKitchenId = null;
+}
+
+function ensureStubPersonalKitchen(kid){
+  const user = getCurrentUser(); if(!kid || !user) return;
+  const all = getAllKitchens();
+  if(all.some(k => k.id === kid)) return;
+  all.push({ id:kid, name:`${user.displayName} — Kişisel Mutfak`, type:'personal', remote:true, ownerId:user.id, createdAt:new Date().toISOString(),
+    members:[{ userId:user.id, displayName:user.displayName, email:user.email, role:'kitchen_admin', status:'active' }], invites:[] });
+  saveAllKitchens(all);
+}
+
+/* ---------- misafir/eski yerel verinin hesaba aktarılması ---------- */
+function localGuestKitchens(){
+  return getAllKitchens().filter(k => !k.remote && !k.adopted && (k.members || []).some(m => m.userId === GUEST_ID));
+}
+function hasLocalGuestData(){
+  return localGuestKitchens().some(k => {
+    const l = readLocalKitchen(k.id);
+    return l.pantry.length || l.shop.length || l.menus.length;
+  });
+}
+/* Yerel verileri sunucudaki kişisel mutfağa EKLER (sunucudaki hiçbir şeyi silmez/ezmez); bekleyen işlem olarak kuyruğa girer. */
+function adoptLocalDataIntoAccount(){
+  const user = getCurrentUser(); if(!user || user.isGuest) return 0;
+  const target = getAllKitchens().find(k => k.remote && k.type === 'personal' && k.ownerId === user.id && !k.accessLost);
+  if(!target) return 0;
+  let added = 0;
+  const all = getAllKitchens();
+  localGuestKitchens().forEach(lk => {
+    if(lk.type !== 'personal') return;     // yerel ortak mutfaklar yerinde kalır (hesapsız moda dönünce görünür)
+    const local = toCanonical(readLocalKitchen(lk.id));
+    if(!local.items.length && !local.shop.length && !local.menus.length){ return; }
+    const expected = DNVCore.replay(readBase(target.id).state, readQueue(target.id));
+    const merged = DNVCore.cloneState(expected);
+    local.items.forEach(it => {
+      const ex = merged.items.find(x => x.key === it.key);
+      if(!ex){ merged.items.push(DNVCore.cloneState({ items:[it], shop:[], menus:[] }).items[0]); added++; return; }
+      if(ex.unit !== it.unit) return;     // birim uyuşmuyorsa karıştırma
+      it.batches.forEach(b => { ex.batches.push(Object.assign({}, b, { id: 'b-' + DNVCore.genId() })); added++; });
+      DNVCore.recalcItem(ex);
+    });
+    local.shop.forEach(sh => { if(!merged.shop.some(x => x.key === sh.key)) merged.shop.push(sh); });
+    local.menus.forEach(m => { if(!merged.menus.some(x => x.id === m.id)) merged.menus.push(m); });
+    const ops = DNVCore.diffStates(expected, merged);
+    if(ops.length) appendOps(target.id, ops);
+    const rec = all.find(k => k.id === lk.id); if(rec) rec.adopted = true;
+  });
+  saveAllKitchens(all);
+  rebuildLocalFromBase(target.id);
+  if(added && typeof toast === 'function') toast(`Bu cihazdaki ${added} stok kaydı hesabınıza eklendi, eşitleniyor...`);
+  return added;
+}
+
+/* ---------- mutfak oluştur / geç ---------- */
+async function createKitchen({ name, type = 'shared' }){
   const user = getCurrentUser();
   if(!user) return { error:'Oturum bulunamadı.' };
   name = String(name || '').trim();
-  if(!name) return { error:'Mutfak adı gerekli.' };
+  if(name.length < 2) return { error:'Mutfak adı en az 2 karakter olmalı.' };
   const kType = type === 'personal' ? 'personal' : 'shared';
 
-  const newK = {
-    id: 'k-' + uid(),
-    name,
-    type: kType,
-    ownerId: user.id,
-    members: [{
-      userId: user.id,
-      displayName: user.displayName,
-      email: user.email,
-      role: 'kitchen_admin',
-      status: 'active',
-      joinedAt: new Date().toISOString()
-    }],
-    createdAt: new Date().toISOString()
-  };
-
-  const all = getAllKitchens();
-  all.push(newK);
-  saveAllKitchens(all);
-
-  // Boş izole stok ve alışveriş listesi başlat
-  store.write(`${KEYS.pantry}__${newK.id}`, []);
-  store.write(`${KEYS.shop}__${newK.id}`, []);
-  store.write(`${KEYS.menus}__${newK.id}`, []);
-
-  switchActiveKitchen(newK.id);
-  return { kitchen: newK };
+  if(user.isGuest){
+    if(kType === 'shared') return { error:'Ortak mutfak için önce hesap oluşturup giriş yapın (👤 Giriş / Kayıt).' };
+    const newK = { id:'k-' + uid(), name, type:'personal', ownerId:user.id, createdAt:new Date().toISOString(),
+      members:[{ userId:user.id, displayName:user.displayName, email:user.email, role:'kitchen_admin', status:'active', joinedAt:new Date().toISOString() }] };
+    const all = getAllKitchens(); all.push(newK); saveAllKitchens(all);
+    store.write(`${KEYS.pantry}__${newK.id}`, []); store.write(`${KEYS.shop}__${newK.id}`, []); store.write(`${KEYS.menus}__${newK.id}`, []);
+    switchActiveKitchen(newK.id);
+    return { kitchen:newK };
+  }
+  try{
+    const d = await apiRequest('/api/kitchens', { method:'POST', body:{ name, type:kType } });
+    await refreshKitchensFromServer();
+    switchActiveKitchen(d.kitchen.id);
+    return { kitchen:d.kitchen };
+  }catch(e){ return { error: e.offline ? 'Mutfak oluşturmak için internet bağlantısı gerekir.' : e.message }; }
 }
 
-/* Mutfaklar Arası Hızlı Geçiş */
 function switchActiveKitchen(kitchenId){
   const accessible = getUserAccessibleKitchens();
   const target = accessible.find(k => k.id === kitchenId);
-  if(!target){
-    toast('Bu mutfağa erişim yetkiniz yok.');
-    return false;
-  }
+  if(!target){ toast('Bu mutfağa erişim yetkiniz yok.'); return false; }
   activeKitchenId = target.id;
   store.write(KEYS.activeKitchen, activeKitchenId);
   loadKitchenMenus(activeKitchenId);
@@ -178,121 +232,70 @@ function switchActiveKitchen(kitchenId){
   if(typeof renderMenuItems === 'function') renderMenuItems();
   if(typeof renderSaved === 'function') renderSaved();
   if(typeof refreshPantryViews === 'function') refreshPantryViews();
+  if(typeof syncKitchenNow === 'function' && target.remote) syncKitchenNow(target.id).catch(() => {});
   toast(`Aktif mutfak: ${target.name} ✓`);
   return true;
 }
 
-/* Davet Kodu ve Davet Bağlantısı Oluşturma (Sadece Mutfak Yöneticisi) */
-function createKitchenInvite({ kitchenId, expiresInDays = 7, requiresApproval = true }){
+/* ---------- davet / katılım / üyelik (hepsi sunucuda doğrulanır) ---------- */
+async function createKitchenInvite({ kitchenId, expiresInDays = 7, requiresApproval = true }){
   const user = getCurrentUser();
-  if(!user) return { error:'Oturum açmalısınız.' };
-  const role = getUserKitchenRole(kitchenId, user.id);
-  if(role !== 'kitchen_admin') return { error:'Sadece mutfak yöneticisi davet oluşturabilir.' };
-
-  const k = getAllKitchens().find(x => x.id === kitchenId);
-  if(!k) return { error:'Mutfak bulunamadı.' };
-  if(k.type === 'personal') return { error:'Kişisel mutfaklara üye davet edilemez. Ortak mutfak oluşturun.' };
-
-  const code = 'DNV-' + Math.random().toString(36).slice(2, 6).toUpperCase() + Math.floor(10 + Math.random() * 89);
-  const token = uid() + uid();
-  const expDate = new Date();
-  expDate.setDate(expDate.getDate() + (Number(expiresInDays) || 7));
-
-  const inv = {
-    id: 'inv-' + uid(),
-    kitchenId: k.id,
-    kitchenName: k.name,
-    code,
-    token,
-    requiresApproval: !!requiresApproval,
-    createdBy: user.id,
-    expiresAt: expDate.toISOString(),
-    revoked: false,
-    createdAt: new Date().toISOString()
-  };
-
-  const invites = getAllInvites();
-  invites.unshift(inv);
-  saveAllInvites(invites);
-  return { invite: inv, link: `${location.origin}${location.pathname}?invite=${encodeURIComponent(code)}` };
+  if(!user || user.isGuest) return { error:'Davet için hesapla giriş yapmalısınız.' };
+  try{
+    const d = await apiRequest(`/api/kitchens/${encodeURIComponent(kitchenId)}/invites`, { method:'POST', body:{ expiresInDays, requiresApproval } });
+    await refreshKitchensFromServer();
+    return { invite: d.invite, link: `${location.origin}${location.pathname}?invite=${encodeURIComponent(d.invite.code)}` };
+  }catch(e){ return { error: e.offline ? 'İnternet bağlantısı gerekir.' : e.message }; }
 }
-
-/* Daveti İptal Et */
-function revokeKitchenInvite(inviteId){
-  const user = getCurrentUser();
-  const invites = getAllInvites();
-  const inv = invites.find(i => i.id === inviteId);
-  if(!inv) return { error:'Davet bulunamadı.' };
-  if(getUserKitchenRole(inv.kitchenId, user?.id) !== 'kitchen_admin'){
-    return { error:'Yetkiniz yok.' };
-  }
-  inv.revoked = true;
-  saveAllInvites(invites);
-  return { ok:true };
+async function revokeKitchenInvite(kitchenId, code){
+  try{
+    await apiRequest(`/api/kitchens/${encodeURIComponent(kitchenId)}/invites/${encodeURIComponent(code)}`, { method:'DELETE' });
+    await refreshKitchensFromServer();
+    return { ok:true };
+  }catch(e){ return { error: e.offline ? 'İnternet bağlantısı gerekir.' : e.message }; }
 }
-
-/* Davet Kodu veya Bağlantısıyla Mutfağa Katılma */
-function joinKitchenByCode(codeOrToken){
+async function joinKitchenByCode(code){
   const user = getCurrentUser();
-  if(!user) return { error:'Önce giriş yapmalısınız.' };
-  const clean = String(codeOrToken || '').trim().toUpperCase();
+  if(!user || user.isGuest) return { error:'Önce giriş yapmalısınız.' };
+  const clean = String(code || '').trim().toUpperCase();
   if(!clean) return { error:'Davet kodu girin.' };
-
-  const invites = getAllInvites();
-  const inv = invites.find(i => !i.revoked && (i.code.toUpperCase() === clean || i.token.toUpperCase() === clean));
-  if(!inv) return { error:'Geçersiz veya iptal edilmiş davet kodu.' };
-  if(new Date(inv.expiresAt) < new Date()) return { error:'Bu davetin süresi dolmuş.' };
-
-  const all = getAllKitchens();
-  const k = all.find(x => x.id === inv.kitchenId);
-  if(!k) return { error:'Mutfak bulunamadı.' };
-
-  const existing = (k.members || []).find(m => m.userId === user.id);
-  if(existing && existing.status === 'active'){
-    switchActiveKitchen(k.id);
-    return { error:'Zaten bu mutfağın üyesisiniz.' };
-  }
-
-  const newStatus = inv.requiresApproval ? 'pending' : 'active';
-  if(existing){
-    existing.status = newStatus;
-    existing.joinedAt = new Date().toISOString();
-  }else{
-    k.members.push({
-      userId: user.id,
-      displayName: user.displayName,
-      email: user.email,
-      role: 'member',
-      status: newStatus,
-      joinedAt: new Date().toISOString()
-    });
-  }
-  saveAllKitchens(all);
-  if(newStatus === 'active') switchActiveKitchen(k.id);
-  return { ok:true, status: newStatus, kitchenName: k.name };
+  try{
+    const d = await apiRequest('/api/invites/join', { method:'POST', body:{ code: clean } });
+    await refreshKitchensFromServer();
+    if(d.status === 'active'){
+      switchActiveKitchen(d.kitchenId);
+      if(typeof syncKitchenNow === 'function') syncKitchenNow(d.kitchenId).catch(() => {});
+    }
+    return { ok:true, status:d.status, kitchenName:d.kitchenName, already:!!d.already };
+  }catch(e){ return { error: e.offline ? 'İnternet bağlantısı gerekir.' : e.message }; }
+}
+async function updateKitchenMemberStatus(kitchenId, targetUserId, action){
+  try{
+    await apiRequest(`/api/kitchens/${encodeURIComponent(kitchenId)}/members/${encodeURIComponent(targetUserId)}`, { method:'POST', body:{ action } });
+    await refreshKitchensFromServer();
+    return { ok:true };
+  }catch(e){ return { error: e.offline ? 'İnternet bağlantısı gerekir.' : e.message }; }
+}
+async function leaveKitchen(kitchenId){
+  try{
+    await apiRequest(`/api/kitchens/${encodeURIComponent(kitchenId)}/leave`, { method:'POST', body:{} });
+    purgeKitchenCache(kitchenId);
+    await refreshKitchensFromServer();
+    await reloadActiveUserAndKitchenData();
+    return { ok:true };
+  }catch(e){ return { error: e.offline ? 'İnternet bağlantısı gerekir.' : e.message }; }
 }
 
-/* Katılma İsteğini Onayla veya Üyeyi Mutfaktan Çıkar (Mutfak Yöneticisi) */
-function updateKitchenMemberStatus(kitchenId, targetUserId, action){
+/* Davet bağlantısıyla gelindiyse (misafirse önce giriş istenir, kod saklanır) */
+async function consumePendingInvite(){
+  const code = store.read('dnv_pending_invite', null);
   const user = getCurrentUser();
-  if(getUserKitchenRole(kitchenId, user?.id) !== 'kitchen_admin'){
-    return { error:'Bu işlem için mutfak yöneticisi olmalısınız.' };
-  }
-  const all = getAllKitchens();
-  const k = all.find(x => x.id === kitchenId);
-  if(!k) return { error:'Mutfak bulunamadı.' };
-  if(targetUserId === k.ownerId && action === 'remove'){
-    return { error:'Mutfak kurucusu çıkarılamaz.' };
-  }
-  const mem = (k.members || []).find(m => m.userId === targetUserId);
-  if(!mem) return { error:'Üye bulunamadı.' };
-
-  if(action === 'approve') mem.status = 'active';
-  else if(action === 'make_admin') mem.role = 'kitchen_admin';
-  else if(action === 'remove') k.members = k.members.filter(m => m.userId !== targetUserId);
-
-  saveAllKitchens(all);
-  return { ok:true };
+  if(!code || !user || user.isGuest) return;
+  store.write('dnv_pending_invite', null);
+  const r = await joinKitchenByCode(code);
+  if(r.error) toast(r.error);
+  else toast(r.status === 'pending' ? `${r.kitchenName} için katılım isteğiniz yöneticiye iletildi.` : `${r.kitchenName} mutfağına katıldınız ✓`);
+  renderTopBarKitchenAndAuth();
 }
 
 /* ============================================================================
@@ -307,163 +310,105 @@ function transferProductBetweenKitchens({ itemId, sourceKitchenId, targetKitchen
   const user = getCurrentUser();
   if(!user) return { error:'Oturum bulunamadı.' };
   if(sourceKitchenId === targetKitchenId) return { error:'Kaynak ve hedef mutfak aynı olamaz.' };
+  if(transferType !== 'move' && transferType !== 'copy') return { error:'Geçersiz aktarım türü.' };
 
   const accessible = getUserAccessibleKitchens(user.id);
   const srcK = accessible.find(k => k.id === sourceKitchenId);
   const dstK = accessible.find(k => k.id === targetKitchenId);
   if(!srcK || !dstK) return { error:'Her iki mutfakta da aktif üye olmalısınız.' };
 
-  // Kaynak mutfağın güncel stoğunu oku
   const srcPantryKey = kitchenScopedKey(KEYS.pantry, sourceKitchenId);
   const dstPantryKey = kitchenScopedKey(KEYS.pantry, targetKitchenId);
-
-  const srcItems = (sourceKitchenId === activeKitchenId)
-    ? pantry
-    : (store.read(srcPantryKey, []) || []).map(makePantryItem);
+  const srcIsActive = sourceKitchenId === activeKitchenId;
+  const srcItems = srcIsActive ? pantry : (store.read(srcPantryKey, []) || []).map(makePantryItem);
   const dstItems = (store.read(dstPantryKey, []) || []).map(makePantryItem);
 
   const srcItem = srcItems.find(x => x.id === itemId);
   if(!srcItem) return { error:'Kaynak mutfakta ürün bulunamadı.' };
-
   const qtyToTransfer = Math.round((Number(amount) || 0) * 1000) / 1000;
   if(qtyToTransfer <= 0) return { error:'Aktarılacak miktar 0\'dan büyük olmalıdır.' };
 
-  if(transferType === 'move' && qtyToTransfer > srcItem.qty){
-    return { error:`Yetersiz stok! Kaynak mutfakta yalnızca ${fmtStock(srcItem)} bulunuyor.` };
+  // Kopyalamada da taşımada da kaynakta olandan fazlası aktarılamaz (stok yoktan var edilemez)
+  const sorted = sortBatchesFEFO((srcItem.batches || []).map(b => Object.assign({}, b)));
+  const available = sorted.reduce((t, b) => t + b.qty, 0) || srcItem.qty;
+  if(qtyToTransfer > available + 1e-9) return { error:`Yetersiz stok! Kaynak mutfakta yalnızca ${fmtStock(srcItem)} bulunuyor.` };
+
+  // Hedefte aynı ürün varsa birimler uyuşmalı (g ile adet toplanamaz)
+  const dstExisting = dstItems.find(x => normIng(x.name) === normIng(srcItem.name));
+  if(dstExisting && dstExisting.unit !== srcItem.unit){
+    return { error:`Hedef mutfakta "${dstExisting.name}" farklı birimde (${dstExisting.unit}) kayıtlı; kaynak birimi ${srcItem.unit}. Birimleri aynı yapmadan aktarılamaz.` };
   }
 
-  // Aktarılacak partileri (SKT ve paket/net ağırlık bilgisiyle) hazırla
-  const sortedBatches = sortBatchesFEFO(srcItem.batches || []);
-  let transferredBatches = [];
-
-  if(batchId !== 'auto' && sortedBatches.some(b => b.id === batchId)){
-    const chosen = sortedBatches.find(b => b.id === batchId);
-    if(transferType === 'move' && qtyToTransfer > chosen.qty){
-      return { error:`Seçilen stok partisinde yalnızca ${num(chosen.qty)} ${srcItem.unit} bulunuyor.` };
-    }
-    transferredBatches.push({
-      id: 'b-' + uid(),
-      qty: qtyToTransfer,
-      pkgCount: srcItem.unit === 'paket' ? qtyToTransfer : 0,
-      netWeight: chosen.netWeight || srcItem.netWeight || 0,
-      netUnit: chosen.netUnit || srcItem.netUnit || 'g',
-      expiryDate: chosen.expiryDate || '',
-      dateType: chosen.dateType || srcItem.dateType || 'SKT',
-      addedAt: today()
-    });
-    if(transferType === 'move'){
-      chosen.qty = Math.round((chosen.qty - qtyToTransfer) * 1000) / 1000;
+  // Hangi partilerden ne kadar alınacak (FEFO ya da seçilen parti)
+  const takes = [];   // { batch (kaynaktaki özgün), take }
+  if(batchId !== 'auto' && sorted.some(b => b.id === batchId)){
+    const chosen = sorted.find(b => b.id === batchId);
+    if(qtyToTransfer > chosen.qty + 1e-9) return { error:`Seçilen stok partisinde yalnızca ${num(chosen.qty)} ${srcItem.unit} bulunuyor.` };
+    takes.push({ batch: chosen, take: qtyToTransfer });
+  }else if(sorted.length){
+    let rem = qtyToTransfer;
+    for(const b of sorted){
+      if(rem <= 1e-9) break;
+      const take = Math.min(b.qty, rem);
+      takes.push({ batch: b, take });
+      rem = Math.round((rem - take) * 1000) / 1000;
     }
   }else{
-    // Otomatik FEFO (Önce SKT'si yakın olan partilerden) aktarım
-    let rem = qtyToTransfer;
-    if(sortedBatches.length){
-      for(const b of sortedBatches){
-        if(rem <= 0) break;
-        const take = transferType === 'move' ? Math.min(b.qty, rem) : rem;
-        transferredBatches.push({
-          id: 'b-' + uid(),
-          qty: take,
-          pkgCount: srcItem.unit === 'paket' ? take : 0,
-          netWeight: b.netWeight || srcItem.netWeight || 0,
-          netUnit: b.netUnit || srcItem.netUnit || 'g',
-          expiryDate: b.expiryDate || '',
-          dateType: b.dateType || srcItem.dateType || 'SKT',
-          addedAt: today()
-        });
-        if(transferType === 'move'){
-          b.qty = Math.round((b.qty - take) * 1000) / 1000;
-        }
-        rem = Math.round((rem - take) * 1000) / 1000;
-        if(transferType === 'copy') break;
-      }
-    }else{
-      transferredBatches.push({
-        id: 'b-' + uid(),
-        qty: qtyToTransfer,
-        pkgCount: srcItem.unit === 'paket' ? qtyToTransfer : 0,
-        netWeight: srcItem.netWeight || 0,
-        netUnit: srcItem.netUnit || 'g',
-        expiryDate: '',
-        dateType: srcItem.dateType || 'SKT',
-        addedAt: today()
-      });
-    }
+    takes.push({ batch: { netWeight: srcItem.netWeight || 0, netUnit: srcItem.netUnit || 'g', expiryDate:'', dateType: srcItem.dateType || 'SKT' }, take: qtyToTransfer });
   }
 
-  // Taşıma ('move') ise kaynak mutfaktaki miktarı düşür ve kaydet
+  const transferredBatches = takes.map(({ batch, take }) => ({
+    id: 'b-' + uid(), qty: take, pkgCount: srcItem.unit === 'paket' ? take : 0,
+    netWeight: batch.netWeight || srcItem.netWeight || 0, netUnit: batch.netUnit || srcItem.netUnit || 'g',
+    expiryDate: batch.expiryDate || '', dateType: batch.dateType || srcItem.dateType || 'SKT', addedAt: today()
+  }));
+
+  // TAŞIMA: kaynaktan düş (kopyalamada kaynağa dokunulmaz)
   if(transferType === 'move'){
-    srcItem.batches = sortedBatches.filter(b => b.qty > 0);
+    takes.forEach(({ batch, take }) => {
+      const real = (srcItem.batches || []).find(b => b.id === batch.id);
+      if(real) real.qty = Math.round((real.qty - take) * 1000) / 1000;
+    });
+    if(!(srcItem.batches || []).length) srcItem.qty = Math.max(0, Math.round((srcItem.qty - qtyToTransfer) * 1000) / 1000);
+    srcItem.batches = (srcItem.batches || []).filter(b => b.qty > 0);
     recalcItemFromBatches(srcItem);
-    if(sourceKitchenId === activeKitchenId){
-      afterStockChange(srcItem);
-    }else{
-      store.write(srcPantryKey, srcItems);
-    }
+    if(srcIsActive) afterStockChange(srcItem);
+    else store.write(srcPantryKey, srcItems);
   }
 
-  // Hedef mutfakta aynı ürün var mı kontrol et (Gereksiz yinelenen kayıt oluşturma!)
-  let dstExisting = dstItems.find(x => normIng(x.name) === normIng(srcItem.name));
+  // Hedef: aynı ürün varsa yinelenen kayıt açma; aynı SKT + aynı net ağırlıkta parti varsa birleştir, farklı SKT ayrı parti kalır
   if(dstExisting){
     if(!Array.isArray(dstExisting.batches)) dstExisting.batches = [];
     transferredBatches.forEach(tb => {
-      // Aynı SKT ve aynı net ağırlığa sahip parti varsa birleştir, yoksa yeni parti olarak ekle
-      const sameBatch = dstExisting.batches.find(eb =>
-        eb.expiryDate === tb.expiryDate && Number(eb.netWeight || 0) === Number(tb.netWeight || 0)
-      );
-      if(sameBatch && dstExisting.unit === srcItem.unit){
-        sameBatch.qty = Math.round((sameBatch.qty + tb.qty) * 1000) / 1000;
-        if(dstExisting.unit === 'paket') sameBatch.pkgCount = sameBatch.qty;
-      }else{
-        dstExisting.batches.push(tb);
-      }
+      const same = dstExisting.batches.find(eb => (eb.expiryDate || '') === (tb.expiryDate || '') && Number(eb.netWeight || 0) === Number(tb.netWeight || 0));
+      if(same){
+        same.qty = Math.round((same.qty + tb.qty) * 1000) / 1000;
+        if(dstExisting.unit === 'paket') same.pkgCount = same.qty;
+      }else dstExisting.batches.push(tb);
     });
     recalcItemFromBatches(dstExisting);
   }else{
     const created = makePantryItem({
-      name: srcItem.name,
-      cat: srcItem.cat,
-      storage: srcItem.storage,
-      unit: srcItem.unit,
-      qty: qtyToTransfer,
-      full: Math.max(srcItem.full || qtyToTransfer, qtyToTransfer),
-      min: srcItem.min,
-      netWeight: srcItem.netWeight,
-      netUnit: srcItem.netUnit,
-      expiryPolicy: srcItem.expiryPolicy,
-      dateType: srcItem.dateType,
-      batches: transferredBatches
+      name: srcItem.name, cat: srcItem.cat, storage: srcItem.storage, unit: srcItem.unit, qty: qtyToTransfer,
+      full: Math.max(srcItem.full || qtyToTransfer, qtyToTransfer), min: srcItem.min, netWeight: srcItem.netWeight, netUnit: srcItem.netUnit,
+      expiryPolicy: srcItem.expiryPolicy, dateType: srcItem.dateType, batches: transferredBatches
     });
     recalcItemFromBatches(created);
     dstItems.push(created);
   }
-
   store.write(dstPantryKey, dstItems);
-  // Hedef mutfağın türetilmiş fridge listesini de güncelle
   store.write(kitchenScopedKey(KEYS.fridge, targetKitchenId), dstItems.filter(p => p.qty > 0).map(p => p.name));
 
-  // Aktarım geçmişine (log) kaydet
+  // Eşitleme: iki mutfaktaki değişiklik kendi kuyruğuna işlenir (çevrimdışıysa sonra gider)
+  if(typeof trackKitchenChange === 'function'){ trackKitchenChange(targetKitchenId); if(!srcIsActive) trackKitchenChange(sourceKitchenId); }
+
   const logEntry = {
-    id: 'tr-' + uid(),
-    sourceKitchenId: srcK.id,
-    sourceKitchenName: srcK.name,
-    targetKitchenId: dstK.id,
-    targetKitchenName: dstK.name,
-    transferType, // 'copy' | 'move'
-    itemName: srcItem.name,
-    qty: qtyToTransfer,
-    unit: srcItem.unit,
-    netWeight: srcItem.netWeight || 0,
-    netUnit: srcItem.netUnit || 'g',
-    expiryDates: transferredBatches.map(b => b.expiryDate).filter(Boolean),
-    performedByUserId: user.id,
-    performedByName: user.displayName,
+    id: 'tr-' + uid(), sourceKitchenId: srcK.id, sourceKitchenName: srcK.name, targetKitchenId: dstK.id, targetKitchenName: dstK.name,
+    transferType, itemName: srcItem.name, qty: qtyToTransfer, unit: srcItem.unit, netWeight: srcItem.netWeight || 0, netUnit: srcItem.netUnit || 'g',
+    expiryDates: transferredBatches.map(b => b.expiryDate).filter(Boolean), performedByUserId: user.id, performedByName: user.displayName,
     createdAt: new Date().toISOString()
   };
-  const logs = getAllTransfers();
-  logs.unshift(logEntry);
-  saveAllTransfers(logs.slice(0, 200));
-
+  const logs = getAllTransfers(); logs.unshift(logEntry); saveAllTransfers(logs.slice(0, 200));
   return { ok:true, log: logEntry };
 }
 
@@ -493,6 +438,9 @@ function renderTopBarKitchenAndAuth(){
 function openKitchenModal(){
   renderKitchenModalContent();
   openModal('kitchenModal');
+  // Üyelik / davet bilgisi sunucudan tazelenir (yönetici onayı, yeni üye vb.)
+  const u = getCurrentUser();
+  if(u && !u.isGuest && navigator.onLine) refreshKitchensFromServer().then(renderKitchenModalContent).catch(() => {});
 }
 
 function renderKitchenModalContent(){
@@ -501,7 +449,8 @@ function renderKitchenModalContent(){
   const kitchens = getUserAccessibleKitchens(user.id);
   const active = getActiveKitchen();
   const role = active ? getUserKitchenRole(active.id, user.id) : null;
-  const invites = getAllInvites().filter(i => active && i.kitchenId === active.id && !i.revoked);
+  const invites = (active && active.invites) ? active.invites : [];
+  const pendingJoins = getPendingJoins();
   const logs = getAllTransfers().filter(l =>
     kitchens.some(k => k.id === l.sourceKitchenId || k.id === l.targetKitchenId)
   ).slice(0, 15);
@@ -528,10 +477,11 @@ function renderKitchenModalContent(){
           return `<div class="p-row ${isAct ? 'k-active-row' : ''}">
             <div class="p-main">
               <div class="p-title-line"><b>${esc(k.name)}</b> ${typeBadge} ${roleBadge}</div>
-              <div class="p-sub">${activeMembers} aktif üye</div>
+              <div class="p-sub">${activeMembers} aktif üye${k.remote ? ' · ☁️ eşitleniyor' : ' · 💾 yalnızca bu cihaz'}</div>
             </div>
             <div class="p-ctl">
               ${isAct ? '<span class="st st-ok">✅ Seçili</span>' : `<button type="button" class="btn sm" data-kswitch="${esc(k.id)}">Geçiş Yap</button>`}
+              ${k.remote && k.ownerId !== user.id ? `<button type="button" class="btn ghost sm" data-kleave="${esc(k.id)}">Ayrıl</button>` : ''}
             </div>
           </div>`;
         }).join('')}
@@ -560,8 +510,10 @@ function renderKitchenModalContent(){
     <!-- 2. DAVET KODUYLA MUTFAĞA KATIL -->
     <div class="card pad" style="margin-bottom:14px;background:var(--soft)">
       <b>🎟️ Davet Kodu ile Bir Mutfağa Katıl</b>
+      ${user.isGuest ? '<p class="muted" style="margin:4px 0 0">Davetle katılmak ve ortak mutfak kullanmak için önce hesap oluşturup giriş yapın.</p>' : ''}
+      ${pendingJoins.length ? `<p class="muted" style="margin:6px 0 0">⏳ Onay bekleyen isteğiniz: ${pendingJoins.map(k => esc(k.name)).join(', ')}</p>` : ''}
       <div class="add-row" style="margin-top:8px">
-        <input id="joinKCodeInp" placeholder="Davet Kodu (Örn: DNV-AB12)">
+        <input id="joinKCodeInp" placeholder="Davet Kodu (Örn: DNV-AB12CD34)" ${user.isGuest ? 'disabled' : ''}>
         <button type="button" class="btn sm" id="joinKBtn">Katıl</button>
       </div>
     </div>
@@ -577,7 +529,7 @@ function renderKitchenModalContent(){
         ${(active.members || []).map(m => `
           <div class="p-row">
             <div class="p-main">
-              <b>${esc(m.displayName)}</b> <small class="muted">(${esc(m.email || '')})</small>
+              <b>${esc(m.displayName)}</b> ${m.email ? `<small class="muted">(${esc(m.email)})</small>` : ''}
               <span class="badge">${m.role === 'kitchen_admin' ? 'Mutfak Yöneticisi' : 'Mutfak Üyesi'}</span>
               ${m.status === 'pending' ? '<span class="st st-warn">⏳ Onay Bekliyor</span>' : '<span class="st st-ok">Aktif</span>'}
             </div>
@@ -616,12 +568,12 @@ function renderKitchenModalContent(){
               return `<div class="p-row" style="background:var(--soft)">
                 <div class="p-main">
                   <b>Kod: ${esc(inv.code)}</b>
-                  <div class="p-sub">Bitiş: ${esc(fmtDate(inv.expiresAt.slice(0,10)))} · ${inv.requiresApproval ? 'Onaylı' : 'Doğrudan'}</div>
+                  <div class="p-sub">Bitiş: ${esc(fmtDate(String(inv.expiresAt).slice(0,10)))} · ${inv.requiresApproval ? 'Onaylı' : 'Doğrudan'} · Kullanım: ${inv.uses || 0}/${inv.maxUses || '∞'}</div>
                 </div>
                 <div class="p-ctl">
                   <button type="button" class="btn ghost sm" data-copyinv="${esc(inv.code)}">📋 Kodu Kopyala</button>
                   <button type="button" class="btn ghost sm" data-copylink="${esc(link)}">🔗 Linki Kopyala</button>
-                  <button type="button" class="btn danger sm" data-revinv="${esc(inv.id)}">İptal Et</button>
+                  <button type="button" class="btn danger sm" data-revinv="${esc(inv.code)}">İptal Et</button>
                 </div>
               </div>`;
             }).join('')}
@@ -645,73 +597,46 @@ function renderKitchenModalContent(){
         </div>` : '<p class="muted" style="margin-top:6px">Henüz mutfaklar arası ürün aktarımı yapılmadı.</p>'}
     </div>`;
 
-  // Event bağlamaları
-  box.querySelectorAll('[data-kswitch]').forEach(b => {
-    b.onclick = () => {
-      switchActiveKitchen(b.dataset.kswitch);
-      renderKitchenModalContent();
+  // Event bağlamaları (sunucu işlemleri asenkron; hata mesajı gösterilir, sessizce yutulmaz)
+  const rerender = () => renderKitchenModalContent();
+  box.querySelectorAll('[data-kswitch]').forEach(b => { b.onclick = () => { switchActiveKitchen(b.dataset.kswitch); rerender(); }; });
+  box.querySelectorAll('[data-kleave]').forEach(b => {
+    b.onclick = async () => {
+      if(!confirm('Bu mutfaktan ayrılmak istediğinize emin misiniz? Bu cihazdaki kopyası silinir.')) return;
+      const r = await leaveKitchen(b.dataset.kleave);
+      toast(r.error || 'Mutfaktan ayrıldınız.'); rerender();
     };
   });
-
-  $('#createKBtn').onclick = () => {
-    const res = createKitchen({ name: $('#newKName').value, type: $('#newKType').value });
+  $('#createKBtn').onclick = async () => {
+    const res = await createKitchen({ name: $('#newKName').value, type: $('#newKType').value });
     if(res.error){ toast(res.error); return; }
-    toast(`"${res.kitchen.name}" oluşturuldu ✓`);
-    renderKitchenModalContent();
+    toast(`"${res.kitchen.name}" oluşturuldu ✓`); rerender();
   };
-
-  $('#joinKBtn').onclick = () => {
-    const res = joinKitchenByCode($('#joinKCodeInp').value);
+  $('#joinKBtn').onclick = async () => {
+    const res = await joinKitchenByCode($('#joinKCodeInp').value);
     if(res.error){ toast(res.error); return; }
-    toast(res.status === 'pending' ? `${res.kitchenName} için katılma isteğiniz yönetici onayına gönderildi.` : `${res.kitchenName} mutfağına katıldınız ✓`);
-    renderKitchenModalContent();
+    toast(res.already ? `${res.kitchenName} mutfağında zaten kaydınız var.` : res.status === 'pending' ? `${res.kitchenName} için katılma isteğiniz yönetici onayına gönderildi.` : `${res.kitchenName} mutfağına katıldınız ✓`);
+    rerender();
   };
-
   if($('#createInvBtn')){
-    $('#createInvBtn').onclick = () => {
-      const res = createKitchenInvite({
-        kitchenId: active.id,
-        expiresInDays: Number($('#invExpDays').value) || 7,
-        requiresApproval: $('#invReqApp').value === '1'
-      });
+    $('#createInvBtn').onclick = async () => {
+      const res = await createKitchenInvite({ kitchenId: active.id, expiresInDays: Number($('#invExpDays').value) || 7, requiresApproval: $('#invReqApp').value === '1' });
       if(res.error){ toast(res.error); return; }
-      toast(`Davet kodu oluşturuldu: ${res.invite.code}`);
-      renderKitchenModalContent();
+      toast(`Davet kodu oluşturuldu: ${res.invite.code}`); rerender();
     };
   }
-
-  box.querySelectorAll('[data-copyinv]').forEach(b => {
-    b.onclick = () => {
-      if(navigator.clipboard) navigator.clipboard.writeText(b.dataset.copyinv);
-      toast(`Davet kodu kopyalandı: ${b.dataset.copyinv}`);
-    };
-  });
-  box.querySelectorAll('[data-copylink]').forEach(b => {
-    b.onclick = () => {
-      if(navigator.clipboard) navigator.clipboard.writeText(b.dataset.copylink);
-      toast('Davet bağlantısı kopyalandı ✓');
-    };
-  });
+  box.querySelectorAll('[data-copyinv]').forEach(b => { b.onclick = () => { if(navigator.clipboard) navigator.clipboard.writeText(b.dataset.copyinv); toast(`Davet kodu kopyalandı: ${b.dataset.copyinv}`); }; });
+  box.querySelectorAll('[data-copylink]').forEach(b => { b.onclick = () => { if(navigator.clipboard) navigator.clipboard.writeText(b.dataset.copylink); toast('Davet bağlantısı kopyalandı ✓'); }; });
   box.querySelectorAll('[data-revinv]').forEach(b => {
-    b.onclick = () => {
-      revokeKitchenInvite(b.dataset.revinv);
-      toast('Davet iptal edildi.');
-      renderKitchenModalContent();
-    };
+    b.onclick = async () => { const r = await revokeKitchenInvite(active.id, b.dataset.revinv); toast(r.error || 'Davet iptal edildi.'); rerender(); };
   });
   box.querySelectorAll('[data-mapprove]').forEach(b => {
-    b.onclick = () => {
-      updateKitchenMemberStatus(active.id, b.dataset.mapprove, 'approve');
-      toast('Üye onaylandı ✓');
-      renderKitchenModalContent();
-    };
+    b.onclick = async () => { const r = await updateKitchenMemberStatus(active.id, b.dataset.mapprove, 'approve'); toast(r.error || 'Üye onaylandı ✓'); rerender(); };
   });
   box.querySelectorAll('[data-mremove]').forEach(b => {
-    b.onclick = () => {
+    b.onclick = async () => {
       if(!confirm('Bu üyeyi mutfaktan çıkarmak istediğinize emin misiniz?')) return;
-      updateKitchenMemberStatus(active.id, b.dataset.mremove, 'remove');
-      toast('Üye mutfaktan çıkarıldı.');
-      renderKitchenModalContent();
+      const r = await updateKitchenMemberStatus(active.id, b.dataset.mremove, 'remove'); toast(r.error || 'Üye mutfaktan çıkarıldı.'); rerender();
     };
   });
 }
@@ -817,14 +742,14 @@ function initKitchen(){
 
   renderTopBarKitchenAndAuth();
 
-  // URL'de ?invite=DNV-XXXX parametresi varsa davet katılma akışını tetikle
+  // URL'de ?invite=DNV-XXXX varsa: giriş yapılmışsa katıl, yapılmamışsa kodu sakla ve giriş iste
   const params = new URLSearchParams(location.search);
   const invCode = params.get('invite');
   if(invCode){
     history.replaceState(null, '', location.pathname + location.hash);
-    const r = joinKitchenByCode(invCode);
-    if(r.error) toast(r.error);
-    else toast(r.status === 'pending' ? `${r.kitchenName} için katılım isteğiniz iletildi.` : `${r.kitchenName} mutfağına katıldınız ✓`);
-    renderTopBarKitchenAndAuth();
+    store.write('dnv_pending_invite', invCode.slice(0, 40));
+    const u = getCurrentUser();
+    if(u && !u.isGuest) consumePendingInvite();
+    else{ toast('Davete katılmak için giriş yapın veya hesap oluşturun.'); if(typeof openAuthModal === 'function') openAuthModal('login'); }
   }
 }

@@ -1,72 +1,100 @@
-# 🧊 Dolabımda Ne Var (v20)
+# 🧊 Dolabımda Ne Var (v21)
 
-**Dolabımda Ne Var**; bireylerin, çiftlerin ve ailelerin mutfak stoklarını, buzdolaplarını, kilerlerini, alışveriş listelerini ve yemek planlarını en az dokunuşla yönetebileceği, çok kullanıcılı ve çevrimdışı/çevrimiçi senkronize çalışan bir **PWA (Progressive Web App)** platformudur.
+**Dolabımda Ne Var**; bireylerin, çiftlerin ve ailelerin mutfak stoklarını, buzdolaplarını, kilerlerini, alışveriş listelerini ve yemek planlarını en az dokunuşla yönetebileceği, çok kullanıcılı ve çevrimdışı çalışabilen, cihazlar arası **periyodik eşitleme** yapan bir **PWA (Progressive Web App)** uygulamasıdır.
 
 > **Temel Felsefe:** İnsanlara yeni bir iş çıkarmak değil, zaten yaptıkları mutfak işlerini kolaylaştırmak.
+
+**Sürüm:** v21 — uygulama (`js/config.js` `APP_VERSION`), Service Worker önbelleği (`sw.js` → `dnv-v21`), Worker (`/api/health`) ve bu belge aynı sürümü gösterir; `tests/consistency.test.js` bunu denetler.
 
 ---
 
 ## ✨ Başlıca Özellikler
 
-1. **Çok Kullanıcılı Hesap & Ortak / Kişisel Mutfak Sistemi (`js/auth.js`, `js/kitchen.js`)**
-   - Herkese açık e-posta/şifre kaydı (Web Crypto SHA-256 + Salt ile güvenli özetleme), e-posta doğrulama ve şifre sıfırlama.
-   - **Ortak Mutfak:** Eşler ve aile üyeleri aynı stok, alışveriş listesi ve menüyü paylaşır.
-   - **Kişisel Mutfak:** Kullanıcıya özeldir, diğer kullanıcılar erişemez.
-   - Süreli ve onaylı **Davet Kodu (`DNV-XXXX`)** ve **Davet Bağlantısı** sistemi.
-   - **Mutfaklar Arası Ürün Aktarımı:** Miktar, birim, paket net ağırlığı ve SKT partisi korunarak mutfaklar arası ürün **Kopyalama** veya **Taşıma** (+ Aktarım Geçmişi Logu).
+1. **Hesaplar, Ortak / Kişisel Mutfak (`js/auth.js`, `js/api.js`, `js/kitchen.js`, `cloudflare/worker.js`)**
+   - Hesaplar **sunucuda (Cloudflare Worker + D1)** tutulur. Parola sunucuda **PBKDF2-SHA256 (100.000 tur, rastgele tuz)** ile saklanır; istemcide parola veya özeti **saklanmaz**.
+   - Kısa ömürlü erişim jetonu + **dönen yenileme jetonu**. Çıkış yapınca oturum sunucuda silinir; parola sıfırlanınca tüm cihazların oturumu kapanır.
+   - **E-posta doğrulama ve parola sıfırlama kodları yalnızca e-postayla gelir** (Resend API); ekranda/yanıtta gösterilmez. Kodlar sunucuda HMAC ile özetlenir, 5 yanlış denemede iptal olur.
+   - **Kimlik hiçbir zaman istemci başlığından (X-User-Id vb.) alınmaz**; her istekte oturum jetonu doğrulanır, mutfak üyeliği **sunucuda** denetlenir. Platform yöneticisi özel mutfakların içeriğini göremez.
+   - **Ortak mutfak** (eşler/aile aynı stok-liste-menüyü paylaşır) ve **kişisel mutfak**; bir hesap birden çok mutfağa katılabilir. Süreli, kullanım sınırlı, isteğe bağlı yönetici onaylı **davet kodu** (`DNV-XXXXXXXX`) ve davet bağlantısı; kodu üretmek/katılmak için e-posta doğrulaması gerekir.
+   - **Mutfaklar arası aktarım:** *Kopyala* kaynağı değiştirmez, *Taşı* kaynaktan düşer; yetersiz stokta ikisi de engellenir; birim uyuşmazlığı engellenir; hedefte aynı ürün varsa çoğaltılmaz, farklı SKT'li partiler ayrı kalır.
 
-2. **En Az Dokunuşla Kolay Ürün Ekleme (`js/scanner.js`, `js/catalog.js`)**
-   - **🧾 Market Fişi Tarama (OCR):** Fiş fotoğrafından ürünleri ve miktarları çıkarır, Türkiye market kısaltmalarıyla eşleştirir ve tek ekranda toplu onay sunar. Fişte bulunmayan bilgileri (SKT vb.) asla uydurmaz; görüntüyü sunucuda saklamaz.
-   - **🏷️ Kamera ile Barkod Okutma:** Ürün adını, markasını ve paket gramajını otomatik getirir.
-   - **📷 Ambalajdan Kamera ile SKT Okuma:** Tarihi okur ve kullanıcı onayına sunar.
-   - **⚡ Hızlı Ekleme:** Son eklenenler, sık kullanılanlar ve Türkiye market standartlarına uygun tekilleştirilmiş akıllı katalog.
+2. **Kolay Ürün Ekleme (`js/scanner.js`, `js/catalog.js`)**
+   - **🧾 Fiş tarama (cihaz içi OCR, Tesseract.js):** satırlara ayırır, katalogla eşleştirir, tek ekranda onaylatıp toplu ekler. **Fişten SKT tahmin edilmez**; satır başına isteğe bağlı SKT girilir, aynı ürünün farklı SKT'si ayrı parti olur. Fotoğraf sunucuya gönderilmez.
+   - **🏷️ Barkod:** [Open Food Facts API v3](https://openfoodfacts.github.io/openfoodfacts-server/api/) ile ad, marka, net ağırlık, ambalaj, görsel ve besin değerleri getirilir; eksik alanlar "bilgi yok" diye gösterilir; sonuçlar cihazda önbelleğe alınır; her tuş vuruşunda değil yalnızca "Sorgula"da çağrılır; **onayınız olmadan stoğa eklenmez**. Veriler Open Food Facts topluluğundan alınır (ODbL; görseller CC BY-SA) ve ekranda belirtilir.
+   - **📷 Ambalajdan SKT okuma:** tarih **adayları** etiketleriyle (SKT/TETT, üretim tarihi) listelenir; yalnızca "AA/YYYY" yazıyorsa ay sonu önerilir ve *belirsiz* işaretlenir; okunamayan/geçersiz tarih uydurulmaz — her zaman sizin seçip onaylamanız gerekir.
 
-3. **SKT Stok Partileri (FEFO) ve Buzdolabı / Kiler Ayrımı (`js/pantry.js`, `js/fridge.js`)**
-   - Aynı ürün farklı tarihlerde alındığında ayrı **Stok Partileri (Batches)** olarak tutulur.
-   - Stok düşülürken veya yemek yapıldığında **önce SKT'si en yakın olan parti (FEFO)** tüketilir.
-   - Paket sayısı ve net ağırlık (`1 Paket = 450 g`) birbirinden ayrı tutulur.
-   - **Yinelenen Ürün Kontrolü:** Mutfakta zaten bulunan bir ürün eklenirken mevcut stoğa ekleme veya yeni SKT partisi açma seçeneği sunulur.
+3. **SKT Stok Partileri (FEFO) ve Buzdolabı / Kiler (`js/pantry.js`, `js/fridge.js`)** — aynı ürünün farklı SKT'leri ayrı parti; tüketimde önce SKT'si yakın parti düşülür; alışveriş listesi stoğu izler (biten/azalan ürün otomatik girer).
 
-4. **321+ Kaliteli Tarif ve Gramaj Bazlı Stok Eşleşmesi (`data/recipes/*.json`, `js/cook.js`)**
-   - Türk mutfağı, Ara sıcaklar, İtalyan, Meksika, Doğu Asya, Fransız, Hint mutfakları ile **Fit Yemekler, Sağlıklı Kaseler, Düşük Kalorili ve Yüksek Proteinli** tarifler.
-   - Sadece ürünün varlığını değil, **tarif için yeterli gramajda bulunup bulunmadığını (`✅ Yeterli`, `⚠️ Miktarı Yetersiz`, `🛒 Eksik`)** hesaplar.
+4. **311 Tarif (`data/recipes/*.json`)** — Türk, ara sıcak, İtalyan, Meksika, Uzak Doğu, Fransız, Hint mutfakları + **43 Fit/Sağlıklı tarif** (toplam Fit/Sağlıklı etiketli 48); *Fit / Sağlıklı* filtresi çalışır. "Yemek yaptım" ekranı tarif miktarını (su bardağı, kaşık, gram, adet…) stok birimine çevirip FEFO ile düşer; **belirsiz ölçüler (demet, tutam…) otomatik çevrilmez**, miktarı siz girersiniz. Su bardağı gramajı yaklaşık değerdir ve ekranda düzeltilebilir.
 
-5. **Çevrimdışı Kullanım ve Çakışma Çözücü (`js/sync.js`, `sw.js`)**
-   - İnternet yokken yapılan tüm işlemler yerel kuyrukta (`dnv_sync_queue`) bekletilir.
-   - İki kullanıcı aynı üründe işlem yaptığında **Delta (Fark) Birleştirme** ve **Parti Koruma** stratejisiyle veri kaybı önlenir.
-
+5. **Çevrimdışı çalışma ve eşitleme (`js/sync.js`, `js/kitchen-core.js`, `sw.js`)**
+   - Stok ve alışveriş işlemleri internet yokken de çalışır; değişiklikler **işlem (op) kuyruğunda** bekler, bağlantı gelince **otomatik** gönderilir.
+   - Her işlemin benzersiz kimliği vardır: aynı işlem iki kez gelse sunucu **bir kez** uygular (idempotent). Stok değişiklikleri **fark (delta)** olarak gider; iki kişi aynı anda değiştirirse miktarlar toplanır, veri kaybolmaz. Sunucu **iyimser sürüm denetimi** ile çakışmayı tek atomik yazmada çözer.
+   - Eşitleme **30 sn'de bir yoklama** + sekme odağı/çevrimiçi olma olaylarıyla yapılır. (Gerçek zamanlı anlık itme **yoktur**; başka cihazın değişikliği en geç ~30 sn içinde görünür.)
+   - Service Worker **ağ öncelikli**: çevrimiçiyken hep güncel dosya, çevrimdışıyken önbellekten açılış; eski sürüm önbellekleri silinir.
 
 ---
 
-## ☁️ Cloudflare Workers + D1 Bulut Kurulum Rehberi (`cloudflare/` Klasörü)
+## 🚀 v21 Kurulum ve Yayın
 
-> **⚠️ Kritik İzolasyon Kuralı:** Bu proje, `RADAR` projenizle kota veya veri paylaşmaması için **tamamen ayrı bir Cloudflare hesabında**, ayrı bir D1 veritabanında ve ayrı bir Worker üzerinde çalıştırılmalıdır.
+> **İzolasyon:** Bu proje **RADAR projesinden tamamen bağımsız** Cloudflare kaynaklarında (ayrı Worker, ayrı D1) çalışmalıdır; RADAR'ın kaynaklarını/limitlerini kullanmaz.
 
-### Adım 1: Yeni Cloudflare Hesabını Açın ve Giriş Yapın
-1. Yeni/ayrı bir e-posta adresiyle ücretsiz bir Cloudflare hesabı oluşturun.
-2. Bilgisayarınızda terminal açıp Wrangler ile bu yeni hesaba giriş yapın:
-   ```bash
-   npx wrangler login
-   ```
-
-### Adım 2: D1 Veritabanını (`dnv_db`) Oluşturun
+### 1) Hazırlık
 ```bash
+npm i -g wrangler        # veya npx wrangler
 cd cloudflare
-npx wrangler d1 create dnv_db
+npx wrangler login
 ```
-Komut çıktısında verilen `database_id` değerini kopyalayın ve `cloudflare/wrangler.toml` dosyasındaki `BURAYA_YENI_D1_DATABASE_ID_YAZIN` alanına yapıştırın.
 
-### Adım 3: 11 Tabloluk Veritabanı Şemasını (`schema.sql`) Yükleyin
+### 2) D1 veritabanı
+- **Yeni kurulum:** `npx wrangler d1 create dnv_db` → çıkan `database_id`'yi `cloudflare/wrangler.toml`'a yazın → `npx wrangler d1 execute dnv_db --remote --file=./schema.sql`
+- **v20'den yükseltme (veriniz var):**
+  1. **Önce yedek alın:** `npx wrangler d1 export dnv_db --remote --output=yedek-v20.sql`
+  2. `npx wrangler d1 execute dnv_db --remote --file=./migrations/0002_v21_secure_auth_sync.sql`
+  
+  Göç; eski SHA-256 parolaları **ilk girişte sessizce PBKDF2'ye yükseltir** (kullanıcı parolasını değiştirmek zorunda kalmaz), eski düz metin oturum jetonlarını ve düz metin doğrulama/sıfırlama kodlarını **siler** (herkes bir kez yeniden giriş yapar), kullanılmayan v20 tablolarını kaldırır, eski stok/alışveriş verisini **korur** (okunurken yeni biçime çevrilir). Tüm kullanıcıların rolü `member` olur; yönetici için `PLATFORM_ADMIN_EMAILS` kullanın.
+
+### 3) Ayarlar ve gizli anahtarlar (**depoya yazılmaz**)
 ```bash
-npx wrangler d1 execute dnv_db --remote --file=./schema.sql
+# rastgele, en az 32 karakter (kod özetleri için):
+npx wrangler secret put SERVER_SECRET
+# e-posta servisi (https://resend.com — alan adınızı doğrulayın):
+npx wrangler secret put RESEND_API_KEY
 ```
+`cloudflare/wrangler.toml` içindeki gizli olmayan değişkenleri doldurun:
+- `ALLOWED_ORIGINS` — uygulamanızın yayınlandığı adres(ler) (örn. `https://kullanici.github.io`). **Boşsa hiçbir tarayıcı API'ye erişemez.**
+- `MAIL_FROM` — Resend'de doğrulanmış gönderen (örn. `Dolabımda Ne Var <noreply@alanadiniz.com>`)
+- `PLATFORM_ADMIN_EMAILS` — (isteğe bağlı) yalnızca anonim sayıları görebilen yönetici e-postaları
 
-### Adım 4: Cloudflare Worker API'sini Yayınlayın
+### 4) Yayınlayın ve bağlayın
 ```bash
-npx wrangler deploy
+npx wrangler deploy      # → https://dolabimda-ne-var-api.<alt-alan>.workers.dev
 ```
-Yayınlandığında size `https://dolabimda-ne-var-api.<alt-alan-adiniz>.workers.dev` şeklinde bir adres verilecektir.
+Adresi uygulamaya bağlamanın iki yolu: `js/config.js` içindeki `DNV_CONFIG.apiBase` (herkes için varsayılan) veya uygulamada **☁️ Senkron → Gelişmiş** (cihaz başına). Aynı ekrandaki **Bağlantıyı Test Et**, Worker'ın `secret/mail/cors` yapılandırmasını gösterir.
 
-### Adım 5: Uygulamaya Bağlayın
-1. **Dolabımda Ne Var** uygulamasını açın ve üst bardaki **☁️ Senkron** düğmesine tıklayın.
-2. **Cloudflare Worker Senkronizasyon Uç Noktası** kutusuna Worker URL adresinizi yapıştırıp **Kaydet** ve **Bağlantıyı Test Et** düğmesine basın.
+Ön yüz statik dosyadır (GitHub Pages vb.); Service Worker ve manifest nedeniyle HTTPS üzerinden sunulmalıdır.
+
+### 5) Testler
+```bash
+tests/run-all.sh        # bkz. tests/README.md
+```
+
+---
+
+## 🔒 Güvenlik Özeti
+- Parola: PBKDF2-SHA256/100k + tuz; sabit zamanlı karşılaştırma; kullanıcı yokken de aynı iş yükü (zamanlama sızıntısı yok).
+- Oturum: 1 saat erişim jetonu (30 gün yenileme jetonu) + dönen yenileme jetonu (yeniden kullanım kısa tolerans penceresiyle sınırlı); jetonlar sunucuda yalnızca SHA-256 özetiyle tutulur.
+- Hız sınırları (D1 tabanlı): kayıt, giriş (IP ve e-posta başına), kod doğrulama, parola sıfırlama, davet/katılım, mutfak oluşturma. Kod başına 5 deneme.
+- CORS izin listesi (`ALLOWED_ORIGINS`); istek gövdesi/işlem sayısı/alan uzunlukları sınırlı; sunucu hataları ayrıntı sızdırmaz; tüm SQL parametrelidir.
+- Tarayıcı: Content-Security-Policy; Tesseract betiği sürüm sabitli + SRI.
+- Gizli anahtarlar yalnızca Worker'da (`wrangler secret`); istemci kodunda anahtar yoktur (`tests/consistency.test.js` taramasıyla denetlenir).
+
+## ⚠️ Bilinen Sınırlar (dürüst liste)
+- **Gerçek zamanlı itme yok:** eşitleme 30 sn yoklama + olay tetikli.
+- **Özel tarifler ve favoriler** cihaza yereldir (hesaba eşitlenmez). **Mutfaklar arası aktarım geçmişi** yereldir.
+- Aktarım iki mutfağa ayrı ayrı işlenir (iki ayrı eşitleme); biri başarısız olursa diğeri yine de gider, kuyrukta yeniden denenir ama tek atomik işlem değildir.
+- Mutfak silme uç noktası yoktur (yalnızca ayrılma/üye çıkarma).
+- Guest (hesapsız) modda ortak mutfak kurulamaz; yerel ortak mutfaklar hesapla giriş yapınca görünmez (veri cihazda durur, hesapsız moda dönünce yeniden görünür).
+- Tesseract'ın çalışan betiği, çekirdeği ve Türkçe dil verisi CDN'den iner (ilk kullanımda internet gerekir; SRI yalnızca ana betiği kapsar). OCR doğruluğu fotoğraf kalitesine bağlıdır; sonuçlar her zaman sizin onayınıza sunulur.
+- Open Food Facts verisi topluluk kaynaklıdır; eksik/hatalı olabilir. Tarayıcıdan özel `User-Agent` gönderilemez.
+- Besin değerleri, kaloriler ve fiyatlar tahminidir.

@@ -1,305 +1,343 @@
-/* Çevrimdışı İşlem Kuyruğu, Delta (Fark) Tabanlı Eşitleme ve Çakışma Çözücü (v19)
- * - İnternet yokken (veya bulut uç noktası henüz bağlanmamışken) yapılan tüm stok ekleme, azaltma,
- *   parti/SKT güncelleme, alışveriş listesi ve mutfaklar arası aktarım işlemleri cihazda kuyruğa (dnv_sync_queue) alınır.
- * - İki kullanıcı aynı üründe eş zamanlı işlem yaparsa veri kaybı yaşanmaması için "Son Yazan Ezer" yerine
- *   "Delta (Fark: +1 L, -250 g) Birleştirme" ve "Parti Bazlı (Batch-Level) CRDT" stratejisi uygulanır.
- * - İnternet geldiğinde (veya Cloudflare Worker URL'si tanımlandığında) kuyruk otomatik eşitlenir.
+/* Senkronizasyon motoru (v21) — TEK protokol: js/kitchen-core.js işlemleri ↔ POST /api/kitchens/:id/sync
+ *
+ * Mantık ("taban + kuyruk"):
+ *   base  = sunucudan gelen son kesinleşmiş mutfak durumu (dnv_sbase__<mutfak>)
+ *   queue = henüz sunucuya ulaşmamış yerel işlemler          (dnv_squeue__<mutfak>)
+ *   yerelde görünen durum = replay(base, queue)
+ * Yerel her kayıt (savePantry/saveShop/saveMenus) → trackKitchenChange() → fark (diff) işlemlere dönüşür, kuyruğa eklenir.
+ * İnternet varken kuyruk gönderilir; sunucu kabul ettiği (acked) işlemleri kuyruktan siler, reddedilenleri günlüğe yazar,
+ * başarısız olanları KUYRUKTA tutar (kaybolmaz). Her işlemin opId'si vardır; aynı işlem iki kez gönderilse sunucu bir kez uygular.
+ * Stok değişiklikleri FARK (delta) olarak gider → iki kullanıcı aynı anda değiştirse veri kaybı olmaz.
  */
-const SYNC_QUEUE_KEY = 'dnv_sync_queue';
 const SYNC_STATE_KEY = 'dnv_sync_state';
+const SYNC_POLL_MS = 30000;
+const SYNC_BATCH = 100;
 
-let isSyncing = false;
+const syncBusy = {};          // mutfak → eşitleme sürüyor mu
+const syncInFlight = new Set();   // gönderimdeki opId'ler (bunlara dokunulmaz / birleştirilmez)
+let syncFlushTimer = null;
+let syncLoopTimer = null;
+let syncBackoffUntil = 0;
+let syncLastError = '';
+let syncAccessLostNotified = {};
 
-function getSyncQueue(){
-  const q = store.read(SYNC_QUEUE_KEY, []);
-  return Array.isArray(q) ? q : [];
-}
-
-function saveSyncQueue(q){
-  return store.write(SYNC_QUEUE_KEY, q);
-}
+const baseKey  = kid => `dnv_sbase__${kid}`;
+const queueKey = kid => `dnv_squeue__${kid}`;
+const rejKey   = kid => `dnv_srej__${kid}`;
 
 function getSyncState(){
-  return store.read(SYNC_STATE_KEY, {
-    apiUrl: '', // En son aşamada Cloudflare Worker URL'si buraya bağlanacak
-    lastSyncedAt: null,
-    conflictCount: 0
-  });
+  const st = store.read(SYNC_STATE_KEY, null);
+  return Object.assign({ apiUrl:'', lastSyncedAt:null }, (st && typeof st === 'object') ? st : {});
 }
+function saveSyncState(st){ return store.write(SYNC_STATE_KEY, st); }
 
-function saveSyncState(st){
-  return store.write(SYNC_STATE_KEY, st);
+function readBase(kid){
+  const b = store.read(baseKey(kid), null);
+  if(b && typeof b === 'object' && b.state) return { rev: Number.isInteger(b.rev) ? b.rev : -1, state: DNVCore.normalizeState(b.state), at: b.at || 0 };
+  return { rev: -1, state: DNVCore.emptyState(), at: 0 };
 }
+function writeBase(kid, b){ store.write(baseKey(kid), b); }
+function readQueue(kid){ const q = store.read(queueKey(kid), []); return Array.isArray(q) ? q : []; }
+function writeQueue(kid, q){ store.write(queueKey(kid), q); }
+function readRejected(kid){ const r = store.read(rejKey(kid), []); return Array.isArray(r) ? r : []; }
 
-/* Yeni bir mutfak işlemini (Delta veya Parti işlemi) çevrimdışı kuyruğa ekle */
-function enqueueSyncMutation({ operation, entityType, entityId, payload }){
-  const user = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
-  const kitchenId = typeof getActiveKitchenId === 'function' ? getActiveKitchenId() : 'k-personal-default';
-  const q = getSyncQueue();
+function isRemoteKitchen(kid){
+  const k = getAllKitchens().find(x => x.id === kid);
+  return !!(k && k.remote);
+}
+function remoteKitchensForUser(){
+  const u = getCurrentUser();
+  if(!u || u.isGuest) return [];
+  return getUserAccessibleKitchens(u.id).filter(k => k.remote && !k.accessLost);
+}
+function pendingCountFor(kid){ return readQueue(kid).length; }
+function totalPending(){ return remoteKitchensForUser().reduce((n, k) => n + pendingCountFor(k.id), 0); }
 
-  // Eğer kuyrukta aynı ürün için bekleyen bir DELTA_QTY varsa, deltaları birleştir (kompakt kuyruk)
-  if(operation === 'DELTA_QTY' && q.length){
-    const prev = q.find(m =>
-      !m.synced &&
-      m.kitchenId === kitchenId &&
-      m.operation === 'DELTA_QTY' &&
-      m.entityId === entityId
-    );
-    if(prev){
-      prev.payload.delta = Math.round(((Number(prev.payload.delta) || 0) + (Number(payload.delta) || 0)) * 1000) / 1000;
-      prev.payload.updatedAt = new Date().toISOString();
-      if(prev.payload.delta === 0){
-        // Artış ve azalış birbirini sıfırladıysa kuyruktan çıkar
-        saveSyncQueue(q.filter(x => x.id !== prev.id));
-      }else{
-        saveSyncQueue(q);
-      }
-      renderSyncBadge();
-      return;
-    }
-  }
-
-  const mutation = {
-    id: 'mut-' + uid(),
-    kitchenId,
-    userId: user ? user.id : 'u-local-owner',
-    userName: user ? user.displayName : 'Kullanıcı',
-    operation,    // 'DELTA_QTY' | 'ADD_ITEM' | 'REMOVE_ITEM' | 'UPDATE_BATCH' | 'SHOP_TOGGLE' | 'TRANSFER'
-    entityType,   // 'pantry' | 'shop' | 'menu' | 'transfer'
-    entityId: String(entityId || ''),
-    payload: payload || {},
-    clientTimestamp: new Date().toISOString(),
-    synced: false
+/* ---------- yerel veri ↔ kanonik durum ---------- */
+function readLocalKitchen(kid){
+  const arr = v => Array.isArray(v) ? v : [];
+  return {
+    pantry: arr(store.read(kitchenScopedKey(KEYS.pantry, kid), [])).map(makePantryItem).filter(p => p.name),
+    shop:   arr(store.read(kitchenScopedKey(KEYS.shop, kid), [])),
+    menus:  arr(store.read(kitchenScopedKey(KEYS.menus, kid), []))
   };
-
-  q.push(mutation);
-  // Kuyruğu en fazla 500 işlemde tut
-  saveSyncQueue(q.slice(-500));
-  renderSyncBadge();
-
-  if(navigator.onLine){
-    flushSyncQueue();
-  }
+}
+function toCanonical(local){
+  const keyById = new Map(local.pantry.map(p => [p.id, DNVCore.normKey(p.name)]));
+  return DNVCore.normalizeState({
+    items: local.pantry,
+    shop: local.shop.map(s => Object.assign({}, s, { pantryKey: s.pantryId && keyById.get(s.pantryId) ? keyById.get(s.pantryId) : '' })),
+    menus: local.menus
+  });
 }
 
-/* İki kullanıcının aynı üründe eş zamanlı yaptığı işlemleri veri kaybı olmadan birleştiren Çakışma Çözücü */
-function resolveConcurrentInventoryConflict(localItem, remoteItem, pendingMutations = []){
-  if(!remoteItem) return localItem;
-  if(!localItem) return remoteItem;
+/* Sunucu/kuyruk durumunu yerel depoya (ve açık mutfaksa belleğe) yazar. Yerel kayıt kancasını TETİKLEMEZ. */
+function applyCanonicalToLocal(kid, canon){
+  const items = canon.items.map(it => makePantryItem(Object.assign({}, it)));
+  const keyToId = new Map(items.map(p => [DNVCore.normKey(p.name), p.id]));
+  const shopList = canon.shop.map(e => ({ id:e.id, name:e.name, cat:e.cat, pantryId: e.pantryKey ? (keyToId.get(e.pantryKey) || null) : null, auto:!!e.auto, reason:e.reason || '', done:!!e.done }));
+  const menuList = canon.menus.map(m => Object.assign({}, m));
 
-  const merged = makePantryItem({
-    ...remoteItem,
-    storage: localItem.storage || remoteItem.storage,
-    min: localItem.min ?? remoteItem.min,
-    full: Math.max(localItem.full || 1, remoteItem.full || 1)
-  });
+  const before = JSON.stringify(toCanonical({ pantry: store.read(kitchenScopedKey(KEYS.pantry, kid), []).map(makePantryItem), shop: store.read(kitchenScopedKey(KEYS.shop, kid), []), menus: store.read(kitchenScopedKey(KEYS.menus, kid), []) }));
+  store.write(kitchenScopedKey(KEYS.pantry, kid), items);
+  store.write(kitchenScopedKey(KEYS.shop, kid), shopList);
+  store.write(kitchenScopedKey(KEYS.menus, kid), menuList);
+  store.write(kitchenScopedKey(KEYS.fridge, kid), items.filter(p => p.qty > 0).map(p => p.name));
+  const changed = before !== JSON.stringify(DNVCore.normalizeState(canon));
 
-  // 1. Parti (Batch) Bazlı Birleştirme: Her iki cihazda eklenen farklı SKT partilerini koru
-  const batchMap = new Map();
-  (remoteItem.batches || []).forEach(b => batchMap.set(b.id, { ...b }));
-  (localItem.batches || []).forEach(b => {
-    if(!batchMap.has(b.id)){
-      batchMap.set(b.id, { ...b });
-    }else{
-      // Aynı partide değişiklik varsa en güncel zaman damgalı olanı baz al
-      const rb = batchMap.get(b.id);
-      if((b.updatedAt || b.addedAt || '') >= (rb.updatedAt || rb.addedAt || '')){
-        batchMap.set(b.id, { ...b });
-      }
-    }
-  });
-  merged.batches = sortBatchesFEFO([...batchMap.values()]);
-  recalcItemFromBatches(merged);
-
-  // 2. Bekleyen DELTA_QTY (Stok artırma/azaltma) işlemlerini birleşik stok üzerine uygula
-  const itemDeltas = pendingMutations.filter(m => m.entityId === localItem.id && m.operation === 'DELTA_QTY' && !m.synced);
-  for(const d of itemDeltas){
-    const deltaVal = Number(d.payload.delta) || 0;
-    if(deltaVal !== 0){
-      const nextQty = Math.max(0, Math.round((merged.qty + deltaVal) * 1000) / 1000);
-      // FEFO sırasıyla partilere yansıt
-      if(deltaVal < 0){
-        let toDeduct = Math.abs(deltaVal);
-        for(const b of merged.batches){
-          if(toDeduct <= 0) break;
-          const take = Math.min(b.qty, toDeduct);
-          b.qty = Math.round((b.qty - take) * 1000) / 1000;
-          toDeduct = Math.round((toDeduct - take) * 1000) / 1000;
-        }
-      }else if(merged.batches.length){
-        merged.batches[merged.batches.length - 1].qty = Math.round((merged.batches[merged.batches.length - 1].qty + deltaVal) * 1000) / 1000;
-      }else{
-        merged.batches.push({
-          id: 'b-' + uid(),
-          qty: nextQty,
-          pkgCount: merged.unit === 'paket' ? nextQty : 0,
-          netWeight: merged.netWeight || 0,
-          netUnit: merged.netUnit || 'g',
-          expiryDate: '',
-          dateType: merged.dateType || 'SKT',
-          addedAt: today()
-        });
-      }
-      recalcItemFromBatches(merged);
-    }
-  }
-  return merged;
-}
-
-/* İnternet geldiğinde bekleyen işlemleri bulut API'si ile eşitle */
-async function flushSyncQueue(){
-  if(isSyncing || !navigator.onLine) return;
-  const st = getSyncState();
-  const q = getSyncQueue();
-  const pending = q.filter(m => !m.synced);
-  if(!pending.length){
-    renderSyncBadge();
-    return;
-  }
-
-  // Eğer Cloudflare Worker API URL'si tanımlanmışsa gerçek HTTP POST gönder
-  if(st.apiUrl){
-    isSyncing = true;
-    renderSyncBadge();
-    try{
-      const session = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
-      const res = await fetch(`${st.apiUrl.replace(/\/$/, '')}/api/sync`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          ...(session && session.token ? { 'Authorization': `Bearer ${session.token}` } : {})
-        },
-        body: JSON.stringify({
-          kitchenId: typeof getActiveKitchenId === 'function' ? getActiveKitchenId() : null,
-          mutations: pending,
-          lastSyncedAt: st.lastSyncedAt
-        })
+  if(kid === getActiveKitchenId()){
+    // Açık pencerelerdeki nesne başvuruları bozulmasın diye diziler yerinde güncellenir
+    const reconcile = (target, source) => {
+      const byId = new Map(target.map(t => [t.id, t]));
+      const out = source.map(s => {
+        const ex = byId.get(s.id);
+        if(!ex) return s;
+        Object.keys(ex).forEach(k => delete ex[k]);
+        return Object.assign(ex, s);
       });
-      if(res.ok){
-        const data = await res.json();
-        // Kuyruktaki işlemleri eşitlendi olarak işaretle
-        const syncedIds = new Set(pending.map(m => m.id));
-        const remaining = getSyncQueue().filter(m => !syncedIds.has(m.id));
-        saveSyncQueue(remaining);
-        st.lastSyncedAt = new Date().toISOString();
-        saveSyncState(st);
-        if(data && Array.isArray(data.remotePantry)){
-          pantry = data.remotePantry.map(rp => {
-            const loc = pantry.find(lp => lp.id === rp.id || normIng(lp.name) === normIng(rp.name));
-            return loc ? resolveConcurrentInventoryConflict(loc, rp, []) : makePantryItem(rp);
-          });
-          savePantry();
-          syncFridge();
-          if(typeof refreshPantryViews === 'function') refreshPantryViews();
-        }
-      }
-    }catch(e){
-      // Bağlantı hatasında işlemler kuyrukta güvenle beklemeye devam eder
-    }finally{
-      isSyncing = false;
-      renderSyncBadge();
+      target.length = 0; out.forEach(o => target.push(o));
+    };
+    reconcile(pantry, items); reconcile(shop, shopList); reconcile(menus, menuList);
+    fridge = pantry.filter(p => p.qty > 0).map(p => p.name);
+    if(changed){
+      if(typeof refreshPantryViews === 'function') refreshPantryViews();
+      if(typeof renderSaved === 'function') renderSaved();
+      if(typeof renderMenuItems === 'function') renderMenuItems();
     }
-  }else{
-    // Yerel Çoklu-Sekme (BroadcastChannel / Storage Event) Eşitlemesi:
-    // Aynı tarayıcıda veya yerel ağda açık diğer sekmelerle anında eşitle
-    st.lastSyncedAt = new Date().toISOString();
-    saveSyncState(st);
+  }
+  return changed;
+}
+
+function rebuildLocalFromBase(kid){
+  return applyCanonicalToLocal(kid, DNVCore.replay(readBase(kid).state, readQueue(kid)));
+}
+
+/* ---------- yerel değişikliği işleme çevir ---------- */
+function appendOps(kid, ops){
+  const q = readQueue(kid);
+  const now = Date.now();
+  ops.forEach(op => {
+    op.ts = now;
+    if(op.type === 'batch.delta'){
+      const same = q.find(o => !syncInFlight.has(o.opId) && o.type === 'batch.delta' && o.key === op.key && o.batchId === op.batchId);
+      if(same){
+        same.delta = DNVCore.r3(same.delta + op.delta);
+        if(op.batch) same.batch = op.batch;
+        if(same.delta === 0) q.splice(q.indexOf(same), 1);
+        return;
+      }
+      const add = q.find(o => !syncInFlight.has(o.opId) && o.type === 'batch.add' && o.key === op.key && o.batch && o.batch.id === op.batchId);
+      if(add){                                   // henüz gönderilmemiş parti eklemesine eklenen/düşülen miktarı doğrudan işle
+        add.batch.qty = DNVCore.r3(add.batch.qty + op.delta);
+        if(add.batch.qty <= 0) q.splice(q.indexOf(add), 1);
+        return;
+      }
+    }
+    if(op.type === 'menu.set'){
+      const same = q.find(o => !syncInFlight.has(o.opId) && o.type === 'menu.set' && o.menu && o.menu.id === op.menu.id);
+      if(same){ same.menu = op.menu; return; }
+    }
+    q.push(op);
+  });
+  writeQueue(kid, q.slice(-2000));
+}
+
+function trackKitchenChange(kid){
+  kid = kid || (typeof getActiveKitchenId === 'function' ? getActiveKitchenId() : null);
+  if(!kid || !isRemoteKitchen(kid)) return;
+  try{
+    const expected = DNVCore.replay(readBase(kid).state, readQueue(kid));
+    const current = toCanonical(readLocalKitchen(kid));
+    const ops = DNVCore.diffStates(expected, current);
+    if(!ops.length) return;
+    appendOps(kid, ops);
     renderSyncBadge();
+    scheduleSync(800);
+  }catch(e){ console.error('trackKitchenChange', e); }
+}
+
+/* ---------- gönderim ---------- */
+function stripOp(o){
+  const c = Object.assign({}, o); delete c.sent; return c;
+}
+
+async function syncKitchenNow(kid){
+  if(syncBusy[kid] || !navigator.onLine || !apiEnabled()) return { ok:false, skipped:true };
+  const user = getCurrentUser();
+  if(!user || user.isGuest || !isRemoteKitchen(kid)) return { ok:false, skipped:true };
+  syncBusy[kid] = true; renderSyncBadge();
+  try{
+    for(let round = 0; round < 25; round++){
+      const base = readBase(kid);
+      // Geçersiz biçimli yerel işlemleri (bozuk veri) sunucuya gitmeden ayıkla ve günlüğe yaz — sessizce kaybolmasın
+      let queue = readQueue(kid);
+      const bad = queue.filter(o => DNVCore.validateOp(o).error);
+      if(bad.length){
+        logRejected(kid, bad.map(o => ({ opId:o.opId, error:'Yerelde geçersiz işlem' })), bad);
+        queue = queue.filter(o => !DNVCore.validateOp(o).error); writeQueue(kid, queue);
+      }
+      const batch = queue.slice(0, SYNC_BATCH);
+      batch.forEach(o => syncInFlight.add(o.opId));
+      let data;
+      try{
+        data = await apiRequest(`/api/kitchens/${encodeURIComponent(kid)}/sync`, { method:'POST', body:{ rev: base.rev, ops: batch.map(stripOp) } });
+      }catch(e){
+        batch.forEach(o => syncInFlight.delete(o.opId));
+        return handleSyncError(kid, e);
+      }
+      batch.forEach(o => syncInFlight.delete(o.opId));
+
+      const acked = new Set(data.acked || []);
+      const rejected = Array.isArray(data.rejected) ? data.rejected : [];
+      const done = new Set([...acked, ...rejected.map(r => r.opId)]);
+      queue = readQueue(kid).filter(o => !done.has(o.opId));     // gönderim sırasında eklenen yeni işlemler korunur
+      writeQueue(kid, queue);
+      if(rejected.length) logRejected(kid, rejected, batch);
+      writeBase(kid, { rev: data.rev, state: data.state ? DNVCore.normalizeState(data.state) : base.state, at: Date.now() });
+      rebuildLocalFromBase(kid);
+      if(!queue.length || (!acked.size && !rejected.length)) break;
+    }
+    const st = getSyncState(); st.lastSyncedAt = new Date().toISOString(); saveSyncState(st);
+    syncLastError = '';
+    return { ok:true };
+  }finally{
+    syncBusy[kid] = false; renderSyncBadge();
   }
 }
 
-/* Üst bardaki çevrimdışı/senkronizasyon durum rozetini güncelle */
-function renderSyncBadge(){
-  const btn = $('#syncStatusBtn');
-  if(!btn) return;
-  const pendingCount = getSyncQueue().filter(m => !m.synced).length;
-  const online = navigator.onLine;
-  if(!online){
-    btn.textContent = `📴 Çevrimdışı (${pendingCount})`;
-    btn.title = 'İnternet yok. İşlemler cihazda bekletiliyor, bağlantı gelince otomatik eşitlenecek.';
-  }else if(isSyncing){
-    btn.textContent = '🔄 Eşitleniyor...';
-  }else if(pendingCount > 0){
-    btn.textContent = `☁️ ${pendingCount} işlem hazır`;
-    btn.title = 'Bekleyen çevrimdışı işlemler ve senkronizasyon durumu';
-  }else{
-    btn.textContent = '☁️ Senkron';
-    btn.title = 'Tüm veriler güncel';
+function logRejected(kid, rejected, sentOps){
+  const log = readRejected(kid);
+  rejected.forEach(r => {
+    const op = (sentOps || []).find(o => o.opId === r.opId) || {};
+    log.unshift({ opId:r.opId, type:op.type || '', error:r.error || 'Reddedildi', at:new Date().toISOString() });
+  });
+  store.write(rejKey(kid), log.slice(0, 50));
+  if(typeof toast === 'function') toast(`${rejected.length} işlem sunucu tarafından reddedildi (Senkron ekranında ayrıntı var).`);
+}
+
+function handleSyncError(kid, e){
+  if(e && e.offline){ syncLastError = 'offline'; return { ok:false, offline:true }; }
+  syncLastError = (e && e.message) || 'Hata';
+  if(e && e.status === 401){ return { ok:false, auth:true }; }                 // oturumu api.js ele alır
+  if(e && e.status === 403){
+    const all = getAllKitchens(); const k = all.find(x => x.id === kid);
+    if(k && !syncAccessLostNotified[kid]){
+      syncAccessLostNotified[kid] = true;
+      toast(`"${k.name}" mutfağına erişiminiz kalmamış görünüyor. Bekleyen işlemler cihazda saklanıyor.`);
+      if(typeof refreshKitchensFromServer === 'function') refreshKitchensFromServer().catch(() => {});
+    }
+    return { ok:false, forbidden:true };
   }
+  if(e && (e.status === 429 || e.status === 409 || e.status >= 500)) syncBackoffUntil = Date.now() + 15000;
+  return { ok:false, error:syncLastError };
+}
+
+async function syncAllKitchens(){
+  if(!navigator.onLine || !apiEnabled() || Date.now() < syncBackoffUntil) return;
+  const user = getCurrentUser(); if(!user || user.isGuest) return;
+  const act = getActiveKitchenId();
+  const list = remoteKitchensForUser().sort((a, b) => (a.id === act ? -1 : 0) - (b.id === act ? -1 : 0));
+  for(const k of list) await syncKitchenNow(k.id);
+  renderSyncBadge();
+}
+
+function scheduleSync(ms = 800){
+  clearTimeout(syncFlushTimer);
+  syncFlushTimer = setTimeout(() => { syncAllKitchens().catch(() => {}); }, ms);
+}
+
+function startSyncLoop(){
+  clearInterval(syncLoopTimer);
+  syncLoopTimer = setInterval(() => { if(!document.hidden) syncAllKitchens().catch(() => {}); }, SYNC_POLL_MS);
+}
+
+/* ---------- arayüz ---------- */
+function renderSyncBadge(){
+  const btn = $('#syncStatusBtn'); if(!btn) return;
+  const user = getCurrentUser();
+  const pending = totalPending();
+  const busy = Object.values(syncBusy).some(Boolean);
+  if(!user || user.isGuest){
+    btn.textContent = '💾 Yerel'; btn.title = 'Veriler yalnızca bu cihazda. Cihazlar arası eşitleme için hesap açın.'; return;
+  }
+  if(!navigator.onLine){ btn.textContent = `📴 Çevrimdışı${pending ? ` (${pending})` : ''}`; btn.title = 'İnternet yok. İşlemler cihazda bekliyor, bağlantı gelince otomatik gönderilecek.'; return; }
+  if(busy){ btn.textContent = '🔄 Eşitleniyor...'; return; }
+  if(pending){ btn.textContent = `☁️ ${pending} bekliyor`; btn.title = syncLastError ? 'Son deneme: ' + syncLastError : 'Gönderilmeyi bekleyen işlemler var.'; return; }
+  btn.textContent = '☁️ Güncel'; btn.title = 'Tüm veriler eşitlendi.';
 }
 
 function openSyncModal(){
   const box = $('#syncBody'); if(!box) return;
-  const q = getSyncQueue();
   const st = getSyncState();
-  const online = navigator.onLine;
-
+  const user = getCurrentUser();
+  const logged = user && !user.isGuest;
+  const ks = logged ? remoteKitchensForUser() : [];
+  const rows = ks.map(k => {
+    const q = readQueue(k.id), rej = readRejected(k.id);
+    return `<div class="p-row"><div class="p-main"><b>${esc(k.name)}</b>
+      <div class="p-sub">Bekleyen işlem: <b>${q.length}</b> · Sunucu sürümü: ${readBase(k.id).rev}${rej.length ? ` · <span style="color:var(--danger)">${rej.length} reddedilen</span>` : ''}</div>
+      ${rej.slice(0, 3).map(r => `<div class="p-sub">⚠️ ${esc(r.type)}: ${esc(r.error)}</div>`).join('')}</div>
+      <span class="st ${q.length ? 'st-batch' : 'st-ok'}">${q.length ? '⏳ Kuyrukta' : '✓ Güncel'}</span></div>`;
+  }).join('');
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">☁️ Senkronizasyon &amp; Çevrimdışı İşlem Kuyruğu</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">☁️ Senkronizasyon &amp; Çevrimdışı Kuyruk</h2>
     <p class="muted" style="margin-bottom:12px">
-      İnternet yokken yaptığınız ürün ekleme, stok düşme ve alışveriş listesi işlemleri cihazınızda güvenle bekletilir.
-      İki kişi aynı üründe işlem yaptığında <b>Delta (Fark) Birleştirme</b> ve <b>Parti (SKT) Koruma</b> stratejisiyle veri kaybı önlenir.
+      İnternet yokken yaptığınız stok ve alışveriş değişiklikleri cihazda saklanır, bağlantı gelince <b>otomatik</b> gönderilir.
+      Aynı işlem iki kez gönderilse bile sunucu bir kez uygular; iki kişi aynı ürünü değiştirirse miktarlar toplanır (veri kaybı olmaz).
     </p>
-
     <div class="card pad" style="background:var(--soft);margin-bottom:14px">
       <div class="row spread">
         <div>
-          <b>Bağlantı Durumu:</b> ${online ? '<span class="st st-ok">🟢 Çevrimiçi</span>' : '<span class="st st-warn">🟠 Çevrimdışı (Yerel Kuyruk Aktif)</span>'}
-          <div class="muted" style="margin-top:4px">Son Eşitleme: <b>${st.lastSyncedAt ? new Date(st.lastSyncedAt).toLocaleString('tr-TR') : 'Yerel Mod (Anlık)'}</b></div>
+          <b>Bağlantı:</b> ${navigator.onLine ? '<span class="st st-ok">🟢 Çevrimiçi</span>' : '<span class="st st-warn">🟠 Çevrimdışı</span>'}
+          <div class="muted" style="margin-top:4px">Hesap: <b>${logged ? esc(user.email) : 'Giriş yapılmadı (yerel mod)'}</b></div>
+          <div class="muted">Son başarılı eşitleme: <b>${st.lastSyncedAt ? new Date(st.lastSyncedAt).toLocaleString('tr-TR') : '—'}</b></div>
+          ${syncLastError && syncLastError !== 'offline' ? `<div style="color:var(--danger);font-size:12px">Son hata: ${esc(syncLastError)}</div>` : ''}
         </div>
-        <div class="row">
-          <button type="button" class="btn sm" id="syncNowBtn">🔄 Şimdi Eşitle</button>
-          ${q.length ? '<button type="button" class="btn ghost sm" id="syncClearQueueBtn">Kuyruğu Temizle</button>' : ''}
-        </div>
+        <div class="row"><button type="button" class="btn sm" id="syncNowBtn" ${logged ? '' : 'disabled'}>🔄 Şimdi Eşitle</button></div>
       </div>
     </div>
-
+    ${logged ? `<div class="card pad" style="margin-bottom:14px"><b>🏠 Mutfaklar</b><div style="margin-top:8px">${rows || '<p class="muted">Eşitlenecek mutfak yok.</p>'}</div></div>` : `
     <div class="card pad" style="margin-bottom:14px">
-      <b>⚙️ Bulut Sunucu (Cloudflare Worker + D1) Bağlantısı</b>
-      <p class="muted" style="margin:4px 0 8px">Cloudflare Worker API adresinizi girdiğinizde tüm mutfaklarınız bulut üzerinden gerçek zamanlı eşitlenir.</p>
+      <b>Hesap gerekli</b>
+      <p class="muted" style="margin:4px 0 8px">Cihazlar arası eşitleme ve ortak mutfaklar için önce giriş yapın veya hesap oluşturun.</p>
+      <button type="button" class="btn sm" id="syncGoAuthBtn">👤 Giriş / Kayıt</button>
+    </div>`}
+    <details class="card pad">
+      <summary style="cursor:pointer;font-weight:700">⚙️ Gelişmiş: Bulut sunucu adresi</summary>
+      <p class="muted" style="margin:6px 0 8px">Kendi Cloudflare Worker adresinizi girin (örn. https://dolabimda-ne-var-api.kullanici.workers.dev). Gizli anahtarlar istemciye asla girilmez.</p>
       <div class="add-row">
-        <input id="syncApiUrlInp" value="${esc(st.apiUrl || '')}" placeholder="Örn: https://dnv-api.kullanici.workers.dev">
+        <input id="syncApiUrlInp" value="${esc(st.apiUrl || '')}" placeholder="${esc(DNV_CONFIG.apiBase || 'https://...workers.dev')}">
         <button type="button" class="btn ghost sm" id="syncSaveApiBtn">Kaydet</button>
+        <button type="button" class="btn ghost sm" id="syncTestApiBtn">Bağlantıyı Test Et</button>
       </div>
-    </div>
-
-    <div class="card pad">
-      <b>📋 Son İşlem Günlüğü / Kuyruk (${q.length})</b>
-      ${q.length ? `
-        <div style="max-height:220px;overflow-y:auto;margin-top:8px">
-          ${[...q].reverse().slice(0, 25).map(m => `
-            <div class="p-row">
-              <div class="p-main">
-                <b>${esc(m.operation)}</b> · <small>${esc(m.payload.name || m.entityId)}</small>
-                ${m.payload.delta !== undefined ? `<span class="badge">${m.payload.delta > 0 ? '+' : ''}${num(m.payload.delta)} ${esc(m.payload.unit || '')}</span>` : ''}
-                <div class="p-sub">${esc(m.userName)} · ${esc(new Date(m.clientTimestamp).toLocaleTimeString('tr-TR'))}</div>
-              </div>
-              <span class="st ${m.synced ? 'st-ok' : 'st-batch'}">${m.synced ? '✓ Eşitlendi' : '⏳ Kuyrukta'}</span>
-            </div>`).join('')}
-        </div>` : '<p class="muted" style="margin-top:6px">Bekleyen işlem yok.</p>'}
-    </div>`;
-
+      <div id="syncApiMsg" class="muted" style="margin-top:6px"></div>
+    </details>`;
   openModal('syncModal');
 
-  $('#syncNowBtn').onclick = async () => {
-    await flushSyncQueue();
-    toast('Senkronizasyon kontrol edildi ✓');
+  if($('#syncNowBtn')) $('#syncNowBtn').onclick = async () => {
+    syncBackoffUntil = 0;
+    await syncAllKitchens();
+    toast(syncLastError && syncLastError !== 'offline' ? 'Eşitleme tamamlanamadı: ' + syncLastError : 'Eşitleme kontrol edildi ✓');
     openSyncModal();
   };
-  if($('#syncClearQueueBtn')){
-    $('#syncClearQueueBtn').onclick = () => {
-      saveSyncQueue([]);
-      renderSyncBadge();
-      openSyncModal();
-      toast('İşlem kuyruğu temizlendi.');
-    };
-  }
+  if($('#syncGoAuthBtn')) $('#syncGoAuthBtn').onclick = () => { closeModal('syncModal'); openAuthModal('auto'); };
   $('#syncSaveApiBtn').onclick = () => {
-    st.apiUrl = $('#syncApiUrlInp').value.trim();
-    saveSyncState(st);
-    toast(st.apiUrl ? 'Bulut API adresi kaydedildi ✓' : 'Yerel çalışma moduna geçildi.');
-    flushSyncQueue();
+    const v = $('#syncApiUrlInp').value.trim();
+    if(v && !/^https:\/\/[^\s/]+(\/.*)?$/i.test(v) && !/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/.*)?$/i.test(v)){
+      $('#syncApiMsg').textContent = 'Adres https:// ile başlamalıdır.'; return;
+    }
+    const s = getSyncState(); s.apiUrl = v.replace(/\/+$/, ''); saveSyncState(s);
+    toast(s.apiUrl ? 'Bulut adresi kaydedildi ✓' : 'Varsayılan adres kullanılacak.');
     openSyncModal();
+  };
+  $('#syncTestApiBtn').onclick = async () => {
+    const msg = $('#syncApiMsg'); msg.textContent = 'Test ediliyor...';
+    try{
+      const base = ($('#syncApiUrlInp').value.trim() || getApiBase()).replace(/\/+$/, '');
+      const r = await fetch(base + '/api/health', { cache:'no-store' });
+      const d = await r.json();
+      msg.textContent = d && d.ok ? `✅ Bağlandı (sürüm ${d.version}). ${d.configured && d.configured.mail ? '' : '⚠️ E-posta servisi yapılandırılmamış. '}${d.configured && d.configured.cors ? '' : '⚠️ ALLOWED_ORIGINS boş.'}` : '❌ Beklenmeyen yanıt.';
+    }catch(e){ msg.textContent = '❌ Ulaşılamadı (adres, CORS veya internet).'; }
   };
 }
 
@@ -310,22 +348,29 @@ function initSync(){
 
   addEventListener('online', () => {
     renderSyncBadge();
-    toast('İnternet bağlantısı geldi. Bekleyen işlemler eşitleniyor...');
-    flushSyncQueue();
+    if(totalPending()) toast('İnternet geldi. Bekleyen işlemler gönderiliyor...');
+    syncBackoffUntil = 0; scheduleSync(300);
   });
   addEventListener('offline', () => {
     renderSyncBadge();
-    toast('Çevrimdışı mod: İşlemleriniz cihazda güvenle kaydediliyor.');
+    if(remoteKitchensForUser().length) toast('Çevrimdışı mod: işlemleriniz cihazda güvenle saklanıyor.');
   });
+  document.addEventListener('visibilitychange', () => { if(!document.hidden) scheduleSync(200); });
+  addEventListener('focus', () => scheduleSync(500));
 
-  // Farklı sekmelerde yapılan stok değişikliklerini anında yakala
+  // Başka sekmede yapılan değişiklikleri yakala
   addEventListener('storage', e => {
     if(!e.key) return;
-    if(e.key.startsWith(KEYS.pantry) || e.key.startsWith(KEYS.shop) || e.key === KEYS.activeKitchen){
-      loadPantry();
-      if(typeof refreshPantryViews === 'function') refreshPantryViews();
+    const kid = getActiveKitchenId();
+    if(e.key === KEYS.session || e.key === KEYS.activeKitchen || e.key === KEYS.kitchens ||
+       (kid && (e.key === kitchenScopedKey(KEYS.pantry, kid) || e.key === kitchenScopedKey(KEYS.shop, kid) || e.key === kitchenScopedKey(KEYS.menus, kid)))){
+      if(typeof reloadActiveUserAndKitchenData === 'function') reloadActiveUserAndKitchenData();
+      renderSyncBadge();
     }
   });
 
   renderSyncBadge();
+  startSyncLoop();
+  // açılışta: oturum/mutfak listesini tazele, sonra bekleyen kuyruğu gönder ve güncel durumu çek
+  refreshAccountState().catch(() => {}).finally(() => scheduleSync(300));
 }
