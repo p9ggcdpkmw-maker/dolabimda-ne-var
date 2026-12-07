@@ -14,11 +14,13 @@ database_id = "67a6d63b-35f3-4fc0-85dc-5a782708bdc8"
 [vars]
 # Uygulamanızın yayınlandığı adres(ler), virgülle ayrılmış. Boş bırakılırsa hiçbir tarayıcı sitesi API'ye erişemez.
 # Örnek: ALLOWED_ORIGINS = "https://kullanici.github.io"
-ALLOWED_ORIGINS = ""
+ALLOWED_ORIGINS = "https://p9ggcdpkmw-maker.github.io"
 # Platform yöneticisi e-postaları (virgülle). Yalnızca anonim sayıları görür. Boş = yönetici yok.
 PLATFORM_ADMIN_EMAILS = ""
 # Gönderen adresi (Resend'de doğrulanmış alan adı). Örnek: "Dolabımda Ne Var <noreply@alanadiniz.com>"
-MAIL_FROM = ""
+# "1" = yeni hesaplar e-posta doğrulaması olmadan doğrulanmış açılır (yalnızca aile/tanıdık kullanımı için). Boş = doğrulama gerekir.
+SKIP_EMAIL_VERIFY = "1"
+MAIL_FROM = "Dolabımda Ne Var <onboarding@resend.dev>"
 
 # Gizli anahtarlar (wrangler secret put ... ile ayarlanır, depoya GİRMEZ):
 #   SERVER_SECRET   (en az 32 karakter rastgele)

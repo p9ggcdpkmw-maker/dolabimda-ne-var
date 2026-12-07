@@ -274,10 +274,12 @@ async function register(request, env, ctx) {
   const kitchenId = randomId('k_');
   const now = nowIso();
   const role = await roleFor(env, email);
+  // Yalnızca tanıdık kişilerin (aile) kullandığı kurulumlar için: SKIP_EMAIL_VERIFY="1" ise hesap doğrulanmış açılır. Varsayılan: doğrulama gerekir.
+  const preVerified = env.SKIP_EMAIL_VERIFY === '1' ? 1 : 0;
   try {
     await env.DB.batch([
       env.DB.prepare(`INSERT INTO users (id, email, name, password_hash, password_salt, pw_iter, email_verified, role, created_at, updated_at)
-                      VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?, ?)`).bind(userId, email, name, pw.hash, pw.salt, pw.iter, role, now, now),
+                      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`).bind(userId, email, name, pw.hash, pw.salt, pw.iter, preVerified, role, now, now),
       env.DB.prepare(`INSERT INTO kitchens (id, name, type, owner_id, state_json, version, updated_at, created_at)
                       VALUES (?, ?, 'personal', ?, ?, 0, ?, ?)`).bind(kitchenId, `${name} — Kişisel Mutfak`, userId, JSON.stringify(Core.emptyState()), now, now),
       env.DB.prepare(`INSERT INTO kitchen_members (kitchen_id, user_id, role, status, joined_at) VALUES (?, ?, 'kitchen_admin', 'active', ?)`)
@@ -288,14 +290,17 @@ async function register(request, env, ctx) {
     throw e;
   }
 
-  const code = await createCode(env, userId, 'verify', VERIFY_TTL_MS);
-  const m = mailVerify(code);
-  const mailOk = await sendMail(env, email, m.subject, m.text);   // kod yalnızca e-postayla gider, yanıta konmaz
+  let mailOk = false;
+  if (!preVerified) {
+    const code = await createCode(env, userId, 'verify', VERIFY_TTL_MS);
+    const m = mailVerify(code);
+    mailOk = await sendMail(env, email, m.subject, m.text);   // kod yalnızca e-postayla gider, yanıta konmaz
+  }
   const session = await issueSession(env, { id: userId }, request);
   return {
     status: 201,
-    body: { ok: true, ...session, user: { id: userId, email, name, role, emailVerified: false },
-      personalKitchenId: kitchenId, verification: mailOk ? 'sent' : 'unavailable' }
+    body: { ok: true, ...session, user: { id: userId, email, name, role, emailVerified: !!preVerified },
+      personalKitchenId: kitchenId, verification: preVerified ? 'skipped' : (mailOk ? 'sent' : 'unavailable') }
   };
 }
 
