@@ -184,6 +184,7 @@
             <span class="muted" id="pantryCount"></span>
           </div>
           <div class="panel-body">
+            <div class="storage-tabs" id="groupTabs" aria-label="Ev kategorisi"></div>
             <div class="storage-tabs" id="storageTabs">
               <button type="button" class="chip on" data-sttab="all">🏠 Tümü <small id="tabCountAll">0</small></button>
               <button type="button" class="chip" data-sttab="fridge">🧊 Buzdolabı <small id="tabCountFridge">0</small></button>
@@ -198,6 +199,7 @@
             <div class="pantry-add-wrap">
               <div class="pantry-add">
                 <input id="pName" placeholder="Ürün ara/ekle: dana kıyma, süt, beyaz peynir..." autocomplete="off">
+                <select id="pGroup" aria-label="Kategori" title="Kategori (Otomatik: ürün adına göre önerilir)"><option value="auto">🔎 Kategori: Otomatik</option></select>
                 <select id="pStorage" aria-label="Saklama Alanı" title="Saklama Alanı">
                   <option value="fridge">🧊 Buzdolabı</option>
                   <option value="pantry">🗄️ Kiler</option>
@@ -463,6 +465,13 @@
 </div>
 
 <!-- ÜRÜN PARTİ, SKT VE EŞİK DÜZENLEME MODAL (v16) -->
+<div class="modal" id="metaModal">
+  <div class="modal-content">
+    <button class="modal-close" id="metaClose" aria-label="Kapat">✕</button>
+    <div id="metaBody"></div>
+  </div>
+</div>
+
 <div class="modal" id="itemDetailModal">
   <div class="modal-content">
     <button class="modal-close" id="itemDetailClose" aria-label="Kapat">✕</button>
@@ -569,6 +578,7 @@
 <script src="js/online.js"></script>
 <script src="js/backup.js"></script>
 <script src="js/migrate-v22.js"></script>
+<script src="js/homemeta.js"></script>
 <script src="js/home-v22.js"></script>
 <script src="js/app.js"></script>
 </body>

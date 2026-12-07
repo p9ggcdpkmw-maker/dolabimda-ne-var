@@ -1,10 +1,10 @@
-# 🧊 Dolabımda Ne Var (v21)
+# 🧊 Dolabımda Ne Var (v22)
 
 **Dolabımda Ne Var**; bireylerin, çiftlerin ve ailelerin mutfak stoklarını, buzdolaplarını, kilerlerini, alışveriş listelerini ve yemek planlarını en az dokunuşla yönetebileceği, çok kullanıcılı ve çevrimdışı çalışabilen, cihazlar arası **periyodik eşitleme** yapan bir **PWA (Progressive Web App)** uygulamasıdır.
 
 > **Temel Felsefe:** İnsanlara yeni bir iş çıkarmak değil, zaten yaptıkları mutfak işlerini kolaylaştırmak.
 
-**Sürüm:** v21 — uygulama (`js/config.js` `APP_VERSION`), Service Worker önbelleği (`sw.js` → `dnv-v21`), Worker (`/api/health`) ve bu belge aynı sürümü gösterir; `tests/consistency.test.js` bunu denetler.
+**Sürüm:** v22 — uygulama (`js/config.js` `APP_VERSION`), Service Worker önbelleği (`sw.js` → `dnv-v22`), Worker (`/api/health`) ve bu belge aynı sürümü gösterir; `tests/consistency.test.js` bunu denetler.
 
 ---
 
@@ -98,3 +98,11 @@ tests/run-all.sh        # bkz. tests/README.md
 - Tesseract'ın çalışan betiği, çekirdeği ve Türkçe dil verisi CDN'den iner (ilk kullanımda internet gerekir; SRI yalnızca ana betiği kapsar). OCR doğruluğu fotoğraf kalitesine bağlıdır; sonuçlar her zaman sizin onayınıza sunulur.
 - Open Food Facts verisi topluluk kaynaklıdır; eksik/hatalı olabilir. Tarayıcıdan özel `User-Agent` gönderilemez.
 - Besin değerleri, kaloriler ve fiyatlar tahminidir.
+
+## v22 özeti (yeni tasarım + ev envanteri)
+- **Tasarım:** krem/adaçayı/orman yeşili tema, mobil alt gezinme, masaüstü yan çubuk, Özet ekranı (SKT yaklaşanlar, "Bunları önce tüket" tarif önerisi, kategori kutuları).
+- **Ev envanteri:** ürünler Mutfak, Temizlik, Banyo, Kişisel Bakım, Evcil Hayvan, Diğer ve kendi kategorilerinize ayrılır; konumlar (Buzdolabı, Kiler + kendi konumlarınız). Gıda dışı ürünlerde SKT zorunlu değildir; tarifler yalnızca Mutfak ürünlerini sayar. Ürüne marka, barkod, not eklenebilir. Kategori adı bir öneridir (anahtar sözcük), ürün detayında değiştirilebilir.
+- **Barkod:** daha önce kaydettiğiniz barkod internet olmadan bulunur.
+- **Veri geçişi:** ilk açılışta tüm yerel verinin yedeği alınır, sayım/miktar doğrulanır, sonra yeni biçime geçilir. Geri dönüş: Yedekleme → "v21 Verisine Dön". Sunucu: `schema` sürüm kapısı (HTTP 426) eski istemcinin yeni biçimli eve yazmasını engeller.
+- **Sunucu ayarları (`cloudflare/wrangler.toml`):** `SKIP_EMAIL_VERIFY="1"` yalnızca aile/tanıdık kurulumları içindir; açık kayıtlı herkese açık kullanımda boş bırakın.
+- **Henüz yok:** ortak (herkesin paylaştığı) barkod/ürün kataloğu (sunucu tarafı), ürün fotoğrafları. Plan: `docs/V22-EV-ENVANTERI-PLAN.md`.

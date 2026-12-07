@@ -61,7 +61,7 @@ function pantryRowHTML(p){
   const batchBadge = (p.batches && p.batches.length > 1)
     ? `<span class="st st-batch" title="Farklı tarihli stok partileri">${p.batches.length} parti</span>` : '';
 
-  const storageChip = `<button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${p.storage === 'fridge' ? '🧊 Dolap' : '🗄️ Kiler'}</button>`;
+  const storageChip = `<button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${(p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? '🧊 Dolap' : '🗄️ Kiler')}</button>`;
 
   const bar = p.unit === 'seviye'
     ? `<div class="lvl">${[1,2,3,4].map(i => `<i class="${p.qty >= i ? 'on ' + st : ''}"></i>`).join('')}</div>`
@@ -100,7 +100,8 @@ function pantryRowHTML(p){
 }
 
 function renderPantry(){
-  const byStorage = pantry.filter(p => storageTab === 'all' || p.storage === storageTab);
+  if(typeof renderGroupTabs === 'function') renderGroupTabs();
+  const byStorage = pantry.filter(p => (groupTab === 'all' || groupOf(p) === groupTab) && (storageTab === 'all' || p.storage === storageTab));
   const list = byStorage.filter(p => {
     if(pFilter === 'all') return true;
     if(pFilter === 'low') return stockState(p) === 'low';
@@ -129,10 +130,11 @@ function renderPantry(){
       const sorted = [...list].sort((a, b) => (itemNearestExpiry(a).days ?? 999) - (itemNearestExpiry(b).days ?? 999));
       box.innerHTML = `<div class="p-group"><h4>⏳ SKT Yaklaşan &amp; Geçen Ürünler <small>${sorted.length}</small></h4>${sorted.map(pantryRowHTML).join('')}</div>`;
     }else{
-      box.innerHTML = PANTRY_CATS.map(c => {
-        const items = list.filter(p => p.cat === c); if(!items.length) return '';
-        return `<div class="p-group"><h4>${PANTRY_EMOJI[c]} ${esc(c)} <small>${items.length}</small></h4>${items.map(pantryRowHTML).join('')}</div>`;
-      }).join('');
+      const sec = (icon, title, items) => items.length ? `<div class="p-group"><h4>${icon} ${esc(title)} <small>${items.length}</small></h4>${items.map(pantryRowHTML).join('')}</div>` : '';
+      const food = list.filter(isFoodItem);
+      box.innerHTML = PANTRY_CATS.map(c => sec(PANTRY_EMOJI[c], c, food.filter(p => p.cat === c))).join('')
+        + allGroups().filter(g => g.id !== 'mutfak').map(g => sec(g.icon, g.name, list.filter(p => groupOf(p) === g.id))).join('')
+        + sec('📦', 'Diğer', list.filter(p => !isFoodItem(p) && !allGroups().some(g => g.id === groupOf(p))));
     }
   }
 
@@ -375,12 +377,15 @@ function openItemDetailModal(itemId){
     </div>
     <p class="muted" style="margin-bottom:14px">Parti, SKT ve "Azalıyor" eşiğini buradan düzenle.</p>
     <div class="cols" style="margin-bottom:14px">
-      <label class="field"><span>Saklama Alanı</span>
-        <select id="idStorage">
-          <option value="fridge" ${p.storage === 'fridge' ? 'selected' : ''}>🧊 Buzdolabı</option>
-          <option value="pantry" ${p.storage === 'pantry' ? 'selected' : ''}>🗄️ Kiler</option>
-        </select>
+      <label class="field"><span>Kategori</span>
+        <select id="idGroup">${allGroups().map(g => `<option value="${esc(g.id)}" ${groupOf(p) === g.id ? 'selected' : ''}>${esc(g.icon)} ${esc(g.name)}</option>`).join('')}</select>
       </label>
+      <label class="field"><span>Konum</span>
+        <select id="idStorage">${allLocs().map(l => `<option value="${esc(l.id)}" ${(p.locId || p.storage) === l.id ? 'selected' : ''}>${esc(locLabel(l.id))}</option>`).join('')}</select>
+      </label>
+      <label class="field"><span>Marka</span><input id="idBrand" maxlength="60" value="${esc(p.brand || '')}"></label>
+      <label class="field"><span>Barkod</span><input id="idBarcode" inputmode="numeric" maxlength="24" value="${esc(p.barcode || '')}"></label>
+      <label class="field" style="grid-column:1/-1"><span>Not</span><input id="idNotes" maxlength="300" value="${esc(p.notes || '')}"></label>
       <label class="field"><span>"Az" Uyarı Eşiği (${esc(p.unit)})</span>
         <input type="number" id="idMin" step="0.1" min="0" value="${p.min}">
       </label>
@@ -431,7 +436,14 @@ function openItemDetailModal(itemId){
   };
 
   $('#idSaveBtn').onclick = () => {
-    p.storage = $('#idStorage').value;
+    const loc = $('#idStorage').value;
+    p.locId = loc; p.storage = (loc === 'fridge' || loc === 'pantry') ? loc : (p.storage || 'pantry');
+    p.group = $('#idGroup').value;
+    if(p.group !== 'mutfak') p.cat = 'Diğer';
+    p.brand = $('#idBrand').value.trim().slice(0, 60);
+    p.barcode = (($('#idBarcode').value || '').replace(/\D/g, '').length >= 8 && ($('#idBarcode').value || '').replace(/\D/g, '').length <= 14) ? $('#idBarcode').value.replace(/\D/g, '') : '';
+    p.notes = $('#idNotes').value.trim().slice(0, 300);
+    p.lastPurchase = p.lastPurchase || '';
     p.min = Math.max(0, parseFloat($('#idMin').value) || 0);
     p.full = Math.max(0.1, parseFloat($('#idFull').value) || 1);
     $$('#idBatchList [data-bid]').forEach(row => {
@@ -474,9 +486,12 @@ function initFridge(){
     const pkgSel = $('#pPkg');
 
     const catItem = typeof findCatalogExact === 'function' ? findCatalogExact(name) : null;
+    const locVal = storageSel ? storageSel.value : (catItem ? catItem.storage : guessStorage(name));
     const o = {
       unit,
-      storage: storageSel ? storageSel.value : (catItem ? catItem.storage : guessStorage(name)),
+      storage: (locVal === 'fridge' || locVal === 'pantry') ? locVal : 'pantry',
+      locId: locVal,
+      group: $('#pGroup') ? $('#pGroup').value : 'auto',
       expiryDate: expInput ? expInput.value : ''
     };
     if(unit !== 'seviye'){
@@ -503,7 +518,7 @@ function initFridge(){
     if(added){
       if(typeof recordProductUsage === "function") recordProductUsage(added.name);
       afterFridgeChange();
-      toast(`${added.name} (${STORAGE_LABELS[added.storage]}) eklendi ✓`);
+      toast(`${added.name} (${groupInfo(groupOf(added)).name} · ${locLabel(added.locId || added.storage)}) eklendi ✓`);
     }
   };
 

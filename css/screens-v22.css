@@ -85,3 +85,18 @@
 /* Modallar: başlık ve içerik ritmi */
 .modal-content h2{font-size:20px; line-height:1.25; padding-right:48px}
 .modal-close{min-width:44px; min-height:44px; border-radius:14px}
+
+/* F3: kategori sekmeleri + yönetim penceresi */
+#groupTabs{display:flex; gap:8px; flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px; scrollbar-width:none}
+#groupTabs::-webkit-scrollbar{display:none}
+#groupTabs .chip{flex:none}
+.meta-h{font-size:15px; margin:16px 0 8px}
+.meta-row{display:flex; align-items:center; gap:10px; padding:6px 0}
+.meta-row input{flex:1; min-width:0}
+.meta-ico{width:34px; text-align:center; font-size:20px}
+#view-fridge .pantry-add{flex-wrap:wrap}
+#view-fridge .pantry-add select{min-width:0; flex:1 1 150px}
+.hv-cook{display:grid; gap:10px; grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){ .hv-cook{grid-template-columns:repeat(3,minmax(0,1fr))} }
+.hv-recipe{display:flex; flex-direction:column; gap:4px; align-items:flex-start; text-align:left; padding:14px 16px; border-radius:20px; border:1px solid var(--line); background:var(--sage-soft); color:var(--ink); min-height:44px}
+.hv-recipe small{color:var(--muted)}

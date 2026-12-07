@@ -53,6 +53,8 @@ run node "$ROOT/tests/e2e/logic.e2e.js"
 step "4b) v22 kabuk: alt gezinme/yan çubuk, Tara sayfası, taşma, dokunma hedefi, tema"
 run node "$ROOT/tests/e2e/shell.e2e.js"
 run node "$ROOT/tests/e2e/screens.e2e.js"
+run node "$ROOT/tests/e2e/inventory.e2e.js"
+run node "$ROOT/tests/e2e/extras.e2e.js"
 run node "$ROOT/tests/e2e/migration22.e2e.js"
 
 step "5) PWA / Service Worker çevrimdışı açılış"
