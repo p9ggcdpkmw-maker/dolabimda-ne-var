@@ -1,0 +1,64 @@
+/* v22 prototip: ana ekran özeti, envanter kartları, ürün detayı. Token'lar tokens.css'ten. */
+:root{
+  --t-et:#F4DDD6; --t-sut:#E3EEF3; --t-sebze:#E1EBD6; --t-bakliyat:#F2E6C8; --t-temel:#EFE5CE;
+  --t-baharat:#F3DCCB; --t-firin:#EFDFC4; --t-icecek:#DDE8EC; --t-diger:#E9E6DC;
+}
+[data-theme="dark"]{
+  --t-et:#3A2A27; --t-sut:#26343A; --t-sebze:#2A3827; --t-bakliyat:#39342200; --t-temel:#34301F;
+  --t-baharat:#3A2E24; --t-firin:#352F22; --t-icecek:#243137; --t-diger:#2C2F2A;
+}
+.p-tile{flex:none; display:grid; place-items:center; width:52px; height:52px; border-radius:16px; font-size:26px; background:var(--t-diger)}
+.p-tile.lg{width:64px; height:64px; border-radius:18px; font-size:32px}
+.p-tile[data-cat^="Et"]{background:var(--t-et)} .p-tile[data-cat^="Süt"]{background:var(--t-sut)}
+.p-tile[data-cat^="Sebze"]{background:var(--t-sebze)} .p-tile[data-cat^="Bakliyat"]{background:var(--t-bakliyat)}
+.p-tile[data-cat^="Temel"]{background:var(--t-temel)} .p-tile[data-cat^="Baharat"]{background:var(--t-baharat)}
+.p-tile[data-cat^="Fırın"]{background:var(--t-firin)} .p-tile[data-cat^="İçecek"]{background:var(--t-icecek)}
+[data-theme="dark"] .p-tile[data-cat^="Bakliyat"]{background:#39341F}
+
+/* Envanter satırı -> kart */
+.p-row{padding:12px 14px; gap:14px; border-radius:20px; background:var(--surface); box-shadow:0 1px 2px rgba(31,47,38,.05)}
+.p-title-line b{font-size:16px}
+@media(max-width:520px){ .p-row{display:grid; grid-template-columns:auto minmax(0,1fr); align-items:start}
+  .p-row > .lvl,.p-row > .lvl-text{grid-column:2; text-align:left} .p-row > .p-ctl{grid-column:1 / -1; margin-left:0; justify-content:flex-end} }
+
+/* Ürün detayı */
+.d-hero{display:flex; gap:16px; align-items:center; padding:14px; border-radius:20px; background:var(--sage-soft); margin-bottom:14px}
+.d-hero h2{font-size:22px; margin:0 0 2px}
+.d-meta{color:var(--muted); font-size:14px}
+.d-stock{margin-top:6px; font-weight:700; display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+
+/* Ana ekran özeti */
+#homeV22{margin-bottom:8px}
+.hv-stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-bottom:18px}
+@media(min-width:700px){ .hv-stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.hv-stat{display:flex; flex-direction:column; gap:2px; text-align:left; padding:14px 16px; border-radius:20px; border:1px solid var(--line); background:var(--surface); color:var(--ink); min-height:44px}
+.hv-stat b{font-size:28px; line-height:1.1; color:var(--forest)}
+.hv-stat span{font-size:13px; color:var(--muted)}
+.hv-head{display:flex; justify-content:space-between; align-items:center; margin:18px 0 10px}
+.hv-head h3{font-size:18px; margin:0}
+.hv-row{display:flex; gap:12px; overflow-x:auto; padding-bottom:6px; scroll-snap-type:x proximity}
+.hv-exp{flex:none; width:152px; scroll-snap-align:start; display:flex; flex-direction:column; gap:6px; align-items:flex-start; text-align:left; padding:12px; border-radius:20px; border:1px solid var(--line); background:var(--surface); color:var(--ink)}
+.hv-exp b{font-size:15px} .hv-exp small{color:var(--muted)}
+.hv-cats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+@media(min-width:700px){ .hv-cats{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.hv-cat{position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:10px; padding:14px; border-radius:20px; border:1px solid var(--line); background:var(--surface); color:var(--ink); text-align:left; min-height:44px}
+.hv-cat b{font-size:15px}
+.hv-count{position:absolute; top:12px; right:12px; min-width:26px; padding:2px 8px; border-radius:999px; background:var(--forest); color:var(--on-forest); font-size:12px; font-weight:700; text-align:center}
+.hv-stat:focus-visible,.hv-exp:focus-visible,.hv-cat:focus-visible{outline:3px solid var(--forest); outline-offset:2px}
+
+/* Envanter: önce liste (ürün görselleri ilk ekranda), ekleme araçları listenin altında */
+.pantry-panel .panel-body{display:flex; flex-direction:column; gap:12px}
+.pantry-panel .panel-body > *{order:5; margin:0}
+.pantry-panel #storageTabs{order:1} .pantry-panel #pantrySummary{order:2} .pantry-panel #pFilter{order:3} .pantry-panel #pantryList{order:4}
+.pantry-panel #pantryList{display:block}
+.pantry-panel #pantryList .p-row{margin:0}
+.pantry-panel #pantryList .empty{grid-column:1 / -1}
+#view-fridge > .builder{grid-template-columns:minmax(0,1fr)}
+.p-row{display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; align-items:center}
+.p-row .p-main{min-width:0}
+.p-row .lvl-text{min-width:0; text-align:right; white-space:nowrap}
+.p-row .p-title-line{display:flex; flex-wrap:wrap; gap:6px; align-items:center}
+.p-row .st,.p-row .st-loc{white-space:nowrap}
+.p-row .p-ctl{flex:none}
+
+@media(max-width:699px){ .p-row{grid-template-columns:auto minmax(0,1fr)} .p-row > .lvl,.p-row > .lvl-text{grid-column:2; text-align:left} .p-row > .p-ctl{grid-column:1 / -1; justify-content:flex-end} }

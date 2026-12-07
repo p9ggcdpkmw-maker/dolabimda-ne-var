@@ -24,7 +24,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     w('dnv_menus__' + kid, [{ id:'m-old1', name:'Pazar Menüsü', date:'2026-12-20', meal:'Akşam Yemeği', people:2, items:[{ foodId:'x', qty:1 }], updated:1 }]);
     w('dnv_sync_state', { apiUrl:api });
   }, [API]);
-  await page.goto(APP); await page.waitForFunction(() => typeof pantry !== 'undefined');
+  await page.goto(APP); await page.waitForFunction(() => typeof pantry !== 'undefined' && pantry.length > 0, null, { timeout: 15000 });
   console.log('\n[v20 verisi açılışta]');
   ok('sahte yerel oturum misafire düştü', await page.evaluate(() => getCurrentUser().isGuest === true));
   const names = await page.evaluate(() => pantry.map(p => p.name + ':' + p.qty));
