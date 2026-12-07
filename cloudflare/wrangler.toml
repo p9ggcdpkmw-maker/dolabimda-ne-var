@@ -9,4 +9,4 @@ compatibility_date = "2024-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "dnv_db"
-database_id = "BURAYA_YENI_D1_DATABASE_ID_YAZIN"
+database_id = "67a6d63b-35f3-4fc0-85dc-5a782708bdc8"
