@@ -20,7 +20,7 @@ start_worker(){   # $1 = D1 durum klasörü
   $WRANGLER dev --local --port 8787 --persist-to "$1" \
     --var "SERVER_SECRET:${SECRET}" --var "RESEND_API_KEY:test-key" --var "MAIL_FROM:test@example.test" \
     --var "MAIL_API_URL:http://127.0.0.1:8799/emails" --var "ALLOWED_ORIGINS:http://localhost:8080,http://127.0.0.1:8080" \
-    --var "PLATFORM_ADMIN_EMAILS:admin@test.local" > "$WORK/wrangler.log" 2>&1 &
+    --var "PLATFORM_ADMIN_EMAILS:admin@test.local" --var "SKIP_EMAIL_VERIFY:0" > "$WORK/wrangler.log" 2>&1 &
   WPID=$!; PIDS+=($WPID); cd "$ROOT"
   for _ in $(seq 1 60); do curl -s -m 2 localhost:8787/api/health >/dev/null && return 0; sleep 1; done
   echo "Worker başlamadı:"; tail -20 "$WORK/wrangler.log"; return 1
