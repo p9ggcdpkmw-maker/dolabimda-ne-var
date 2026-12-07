@@ -179,6 +179,11 @@
               <button type="button" class="chip" data-sttab="pantry">🗄️ Kiler <small id="tabCountPantry">0</small></button>
             </div>
             <div class="pantry-summary" id="pantrySummary"></div>
+            <div class="fast-scan-bar">
+              <button type="button" class="btn sm" id="scanReceiptBtn">🧾 Fiş Tara (Toplu Ekle)</button>
+              <button type="button" class="btn ghost sm" id="scanBarcodeBtn">🏷️ Barkod Okut</button>
+              <button type="button" class="btn ghost sm" id="scanExpBtn">📷 Kamerayla SKT Oku</button>
+            </div>
             <div class="pantry-add-wrap">
               <div class="pantry-add">
                 <input id="pName" placeholder="Ürün ara/ekle: dana kıyma, süt, beyaz peynir..." autocomplete="off">
@@ -466,6 +471,30 @@
   </div>
 </div>
 
+<!-- BARKOD OKUTMA MODAL (v18) -->
+<div class="modal" id="barcodeModal">
+  <div class="modal-content">
+    <button class="modal-close" id="barcodeClose" aria-label="Kapat">✕</button>
+    <div id="barcodeBody"></div>
+  </div>
+</div>
+
+<!-- MARKET FİŞİ TARAMA (OCR) VE TOPLU EKLEME MODAL (v18) -->
+<div class="modal" id="receiptModal">
+  <div class="modal-content">
+    <button class="modal-close" id="receiptClose" aria-label="Kapat">✕</button>
+    <div id="receiptBody"></div>
+  </div>
+</div>
+
+<!-- AMBALAJDAN KAMERA İLE SKT OKUMA MODAL (v18) -->
+<div class="modal" id="expScanModal">
+  <div class="modal-content">
+    <button class="modal-close" id="expScanClose" aria-label="Kapat">✕</button>
+    <div id="expScanBody"></div>
+  </div>
+</div>
+
 <div id="printArea"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -482,6 +511,7 @@
 <script src="js/recipe-modal.js"></script>
 <script src="js/recipe-form.js"></script>
 <script src="js/fridge.js"></script>
+<script src="js/scanner.js"></script>
 <script src="js/shoplist.js"></script>
 <script src="js/cook.js"></script>
 <script src="js/suggest.js"></script>

@@ -382,3 +382,8 @@ label.check{display:flex; align-items:center; gap:8px; font-size:13px; font-weig
 .ghost-top:hover{background:rgba(255,255,255,.24)}
 .k-active-row{border-color:var(--accent) !important; background:color-mix(in srgb,var(--accent) 6%,var(--card))}
 @media(max-width:600px){ .k-select{max-width:155px; font-size:12px; padding:6px 8px} }
+
+/* ---------- v18: FİŞ TARAMA (OCR), BARKOD VE KAMERA SKT ---------- */
+.fast-scan-bar{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; padding:10px 12px; background:var(--accent-soft); border:1px dashed var(--accent); border-radius:12px; align-items:center}
+.row-unknown{border-color:var(--amber) !important; background:color-mix(in srgb,var(--amber) 6%,var(--card))}
+.rc-list{max-height:360px; overflow-y:auto; padding-right:4px}

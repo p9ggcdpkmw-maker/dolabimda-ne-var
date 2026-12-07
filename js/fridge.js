@@ -158,8 +158,23 @@ function renderFridgeChips(){
 function renderFridge(){
   renderPantry();
   renderFridgeChips();
+  const rf = typeof getRecentAndFrequentProducts === 'function' ? getRecentAndFrequentProducts() : { recent:[], frequent:[] };
   const left = QUICK.filter(q => !pantry.some(p => normIng(p.name) === normIng(q)));
-  $('#quickAdd').innerHTML = left.length ? '<div class="muted" style="margin:14px 0 6px">Hızlı ekle (tek dokunuş):</div>' + left.map(q => `<button type="button" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') : '';
+
+  let html = '';
+  if(rf.recent.length){
+    html += '<div class="muted" style="margin:12px 0 6px">🕒 Son eklenenler:</div><div class="chips" style="margin-bottom:8px">' +
+      rf.recent.map(q => `<button type="button" class="chip sm" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') + '</div>';
+  }
+  if(rf.frequent.length){
+    html += '<div class="muted" style="margin:10px 0 6px">⭐ Sık kullanılanlar:</div><div class="chips" style="margin-bottom:8px">' +
+      rf.frequent.map(q => `<button type="button" class="chip sm" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') + '</div>';
+  }
+  if(left.length){
+    html += '<div class="muted" style="margin:12px 0 6px">⚡ Hızlı ekle (tek dokunuş):</div>' +
+      left.map(q => `<button type="button" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('');
+  }
+  $('#quickAdd').innerHTML = html;
   if(typeof renderShop === 'function') renderShop();
 }
 
@@ -478,6 +493,7 @@ function initFridge(){
     if($('#pSuggest')) $('#pSuggest').hidden = true;
     $('#pName').focus();
     if(added){
+      if(typeof recordProductUsage === "function") recordProductUsage(added.name);
       afterFridgeChange();
       toast(`${added.name} (${STORAGE_LABELS[added.storage]}) eklendi ✓`);
     }
@@ -574,7 +590,7 @@ function initFridge(){
     const qName = b.dataset.qadd;
     const c = findCatalogExact(qName);
     const added = addPantry(c ? c.name : qName, c ? { unit:c.unit, qty:c.qty, storage:c.storage, netWeight:c.netWeight, netUnit:c.netUnit } : {});
-    if(added){ afterFridgeChange(); toast(`${added.name} (${STORAGE_LABELS[added.storage]}) eklendi ✓`); }
+    if(added){ if(typeof recordProductUsage === "function") recordProductUsage(added.name); afterFridgeChange(); toast(`${added.name} (${STORAGE_LABELS[added.storage]}) eklendi ✓`); }
   });
 
   $('#fridgeClearBtn').addEventListener('click', () => {

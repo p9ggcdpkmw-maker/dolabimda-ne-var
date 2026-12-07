@@ -8,6 +8,7 @@ async function start(){
   initTips();
   initRecipes();
   initFridge();
+  if(typeof initScanner === "function") initScanner();
   initShop();
   initCook();
   initSuggest();
