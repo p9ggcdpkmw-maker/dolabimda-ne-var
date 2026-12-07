@@ -230,6 +230,10 @@ function addPantry(name, o = {}){
   name = String(name || '').trim();
   if(!name) return null;
   const old = findExactPantryItem(name);
+  if(old){   // aynı ürün tekrar taranınca barkod/marka bilgisi eksikse tamamlanır (var olan değer ezilmez)
+    if(o.barcode && !old.barcode) old.barcode = String(o.barcode).replace(/\D/g, '');
+    if(o.brand && !old.brand) old.brand = String(o.brand).slice(0, 60);
+  }
   if(old && !o.mode){
     // Eğer doğrudan çağrıldıysa ve birleştirme modu belirtilmediyse mevcut ürüne parti/miktar ekleme modalını tetikle
     if(typeof openDuplicateModal === 'function'){

@@ -202,6 +202,10 @@ async function lookupBarcode(barcode){
   if(code.length < 8 || code.length > 14) return { error:'Geçerli bir barkod numarası girin (8–14 hane).' };
   if(!barcodeChecksumOk(code)) return { error:'Barkod numarası hatalı görünüyor (kontrol hanesi uyuşmuyor). Rakamları kontrol edin.' };
 
+  // Önce evde bu barkodlu ürün var mı? (tekrar alınan ürün: ağ gerekmez, adı/birimi/markası aynen gelir)
+  const own = pantry.find(p => p.barcode === code);
+  if(own) return { found:true, barcode:code, source:'Evinizde kayıtlı', name:own.name, brand:own.brand || '', title:own.name, unit:own.unit, qty:1,
+    netWeight:own.netWeight || 0, netUnit:own.netUnit || 'g', storage:own.storage, packaging:'', imageUrl:own.imageUrl || '', nutrition:null, nutriscore:'', missing:[], ownItem:true };
   const custom = getCustomBarcodes()[code];
   if(custom) return { found:true, barcode:code, source:'Sizin kaydınız', ...custom };
 
@@ -317,6 +321,7 @@ function openBarcodeModal(){
         const finalName = ($('#bcAddName').value || '').trim();
         if(!finalName){ toast('Ürün adını yazın.'); return; }
         const added = addPantry(finalName, {
+          barcode: res.barcode, brand: res.brand || '',
           unit: res.unit,
           qty: parseFloat($('#bcAddQty').value) || 1,
           netWeight: $('#bcAddNet') ? parseFloat($('#bcAddNet').value) || 0 : (res.netWeight || 0),
@@ -379,7 +384,7 @@ function openBarcodeModal(){
           netUnit: unit === 'lt' ? 'ml' : 'g',
           storage
         });
-        const added = addPantry(finalName, { unit, qty:1, netWeight:netW, netUnit: unit === 'lt' ? 'ml' : 'g', storage });
+        const added = addPantry(finalName, { barcode: res.barcode, unit, qty:1, netWeight:netW, netUnit: unit === 'lt' ? 'ml' : 'g', storage });
         recordProductUsage(finalName);
         closeModal('barcodeModal');
         stopCameraStream();
