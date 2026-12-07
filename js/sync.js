@@ -86,7 +86,7 @@ function applyCanonicalToLocal(kid, canon){
   store.write(kitchenScopedKey(KEYS.shop, kid), shopList);
   store.write(kitchenScopedKey(KEYS.menus, kid), menuList);
   store.write(kitchenScopedKey(KEYS.meta, kid), metaVal);
-  store.write(kitchenScopedKey(KEYS.fridge, kid), items.filter(p => p.qty > 0).map(p => p.name));
+  store.write(kitchenScopedKey(KEYS.fridge, kid), fridgeNames(items));
   const changed = before !== JSON.stringify(DNVCore.normalizeState(canon));
 
   if(kid === getActiveKitchenId()){
@@ -103,7 +103,7 @@ function applyCanonicalToLocal(kid, canon){
     };
     reconcile(pantry, items); reconcile(shop, shopList); reconcile(menus, menuList);
     homeMeta = JSON.parse(JSON.stringify(metaVal));
-    fridge = pantry.filter(p => p.qty > 0).map(p => p.name);
+    fridge = fridgeNames(pantry);
     if(changed){
       if(typeof refreshPantryViews === 'function') refreshPantryViews();
       if(typeof renderSaved === 'function') renderSaved();

@@ -397,7 +397,7 @@ function transferProductBetweenKitchens({ itemId, sourceKitchenId, targetKitchen
     dstItems.push(created);
   }
   store.write(dstPantryKey, dstItems);
-  store.write(kitchenScopedKey(KEYS.fridge, targetKitchenId), dstItems.filter(p => p.qty > 0).map(p => p.name));
+  store.write(kitchenScopedKey(KEYS.fridge, targetKitchenId), fridgeNames(dstItems));
 
   // Eşitleme: iki mutfaktaki değişiklik kendi kuyruğuna işlenir (çevrimdışıysa sonra gider)
   if(typeof trackKitchenChange === 'function'){ trackKitchenChange(targetKitchenId); if(!srcIsActive) trackKitchenChange(sourceKitchenId); }

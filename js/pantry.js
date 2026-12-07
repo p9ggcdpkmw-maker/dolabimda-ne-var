@@ -30,7 +30,7 @@ const saveShop   = () => { const ok = store.write(kitchenScopedKey(KEYS.shop), s
 
 /* Tarif eşleşmesi buzdolabı/kiler listesini kullanıyor; stoğu olanlardan türetilir */
 function syncFridge(){
-  fridge = pantry.filter(p => p.qty > 0).map(p => p.name);
+  fridge = fridgeNames(pantry);
   saveFridge();
 }
 
@@ -124,7 +124,8 @@ function makePantryItem(o){
   const name = String(o.name || '').trim();
   const catItem = typeof findCatalogExact === 'function' ? findCatalogExact(name) : null;
   const cat = PANTRY_CATS.includes(o.cat) ? o.cat : (catItem ? catItem.cat : guessCat(name));
-  const storage = (o.storage === 'fridge' || o.storage === 'pantry') ? o.storage : guessStorage(name, cat);
+  let storage = (o.storage === 'fridge' || o.storage === 'pantry') ? o.storage : guessStorage(name, cat);
+  if(o.locId === 'fridge' || o.locId === 'pantry') storage = o.locId;   // storage ile locId tutarlı kalır
   const expMeta = guessExpiryMeta(name, cat);
   const unit = P_UNITS.includes(o.unit) ? o.unit : (catItem && catItem.unit ? catItem.unit : 'seviye');
 
@@ -199,7 +200,7 @@ function findPantry(name){
   const n = normIng(name); if(!n) return null;
   const exact = findExactPantryItem(name);
   if(exact) return exact;
-  return pantry.find(p => phraseMatch(n, normIng(p.name))) || null;
+  return pantry.find(p => isFoodItem(p) && phraseMatch(n, normIng(p.name))) || null;
 }
 
 /* Ürünün toplam net gram/ml karşılığını hesapla (Tarif miktar karşılaştırması ve paket dönüşümü için) */
@@ -298,7 +299,11 @@ function addPantry(name, o = {}){
     return old;
   }
 
-  const item = makePantryItem({ ...o, name });
+  // v22: yeni ürün — kategori önerisi (kullanıcı seçmediyse) ve gıda dışı ürün için SKT zorunlu değil
+  const grp = (o.group && o.group !== 'auto') ? o.group : guessGroup(name);
+  const extra = { group: grp };
+  if(grp !== 'mutfak'){ extra.cat = 'Diğer'; extra.expiryPolicy = 'optional'; extra.dateType = o.expiryDate ? (o.dateType || 'SKT') : 'NONE'; }
+  const item = makePantryItem({ ...o, ...extra, name });
   pantry.push(item);
   afterStockChange(item);
   return item;
@@ -372,6 +377,7 @@ const changeQty = (id, dir) => { const p = pantry.find(x => x.id === id); if(p) 
 function toggleItemStorage(id){
   const p = pantry.find(x => x.id === id); if(!p) return null;
   p.storage = p.storage === 'fridge' ? 'pantry' : 'fridge';
+  p.locId = p.storage;
   savePantry();
   return p;
 }

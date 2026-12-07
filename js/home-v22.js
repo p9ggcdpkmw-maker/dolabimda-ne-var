@@ -10,7 +10,9 @@
     const low = pantry.filter(p => stockState(p) === 'low' || stockState(p) === 'out').length;
     const shopOpen = (typeof shop !== 'undefined' ? shop : []).filter(s => !s.done).length;
     const counts = {};
-    pantry.forEach(p => { const c = p.cat || 'Diğer'; counts[c] = (counts[c] || 0) + 1; });
+    pantry.forEach(p => { const c = (typeof isFoodItem === 'function' && !isFoodItem(p)) ? 'g:' + groupOf(p) : (p.cat || 'Diğer'); counts[c] = (counts[c] || 0) + 1; });
+    const catName = c => c.startsWith('g:') ? groupInfo(c.slice(2)).name : c;
+    const catIcon = c => c.startsWith('g:') ? groupInfo(c.slice(2)).icon : (PANTRY_EMOJI[c] || '🛒');
     const stat = (n, l, go) => `<button type="button" class="hv-stat" data-go="${go}"><b>${n}</b><span>${l}</span></button>`;
     const expCards = exp.length ? exp.slice(0, 8).map(({ p, e }) => `
       <button type="button" class="hv-exp ${e.state}" data-open="${esc(p.id)}">
@@ -20,8 +22,8 @@
       </button>`).join('') : '<p class="muted">Yaklaşan son kullanma tarihi yok.</p>';
     const catTiles = Object.keys(counts).map(c => `
       <button type="button" class="hv-cat" data-cat="${esc(c)}" data-go-cat="${esc(c)}">
-        <span class="p-tile lg" data-cat="${esc(c)}" aria-hidden="true">${PANTRY_EMOJI[c] || '🛒'}</span>
-        <b>${esc(c)}</b><span class="hv-count">${counts[c]}</span>
+        <span class="p-tile lg" data-cat="${esc(c.startsWith('g:') ? 'Diğer' : c)}" aria-hidden="true">${esc(catIcon(c))}</span>
+        <b>${esc(catName(c))}</b><span class="hv-count">${counts[c]}</span>
       </button>`).join('');
     box.innerHTML = `
       <div class="hv-stats">
@@ -38,7 +40,7 @@
     const box = document.getElementById('homeV22'); if(!box || !box.contains(e.target)) return;
     const o = e.target.closest('[data-open]'); if(o){ openItemDetailModal(o.dataset.open); return; }
     const c = e.target.closest('[data-go-cat]');
-    if(c){ switchTab('fridge'); return; }
+    if(c){ if(typeof groupTab !== 'undefined') groupTab = c.dataset.goCat.startsWith('g:') ? c.dataset.goCat.slice(2) : 'mutfak'; switchTab('fridge'); if(typeof renderPantry === 'function') renderPantry(); return; }
     const g = e.target.closest('[data-go]'); if(g) switchTab(g.dataset.go);
   });
   ['renderPantry', 'renderShop'].forEach(n => {

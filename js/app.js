@@ -10,6 +10,7 @@ async function start(){
   initTips();
   initRecipes();
   initFridge();
+  initHomeMeta();
   if(typeof initScanner === "function") initScanner();
   initShop();
   initCook();
