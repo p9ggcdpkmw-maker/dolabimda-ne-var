@@ -57,6 +57,22 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     await page.keyboard.press('Escape');
     await page.evaluate(() => { const m = document.querySelector('#itemDetailModal, .modal.open'); });
     ok('veri: ekranları gezmek stok kimliklerini bozmadı', (await page.evaluate(() => JSON.stringify(pantry.map(p => [p.id, p.name])))) === JSON.stringify(JSON.parse(before).map(x => [x[0], x[1]])));
+    // --- kalan ekranlar ---
+    await page.evaluate(() => { addShop('Zeytinyağı'); renderShop(); });
+    for (const v of ['shop', 'recipes', 'menu', 'saved', 'home']) {
+      await page.evaluate(v => switchTab(v), v); await sleep(250);
+      const r = await page.evaluate(v => ({ ov: document.documentElement.scrollWidth > innerWidth, vis: getComputedStyle(document.getElementById('view-' + v)).display !== 'none' }), v);
+      ok(`${v}: görünür, yatay taşma yok`, r.vis && !r.ov, r);
+    }
+    await page.evaluate(() => switchTab('shop')); await sleep(200);
+    ok('alışveriş: satırlarda kategori kutucuğu', await page.evaluate(() => { const r = document.querySelectorAll('#shopList .s-row'); return r.length > 0 && [...r].every(x => x.querySelector('.p-tile')); }));
+    ok('alışveriş: silme düğmesi ≥44px', await page.evaluate(() => { const b = document.querySelector('#shopList [data-sdel]'); return b.offsetWidth >= 44 && b.offsetHeight >= 44; }));
+    for (const [n, fn] of [['mutfak', 'openKitchenModal()'], ['giriş', 'openAuthModal()'], ['barkod', 'openBarcodeModal()'], ['fiş', 'openReceiptModal()'], ['senkron', 'openSyncModal()']]) {
+      await page.evaluate(fn); await sleep(350);
+      const m = await page.evaluate(() => { const o = document.querySelector('.modal.open, .modal.show') || [...document.querySelectorAll('.modal')].find(x => getComputedStyle(x).display !== 'none'); if (!o) return null; const c = o.querySelector('.modal-content').getBoundingClientRect(); const x = o.querySelector('.modal-close'); return { w: Math.round(c.width), iw: innerWidth, close: Math.min(x.offsetWidth, x.offsetHeight), ov: document.documentElement.scrollWidth > innerWidth }; });
+      ok(`${n} penceresi: sığıyor, kapatma ≥44px`, !!m && m.w <= m.iw && m.close >= 44 && !m.ov, m);
+      await page.evaluate(() => document.querySelectorAll('.modal').forEach(x => x.classList.remove('open', 'show')));
+    }
     await ctx.close();
   }
   ok('konsol/sayfa hatası yok', errs.length === 0, errs);

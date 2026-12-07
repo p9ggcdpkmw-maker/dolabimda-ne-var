@@ -62,3 +62,26 @@
 .p-row .p-ctl{flex:none}
 
 @media(max-width:699px){ .p-row{grid-template-columns:auto minmax(0,1fr)} .p-row > .lvl,.p-row > .lvl-text{grid-column:2; text-align:left} .p-row > .p-ctl{grid-column:1 / -1; justify-content:flex-end} }
+
+/* ---- Kalan ekranlar: alışveriş, tarifler, menü, ayarlar, modallar ---- */
+.p-tile.sm{width:40px; height:40px; border-radius:12px; font-size:20px}
+.s-row{padding:10px 14px; border-radius:20px; background:var(--surface); gap:12px; min-height:60px; box-shadow:0 1px 2px rgba(31,47,38,.05)}
+.s-row input[type=checkbox]{width:22px; height:22px; flex:none}
+.s-row .s-name{flex:1; min-width:0; font-weight:600}
+.s-row .p-more{min-width:44px; min-height:44px; border-radius:12px}
+.s-row.done .p-tile{filter:grayscale(.6)}
+.p-group h4{display:flex; gap:8px; align-items:center; margin:16px 2px 8px; font-size:13px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted)}
+#shopList .p-group,#view-shop .p-group{margin-bottom:4px}
+@media(min-width:900px){ #view-shop .panel{max-width:820px} }
+
+/* Tarifler: yoğun filtre alanı mobilde tek satır kaydırmalı */
+@media(max-width:699px){
+  #view-recipes .chips{flex-wrap:nowrap; overflow-x:auto; padding-bottom:6px; margin-inline:-4px; scrollbar-width:none}
+  #view-recipes .chips::-webkit-scrollbar{display:none}
+  #view-recipes .chips .chip{flex:none}
+}
+.food-card,.card{border-radius:20px}
+
+/* Modallar: başlık ve içerik ritmi */
+.modal-content h2{font-size:20px; line-height:1.25; padding-right:48px}
+.modal-close{min-width:44px; min-height:44px; border-radius:14px}
