@@ -33,7 +33,7 @@ async function handlePhoto(file){
   if(!file || !file.type.startsWith('image/')) return;
   try{
     photoData = await resizeImage(file);
-    $('#photoThumb').innerHTML = `<img src="${photoData}" alt="">`;
+    $('#photoThumb').innerHTML = `<img src="${esc(photoData)}" alt="">`;
   }catch(e){ toast('Fotoğraf yüklenemedi.'); }
 }
 

@@ -1,15 +1,41 @@
-/* "Yemek yaptım": kullanılan malzemeleri kilerden düş, biteni alışveriş listesine ekle */
+/* "Yemek yaptım": kullanılan malzemeleri stoktan düş (FEFO: önce SKT'si yaklaşan partiden), biteni alışveriş listesine ekle (v16) */
 let cookRows = [];
 
-/* Tarif miktarını kilerdeki birime çevir (çevrilemezse null) */
-function amountToUnit(amount, unit){
+/* Tarif miktarını mutfaktaki ürünün birimine (paket net ağırlığı dahil) çevir */
+function amountToUnit(amount, unit, item = null){
   const m = String(amount || '').toLocaleLowerCase('tr-TR').match(/^(\d+(?:[.,]\d+)?)\s*(.*)$/);
   if(!m) return null;
-  const v = parseFloat(m[1].replace(',', '.')), u = m[2];
-  if(unit === 'adet' && (u === '' || /^(adet|dilim|diş|dal|tane)/.test(u))) return v;
-  if(unit === 'kg'){ if(/^(kg|kilo)/.test(u)) return v; if(/^(gram|gr|g\b)/.test(u)) return v / 1000; }
-  if(unit === 'lt'){ if(/^(lt|litre)/.test(u)) return v; if(/^ml/.test(u)) return v / 1000; if(/su bardağı/.test(u)) return v * 0.2; }
-  if(unit === 'paket' && /^paket/.test(u)) return v;
+  const v = parseFloat(m[1].replace(',', '.')), u = m[2].trim();
+
+  // Tarif miktarını önce temel gram/ml/adet değerine çevir
+  let grams = null, ml = null, count = null;
+  if(u === '' || /^(adet|dilim|diş|dal|tane|baş)/.test(u)) count = v;
+  else if(/^(kg|kilo)/.test(u)) grams = v * 1000;
+  else if(/^(gram|gr|g\b)/.test(u)) grams = v;
+  else if(/^(lt|litre)/.test(u)) ml = v * 1000;
+  else if(/^ml/.test(u)) ml = v;
+  else if(/su bardağı/.test(u)){ ml = v * 200; grams = v * 160; }
+  else if(/çay bardağı/.test(u)){ ml = v * 100; grams = v * 85; }
+  else if(/yemek kaşığı/.test(u)){ ml = v * 15; grams = v * 15; }
+  else if(/tatlı kaşığı/.test(u)){ ml = v * 5; grams = v * 5; }
+  else if(/^paket/.test(u)) count = v;
+
+  if(unit === 'adet' && count !== null) return count;
+  if(unit === 'kg' && grams !== null) return grams / 1000;
+  if(unit === 'g' && grams !== null) return grams;
+  if(unit === 'lt' && ml !== null) return ml / 1000;
+  if(unit === 'ml' && ml !== null) return ml;
+
+  if(unit === 'paket'){
+    if(/^paket/.test(u)) return v;
+    const netW = item ? (Number(item.netWeight) || (item.batches && item.batches[0] ? Number(item.batches[0].netWeight) : 0)) : 0;
+    const netU = item ? (item.netUnit || 'g') : 'g';
+    if(netW > 0){
+      if(netU === 'g' && grams !== null) return Math.round((grams / netW) * 100) / 100;
+      if(netU === 'ml' && ml !== null) return Math.round((ml / netW) * 100) / 100;
+      if(netU === 'adet' && count !== null) return Math.round((count / netW) * 100) / 100;
+    }
+  }
   return null;
 }
 
@@ -25,25 +51,28 @@ function openCook(foodId, servings){
     if(cookRows.some(r => r.p.id === p.id)) return;
     let use = 1;
     if(p.unit !== 'seviye'){
-      const a = amountToUnit(i.amount, p.unit);
+      const a = amountToUnit(i.amount, p.unit, p);
       use = a === null ? 0 : Math.round(a * k * 100) / 100;
     }
     cookRows.push({ p, ing:i, use });
   });
   const rows = cookRows.map((r, n) => {
     const p = r.p;
+    const nearExp = (typeof itemNearestExpiry === 'function') ? itemNearestExpiry(p) : { date:'' };
+    const fefoNote = (p.batches && p.batches.length > 1 && nearExp.date)
+      ? `<div class="muted" style="font-size:11px;color:var(--accent-2)">👉 Önce SKT: ${esc(fmtDate(nearExp.date))} partisinden düşülür</div>` : '';
     const ctl = p.unit === 'seviye'
       ? `<select data-cuse="${n}">${[0,1,2,3,4].map(v => `<option value="${v}" ${v === r.use ? 'selected' : ''}>${v === 0 ? 'Kullanmadım' : v === 4 ? 'Hepsi bitti' : '−' + v + ' seviye'}</option>`).join('')}</select>`
-      : `<input type="number" min="0" step="0.25" value="${r.use}" data-cuse="${n}"> <small>${esc(p.unit)}</small>`;
-    return `<div class="c-row"><div><b>${esc(p.name)}</b><div class="p-sub">Tarif: ${esc(r.ing.amount || '—')} · Kilerde: ${esc(fmtStock(p))}</div></div><div class="c-ctl">${ctl}</div></div>`;
+      : `<input type="number" min="0" step="0.1" value="${r.use}" data-cuse="${n}"> <small>${esc(p.unit)}</small>`;
+    return `<div class="c-row"><div><b>${esc(p.name)}</b><div class="p-sub">Tarif: ${esc(scaleAmount(r.ing.amount, k) || '—')} · Stokta: ${esc(fmtStock(p))}</div>${fefoNote}</div><div class="c-ctl">${ctl}</div></div>`;
   }).join('');
   $('#cookBody').innerHTML = `
     <h2 style="font-size:20px;margin-bottom:6px">🍳 ${esc(f.name)} yapıldı</h2>
-    <p class="muted" style="margin-bottom:14px">Kilerden ne kadar kullandığını ayarla. Biten veya azalan ürünler alışveriş listene eklenir.</p>
-    ${rows || '<div class="empty"><span class="big">🧊</span>Bu tarifin malzemelerinden kilerinde kayıtlı olan yok.</div>'}
-    ${skipped.length ? `<p class="muted" style="margin-top:10px">Kilerde kayıtlı olmayan: ${esc(skipped.join(', '))}</p>` : ''}
+    <p class="muted" style="margin-bottom:14px">Stoktan ne kadar kullandığını kontrol et. Birden fazla stok partisi varsa önce SKT'si yaklaşan parti tüketilir.</p>
+    ${rows || '<div class="empty"><span class="big">🧊</span>Bu tarifin malzemelerinden mutfağında kayıtlı olan yok.</div>'}
+    ${skipped.length ? `<p class="muted" style="margin-top:10px">Stokta kayıtlı olmayan: ${esc(skipped.join(', '))}</p>` : ''}
     <div class="recipe-actions">
-      ${cookRows.length ? '<button type="button" class="btn sm" id="cookApply">✅ Kilerden düş</button>' : ''}
+      ${cookRows.length ? '<button type="button" class="btn sm" id="cookApply">✅ Stoktan düş</button>' : ''}
       <button type="button" class="btn ghost sm" id="cookCancel">Vazgeç</button>
     </div>`;
   openModal('cookModal');
@@ -61,7 +90,7 @@ function applyCook(){
   const added = shop.filter(s => !before.has(s.id)).map(s => s.name);
   closeModal('cookModal');
   refreshPantryViews();
-  toast(added.length ? `Kilerden düşüldü. Listeye eklendi: ${added.slice(0, 4).join(', ')}${added.length > 4 ? '...' : ''}` : 'Kilerden düşüldü ✓');
+  toast(added.length ? `Stoktan düşüldü. Listeye eklendi: ${added.slice(0, 4).join(', ')}${added.length > 4 ? '...' : ''}` : 'Stoktan düşüldü ✓');
 }
 
 function initCook(){

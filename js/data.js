@@ -1,5 +1,19 @@
-/* Veri: tarifleri yükleme, kayıt ve ortak durum */
-const KEYS = { user:'dnv_user', favs:'dnv_favs', menus:'dnv_menus', fridge:'dnv_fridge', theme:'dnv_theme', pantry:'dnv_pantry', shop:'dnv_shop' };
+/* Veri: tarifleri yükleme, kayıt, çoklu-mutfak izolasyonu ve ortak durum (v17) */
+const KEYS = {
+  user: 'dnv_user',             // Kullanıcının eklediği özel tarifler (geriye dönük uyumlu)
+  favs: 'dnv_favs',             // Kişisel favori tarifler
+  menus: 'dnv_menus',           // Aktif mutfağın menüleri (varsayılan yedek anahtar)
+  fridge: 'dnv_fridge',         // Aktif mutfağın türetilmiş ürün isimleri
+  theme: 'dnv_theme',           // Kişisel tema tercihi
+  pantry: 'dnv_pantry',         // Aktif mutfağın stokları (varsayılan yedek anahtar)
+  shop: 'dnv_shop',             // Aktif mutfağın alışveriş listesi (varsayılan yedek anahtar)
+  accounts: 'dnv_accounts',     // Kayıtlı kullanıcı hesapları (Yerel + Bulut önbellek)
+  session: 'dnv_session',       // Aktif oturum: { userId, token, email, displayName, platformRole }
+  kitchens: 'dnv_kitchens',     // Mutfaklar ve üyelikler listesi
+  activeKitchen: 'dnv_active_kitchen', // Seçili mutfak ID'si
+  invites: 'dnv_invites',       // Oluşturulan davet kodları ve bağlantıları
+  transfers: 'dnv_transfers'    // Mutfaklar arası ürün aktarım geçmişi (log)
+};
 
 const store = {
   read(key, def){
@@ -11,6 +25,13 @@ const store = {
     catch(e){ toast('Depolama dolu. Bazı fotoğrafları silin.'); return false; }
   }
 };
+
+/* Aktif mutfağa özel izole depolama anahtarı üretir */
+function kitchenScopedKey(baseKey, kitchenId = null){
+  const kid = kitchenId || (typeof getActiveKitchenId === 'function' ? getActiveKitchenId() : null);
+  if(!kid) return baseKey;
+  return `${baseKey}__${kid}`;
+}
 
 let baseFoods = [];   // data/recipes/*.json içindeki hazır tarifler
 let userFoods = [];   // kullanıcının eklediği veya internetten aldığı tarifler
@@ -59,21 +80,61 @@ async function loadBase(){
   baseFoods = parts.flat().map(normalizeFood);
 }
 
+/* Aktif mutfağın menülerini yükle */
+function loadKitchenMenus(kitchenId = null){
+  const arr = v => Array.isArray(v) ? v : [];
+  const kKey = kitchenScopedKey(KEYS.menus, kitchenId);
+  const raw = store.read(kKey, null);
+  if(raw !== null){
+    menus = arr(raw);
+  }else{
+    // İlk geçişte kök dnv_menus verisini ilk mutfağa taşı
+    menus = arr(store.read(KEYS.menus, []));
+    store.write(kKey, menus);
+  }
+}
+
 async function loadData(){
-  const arr = (v) => Array.isArray(v) ? v : [];
-  userFoods = arr(store.read(KEYS.user, [])).map(f => ({ ...normalizeFood(f), user:true }));
-  favs = new Set(arr(store.read(KEYS.favs, [])));
-  menus = arr(store.read(KEYS.menus, []));
-  fridge = arr(store.read(KEYS.fridge, [])).map(String);
+  const arr = v => Array.isArray(v) ? v : [];
+  // Önce oturum ve mutfak sistemini başlat (varsayılan mutfak hazır olsun)
+  if(typeof bootstrapAuthAndKitchens === 'function'){
+    bootstrapAuthAndKitchens();
+  }
+  const session = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
+  const userFavKey = session ? `${KEYS.favs}__${session.id}` : KEYS.favs;
+  const userRecipeKey = session ? `${KEYS.user}__${session.id}` : KEYS.user;
+
+  const savedUserFoods = store.read(userRecipeKey, null) ?? store.read(KEYS.user, []);
+  const savedFavs = store.read(userFavKey, null) ?? store.read(KEYS.favs, []);
+
+  userFoods = arr(savedUserFoods).map(f => ({ ...normalizeFood(f), user:true }));
+  favs = new Set(arr(savedFavs));
+  loadKitchenMenus();
+  fridge = arr(store.read(kitchenScopedKey(KEYS.fridge), store.read(KEYS.fridge, []))).map(String);
+
   try{ await loadBase(); }catch(e){ loadError = e; console.error(e); }
   try{ tips = arr(await fetchJSON('data/tips.json')); }catch(e){ tips = []; }
   loadPantry();
 }
 
-const saveUser   = () => store.write(KEYS.user, userFoods);
-const saveFavs   = () => store.write(KEYS.favs, [...favs]);
-const saveMenus  = () => store.write(KEYS.menus, menus);
-const saveFridge = () => store.write(KEYS.fridge, fridge);
+const saveUser = () => {
+  const session = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
+  if(session) store.write(`${KEYS.user}__${session.id}`, userFoods);
+  return store.write(KEYS.user, userFoods);
+};
+const saveFavs = () => {
+  const session = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
+  if(session) store.write(`${KEYS.favs}__${session.id}`, [...favs]);
+  return store.write(KEYS.favs, [...favs]);
+};
+const saveMenus = () => {
+  store.write(kitchenScopedKey(KEYS.menus), menus);
+  return store.write(KEYS.menus, menus);
+};
+const saveFridge = () => {
+  store.write(kitchenScopedKey(KEYS.fridge), fridge);
+  return store.write(KEYS.fridge, fridge);
+};
 
 function toggleFav(id){
   favs.has(id) ? favs.delete(id) : favs.add(id);

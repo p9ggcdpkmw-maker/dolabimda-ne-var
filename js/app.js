@@ -1,8 +1,10 @@
-/* Başlatıcı: her şeyi doğru sırayla çalıştırır */
+/* Başlatıcı: her şeyi doğru sırayla çalıştırır (v17) */
 async function start(){
   initUI();
   initInstall();
   await loadData();
+  if(typeof initAuth === 'function') initAuth();
+  if(typeof initKitchen === 'function') initKitchen();
   initTips();
   initRecipes();
   initFridge();

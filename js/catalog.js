@@ -1,141 +1,169 @@
-/* Standart Mutfak Kataloğu: gerçek ürün isimleri, reyon kategorileri, birimler ve tarif eşleşme terimleri */
+/* Standart Türkiye Market ve Mutfak Kataloğu (v16)
+ * - Her ürün tekil ve nettir (torba/birleşik ürün adları ayrılmıştır).
+ * - storage: 'fridge' (Buzdolabı) | 'pantry' (Kiler)
+ * - expiryPolicy: 'recommended' (SKT önerilir) | 'optional' (İsteğe bağlı)
+ * - dateType: 'SKT' (Son Kullanma Tarihi) | 'TETT' (Tavsiye Edilen Tüketim Tarihi)
+ * - units: Ürüne izin verilen geçerli birimler
+ * - packages: Türkiye marketlerindeki yaygın paket/gramaj seçenekleri (netWeight: g veya ml cinsinden)
+ * - thresholds: { low, half, full } (ürünün ana birimi cinsinden stok seviyesi eşikleri)
+ */
 const CATALOG = [
   // 🥩 Et & Tavuk & Balık
-  { name:'Dana Kıyma', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'dana et kiyma köftelik' },
-  { name:'Dana Kuşbaşı', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'dana et kusbasi et dana eti sote güveç' },
-  { name:'Dana Biftek / Antrikot', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'dana et biftek antrikot bonfile et döner' },
-  { name:'Kuzu Eti (Kuşbaşı)', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'kuzu eti kusbasi et' },
-  { name:'Kuzu İncik / Pirzola', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'kuzu incik kuzu pirzola kemikli et kuyruk yagi' },
-  { name:'Tavuk Göğsü (Fileto)', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'tavuk gogsu tavuk pilic fileto' },
-  { name:'Tavuk But / Pirzola', cat:'Et & Tavuk & Balık', unit:'kg', qty:1, keys:'tavuk but tavuk pirzola baget kanat tavuk' },
-  { name:'Hindi Fileto', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'hindi fileto hindi' },
-  { name:'Ciğer / Sakatat', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'ciger iskembe paca kuzu bagirsagi' },
-  { name:'Sucuk', cat:'Et & Tavuk & Balık', unit:'paket', qty:1, keys:'sucuk kangal' },
-  { name:'Pastırma', cat:'Et & Tavuk & Balık', unit:'paket', qty:1, keys:'pastirma' },
-  { name:'Hamsi', cat:'Et & Tavuk & Balık', unit:'kg', qty:1, keys:'hamsi balik' },
-  { name:'Somon Fileto', cat:'Et & Tavuk & Balık', unit:'kg', qty:0.5, keys:'somon balik filetosu balik' },
-  { name:'Levrek / Çipura', cat:'Et & Tavuk & Balık', unit:'adet', qty:2, keys:'levrek cipura balik filetosu balik' },
-  { name:'Palamut / Sardalya', cat:'Et & Tavuk & Balık', unit:'kg', qty:1, keys:'palamut sardalya balik' },
-  { name:'Ton Balığı (Konserve)', cat:'Et & Tavuk & Balık', unit:'paket', qty:2, keys:'ton baligi konserve' },
-  { name:'Karides / Kalamar / Midye', cat:'Et & Tavuk & Balık', unit:'paket', qty:1, keys:'karides kalamar midye deniz' },
+  { name:'Dana Kıyma', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'250 g Paket',net:250,netUnit:'g'},{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'dana et kiyma koftelik kiyma' },
+  { name:'Dana Kuşbaşı', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'dana et kusbasi dana eti sote guvec' },
+  { name:'Dana Antrikot / Biftek', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','adet','paket'], packages:[{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'dana et biftek antrikot bonfile et doner' },
+  { name:'Kuzu Kuşbaşı', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'kuzu eti kusbasi et' },
+  { name:'Kuzu Pirzola / İncik', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','adet'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'kuzu incik kuzu pirzola kemikli et kuyruk yagi' },
+  { name:'Tavuk Göğsü (Fileto)', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'},{label:'750 g Paket',net:750,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'tavuk gogsu tavuk pilic fileto' },
+  { name:'Tavuk But / Baget', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet','paket'], packages:[{label:'600 g Paket',net:600,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.35,half:0.7,full:1.2}, keys:'tavuk but tavuk pirzola baget kanat tavuk' },
+  { name:'Hindi Fileto', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'hindi fileto hindi' },
+  { name:'Dana / Kuzu Ciğer', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'ciger iskembe paca kuzu bagirsagi' },
+  { name:'Sucuk', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:250, netUnit:'g', units:['paket','g','kg'], packages:[{label:'200 g Paket',net:200,netUnit:'g'},{label:'250 g Kangal',net:250,netUnit:'g'},{label:'400 g Kangal',net:400,netUnit:'g'},{label:'500 g Kangal',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'sucuk kangal' },
+  { name:'Pastırma', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:120, netUnit:'g', units:['paket','g'], packages:[{label:'100 g Paket',net:100,netUnit:'g'},{label:'120 g Paket',net:120,netUnit:'g'},{label:'200 g Paket',net:200,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'pastirma' },
+  { name:'Hamsi', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:1, units:['kg','g'], packages:[], thresholds:{low:0.3,half:0.5,full:1}, keys:'hamsi balik' },
+  { name:'Somon Fileto', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','adet','paket'], packages:[{label:'250 g Dilim',net:250,netUnit:'g'},{label:'400 g Paket',net:400,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'somon balik filetosu balik' },
+  { name:'Levrek', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:2, units:['adet','kg'], packages:[], thresholds:{low:1,half:2,full:4}, keys:'levrek balik filetosu balik' },
+  { name:'Çipura', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:2, units:['adet','kg'], packages:[], thresholds:{low:1,half:2,full:4}, keys:'cipura balik filetosu balik' },
+  { name:'Palamut / Sardalya', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:1, units:['kg','adet'], packages:[], thresholds:{low:0.4,half:0.8,full:1.5}, keys:'palamut sardalya balik' },
+  { name:'Ton Balığı (Konserve)', cat:'Et & Tavuk & Balık', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:2, netWeight:160, netUnit:'g', units:['paket','adet','g'], packages:[{label:'2x80 g Paket',net:160,netUnit:'g'},{label:'2x160 g Paket',net:320,netUnit:'g'},{label:'3x80 g Paket',net:240,netUnit:'g'}], thresholds:{low:1,half:2,full:3}, keys:'ton baligi konserve' },
+  { name:'Karides', cat:'Et & Tavuk & Balık', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'250 g Paket',net:250,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'karides kalamar midye deniz' },
 
   // 🥛 Süt & Yumurta
-  { name:'Yumurta', cat:'Süt & Yumurta', unit:'adet', qty:10, keys:'yumurta yumurta sarisi haslanmis yumurta' },
-  { name:'Süt', cat:'Süt & Yumurta', unit:'lt', qty:1, keys:'sut inek sütü' },
-  { name:'Yoğurt', cat:'Süt & Yumurta', unit:'kg', qty:1, keys:'yogurt' },
-  { name:'Süzme Yoğurt', cat:'Süt & Yumurta', unit:'paket', qty:1, keys:'suzme yogurt yogurt' },
-  { name:'Beyaz Peynir', cat:'Süt & Yumurta', unit:'kg', qty:0.5, keys:'beyaz peynir peynir ezine' },
-  { name:'Kaşar Peyniri', cat:'Süt & Yumurta', unit:'kg', qty:0.5, keys:'kasar peynir' },
-  { name:'Mozzarella / Künefe Peyniri', cat:'Süt & Yumurta', unit:'paket', qty:1, keys:'mozzarella kunefe peyniri dil peyniri' },
-  { name:'Parmesan / Eski Kaşar', cat:'Süt & Yumurta', unit:'paket', qty:1, keys:'parmesan eski kasar' },
-  { name:'Lor / Labne Peyniri', cat:'Süt & Yumurta', unit:'paket', qty:1, keys:'lor labne krem peynir' },
-  { name:'Tereyağı', cat:'Süt & Yumurta', unit:'kg', qty:0.5, keys:'tereyagi' },
-  { name:'Sıvı Krema', cat:'Süt & Yumurta', unit:'paket', qty:1, keys:'krema yemek kreması' },
-  { name:'Kaymak', cat:'Süt & Yumurta', unit:'paket', qty:1, keys:'kaymak' },
-  { name:'Ayran', cat:'Süt & Yumurta', unit:'lt', qty:1, keys:'ayran' },
+  { name:'Yumurta', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'TETT', unit:'adet', qty:10, units:['adet','paket'], packages:[{label:'6\'lı Paket',net:6,netUnit:'adet'},{label:'10\'lu Paket',net:10,netUnit:'adet'},{label:'15\'li Paket',net:15,netUnit:'adet'},{label:'30\'lu Koli',net:30,netUnit:'adet'}], thresholds:{low:3,half:6,full:15}, keys:'yumurta yumurta sarisi haslanmis yumurta' },
+  { name:'Süt', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'lt', qty:1, units:['lt','ml','paket'], packages:[{label:'200 ml Kutu',net:200,netUnit:'ml'},{label:'500 ml Şişe',net:500,netUnit:'ml'},{label:'1 L Kutu',net:1000,netUnit:'ml'},{label:'1.5 L Şişe',net:1500,netUnit:'ml'}], thresholds:{low:0.3,half:0.7,full:1.5}, keys:'sut inek sutu tam yagli sut yarim yagli sut' },
+  { name:'Yoğurt', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'500 g Kase',net:500,netUnit:'g'},{label:'750 g Kase',net:750,netUnit:'g'},{label:'1 kg Kova',net:1000,netUnit:'g'},{label:'1.5 kg Kova',net:1500,netUnit:'g'},{label:'2 kg Kova',net:2000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'yogurt tava yogurdu' },
+  { name:'Süzme Yoğurt', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'400 g Kase',net:400,netUnit:'g'},{label:'500 g Kase',net:500,netUnit:'g'},{label:'750 g Kase',net:750,netUnit:'g'},{label:'900 g Kase',net:900,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'suzme yogurt yogurt' },
+  { name:'Beyaz Peynir', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'350 g Paket',net:350,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'},{label:'600 g Paket',net:600,netUnit:'g'},{label:'800 g Paket',net:800,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'beyaz peynir peynir ezine peyniri suzme peynir' },
+  { name:'Kaşar Peyniri', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'225 g Paket',net:225,netUnit:'g'},{label:'400 g Paket',net:400,netUnit:'g'},{label:'600 g Paket',net:600,netUnit:'g'},{label:'700 g Paket',net:700,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'kasar peynir taze kasar' },
+  { name:'Tulum Peyniri', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:350, netUnit:'g', units:['paket','g','kg'], packages:[{label:'250 g Paket',net:250,netUnit:'g'},{label:'350 g Paket',net:350,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'tulum peyniri erzincan tulum izmir tulum peynir' },
+  { name:'Lor Peyniri', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'350 g Paket',net:350,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'lor peyniri lor peynir' },
+  { name:'Labne / Krem Peynir', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:200, netUnit:'g', units:['paket','g'], packages:[{label:'180 g Paket',net:180,netUnit:'g'},{label:'200 g Paket',net:200,netUnit:'g'},{label:'300 g Paket',net:300,netUnit:'g'},{label:'400 g Paket',net:400,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'labne krem peynir peynir' },
+  { name:'Mozzarella / Dil Peyniri', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:200, netUnit:'g', units:['paket','g'], packages:[{label:'125 g Top',net:125,netUnit:'g'},{label:'200 g Paket',net:200,netUnit:'g'},{label:'250 g Paket',net:250,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'mozzarella kunefe peyniri dil peyniri peynir' },
+  { name:'Parmesan / Eski Kaşar', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:250, netUnit:'g', units:['paket','g'], packages:[{label:'150 g Paket',net:150,netUnit:'g'},{label:'250 g Paket',net:250,netUnit:'g'},{label:'350 g Paket',net:350,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'parmesan eski kasar kars gravyeri peynir' },
+  { name:'Tereyağı', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'TETT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'250 g Paket',net:250,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'},{label:'750 g Paket',net:750,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.15,half:0.35,full:0.75}, keys:'tereyagi' },
+  { name:'Sıvı Krema', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:200, netUnit:'ml', units:['paket','ml'], packages:[{label:'200 ml Kutu',net:200,netUnit:'ml'}], thresholds:{low:0.5,half:1,full:2}, keys:'krema yemek kremasi sivi krema' },
+  { name:'Kaymak', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:200, netUnit:'g', units:['paket','g'], packages:[{label:'150 g Kase',net:150,netUnit:'g'},{label:'200 g Kase',net:200,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'kaymak' },
+  { name:'Ayran', cat:'Süt & Yumurta', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'lt', qty:1, units:['lt','ml','adet','paket'], packages:[{label:'200 ml Bardak',net:200,netUnit:'ml'},{label:'1 L Şişe',net:1000,netUnit:'ml'},{label:'1.5 L Şişe',net:1500,netUnit:'ml'}], thresholds:{low:0.3,half:0.7,full:1.5}, keys:'ayran' },
 
   // 🥬 Sebze & Meyve
-  { name:'Domates', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'domates' },
-  { name:'Salatalık', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'salatalik' },
-  { name:'Kuru Soğan', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'sogan kuru sogan' },
-  { name:'Yeşil Soğan (Taze)', cat:'Sebze & Meyve', unit:'adet', qty:1, keys:'yesil sogan taze sogan' },
-  { name:'Sarımsak', cat:'Sebze & Meyve', unit:'adet', qty:3, keys:'sarimsak' },
-  { name:'Patates', cat:'Sebze & Meyve', unit:'kg', qty:2, keys:'patates' },
-  { name:'Yeşil Biber (Sivri / Çarliston)', cat:'Sebze & Meyve', unit:'kg', qty:0.5, keys:'biber yesil biber sivri aci biber' },
-  { name:'Kapya Biber (Kırmızı)', cat:'Sebze & Meyve', unit:'kg', qty:0.5, keys:'kapya biber kozlenmis kirmizi biber biber' },
-  { name:'Dolmalık Biber', cat:'Sebze & Meyve', unit:'kg', qty:0.5, keys:'dolmalik biber' },
-  { name:'Patlıcan', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'patlican' },
-  { name:'Kabak', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'kabak kabak cicegi' },
-  { name:'Havuç', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'havuc' },
-  { name:'Ispanak / Pazı / Semizotu', cat:'Sebze & Meyve', unit:'kg', qty:0.5, keys:'ispanak pazi semizotu' },
-  { name:'Pırasa', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'pirasa' },
-  { name:'Taze Fasulye / Bamya / Bezelye', cat:'Sebze & Meyve', unit:'kg', qty:0.5, keys:'taze fasulye bamya bezelye' },
-  { name:'Mantar', cat:'Sebze & Meyve', unit:'paket', qty:1, keys:'mantar' },
-  { name:'Brokoli / Karnabahar / Lahana', cat:'Sebze & Meyve', unit:'adet', qty:1, keys:'brokoli karnabahar lahana' },
-  { name:'Kereviz / Enginar', cat:'Sebze & Meyve', unit:'adet', qty:2, keys:'kereviz enginar' },
-  { name:'Marul / Kıvırcık', cat:'Sebze & Meyve', unit:'adet', qty:1, keys:'marul kivircik' },
-  { name:'Maydanoz', cat:'Sebze & Meyve', unit:'adet', qty:1, keys:'maydanoz' },
-  { name:'Dereotu / Roka / Fesleğen', cat:'Sebze & Meyve', unit:'adet', qty:1, keys:'dereotu roka feslegen' },
-  { name:'Limon', cat:'Sebze & Meyve', unit:'adet', qty:5, keys:'limon' },
-  { name:'Elma / Ayva / Kayısı', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'elma ayva kayisi' },
-  { name:'Muz / Çilek', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'muz cilek' },
-  { name:'Portakal / Balkabağı', cat:'Sebze & Meyve', unit:'kg', qty:1, keys:'portakal balkabagi' },
-  { name:'Asma Yaprağı', cat:'Sebze & Meyve', unit:'paket', qty:1, keys:'asma yapragi' },
+  { name:'Domates', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet'], packages:[{label:'500 g Salkım/Çeri',net:500,netUnit:'g'},{label:'1 kg',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1.5}, keys:'domates ceri domates salkim domates' },
+  { name:'Salatalık', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet'], packages:[{label:'500 g',net:500,netUnit:'g'},{label:'1 kg',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'salatalik hiyar' },
+  { name:'Kuru Soğan', cat:'Sebze & Meyve', storage:'pantry', expiryPolicy:'optional', dateType:'NONE', unit:'kg', qty:1, units:['kg','g','adet'], packages:[{label:'1 kg File',net:1000,netUnit:'g'},{label:'2 kg File',net:2000,netUnit:'g'}], thresholds:{low:0.4,half:0.8,full:2}, keys:'sogan kuru sogan mor sogan arpacik sogan' },
+  { name:'Taze Soğan', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'adet', qty:1, units:['adet','paket'], packages:[{label:'1 Demet',net:1,netUnit:'adet'}], thresholds:{low:0.5,half:1,full:2}, keys:'yesil sogan taze sogan' },
+  { name:'Sarımsak', cat:'Sebze & Meyve', storage:'pantry', expiryPolicy:'optional', dateType:'NONE', unit:'adet', qty:3, units:['adet','paket','g'], packages:[{label:'250 g File',net:250,netUnit:'g'}], thresholds:{low:1,half:2,full:4}, keys:'sarimsak' },
+  { name:'Patates', cat:'Sebze & Meyve', storage:'pantry', expiryPolicy:'optional', dateType:'NONE', unit:'kg', qty:2, units:['kg','g','adet'], packages:[{label:'2 kg File',net:2000,netUnit:'g'},{label:'5 kg Çuval',net:5000,netUnit:'g'}], thresholds:{low:0.5,half:1.2,full:2.5}, keys:'patates' },
+  { name:'Yeşil Biber (Sivri / Çarliston)', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','adet','paket'], packages:[{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g',net:500,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'biber yesil biber sivri biber carliston aci biber' },
+  { name:'Kapya Biber', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','adet','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'kapya biber kozlenmis kirmizi biber kirmizi biber biber' },
+  { name:'Dolmalık Biber', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','adet'], packages:[{label:'500 g',net:500,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'dolmalik biber' },
+  { name:'Patlıcan', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet'], packages:[], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'patlican' },
+  { name:'Kabak', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet'], packages:[], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'kabak kabak cicegi' },
+  { name:'Havuç', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'havuc' },
+  { name:'Ispanak', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'500 g Demet/Paket',net:500,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'ispanak pazi' },
+  { name:'Semizotu', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:1, units:['adet','paket','kg'], packages:[{label:'1 Demet',net:1,netUnit:'adet'}], thresholds:{low:0.5,half:1,full:2}, keys:'semizotu' },
+  { name:'Pırasa', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','g','adet'], packages:[], thresholds:{low:0.3,half:0.6,full:1}, keys:'pirasa' },
+  { name:'Taze Fasulye', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'500 g',net:500,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'taze fasulye' },
+  { name:'Bezelye', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:450, netUnit:'g', units:['paket','kg','g'], packages:[{label:'450 g Dondurulmuş',net:450,netUnit:'g'},{label:'500 g Konserve/Taze',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'bezelye' },
+  { name:'Bamya', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'450 g Paket',net:450,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'bamya' },
+  { name:'Dondurulmuş Mısır', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:450, netUnit:'g', units:['paket','g'], packages:[{label:'450 g Paket',net:450,netUnit:'g'},{label:'3x220 g Konserve',net:660,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'misir dondurulmus misir konserve misir' },
+  { name:'Mantar', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:400, netUnit:'g', units:['paket','g','kg'], packages:[{label:'300 g Paket',net:300,netUnit:'g'},{label:'400 g Paket',net:400,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'mantar kultur mantari' },
+  { name:'Brokoli', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'adet', qty:1, units:['adet','kg','paket'], packages:[], thresholds:{low:0.5,half:1,full:2}, keys:'brokoli' },
+  { name:'Karnabahar', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'adet', qty:1, units:['adet','kg'], packages:[], thresholds:{low:0.5,half:1,full:1}, keys:'karnabahar' },
+  { name:'Lahana', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'adet', qty:1, units:['adet','kg'], packages:[], thresholds:{low:0.5,half:1,full:1}, keys:'lahana beyaz lahana mor lahana' },
+  { name:'Kereviz / Enginar', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'adet', qty:2, units:['adet','kg'], packages:[], thresholds:{low:1,half:2,full:4}, keys:'kereviz enginar' },
+  { name:'Marul / Kıvırcık', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:1, units:['adet'], packages:[], thresholds:{low:0.5,half:1,full:2}, keys:'marul kivircik gobek marul' },
+  { name:'Maydanoz', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:1, units:['adet'], packages:[{label:'1 Demet',net:1,netUnit:'adet'}], thresholds:{low:0.5,half:1,full:2}, keys:'maydanoz' },
+  { name:'Dereotu / Roka / Taze Nane', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:1, units:['adet'], packages:[{label:'1 Demet',net:1,netUnit:'adet'}], thresholds:{low:0.5,half:1,full:2}, keys:'dereotu roka feslegen taze nane' },
+  { name:'Limon', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'NONE', unit:'adet', qty:5, units:['adet','kg'], packages:[{label:'1 kg File',net:1000,netUnit:'g'}], thresholds:{low:2,half:4,full:8}, keys:'limon' },
+  { name:'Avokado', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'SKT', unit:'adet', qty:2, units:['adet'], packages:[], thresholds:{low:1,half:2,full:4}, keys:'avokado' },
+  { name:'Elma', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'NONE', unit:'kg', qty:1, units:['kg','adet'], packages:[], thresholds:{low:0.3,half:0.6,full:1.5}, keys:'elma ayva kayisi' },
+  { name:'Muz', cat:'Sebze & Meyve', storage:'pantry', expiryPolicy:'optional', dateType:'SKT', unit:'kg', qty:1, units:['kg','adet'], packages:[], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'muz' },
+  { name:'Çilek', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','kg','g'], packages:[{label:'500 g Kase',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'cilek' },
+  { name:'Portakal / Balkabağı', cat:'Sebze & Meyve', storage:'fridge', expiryPolicy:'optional', dateType:'NONE', unit:'kg', qty:1, units:['kg','adet'], packages:[], thresholds:{low:0.4,half:0.8,full:1.5}, keys:'portakal balkabagi' },
+  { name:'Asma Yaprağı', cat:'Sebze & Meyve', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','kg','g'], packages:[{label:'500 g Salamura',net:500,netUnit:'g'},{label:'1 kg Bidon',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'asma yapragi yaprak' },
 
   // 🫘 Bakliyat & Tahıl
-  { name:'Pirinç', cat:'Bakliyat & Tahıl', unit:'kg', qty:1, keys:'pirinc' },
-  { name:'Pilavlık Bulgur', cat:'Bakliyat & Tahıl', unit:'kg', qty:1, keys:'bulgur pilavlik' },
-  { name:'İnce Bulgur (Köftelik)', cat:'Bakliyat & Tahıl', unit:'kg', qty:1, keys:'ince bulgur bulgur' },
-  { name:'Kırmızı Mercimek', cat:'Bakliyat & Tahıl', unit:'kg', qty:1, keys:'kirmizi mercimek' },
-  { name:'Yeşil Mercimek', cat:'Bakliyat & Tahıl', unit:'kg', qty:0.5, keys:'yesil mercimek' },
-  { name:'Nohut', cat:'Bakliyat & Tahıl', unit:'kg', qty:1, keys:'nohut leblebi' },
-  { name:'Kuru Fasulye', cat:'Bakliyat & Tahıl', unit:'kg', qty:1, keys:'kuru fasulye' },
-  { name:'Barbunya / Börülce / Kuru Bakla', cat:'Bakliyat & Tahıl', unit:'kg', qty:0.5, keys:'barbunya borulce kuru bakla' },
-  { name:'Makarna (Burgu / Penne)', cat:'Bakliyat & Tahıl', unit:'paket', qty:2, keys:'makarna penne' },
-  { name:'Spagetti / Fettuccine / Lazanya', cat:'Bakliyat & Tahıl', unit:'paket', qty:1, keys:'spagetti fettuccine lazanya yapragi makarna' },
-  { name:'Erişte / Kuskus / Şehriye', cat:'Bakliyat & Tahıl', unit:'paket', qty:1, keys:'eriste kuskus sehriye pirinc eristesi' },
-  { name:'Yulaf Ezmesi', cat:'Bakliyat & Tahıl', unit:'paket', qty:1, keys:'yulaf ezmesi' },
-  { name:'İrmik / Nişasta', cat:'Bakliyat & Tahıl', unit:'paket', qty:1, keys:'irmik nisasta' },
-  { name:'Aşurelik Buğday / Mısır', cat:'Bakliyat & Tahıl', unit:'paket', qty:1, keys:'bugday asurelik bugday misir' },
-  { name:'Tarhana / Tofu', cat:'Bakliyat & Tahıl', unit:'paket', qty:1, keys:'tarhana tofu' },
+  { name:'Pirinç', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'1 kg Paket',net:1000,netUnit:'g'},{label:'2.5 kg Paket',net:2500,netUnit:'g'}], thresholds:{low:0.3,half:0.8,full:2}, keys:'pirinc baldo osmancik yasemin pirinc' },
+  { name:'Pilavlık Bulgur', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'1 kg Paket',net:1000,netUnit:'g'},{label:'2.5 kg Paket',net:2500,netUnit:'g'}], thresholds:{low:0.3,half:0.7,full:1.5}, keys:'bulgur pilavlik bulgur' },
+  { name:'İnce Bulgur (Köftelik)', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'ince bulgur koftelik bulgur kisirlik bulgur' },
+  { name:'Kırmızı Mercimek', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'1 kg Paket',net:1000,netUnit:'g'},{label:'2.5 kg Paket',net:2500,netUnit:'g'}], thresholds:{low:0.3,half:0.7,full:1.5}, keys:'kirmizi mercimek mercimek' },
+  { name:'Yeşil Mercimek', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'yesil mercimek' },
+  { name:'Nohut', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'nohut leblebi' },
+  { name:'Kuru Fasulye', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1.2}, keys:'kuru fasulye' },
+  { name:'Barbunya / Börülce', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.25,half:0.5,full:1}, keys:'barbunya borulce kuru bakla' },
+  { name:'Makarna (Burgu / Penne)', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:2, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:1,half:2,full:4}, keys:'makarna penne burgu kelebek fiyonk' },
+  { name:'Spagetti / Lazanya', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:1,half:2,full:3}, keys:'spagetti fettuccine lazanya yapragi makarna' },
+  { name:'Şehriye / Erişte / Kuskus', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.5,half:1,full:2}, keys:'eriste kuskus sehriye arpa sehriye tel sehriye pirinc eristesi' },
+  { name:'Yulaf Ezmesi', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'yulaf ezmesi yulaf' },
+  { name:'İrmik / Nişasta', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g'], packages:[{label:'200 g Nişasta',net:200,netUnit:'g'},{label:'500 g İrmik',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'irmik nisasta bugday nisastasi misir nisastasi' },
+  { name:'Aşurelik Buğday / Kinoa / Chia', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'bugday asurelik bugday kinoa chia karabugday' },
+  { name:'Tarhana', cat:'Bakliyat & Tahıl', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','g','kg'], packages:[{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'tarhana tofu' },
 
   // 🧂 Temel Gıda
-  { name:'Zeytinyağı', cat:'Temel Gıda', unit:'lt', qty:1, keys:'zeytinyagi' },
-  { name:'Ayçiçek / Sıvı Yağ', cat:'Temel Gıda', unit:'lt', qty:1, keys:'sivi yag' },
-  { name:'Toz Şeker / Pudra Şekeri', cat:'Temel Gıda', unit:'kg', qty:1, keys:'seker pudra sekeri' },
-  { name:'Zeytin (Siyah / Yeşil)', cat:'Temel Gıda', unit:'kg', qty:0.5, keys:'zeytin' },
-  { name:'Bal', cat:'Temel Gıda', unit:'paket', qty:1, keys:'bal' },
-  { name:'Tahin & Pekmez', cat:'Temel Gıda', unit:'paket', qty:1, keys:'tahin pekmez' },
-  { name:'Ceviz İçi', cat:'Temel Gıda', unit:'paket', qty:1, keys:'ceviz' },
-  { name:'Fındık / Badem / Antep Fıstığı', cat:'Temel Gıda', unit:'paket', qty:1, keys:'findik badem antep fistigi cam fistigi fistik susam' },
-  { name:'Kuru Üzüm / Kuru Kayısı', cat:'Temel Gıda', unit:'paket', qty:1, keys:'kuru uzum kus uzumu kuru kayisi' },
-  { name:'Çikolata / Kakao', cat:'Temel Gıda', unit:'paket', qty:1, keys:'cikolata kakao gul suyu' },
-  { name:'Turşu', cat:'Temel Gıda', unit:'paket', qty:1, keys:'tursu' },
+  { name:'Zeytinyağı', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'lt', qty:1, units:['lt','ml'], packages:[{label:'500 ml Şişe',net:500,netUnit:'ml'},{label:'1 L Şişe',net:1000,netUnit:'ml'},{label:'2 L Şişe',net:2000,netUnit:'ml'},{label:'5 L Teneke',net:5000,netUnit:'ml'}], thresholds:{low:0.3,half:0.8,full:2}, keys:'zeytinyagi sizma zeytinyagi' },
+  { name:'Ayçiçek / Sıvı Yağ', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'lt', qty:1, units:['lt','ml'], packages:[{label:'1 L Şişe',net:1000,netUnit:'ml'},{label:'2 L Şişe',net:2000,netUnit:'ml'},{label:'5 L Pet',net:5000,netUnit:'ml'}], thresholds:{low:0.4,half:1,full:2}, keys:'sivi yag aycicek yagi' },
+  { name:'Toz Şeker / Pudra Şekeri', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'NONE', unit:'kg', qty:1, units:['kg','g','paket'], packages:[{label:'1 kg Paket',net:1000,netUnit:'g'},{label:'2 kg Paket',net:2000,netUnit:'g'},{label:'5 kg Paket',net:5000,netUnit:'g'}], thresholds:{low:0.3,half:0.8,full:2}, keys:'seker toz seker pudra sekeri esmer seker' },
+  { name:'Zeytin (Siyah / Yeşil)', cat:'Temel Gıda', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:0.5, units:['kg','g','paket'], packages:[{label:'400 g Kavanoz',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'},{label:'800 g Kutu',net:800,netUnit:'g'}], thresholds:{low:0.2,half:0.4,full:0.8}, keys:'zeytin siyah zeytin yesil zeytin' },
+  { name:'Bal', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:460, netUnit:'g', units:['paket','g','kg'], packages:[{label:'460 g Kavanoz',net:460,netUnit:'g'},{label:'850 g Kavanoz',net:850,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'bal suzme bal' },
+  { name:'Tahin & Pekmez', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:300, netUnit:'g', units:['paket','g'], packages:[{label:'300 g Kavanoz',net:300,netUnit:'g'},{label:'600 g Kavanoz',net:600,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'tahin pekmez' },
+  { name:'Ceviz İçi', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:200, netUnit:'g', units:['paket','g','kg'], packages:[{label:'150 g Paket',net:150,netUnit:'g'},{label:'250 g Paket',net:250,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'ceviz ceviz ici' },
+  { name:'Fındık / Badem / Antep Fıstığı', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:150, netUnit:'g', units:['paket','g','kg'], packages:[{label:'150 g Paket',net:150,netUnit:'g'},{label:'250 g Paket',net:250,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'findik badem antep fistigi cam fistigi fistik susam' },
+  { name:'Kuru Üzüm / Kuru Kayısı', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:250, netUnit:'g', units:['paket','g'], packages:[{label:'250 g Paket',net:250,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'kuru uzum kus uzumu kuru kayisi hurma' },
+  { name:'Çikolata / Kakao', cat:'Temel Gıda', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:80, netUnit:'g', units:['paket','g'], packages:[{label:'50 g Kakao',net:50,netUnit:'g'},{label:'80 g Tablet',net:80,netUnit:'g'},{label:'200 g Damla Çikolata',net:200,netUnit:'g'}], thresholds:{low:0.5,half:1,full:2}, keys:'cikolata kakao gul suyu' },
+  { name:'Turşu', cat:'Temel Gıda', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:680, netUnit:'g', units:['paket','g','kg'], packages:[{label:'680 g Kavanoz',net:680,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'tursu kornison' },
 
   // 🌶️ Baharat & Sos
-  { name:'Domates Salçası', cat:'Baharat & Sos', unit:'seviye', qty:4, keys:'salca domates salcasi' },
-  { name:'Biber Salçası', cat:'Baharat & Sos', unit:'seviye', qty:4, keys:'salca biber salcasi' },
-  { name:'Domates Sosu', cat:'Baharat & Sos', unit:'paket', qty:1, keys:'domates sosu' },
-  { name:'Nar Ekşisi & Sirke', cat:'Baharat & Sos', unit:'seviye', qty:4, keys:'nar eksisi sirke' },
-  { name:'Soya Sosu / Köri / Zencefil', cat:'Baharat & Sos', unit:'seviye', qty:4, keys:'soya sosu kori zencefil miso isot' },
-  { name:'Mayonez', cat:'Baharat & Sos', unit:'seviye', qty:4, keys:'mayonez' },
+  { name:'Domates Salçası', cat:'Baharat & Sos', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'seviye', qty:4, units:['seviye','paket','g','kg'], packages:[{label:'710 g Cam Kavanoz',net:710,netUnit:'g'},{label:'830 g Teneke',net:830,netUnit:'g'}], thresholds:{low:1,half:2,full:4}, keys:'salca domates salcasi' },
+  { name:'Biber Salçası', cat:'Baharat & Sos', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'seviye', qty:4, units:['seviye','paket','g','kg'], packages:[{label:'650 g Kavanoz',net:650,netUnit:'g'}], thresholds:{low:1,half:2,full:4}, keys:'salca biber salcasi tatli biber salcasi aci biber salcasi' },
+  { name:'Domates Sosu / Püresi', cat:'Baharat & Sos', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:700, netUnit:'g', units:['paket','g','ml'], packages:[{label:'700 g Şişe',net:700,netUnit:'g'}], thresholds:{low:0.5,half:1,full:2}, keys:'domates sosu domates puresi' },
+  { name:'Nar Ekşisi & Sirke', cat:'Baharat & Sos', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'seviye', qty:4, units:['seviye','ml','paket'], packages:[{label:'350 g Nar Ekşisi',net:350,netUnit:'ml'},{label:'500 ml Sirke',net:500,netUnit:'ml'}], thresholds:{low:1,half:2,full:4}, keys:'nar eksisi sirke elma sirkesi uzum sirkesi' },
+  { name:'Soya Sosu / Köri / Zencefil', cat:'Baharat & Sos', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'seviye', qty:4, units:['seviye','paket','ml','g'], packages:[{label:'250 ml Soya Sosu',net:250,netUnit:'ml'}], thresholds:{low:1,half:2,full:4}, keys:'soya sosu kori zencefil miso isot susam yagi' },
+  { name:'Mayonez / Ketçap / Hardal', cat:'Baharat & Sos', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'seviye', qty:4, units:['seviye','paket','g'], packages:[{label:'400 g Şişe',net:400,netUnit:'g'}], thresholds:{low:1,half:2,full:4}, keys:'mayonez ketcap hardal' },
 
   // 🍞 Fırın & Hamur
-  { name:'Buğday Unu (Beyaz Un)', cat:'Fırın & Hamur', unit:'kg', qty:2, keys:'un bugday unu' },
-  { name:'Mısır Unu / Galeta Unu / Pirinç Unu', cat:'Fırın & Hamur', unit:'paket', qty:1, keys:'misir unu galeta unu pirinc unu' },
-  { name:'Ekmek / Pide', cat:'Fırın & Hamur', unit:'adet', qty:2, keys:'ekmek pide' },
-  { name:'Yufka / Kadayıf / Güllaç', cat:'Fırın & Hamur', unit:'paket', qty:1, keys:'yufka baklavalik yufka tel kadayif gullac yapragi' },
-  { name:'Lavaş', cat:'Fırın & Hamur', unit:'paket', qty:1, keys:'lavas' },
-  { name:'Maya (Kuru / Yaş / Ekşi)', cat:'Fırın & Hamur', unit:'paket', qty:2, keys:'maya eksi maya' },
-  { name:'Kabartma Tozu', cat:'Fırın & Hamur', unit:'paket', qty:3, keys:'kabartma tozu' },
+  { name:'Buğday Unu (Beyaz Un)', cat:'Fırın & Hamur', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'kg', qty:2, units:['kg','g','paket'], packages:[{label:'1 kg Paket',net:1000,netUnit:'g'},{label:'2 kg Paket',net:2000,netUnit:'g'},{label:'5 kg Paket',net:5000,netUnit:'g'}], thresholds:{low:0.5,half:1,full:2}, keys:'un bugday unu tam bugday unu' },
+  { name:'Mısır Unu / Galeta Unu', cat:'Fırın & Hamur', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:400, netUnit:'g', units:['paket','g','kg'], packages:[{label:'400 g Paket',net:400,netUnit:'g'},{label:'500 g Paket',net:500,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'misir unu galeta unu pirinc unu' },
+  { name:'Ekmek / Pide', cat:'Fırın & Hamur', storage:'pantry', expiryPolicy:'recommended', dateType:'SKT', unit:'adet', qty:2, units:['adet','paket'], packages:[{label:'1 Somun (200g)',net:1,netUnit:'adet'},{label:'Tost Ekmeği Paketi',net:1,netUnit:'paket'}], thresholds:{low:1,half:2,full:3}, keys:'ekmek pide tost ekmegi' },
+  { name:'Yufka / Milföy / Kadayıf', cat:'Fırın & Hamur', storage:'fridge', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:500, netUnit:'g', units:['paket','adet','g'], packages:[{label:'3\'lü Günlük Yufka',net:500,netUnit:'g'},{label:'800 g Baklavalık Yufka',net:800,netUnit:'g'},{label:'1 kg Milföy',net:1000,netUnit:'g'}], thresholds:{low:0.5,half:1,full:2}, keys:'yufka baklavalik yufka tel kadayif gullac yapragi milfoy' },
+  { name:'Lavaş / Tortilla', cat:'Fırın & Hamur', storage:'pantry', expiryPolicy:'recommended', dateType:'SKT', unit:'paket', qty:1, netWeight:320, netUnit:'g', units:['paket','adet'], packages:[{label:'6\'lı Paket (320g)',net:320,netUnit:'g'},{label:'8\'li Paket',net:450,netUnit:'g'}], thresholds:{low:0.5,half:1,full:2}, keys:'lavas tortilla' },
+  { name:'Maya (Kuru / Yaş)', cat:'Fırın & Hamur', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:2, netWeight:10, netUnit:'g', units:['paket','adet','g'], packages:[{label:'10 g Instant Maya',net:10,netUnit:'g'},{label:'42 g Yaş Maya',net:42,netUnit:'g'}], thresholds:{low:1,half:2,full:5}, keys:'maya eksi maya kuru maya yas maya' },
+  { name:'Kabartma Tozu & Vanilin', cat:'Fırın & Hamur', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:3, netWeight:10, netUnit:'g', units:['paket','adet'], packages:[{label:'5\'li Paket (50g)',net:5,netUnit:'paket'},{label:'10\'lu Paket',net:10,netUnit:'paket'}], thresholds:{low:1,half:3,full:5}, keys:'kabartma tozu vanilya vanilin' },
 
   // 🥤 İçecek
-  { name:'Çay / Ihlamur', cat:'İçecek', unit:'paket', qty:1, keys:'cay ihlamur' },
-  { name:'Kahve', cat:'İçecek', unit:'paket', qty:1, keys:'kahve' },
-  { name:'Salep / Boza / Şalgam / Hindistan Cevizi Sütü', cat:'İçecek', unit:'lt', qty:1, keys:'salep boza salgam suyu hindistan cevizi sutu bira' }
+  { name:'Çay / Ihlamur', cat:'İçecek', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:1000, netUnit:'g', units:['paket','kg','g'], packages:[{label:'500 g Paket',net:500,netUnit:'g'},{label:'1 kg Paket',net:1000,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'cay siyah cay yesil cay ihlamur' },
+  { name:'Kahve', cat:'İçecek', storage:'pantry', expiryPolicy:'optional', dateType:'TETT', unit:'paket', qty:1, netWeight:250, netUnit:'g', units:['paket','g'], packages:[{label:'100 g Türk Kahvesi',net:100,netUnit:'g'},{label:'250 g Filtre Kahve',net:250,netUnit:'g'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'kahve turk kahvesi filtre kahve espresso' },
+  { name:'Salep / Boza / Hindistan Cevizi Sütü', cat:'İçecek', storage:'fridge', expiryPolicy:'optional', dateType:'TETT', unit:'lt', qty:1, units:['lt','ml','paket'], packages:[{label:'400 ml Konserve',net:400,netUnit:'ml'},{label:'1 L Kutu',net:1000,netUnit:'ml'}], thresholds:{low:0.3,half:0.6,full:1}, keys:'salep boza salgam suyu hindistan cevizi sutu' }
 ];
 
 /* Kilerdeki bir ürünün (katalogda varsa keys dahil) tüm arama kelimelerini döndürür */
 function catalogTermsFor(name){
   const n = normIng(name);
-  const c = CATALOG.find(x => normIng(x.name) === n);
-  return c ? normIng(c.name + ' ' + c.keys) : n;
+  const c = findCatalogExact(name);
+  return c ? normIng(c.name + ' ' + (c.keys || '')) : n;
 }
 
-/* Kullanıcının yazdığı metne göre katalogdan önerileri döndür */
-function searchCatalog(q, catFilter = 'all', limit = 16){
-  const n = normIng(q);
-  return CATALOG.filter(item => {
-    if(catFilter !== 'all' && item.cat !== catFilter) return false;
-    if(!n) return true;
-    const hay = normIng(item.name + ' ' + (item.keys || ''));
-    return n.split(' ').every(tok => hay.includes(tok));
-  }).slice(0, limit);
-}
-
-/* Tam eşleşme kontrolü: sadece katalogda adı geçen ürünü doğrudan döndür */
+/* Tam veya yakın katalog eşleşmesi */
 function findCatalogExact(q){
   const n = normIng(q);
   if(!n) return null;
-  return CATALOG.find(item => normIng(item.name) === n) || null;
+  return CATALOG.find(item => normIng(item.name) === n)
+      || CATALOG.find(item => normIng(item.name).startsWith(n) || (item.keys && normIng(item.keys).split(' ').includes(n)))
+      || null;
+}
+
+/* Kullanıcının yazdığı metne göre katalogdan önerileri döndür (Örn: "dana" -> Dana Kıyma, Dana Kuşbaşı, Dana Antrikot) */
+function searchCatalog(q, catFilter = 'all', limit = 16){
+  const n = normIng(q);
+  const matches = CATALOG.filter(item => {
+    if(catFilter !== 'all' && item.cat !== catFilter) return false;
+    if(!n) return true;
+    const hay = normIng(item.name + ' ' + (item.keys || '') + ' ' + item.cat);
+    return n.split(' ').every(tok => hay.includes(tok));
+  });
+  // Önce isimle başlayanları öne çıkar
+  matches.sort((a, b) => {
+    const an = normIng(a.name).startsWith(n) ? 0 : 1;
+    const bn = normIng(b.name).startsWith(n) ? 0 : 1;
+    return an - bn || a.name.localeCompare(b.name, 'tr');
+  });
+  return matches.slice(0, limit);
 }

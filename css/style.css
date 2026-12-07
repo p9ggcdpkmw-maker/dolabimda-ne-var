@@ -346,3 +346,39 @@ label.check{display:flex; align-items:center; gap:8px; font-size:13px; font-weig
 .ps-item.has .ps-act{color:var(--ok)}
 .p-aisles-wrap{background:var(--soft); border-radius:12px; padding:10px 12px; margin-bottom:14px}
 .quick-add button.in-pantry{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-2); font-weight:700}
+
+/* ---------- v16: BUZDOLABI / KİLER, SKT PARTİLERİ VE YİNELENEN KONTROLÜ ---------- */
+.storage-tabs{display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap}
+.storage-tabs .chip small{margin-left:4px; opacity:.8; font-weight:700}
+.p-exp-bar{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; background:var(--soft); padding:8px 12px; border-radius:12px; margin-bottom:12px}
+.exp-left{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.exp-lbl{font-size:12px; font-weight:700; color:var(--muted); display:flex; align-items:center; gap:6px}
+.p-exp-bar input[type="date"]{padding:5px 8px; border:1px solid var(--line); border-radius:8px; background:var(--input); font-size:13px}
+.exp-pill{font-size:11px; padding:2px 7px; border-radius:999px; font-weight:700}
+.exp-pill.rec{background:#fff3cd; color:#7a5a00}
+.exp-pill.opt{background:var(--line); color:var(--muted)}
+.chip.sm{padding:4px 9px; font-size:12px}
+.p-title-line{display:flex; align-items:center; gap:6px; flex-wrap:wrap}
+.st-loc{border:1px solid var(--line); background:var(--soft); color:var(--ink); font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; cursor:pointer}
+.st-loc:hover{border-color:var(--accent); color:var(--accent-2)}
+.st-warn{background:#fff3cd; color:#7a5a00}
+.st-ok{background:var(--soft); color:var(--muted)}
+.st-batch{background:var(--accent-soft); color:var(--accent-2)}
+.row-expired{border-color:var(--danger) !important; background:color-mix(in srgb,var(--danger) 5%,var(--card))}
+.p-batches{display:flex; flex-wrap:wrap; gap:6px; margin-top:6px}
+.b-pill{font-size:11px; padding:2px 8px; border-radius:8px; background:var(--soft); color:var(--muted); border:1px solid var(--line)}
+.b-pill.expired{background:#fde8e8; color:var(--danger); border-color:var(--danger); font-weight:700}
+.b-pill.soon{background:#fff3cd; color:#7a5a00; border-color:#e6c35c; font-weight:700}
+.exp-hint{color:var(--amber); font-weight:600}
+.dup-actions{display:flex; flex-direction:column; gap:8px}
+.batch-edit-row{border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:10px; background:var(--card)}
+.batch-edit-row .b-head{display:flex; align-items:center; justify-content:space-between; gap:8px}
+
+/* ---------- v17: ÇOKLU MUTFAK SEÇİCİ, HESAP VE AKTARIM ---------- */
+.kitchen-bar{display:flex; align-items:center; gap:6px}
+.k-select{background:rgba(255,255,255,.14); color:#fff; border:1px solid rgba(255,255,255,.28); border-radius:11px; padding:7px 10px; font-size:13px; font-weight:700; max-width:220px; cursor:pointer}
+.k-select option{background:var(--card); color:var(--ink)}
+.ghost-top{background:rgba(255,255,255,.14); color:#fff; border:1px solid rgba(255,255,255,.28); border-radius:11px; padding:7px 11px; font-size:13px; font-weight:700}
+.ghost-top:hover{background:rgba(255,255,255,.24)}
+.k-active-row{border-color:var(--accent) !important; background:color-mix(in srgb,var(--accent) 6%,var(--card))}
+@media(max-width:600px){ .k-select{max-width:155px; font-size:12px; padding:6px 8px} }
