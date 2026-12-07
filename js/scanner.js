@@ -7,32 +7,6 @@
  * - D. Hızlı Ekleme: Son eklenen ürünler ve en sık kullanılan ürünler istatistiği.
  */
 
-/* Türkiye Marketlerinde Yaygın Barkod Veritabanı (Örnek Başlangıç + Kullanıcının Ekledikleriyle Büyüyen Yapı) */
-const BUILTIN_BARCODES = {
-  '8690526011011': { name:'Süt', brand:'Pınar', title:'Pınar Tam Yağlı Süt 1 L', unit:'lt', qty:1, netWeight:1000, netUnit:'ml', storage:'fridge' },
-  '8690504011507': { name:'Süt', brand:'Sütaş', title:'Sütaş Günlük Süt 1 L', unit:'lt', qty:1, netWeight:1000, netUnit:'ml', storage:'fridge' },
-  '8690504015000': { name:'Yoğurt', brand:'Sütaş', title:'Sütaş Kaymaklı Yoğurt 1 kg', unit:'kg', qty:1, netWeight:1000, netUnit:'g', storage:'fridge' },
-  '8690504031109': { name:'Beyaz Peynir', brand:'Sütaş', title:'Sütaş Tam Yağlı Beyaz Peynir 500 g', unit:'paket', qty:1, netWeight:500, netUnit:'g', storage:'fridge' },
-  '8690526063416': { name:'Kaşar Peyniri', brand:'Pınar', title:'Pınar Taze Kaşar Peyniri 400 g', unit:'paket', qty:1, netWeight:400, netUnit:'g', storage:'fridge' },
-  '8690526085012': { name:'Labne / Krem Peynir', brand:'Pınar', title:'Pınar Labne 200 g', unit:'paket', qty:1, netWeight:200, netUnit:'g', storage:'fridge' },
-  '8690526014210': { name:'Sucuk', brand:'Pınar', title:'Pınar Kangal Sucuk 250 g', unit:'paket', qty:1, netWeight:250, netUnit:'g', storage:'fridge' },
-  '8690572000106': { name:'Makarna (Burgu / Penne)', brand:'Barilla', title:'Barilla Burgu Makarna 500 g', unit:'paket', qty:1, netWeight:500, netUnit:'g', storage:'pantry' },
-  '8690506000103': { name:'Makarna (Burgu / Penne)', brand:'Pastavilla', title:'Pastavilla Kalem Makarna 500 g', unit:'paket', qty:1, netWeight:500, netUnit:'g', storage:'pantry' },
-  '8690506000011': { name:'Spagetti / Lazanya', brand:'Filiz', title:'Filiz Spagetti 500 g', unit:'paket', qty:1, netWeight:500, netUnit:'g', storage:'pantry' },
-  '8690624001013': { name:'Domates Salçası', brand:'Tat', title:'Tat Domates Salçası 710 g', unit:'paket', qty:1, netWeight:710, netUnit:'g', storage:'fridge' },
-  '8690637001017': { name:'Domates Salçası', brand:'Tukaş', title:'Tukaş Domates Salçası 830 g', unit:'paket', qty:1, netWeight:830, netUnit:'g', storage:'fridge' },
-  '8690555001014': { name:'Pirinç', brand:'Reis', title:'Reis Baldo Pirinç 1 kg', unit:'kg', qty:1, netWeight:1000, netUnit:'g', storage:'pantry' },
-  '8690555002011': { name:'Kırmızı Mercimek', brand:'Reis', title:'Reis Kırmızı Mercimek 1 kg', unit:'kg', qty:1, netWeight:1000, netUnit:'g', storage:'pantry' },
-  '8690555003018': { name:'Nohut', brand:'Reis', title:'Reis Koçbaşı Nohut 1 kg', unit:'kg', qty:1, netWeight:1000, netUnit:'g', storage:'pantry' },
-  '8690555004015': { name:'Pilavlık Bulgur', brand:'Duru', title:'Duru Pilavlık Bulgur 1 kg', unit:'kg', qty:1, netWeight:1000, netUnit:'g', storage:'pantry' },
-  '8690723001013': { name:'Zeytinyağı', brand:'Komili', title:'Komili Sızma Zeytinyağı 1 L', unit:'lt', qty:1, netWeight:1000, netUnit:'ml', storage:'pantry' },
-  '8690723002010': { name:'Ayçiçek / Sıvı Yağ', brand:'Yudum', title:'Yudum Ayçiçek Yağı 1 L', unit:'lt', qty:1, netWeight:1000, netUnit:'ml', storage:'pantry' },
-  '8690510001012': { name:'Buğday Unu (Beyaz Un)', brand:'Söke', title:'Söke Geleneksel Buğday Unu 2 kg', unit:'kg', qty:2, netWeight:2000, netUnit:'g', storage:'pantry' },
-  '8690574001019': { name:'Çay / Ihlamur', brand:'Çaykur', title:'Çaykur Tiryaki Çayı 1000 g', unit:'paket', qty:1, netWeight:1000, netUnit:'g', storage:'pantry' },
-  '8690632001012': { name:'Kahve', brand:'Kurukahveci Mehmet Efendi', title:'Türk Kahvesi 100 g', unit:'paket', qty:1, netWeight:100, netUnit:'g', storage:'pantry' },
-  '8690526099118': { name:'Ton Balığı (Konserve)', brand:'Dardanel', title:'Dardanel Ton Balığı 2x160 g', unit:'paket', qty:1, netWeight:320, netUnit:'g', storage:'pantry' }
-};
-
 /* Türkiye Market Fişi Kısaltma Sözlüğü (BİM, A101, Migros, Şok, CarrefourSA fiş formatları) */
 const RECEIPT_ALIASES = [
   { re:/\b(dana\s*kiyma|kiyma\s*dana|et\s*kiyma)\b/i, name:'Dana Kıyma' },
@@ -80,7 +54,7 @@ const RECEIPT_ALIASES = [
 ];
 
 /* Fişte ürün olmayan gürültü satırları (Toplam, KDV, Kredi Kartı, Tarih, Mersis vb.) */
-const RECEIPT_IGNORE_RE = /\b(toplam|topkdv|kdv|nakit|kredi|karti|banka|pos|onay\s*kodu|fis\s*no|saat|tarih|mersis|vergi\s*dairesi|vkn|tckn|tesekkur|iyi\s*gunler|kasiyer|magaza|sube|ara\s*toplam|para\s*ustu|indirim|kampanya|eku\s*no|z\s*no)\b/i;
+const RECEIPT_IGNORE_RE = /\b(toplam|topkdv|kdv|nakit|kredi|karti|banka|pos|onay\s*kodu|fis\s*no|saat|tarih|mersis|vergi\s*dairesi|vkn|tckn|tesekkur|iyi\s*gunler|kasiyer|magaza|sube|ara\s*toplam|para\s*ustu|indirim|kampanya|eku\s*no|z\s*no|ticaret|a\.\s?s|ltd|toptan|perakende|adres|www|fatura)\b/i;
 
 let videoStream = null;
 let receiptParsedRows = [];
@@ -138,58 +112,123 @@ function saveCustomBarcode(barcode, meta){
   store.write('dnv_custom_barcodes', all);
 }
 
+/* ---------- Open Food Facts API v3 ----------
+ * Uç nokta: GET https://world.openfoodfacts.org/api/v3/product/{barkod}?fields=...   (ürün yoksa HTTP 404 + errors[].message.id = product_not_found)
+ * Okuma sınırı: ürün sorgusu dakikada ~100 istek (IP başına); gereksiz çağrı yapılmaz: yalnızca kullanıcı "Sorgula"ya basınca/kamera okuyunca,
+ * sonuçlar cihazda önbelleğe alınır (bulunan 30 gün, bulunamayan 1 gün), aynı barkod için eşzamanlı istek tek isteğe indirilir.
+ * Lisans: veritabanı ODbL, görseller CC BY-SA. Kaynak gösterimi sonuç ekranında yapılır.
+ */
+const OFF_BASE = 'https://world.openfoodfacts.org/api/v3/product/';
+const OFF_FIELDS = 'code,product_name,product_name_tr,generic_name,brands,quantity,product_quantity,product_quantity_unit,packaging,image_front_small_url,nutriments,nutriscore_grade';
+const OFF_CACHE_KEY = 'dnv_off_cache';
+const OFF_TTL_FOUND = 30 * 86400000, OFF_TTL_MISS = 86400000, OFF_CACHE_MAX = 200;
+const offInflight = {};
+let offCalls = [];     // son 60 sn'deki istek zamanları (istemci tarafı sigorta)
+
+/* EAN-8/UPC-A/EAN-13/GTIN-14 kontrol hanesi: elle yazılan hatalı barkodu sorgulamadan yakalar */
+function barcodeChecksumOk(code){
+  if(![8, 12, 13, 14].includes(code.length)) return false;
+  const d = code.split('').map(Number), chk = d.pop();
+  const sum = d.reverse().reduce((t, n, i) => t + n * (i % 2 === 0 ? 3 : 1), 0);
+  return (10 - sum % 10) % 10 === chk;
+}
+
+function offCacheRead(code){
+  const c = store.read(OFF_CACHE_KEY, {}) || {};
+  const e = c[code]; if(!e) return null;
+  return (Date.now() - e.t < (e.res && e.res.found ? OFF_TTL_FOUND : OFF_TTL_MISS)) ? e.res : null;
+}
+function offCacheWrite(code, res){
+  const c = store.read(OFF_CACHE_KEY, {}) || {};
+  c[code] = { t: Date.now(), res };
+  const keys = Object.keys(c);
+  if(keys.length > OFF_CACHE_MAX) keys.sort((a, b) => c[a].t - c[b].t).slice(0, keys.length - OFF_CACHE_MAX).forEach(k => delete c[k]);
+  store.write(OFF_CACHE_KEY, c);
+}
+
+/* "450g", "1 L", "2 x 160 g", product_quantity(+unit) → { netWeight, netUnit } (g veya ml) */
+function parseOffQuantity(pr){
+  const num = Number(pr.product_quantity), unit = String(pr.product_quantity_unit || '').toLowerCase();
+  const conv = (v, u) => {
+    if(!(v > 0)) return null;
+    if(u === 'kg') return { netWeight: v * 1000, netUnit:'g' };
+    if(u === 'g' || u === 'gr') return { netWeight: v, netUnit:'g' };
+    if(u === 'l' || u === 'lt') return { netWeight: v * 1000, netUnit:'ml' };
+    if(u === 'cl') return { netWeight: v * 10, netUnit:'ml' };
+    if(u === 'ml') return { netWeight: v, netUnit:'ml' };
+    return null;
+  };
+  const a = conv(num, unit); if(a) return a;
+  const m = String(pr.quantity || '').toLocaleLowerCase('tr-TR').replace(',', '.').match(/(?:(\d+)\s*[x×]\s*)?(\d+(?:\.\d+)?)\s*(kg|gr|g|lt|l|cl|ml)\b/);
+  if(m){ const r = conv(parseFloat(m[2]) * (m[1] ? parseInt(m[1], 10) : 1), m[3]); if(r) return r; }
+  return { netWeight:0, netUnit:'g' };
+}
+
+function parseOffProduct(code, pr){
+  const rawTitle = (pr.product_name_tr || pr.product_name || pr.generic_name || '').trim();
+  const brand = String(pr.brands || '').split(',')[0].trim();
+  const { netWeight, netUnit } = parseOffQuantity(pr);
+  const n = pr.nutriments || {};
+  const pick = k => (typeof n[k + '_100g'] === 'number' ? n[k + '_100g'] : (typeof n[k] === 'number' ? n[k] : null));
+  const nutrition = {
+    kcal: typeof n['energy-kcal_100g'] === 'number' ? n['energy-kcal_100g'] : (typeof n['energy-kcal'] === 'number' ? n['energy-kcal'] : null),
+    fat: pick('fat'), saturatedFat: pick('saturated-fat'), carbs: pick('carbohydrates'), sugars: pick('sugars'), protein: pick('proteins'), salt: pick('salt')
+  };
+  const hasNutrition = Object.values(nutrition).some(v => v !== null);
+  const packaging = String(pr.packaging || '').replace(/\ben:/gi, '').trim();
+  const matchedCat = rawTitle ? matchReceiptLineToCatalog(rawTitle) : null;
+  const canonicalName = matchedCat ? matchedCat.name : (rawTitle || '');
+  const missing = [];
+  if(!rawTitle) missing.push('ürün adı');
+  if(!brand) missing.push('marka');
+  if(!netWeight) missing.push('net ağırlık/hacim');
+  if(!packaging) missing.push('ambalaj bilgisi');
+  if(!pr.image_front_small_url) missing.push('görsel');
+  if(!hasNutrition) missing.push('besin değerleri');
+  return {
+    found: true, barcode: code, source: 'Open Food Facts',
+    name: canonicalName || 'Adı bilinmeyen ürün', nameMissing: !canonicalName,
+    brand, title: brand && rawTitle && !rawTitle.toLocaleLowerCase('tr-TR').includes(brand.toLocaleLowerCase('tr-TR')) ? `${brand} ${rawTitle}` : rawTitle,
+    unit: matchedCat ? matchedCat.unit : (netWeight ? 'paket' : 'adet'), qty: 1,
+    netWeight: netWeight || (matchedCat && matchedCat.netWeight) || 0, netUnit: netWeight ? netUnit : ((matchedCat && matchedCat.netUnit) || 'g'),
+    storage: matchedCat ? matchedCat.storage : guessStorage(canonicalName || rawTitle || 'ürün'),
+    packaging, imageUrl: pr.image_front_small_url || '', nutrition: hasNutrition ? nutrition : null,
+    nutriscore: /^[a-e]$/i.test(pr.nutriscore_grade || '') ? pr.nutriscore_grade.toUpperCase() : '', missing
+  };
+}
+
 async function lookupBarcode(barcode){
   const code = String(barcode || '').replace(/\D/g, '');
-  if(!code || code.length < 8) return { error:'Geçerli bir barkod numarası girin (en az 8 hane).' };
+  if(code.length < 8 || code.length > 14) return { error:'Geçerli bir barkod numarası girin (8–14 hane).' };
+  if(!barcodeChecksumOk(code)) return { error:'Barkod numarası hatalı görünüyor (kontrol hanesi uyuşmuyor). Rakamları kontrol edin.' };
 
   const custom = getCustomBarcodes()[code];
-  if(custom) return { found:true, barcode:code, source:'Kullanıcı Kataloğu', ...custom };
+  if(custom) return { found:true, barcode:code, source:'Sizin kaydınız', ...custom };
 
-  const builtin = BUILTIN_BARCODES[code];
-  if(builtin) return { found:true, barcode:code, source:'Türkiye Market Kataloğu', ...builtin };
+  const cached = offCacheRead(code);
+  if(cached) return Object.assign({}, cached, { cached:true });
+  if(!navigator.onLine) return { found:false, barcode:code, offline:true };
+  if(offInflight[code]) return offInflight[code];
 
-  // Çevrimiçiyse OpenFoodFacts veritabanından sorgula
-  if(navigator.onLine){
+  const now = Date.now(); offCalls = offCalls.filter(t => now - t < 60000);
+  if(offCalls.length >= 10) return { error:'Çok sık sorgulama yapıldı. Bir dakika bekleyip tekrar deneyin.' };
+  offCalls.push(now);
+
+  offInflight[code] = (async () => {
+    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 10000);
     try{
-      const r = await fetch(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json`, { method:'GET' });
-      if(r.ok){
-        const d = await r.json();
-        if(d && d.status === 1 && d.product){
-          const pr = d.product;
-          const rawTitle = pr.product_name_tr || pr.product_name || '';
-          const brand = (pr.brands || '').split(',')[0].trim();
-          const qtyStr = String(pr.quantity || '').toLocaleLowerCase('tr-TR');
-          const m = qtyStr.match(/(\d+(?:[.,]\d+)?)\s*(kg|g|gr|lt|l|ml|adet)/i);
-          let netW = 0, netU = 'g';
-          if(m){
-            const val = parseFloat(m[1].replace(',', '.'));
-            const u = m[2].toLowerCase();
-            if(u === 'kg'){ netW = val * 1000; netU = 'g'; }
-            else if(u === 'l' || u === 'lt'){ netW = val * 1000; netU = 'ml'; }
-            else if(u === 'ml'){ netW = val; netU = 'ml'; }
-            else { netW = val; netU = 'g'; }
-          }
-          const matchedCat = matchReceiptLineToCatalog(rawTitle);
-          const canonicalName = matchedCat ? matchedCat.name : (rawTitle || 'Barkodlu Ürün');
-          return {
-            found: true,
-            barcode: code,
-            source: 'OpenFoodFacts',
-            name: canonicalName,
-            brand,
-            title: brand ? `${brand} ${rawTitle}` : rawTitle,
-            unit: matchedCat ? matchedCat.unit : (netW ? 'paket' : 'adet'),
-            qty: 1,
-            netWeight: netW || (matchedCat && matchedCat.netWeight) || 0,
-            netUnit: netU,
-            storage: matchedCat ? matchedCat.storage : guessStorage(canonicalName),
-            imageUrl: pr.image_front_small_url || ''
-          };
-        }
-      }
-    }catch(e){}
-  }
-  return { found:false, barcode:code };
+      const r = await fetch(`${OFF_BASE}${encodeURIComponent(code)}?fields=${OFF_FIELDS}`, { signal: ctl.signal, credentials:'omit', cache:'no-store' });
+      if(r.status === 404){ const res = { found:false, barcode:code }; offCacheWrite(code, res); return res; }
+      if(r.status === 429) return { error:'Open Food Facts sorgu sınırına ulaşıldı. Biraz sonra tekrar deneyin.' };
+      if(!r.ok) return { error:`Open Food Facts şu an yanıt vermiyor (HTTP ${r.status}). Ürünü elle ekleyebilirsiniz.` };
+      const d = await r.json();
+      if(d && d.status === 'success' && d.product){ const res = parseOffProduct(code, d.product); offCacheWrite(code, res); return res; }
+      const res = { found:false, barcode:code }; offCacheWrite(code, res); return res;
+    }catch(e){
+      return { error: e && e.name === 'AbortError' ? 'Open Food Facts zaman aşımına uğradı. Tekrar deneyin veya ürünü elle ekleyin.' : 'Open Food Facts\'e ulaşılamadı (internet/ağ). Ürünü elle ekleyebilirsiniz.' };
+    }finally{ clearTimeout(timer); delete offInflight[code]; }
+  })();
+  return offInflight[code];
 }
 
 function openBarcodeModal(){
@@ -197,7 +236,7 @@ function openBarcodeModal(){
   const box = $('#barcodeBody'); if(!box) return;
   box.innerHTML = `
     <h2 style="font-size:20px;margin-bottom:6px">🏷️ Barkod Okut veya Numara Gir</h2>
-    <p class="muted" style="margin-bottom:12px">Ürün ambalajındaki barkodu kameraya gösterin veya barkod numarasını yazın. Tanınmayan barkodları tek seferde kataloğa kaydedebilirsiniz.</p>
+    <p class="muted" style="margin-bottom:12px">Ürün ambalajındaki barkodu kameraya gösterin veya barkod numarasını yazın. Ürün bilgisi Open Food Facts'ten gelir; hiçbir şey siz onaylamadan stoğa eklenmez.</p>
 
     <div class="cam-box" id="bcCamWrap" hidden>
       <video id="bcVideo" playsinline muted style="width:100%;max-height:220px;border-radius:12px;background:#000;object-fit:cover"></video>
@@ -208,17 +247,10 @@ function openBarcodeModal(){
 
     <div class="row" style="margin-bottom:12px">
       <button type="button" class="btn sm" id="bcStartCamBtn">📷 Kamerayı Aç</button>
-      <div class="chips">
-        <small class="muted">Hızlı test barkodları:</small>
-        <button type="button" class="chip sm" data-testbc="8690526011011">Pınar Süt 1L</button>
-        <button type="button" class="chip sm" data-testbc="8690526063416">Kaşar 400g</button>
-        <button type="button" class="chip sm" data-testbc="8690572000106">Barilla Makarna</button>
-        <button type="button" class="chip sm" data-testbc="8690624001013">Tat Salça 710g</button>
-      </div>
     </div>
 
     <div class="add-row" style="margin-bottom:14px">
-      <input id="bcManualInp" placeholder="Barkod numarası (Örn: 8690526011011)" inputmode="numeric">
+      <input id="bcManualInp" placeholder="Barkod numarası (8–14 hane)" inputmode="numeric">
       <button type="button" class="btn" id="bcLookupBtn">Sorgula</button>
     </div>
 
@@ -234,25 +266,37 @@ function openBarcodeModal(){
     if(res.error){ resBox.innerHTML = `<p class="muted" style="color:var(--danger)">${esc(res.error)}</p>`; return; }
 
     if(res.found){
-      const existing = findExactPantryItem(res.name);
+      const existing = res.nameMissing ? null : findExactPantryItem(res.name);
+      const nu = res.nutrition;
+      const fmtN = (v, u) => v === null || v === undefined ? '<span class="muted">bilgi yok</span>' : `${num(v)} ${u}`;
+      const nutriHtml = nu ? `
+        <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700">🥗 Besin değerleri (100 g / 100 ml)${res.nutriscore ? ` · Nutri-Score ${esc(res.nutriscore)}` : ''}</summary>
+          <div class="cols" style="margin-top:6px;font-size:13px">
+            <div>Enerji: <b>${fmtN(nu.kcal, 'kcal')}</b></div><div>Yağ: <b>${fmtN(nu.fat, 'g')}</b></div><div>Doymuş yağ: <b>${fmtN(nu.saturatedFat, 'g')}</b></div>
+            <div>Karbonhidrat: <b>${fmtN(nu.carbs, 'g')}</b></div><div>Şeker: <b>${fmtN(nu.sugars, 'g')}</b></div><div>Protein: <b>${fmtN(nu.protein, 'g')}</b></div><div>Tuz: <b>${fmtN(nu.salt, 'g')}</b></div>
+          </div></details>` : '';
       resBox.innerHTML = `
         <div class="card pad" style="background:var(--soft)">
           <div class="row spread">
             <div>
               <span class="badge">${esc(res.source)} · ${esc(res.barcode)}</span>
               <h3 style="margin-top:6px">${esc(res.title || res.name)}</h3>
-              <div class="muted">Katalog Eşleşmesi: <b>${esc(res.name)}</b> ${res.brand ? `· Marka: <b>${esc(res.brand)}</b>` : ''}</div>
+              <div class="muted">${res.nameMissing ? '<b>Ürün adı kayıtlı değil — aşağıya yazın.</b>' : `Katalog adı: <b>${esc(res.name)}</b>`} ${res.brand ? `· Marka: <b>${esc(res.brand)}</b>` : ''}${res.packaging ? ` · Ambalaj: ${esc(res.packaging)}` : ''}${res.cached ? ' · <small>(önbellekten)</small>' : ''}</div>
+              ${res.missing && res.missing.length ? `<div style="margin-top:4px;color:var(--amber);font-size:12px;font-weight:700">⚠️ Veritabanında eksik: ${esc(res.missing.join(', '))}. Eksik alanları kendiniz doldurabilirsiniz.</div>` : ''}
               ${existing ? `<div style="margin-top:4px;color:var(--amber);font-size:12px;font-weight:700">ℹ️ Mutfakta zaten var: ${esc(fmtStock(existing))} (${STORAGE_LABELS[existing.storage]})</div>` : ''}
             </div>
             ${res.imageUrl ? `<img src="${esc(res.imageUrl)}" alt="" style="width:64px;height:64px;object-fit:contain;border-radius:8px;background:#fff">` : ''}
           </div>
+          ${nutriHtml}
           <div class="cols" style="margin-top:12px">
+            <label class="field"><span>Ürün adı *</span><input id="bcAddName" value="${res.nameMissing ? '' : esc(res.name)}" placeholder="Örn: Kakaolu Bisküvi"></label>
             <label class="field"><span>Miktar (${esc(res.unit)})</span>
               <input type="number" id="bcAddQty" min="0.25" step="0.5" value="${res.qty || 1}">
             </label>
             ${res.netWeight ? `<label class="field"><span>Paket Net Ağırlık (${esc(res.netUnit || 'g')})</span>
               <input type="number" id="bcAddNet" value="${res.netWeight}">
             </label>` : ''}
+            ${res.netWeight ? '' : `<label class="field"><span>Paket Net Ağırlık (g/ml) — bilinmiyor</span><input type="number" id="bcAddNet" placeholder="İsteğe bağlı"></label>`}
             <label class="field"><span>Saklama Alanı</span>
               <select id="bcAddStorage">
                 <option value="fridge" ${res.storage === 'fridge' ? 'selected' : ''}>🧊 Buzdolabı</option>
@@ -266,10 +310,13 @@ function openBarcodeModal(){
           <div class="recipe-actions" style="margin-top:12px">
             <button type="button" class="btn sm" id="bcConfirmAddBtn">✅ Mutfağa Ekle</button>
           </div>
+          ${res.source === 'Open Food Facts' ? `<p class="muted" style="margin-top:10px;font-size:11px">Ürün verileri <a href="https://world.openfoodfacts.org/product/${esc(res.barcode)}" target="_blank" rel="noopener noreferrer">Open Food Facts</a> topluluğundan alınmıştır (ODbL lisansı; görseller CC BY-SA). Veriler hatalı/eksik olabilir.</p>` : ''}
         </div>`;
 
       $('#bcConfirmAddBtn').onclick = () => {
-        const added = addPantry(res.name, {
+        const finalName = ($('#bcAddName').value || '').trim();
+        if(!finalName){ toast('Ürün adını yazın.'); return; }
+        const added = addPantry(finalName, {
           unit: res.unit,
           qty: parseFloat($('#bcAddQty').value) || 1,
           netWeight: $('#bcAddNet') ? parseFloat($('#bcAddNet').value) || 0 : (res.netWeight || 0),
@@ -277,7 +324,7 @@ function openBarcodeModal(){
           storage: $('#bcAddStorage').value,
           expiryDate: $('#bcAddExp').value || ''
         });
-        recordProductUsage(res.name);
+        recordProductUsage(finalName);
         closeModal('barcodeModal');
         stopCameraStream();
         if(added){
@@ -289,7 +336,7 @@ function openBarcodeModal(){
       // Barkod tanınmazsa kullanıcı ürünü hızlıca ekleyip barkodu kaydedebilmeli
       resBox.innerHTML = `
         <div class="card pad" style="background:var(--soft)">
-          <b>🔍 "${esc(res.barcode)}" barkodu kayıtlı değil — Hızlıca Tanımla ve Ekle</b>
+          <b>🔍 "${esc(res.barcode)}" barkodu ${res.offline ? 'çevrimdışıyken sorgulanamadı' : 'Open Food Facts\'te bulunamadı'} — Hızlıca Tanımla ve Ekle</b>
           <div class="cols" style="margin-top:10px">
             <label class="field"><span>Ürün Adı (Katalogdan veya Yeni) *</span>
               <input id="bcNewName" placeholder="Örn: Beyaz Peynir">
@@ -343,9 +390,6 @@ function openBarcodeModal(){
 
   $('#bcLookupBtn').onclick = () => runLookup($('#bcManualInp').value);
   $('#bcManualInp').onkeydown = e => { if(e.key === 'Enter'){ e.preventDefault(); runLookup($('#bcManualInp').value); } };
-  box.querySelectorAll('[data-testbc]').forEach(b => {
-    b.onclick = () => runLookup(b.dataset.testbc);
-  });
 
   $('#bcStartCamBtn').onclick = async () => {
     if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
@@ -449,6 +493,10 @@ function parseReceiptText(rawText){
       body = multMatch[2].trim();
     }
 
+    // OCR'ın sık yaptığı hata: "400G" → "4006" (G→6). Yalnızca 0 ile biten 2-3 haneli sayı + 6 için düzeltilir ve satırda UYARI gösterilir.
+    let ocrNote = '';
+    body = body.replace(/\b(\d{2,3}0)6\b(?![.,]\d)/g, (m, n) => { ocrNote = `OCR "${m}" okudu; "${n} G" olarak düzeltildi — kontrol edin`; return n + ' G'; });
+
     const weightMatch = body.match(/\b(\d+(?:[.,]\d+)?)\s*(kg|kilo|gr|gram|g|lt|litre|l|ml|ad|adet)\b/i);
     if(weightMatch){
       const val = parseFloat(weightMatch[1].replace(',', '.'));
@@ -488,7 +536,8 @@ function parseReceiptText(rawText){
       price,
       storage: finalStorage,
       existingInKitchen: existing,
-      selected: true
+      selected: true,
+      ocrNote
     });
   }
   return items;
@@ -503,7 +552,11 @@ async function extractTextFromImageFile(file, statusCallback){
       statusCallback('Cihaz içi OCR motoru hazırlanıyor...');
       await new Promise((res, rej) => {
         const s = document.createElement('script');
-        s.src = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';
+        // Sürüm sabitlenmiş + SRI: CDN'deki dosya değişirse/ele geçirilirse tarayıcı çalıştırmaz.
+        // Not: Tesseract'ın kendi çalışan betiği/çekirdeği/dil verisi de aynı CDN'den iner (SRI ile kapsanamaz) → README "Bilinen sınırlar".
+        s.src = 'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';
+        s.integrity = 'sha384-GJqSu7vueQ9qN0E9yLPb3Wtpd7OrgK8KmYzC8T1IysG1bcvxvIO4qtYR/D3A991F';
+        s.crossOrigin = 'anonymous';
         s.onload = res; s.onerror = rej;
         document.head.appendChild(s);
       });
@@ -563,7 +616,7 @@ function openReceiptModal(){
     wrap.innerHTML = `
       <div class="row spread" style="margin-bottom:8px">
         <b>Bulunan Ürünler (${receiptParsedRows.length}) — Kontrol Edip Onaylayın</b>
-        <small class="muted">SKT fişte bulunmaz; isterseniz sonradan ekleyebilirsiniz.</small>
+        <small class="muted">SKT fişte yazmaz, tahmin edilmez. Biliyorsanız satırdaki SKT kutusunu doldurun; aynı ürünün farklı SKT'si ayrı parti olur.</small>
       </div>
       <div class="rc-list">
         ${receiptParsedRows.map((r, i) => `
@@ -580,12 +633,14 @@ function openReceiptModal(){
                   : ''}
               </div>
               <div class="p-sub">Fiş satırı: "${esc(r.rawLine)}" ${r.price ? `· ₺${num(r.price)}` : ''}</div>
+              ${r.ocrNote ? `<div class="p-sub" style="color:var(--amber);font-weight:700">⚠️ ${esc(r.ocrNote)}</div>` : ''}
             </div>
             <div class="p-ctl" style="gap:6px">
               <input type="number" step="0.25" min="0.1" value="${r.qty}" data-rcqty="${i}" style="width:64px;padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input)">
               <select data-rcunit="${i}" style="padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input)">
                 ${['adet','kg','lt','paket','seviye'].map(u => `<option value="${u}" ${r.unit === u ? 'selected' : ''}>${u}</option>`).join('')}
               </select>
+              <input type="date" data-rcexp="${i}" title="SKT (isteğe bağlı — boş bırakılırsa tarihsiz eklenir)" style="padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input);width:135px">
               <select data-rcstorage="${i}" style="padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input)">
                 <option value="fridge" ${r.storage === 'fridge' ? 'selected' : ''}>🧊 Dolap</option>
                 <option value="pantry" ${r.storage === 'pantry' ? 'selected' : ''}>🗄️ Kiler</option>
@@ -607,6 +662,7 @@ function openReceiptModal(){
         const qtyEl = wrap.querySelector(`[data-rcqty="${i}"]`);
         const unitEl = wrap.querySelector(`[data-rcunit="${i}"]`);
         const stEl = wrap.querySelector(`[data-rcstorage="${i}"]`);
+        const expEl = wrap.querySelector(`[data-rcexp="${i}"]`);
 
         const finalName = (nameEl ? nameEl.value : r.name).trim();
         if(!finalName) return;
@@ -621,7 +677,8 @@ function openReceiptModal(){
           qty: finalQty,
           netWeight: r.netWeight || 0,
           netUnit: r.netUnit || 'g',
-          storage: finalStorage
+          storage: finalStorage,
+          expiryDate: expEl && expEl.value ? expEl.value : ''
         });
         recordProductUsage(finalName);
         addedCount++;
@@ -672,23 +729,59 @@ function openReceiptModal(){
 /* ============================================================================
  * 4. AMBALAJ ÜZERİNDEN KAMERA İLE SKT OKUMA (Tahmin yürütmez, onay alır)
  * ============================================================================ */
+/* Ambalaj metninden TARİH ADAYLARI çıkarır. Asla tek bir tarihi "doğru" ilan etmez: hepsini etiketiyle listeler, kullanıcı seçip onaylar.
+ *   label: 'skt' (SKT / TETT / Son Kullanma / Best before / EXP / BBE) · 'uretim' (ÜTT / Üretim / PROD / MFD) · '' (etiketsiz)
+ *   precision: 'day' | 'month' (yalnızca AA/YYYY yazıyorsa ay sonu önerilir ve belirsiz sayılır)
+ *   uncertain: gün/ay okunamayacak kadar şüpheli (geçersiz takvim günü, geçmiş tarih, 10 yıldan uzak) → kullanıcı mutlaka teyit etmeli */
+const MONTHS_TXT = { oca:1, ocak:1, sub:2, subat:2, mar:3, mart:3, nis:4, nisan:4, may:5, mayis:5, haz:6, haziran:6, tem:7, temmuz:7, agu:8, agustos:8, eyl:9, eylul:9, eki:10, ekim:10, kas:11, kasim:11, ara:12, aralik:12,
+  jan:1, feb:2, apr:4, jun:6, jul:7, aug:8, sep:9, sept:9, oct:10, nov:11, dec:12 };
+const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+const lastDayOf = (y, m) => new Date(y, m, 0).getDate();
+function validDay(y, m, d){ const t = new Date(y, m - 1, d); return t.getFullYear() === y && t.getMonth() === m - 1 && t.getDate() === d; }
+
+function parseExpiryCandidates(text, refDate = new Date()){
+  // OCR'ın sık karıştırdığı O→0 ve l/I→1 harflerini YALNIZCA rakam/ayraç bağlamında düzelt
+  let s = String(text || '').replace(/(?<=[\d./\-])[Oo](?=[\d./\-])/g, '0').replace(/(?<=\d)[lI](?=[\d./\-])|(?<=[./\-])[lI](?=\d)/g, '1');
+  const out = [], seen = new Set();
+  const today0 = new Date(refDate.getFullYear(), refDate.getMonth(), refDate.getDate());
+  const labelAt = idx => {
+    const before = fold(s.slice(Math.max(0, idx - 24), idx));
+    if(/(skt|s\.?k\.?t|tett|t\.?e\.?t\.?t|son\s*kul|best\s*before|bbe|exp|use\s*by)[^a-z0-9]*$/.test(before)) return 'skt';
+    if(/(utt|u\.?t\.?t|uretim|ur\.?\s*tar|prod|mfd|manuf|pack)[^a-z0-9]*$/.test(before)) return 'uretim';
+    return '';
+  };
+  const push = (y, m, d, precision, raw, idx) => {
+    if(m < 1 || m > 12) return;
+    if(precision === 'day' && !validDay(y, m, d)) { out.push({ date:'', raw, label:labelAt(idx), precision, uncertain:true, invalid:true }); return; }
+    if(precision === 'month') d = lastDayOf(y, m);
+    const date = iso(y, m, d);
+    if(seen.has(date + precision)) return; seen.add(date + precision);
+    const dt = new Date(y, m - 1, d);
+    const farFuture = dt - today0 > 10 * 365 * 86400000;
+    const past = dt < today0;
+    out.push({ date, raw, label: labelAt(idx), precision, uncertain: precision === 'month' || farFuture || past, past, farFuture });
+  };
+  const yr = t => { const n = parseInt(t, 10); return t.length === 2 ? 2000 + n : n; };
+  let m;
+  // GG.AA.YYYY / GG/AA/YY / GG-AA-YYYY / GG AA YYYY
+  const reD = /(?<!\d)(0?[1-9]|[12]\d|3[01])[./\-\s](0?[1-9]|1[0-2])[./\-\s](20\d\d|\d\d)(?!\d)/g;
+  while((m = reD.exec(s))) push(yr(m[3]), +m[2], +m[1], 'day', m[0], m.index);
+  // GG AAA YYYY (18 ARA 2026 / 18 DEC 26)
+  const reT = /(?<!\d)(0?[1-9]|[12]\d|3[01])\s*[./\-]?\s*([A-Za-zÇĞİÖŞÜçğıöşü]{3,8})\.?\s*[./\-]?\s*(20\d\d|\d\d)(?!\d)/g;
+  while((m = reT.exec(s))){ const mon = MONTHS_TXT[fold(m[2])]; if(mon) push(yr(m[3]), mon, +m[1], 'day', m[0], m.index); }
+  // AA/YYYY (TETT 08/2027) ve AAA YYYY (DEC 2026) — gün YOK: ay sonu önerilir, belirsiz işaretlenir
+  const reM = /(?<![\d./\-])(0?[1-9]|1[0-2])[./\-](20\d\d)(?!\d)/g;
+  while((m = reM.exec(s))) push(+m[2], +m[1], 0, 'month', m[0], m.index);
+  const reMT = /(?<![\dA-Za-z])([A-Za-zÇĞİÖŞÜçğıöşü]{3,8})\.?\s*[./\-]?\s*(20\d\d)(?!\d)/g;
+  while((m = reMT.exec(s))){ const mon = MONTHS_TXT[fold(m[1])]; if(mon && !out.some(o => o.raw.includes(m[0]))) push(+m[2], mon, 0, 'month', m[0], m.index); }
+  // Etiketli SKT adayı öne
+  return out.sort((a, b) => (b.label === 'skt') - (a.label === 'skt') || (a.label === 'uretim') - (b.label === 'uretim'));
+}
+
+/* Geriye dönük: yalnızca tek ve KESİN (günü belli, etiketi SKT, geçerli) bir aday varsa döndürür; aksi hâlde null (kullanıcı seçer) */
 function parseExpiryDateFromText(text){
-  const s = String(text || '');
-  // DD.MM.YYYY veya DD/MM/YYYY veya DD-MM-YYYY veya DD.MM.YY
-  const m1 = s.match(/\b(0?[1-9]|[12]\d|3[01])[./-\s](0?[1-9]|1[0-2])[./-\s](20[2-3]\d|[2-3]\d)\b/);
-  if(m1){
-    const day = String(m1[1]).padStart(2, '0');
-    const mon = String(m1[2]).padStart(2, '0');
-    const yr = m1[3].length === 2 ? '20' + m1[3] : m1[3];
-    return `${yr}-${mon}-${day}`;
-  }
-  // MM/YYYY (Örn: TETT 08/2027 -> Ayın son günü veya 01'i)
-  const m2 = s.match(/\b(0?[1-9]|1[0-2])[./-](20[2-3]\d)\b/);
-  if(m2){
-    const mon = String(m2[1]).padStart(2, '0');
-    return `${m2[2]}-${mon}-01`;
-  }
-  return null;
+  const c = parseExpiryCandidates(text).filter(x => x.date && !x.uncertain && x.label !== 'uretim');
+  return c.length === 1 ? c[0].date : null;
 }
 
 function openExpiryScannerModal(targetInputId = 'pExpDate'){
@@ -717,29 +810,40 @@ function openExpiryScannerModal(targetInputId = 'pExpDate'){
   openModal('expScanModal');
 
   const showCandidate = (rawTxt) => {
-    const parsed = parseExpiryDateFromText(rawTxt);
+    const cands = parseExpiryCandidates(rawTxt);
     const cBox = $('#expConfirmBox');
-    if(!parsed){
+    if(!cands.length){
       cBox.innerHTML = `<div class="card pad" style="background:var(--soft);color:var(--danger)">
-        ⚠️ Geçerli bir tarih okunamadı. Sistem tahmini tarih oluşturmaz. Lütfen tarihi takvimden seçin veya net bir fotoğraf çekin.
+        ⚠️ Tarih okunamadı. Sistem tahmini tarih oluşturmaz. Tarihi takvimden kendiniz seçin veya daha net/yakın bir fotoğraf çekin.
       </div>`;
       return;
     }
+    const labelTxt = { skt:'SKT / TETT', uretim:'Üretim tarihi (SKT DEĞİL)', '':'Etiketsiz tarih' };
     cBox.innerHTML = `
       <div class="card pad" style="background:var(--soft)">
-        <div>Okunan Tarih: <b style="font-size:16px;color:var(--accent-2)">${esc(fmtDate(parsed))} (${esc(parsed)})</b></div>
-        <small class="muted">Bu tarihi onaylıyor musunuz?</small>
+        <b>Okunan tarihler — SKT olanı siz seçin</b>
+        ${cands.map((c, i) => `
+          <label class="p-row" style="cursor:${c.date ? 'pointer' : 'default'};opacity:${c.date ? 1 : .55}">
+            <input type="radio" name="expPick" value="${i}" ${c.date ? '' : 'disabled'} ${i === 0 && c.label === 'skt' && !c.uncertain && cands.filter(x => x.label === 'skt').length === 1 ? 'checked' : ''}>
+            <div class="p-main"><b>${c.date ? esc(fmtDate(c.date)) : 'Geçersiz tarih'}</b> <small class="muted">("${esc(c.raw)}")</small>
+              <div class="p-sub">${esc(labelTxt[c.label])}${c.precision === 'month' ? ' · <b>yalnızca ay/yıl yazıyor; ay sonu önerildi, teyit edin</b>' : ''}${c.past ? ' · <b style="color:var(--danger)">geçmiş tarih</b>' : ''}${c.farFuture ? ' · <b>çok uzak tarih, okuma hatası olabilir</b>' : ''}${c.invalid ? ' · takvimde böyle bir gün yok' : ''}</div></div>
+          </label>`).join('')}
+        <small class="muted">Hiçbir tarih sizin seçip onaylamadan forma yazılmaz.</small>
         <div class="recipe-actions" style="margin-top:10px">
-          <button type="button" class="btn sm" id="expApproveBtn">✅ Onayla ve Kullan</button>
+          <button type="button" class="btn sm" id="expApproveBtn">✅ Seçileni Onayla ve Kullan</button>
           <button type="button" class="btn ghost sm" id="expCancelBtn">Vazgeç</button>
         </div>
       </div>`;
 
     $('#expApproveBtn').onclick = () => {
+      const pick = cBox.querySelector('input[name="expPick"]:checked');
+      if(!pick){ toast('Önce hangi tarihin SKT olduğunu seçin.'); return; }
+      const c = cands[+pick.value];
+      if(c.label === 'uretim' && !confirm('Seçtiğiniz tarih üretim tarihi gibi görünüyor, son kullanma tarihi değil. Yine de kullanılsın mı?')) return;
       const target = $('#' + targetInputId);
-      if(target) target.value = parsed;
+      if(target) target.value = c.date;
       closeModal('expScanModal');
-      toast(`SKT tarihi onaylandı: ${fmtDate(parsed)} ✓`);
+      toast(`SKT tarihi onaylandı: ${fmtDate(c.date)} ✓`);
     };
     $('#expCancelBtn').onclick = () => closeModal('expScanModal');
   };

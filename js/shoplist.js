@@ -19,6 +19,7 @@ function renderShop(){
     return `<div class="p-group"><h4>${PANTRY_EMOJI[c]} ${esc(c)} <small>${items.length}</small></h4>` +
       items.map(s => `<label class="s-row ${s.done ? 'done' : ''}">
         <input type="checkbox" data-sdone="${s.id}" ${s.done ? 'checked' : ''}>
+        <span class="p-tile sm" data-cat="${esc(s.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[s.cat] || '🛒'}</span>
         <span class="s-name">${esc(s.name)}${s.auto ? `<small class="s-tag">${esc(s.reason)}</small>` : ''}</span>
         <button type="button" class="p-more" data-sdel="${s.id}" aria-label="Listeden sil">✕</button>
       </label>`).join('') + '</div>';

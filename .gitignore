@@ -1,0 +1,9 @@
+# Yerel geliştirme / gizli dosyalar (depoya GİRMEMELİ)
+node_modules/
+.wrangler/
+.dev.vars
+cloudflare/.dev.vars
+cloudflare/.wrangler/
+*.log
+.env
+.env.*

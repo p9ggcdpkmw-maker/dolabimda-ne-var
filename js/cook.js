@@ -1,6 +1,14 @@
 /* "Yemek yaptım": kullanılan malzemeleri stoktan düş (FEFO: önce SKT'si yaklaşan partiden), biteni alışveriş listesine ekle (v16) */
 let cookRows = [];
 
+/* 1 su bardağı (200 ml) kuru gıdanın yaklaşık gramı. YAKLAŞIK değerlerdir; "Yemek yaptım" ekranında kullanıcı düzeltebilir. */
+const CUP_GRAMS = [[/\bun\b|^un /, 110], [/seker/, 190], [/pirinc/, 180], [/bulgur/, 170], [/mercimek/, 190], [/yulaf/, 90], [/nohut|fasulye/, 190]];
+function cupGrams(item){
+  const n = item && item.name ? normIng(item.name) : '';
+  const hit = n ? CUP_GRAMS.find(([re]) => re.test(n)) : null;
+  return hit ? hit[1] : 160;
+}
+
 /* Tarif miktarını mutfaktaki ürünün birimine (paket net ağırlığı dahil) çevir */
 function amountToUnit(amount, unit, item = null){
   const m = String(amount || '').toLocaleLowerCase('tr-TR').match(/^(\d+(?:[.,]\d+)?)\s*(.*)$/);
@@ -14,11 +22,13 @@ function amountToUnit(amount, unit, item = null){
   else if(/^(gram|gr|g\b)/.test(u)) grams = v;
   else if(/^(lt|litre)/.test(u)) ml = v * 1000;
   else if(/^ml/.test(u)) ml = v;
-  else if(/su bardağı/.test(u)){ ml = v * 200; grams = v * 160; }
-  else if(/çay bardağı/.test(u)){ ml = v * 100; grams = v * 85; }
+  else if(/su bardağı/.test(u)){ ml = v * 200; grams = v * cupGrams(item); }
+  else if(/çay bardağı/.test(u)){ ml = v * 100; grams = v * cupGrams(item) / 2; }
   else if(/yemek kaşığı/.test(u)){ ml = v * 15; grams = v * 15; }
-  else if(/tatlı kaşığı/.test(u)){ ml = v * 5; grams = v * 5; }
+  else if(/tatlı kaşığı/.test(u)){ ml = v * 10; grams = v * 10; }     // 1 tatlı kaşığı ≈ 10 ml
+  else if(/çay kaşığı/.test(u)){ ml = v * 5; grams = v * 5; }         // 1 çay kaşığı ≈ 5 ml
   else if(/^paket/.test(u)) count = v;
+  // demet, tutam, kutu, fincan, parça, yaprak, çubuk: belirsiz ölçüler — otomatik çevrilmez (null), kullanıcı miktarı kendisi girer
 
   if(unit === 'adet' && count !== null) return count;
   if(unit === 'kg' && grams !== null) return grams / 1000;

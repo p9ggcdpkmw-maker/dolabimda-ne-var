@@ -1,4 +1,13 @@
 /* Sabitler: kategori, mutfak, etiket ve diğer ayarlar */
+
+/* Uygulama sürümü: sw.js (VERSION), README, manifest ve Worker sağlık yanıtıyla aynı olmalıdır */
+const APP_VERSION = 'v21';
+
+/* Bulut API'si (Cloudflare Worker) adresi. GİZLİ DEĞİLDİR (herkese açık URL); gizli anahtarlar yalnızca Worker'da durur.
+   Boş bırakılırsa uygulama yalnızca yerel (hesapsız) çalışır. Kullanıcı bunu "☁️ Senkron" ekranından da girebilir. */
+const DNV_CONFIG = {
+  apiBase: ''     // Örn: 'https://dolabimda-ne-var-api.kullanici.workers.dev'
+};
 const CATS = ['Kahvaltılık','Çorba','Başlangıç','Salata','Ara Sıcak','Ana Yemek','Zeytinyağlı',
   'Pilav & Makarna','Hamur İşi','Tatlı','Balık & Deniz','İçecek','Ekmek / Unlu','Diğer'];
 

@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dolabımda Ne Var — Tarifler, Menü ve Buzdolabı Önerisi</title>
 <meta name="description" content="Buzdolabındaki malzemelerle menü öneren, yüzlerce tarifli yemek sitesi.">
-<meta name="theme-color" content="#e0692a">
+<meta name="theme-color" content="#F7F2E8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src 'self' blob: https://cdn.jsdelivr.net; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data: blob: https:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Dolabımda Ne Var">
+<link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/design.css">
+<link rel="stylesheet" href="css/screens-v22.css">
 </head>
 <body>
 
@@ -19,10 +23,10 @@
   <header class="top">
     <div class="top-inner">
       <div class="brand">
-        <div class="logo">🧊</div>
+        <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/></svg></div>
         <div>
           <h1>Dolabımda Ne Var</h1>
-          <p>Elindekilerle ne pişireceğini bul</p>
+          <p>Evde ne var, neyin bitmek üzere olduğunu gör</p>
         </div>
       </div>
       <div class="top-actions">
@@ -40,20 +44,21 @@
 
   <div class="offline-bar" id="offlineBar" hidden>📡 İnternet yok. Kayıtlı tarifler çalışmaya devam eder, online arama kapalıdır.</div>
 
-  <nav class="tabs">
+  <nav class="tabs" aria-label="Ana gezinme">
+    <div class="side-brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/></svg></div><div>Dolabımda<br>Ne Var</div></div>
     <div class="tabs-inner">
-      <button class="tab active" data-view="home">🏠 Ana Sayfa</button>
-      <button class="tab" data-view="recipes">📖 Tarifler</button>
-      <button class="tab" data-view="fridge">🧊 Dolap &amp; Kiler</button>
-      <button class="tab" data-view="shop">🛒 Alışveriş <span class="tab-badge" id="shopBadge" hidden>0</span></button>
-      <button class="tab" data-view="menu">📋 Menü Oluştur</button>
-      <button class="tab" data-view="saved">🗂️ Menülerim</button>
+      <button type="button" class="tab active" data-view="home"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="tl">Özet</span></button>
+      <button type="button" class="tab" data-view="fridge"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></span><span class="tl">Envanter</span></button>
+      <button type="button" class="tab tab-scan" id="scanTab" aria-haspopup="dialog"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6"/><path d="M9 12h6"/></svg></span><span class="tl">Tara</span></button>
+      <button type="button" class="tab" data-view="shop"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6"/><path d="M9 20.5v.01"/><path d="M17 20.5v.01"/></svg><span class="tab-badge" id="shopBadge" hidden>0</span></span><span class="tl">Alışveriş</span></button>
+      <button type="button" class="tab" data-view="recipes" data-also="menu saved"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 5v16"/><path d="M8 7h7"/></svg></span><span class="tl">Tarifler</span></button>
     </div>
   </nav>
 
   <main>
     <!-- ============ 1. ANA SAYFA ============ -->
     <section class="view active" id="view-home">
+      <div id="homeV22"></div>
       <div class="hero card">
         <h2>Bugün ne pişirsek?</h2>
         <p class="muted" id="heroStats">Tarifler yükleniyor...</p>
@@ -93,6 +98,11 @@
 
     <!-- ============ 2. TARİFLER ============ -->
     <section class="view" id="view-recipes">
+      <div class="subtabs" role="tablist" aria-label="Tarifler bölümü">
+        <button type="button" class="subtab active" data-view="recipes">Tarifler</button>
+        <button type="button" class="subtab" data-view="menu">Menü Oluştur</button>
+        <button type="button" class="subtab" data-view="saved">Menülerim</button>
+      </div>
       <div class="toolbar">
         <input type="search" id="rSearch" placeholder="🔍 Tarif veya malzeme ara...">
         <select id="rCat"><option value="all">Tüm kategoriler</option></select>
@@ -280,6 +290,11 @@
 
     <!-- ============ 4. MENÜ OLUŞTUR ============ -->
     <section class="view" id="view-menu">
+      <div class="subtabs" role="tablist" aria-label="Tarifler bölümü">
+        <button type="button" class="subtab" data-view="recipes">Tarifler</button>
+        <button type="button" class="subtab active" data-view="menu">Menü Oluştur</button>
+        <button type="button" class="subtab" data-view="saved">Menülerim</button>
+      </div>
       <div class="card pad" style="margin-bottom:18px">
         <div class="cols">
           <label class="field"><span>Menü adı</span>
@@ -338,6 +353,11 @@
 
     <!-- ============ 5. MENÜLERİM ============ -->
     <section class="view" id="view-saved">
+      <div class="subtabs" role="tablist" aria-label="Tarifler bölümü">
+        <button type="button" class="subtab" data-view="recipes">Tarifler</button>
+        <button type="button" class="subtab" data-view="menu">Menü Oluştur</button>
+        <button type="button" class="subtab active" data-view="saved">Menülerim</button>
+      </div>
       <div class="menu-grid" id="savedList"></div>
 
       <div class="card pad" style="margin-top:22px">
@@ -349,6 +369,8 @@
           <div class="row">
             <button class="btn ghost sm" id="exportBtn">📥 Yedek Al</button>
             <button class="btn ghost sm" id="importBtn">📂 Yedek Yükle</button>
+            <button class="btn ghost sm" id="v21BackupBtn" type="button" title="v22 geçişinden önce otomatik alınan tam yerel yedeği indir">🗂️ v21 Yedeğini İndir</button>
+            <button class="btn ghost sm" id="v21RestoreBtn" type="button" title="Verilerini v22 geçişinden önceki haline döndür">↩️ v21 Verisine Dön</button>
             <button class="btn danger sm" id="resetBtn">🔄 Kendi Verilerimi Sıfırla</button>
             <input type="file" id="importInput" accept=".json,application/json" hidden>
           </div>
@@ -358,7 +380,7 @@
   </main>
 
   <footer class="foot">
-    <span id="footStats"></span> · Besin değerleri, kaloriler ve fiyatlar tahminidir. Alerjiniz varsa malzemeleri her zaman kontrol edin.
+    <span id="footStats"></span><span id="footVer"></span> · Besin değerleri, kaloriler ve fiyatlar tahminidir. Alerjiniz varsa malzemeleri her zaman kontrol edin.
   </footer>
 </div>
 
@@ -472,6 +494,21 @@
   </div>
 </div>
 
+<!-- TARA: hızlı eylemler (v22) -->
+<div class="modal" id="scanSheet" role="dialog" aria-modal="true" aria-labelledby="scanSheetTitle">
+  <div class="modal-content" style="max-width:480px">
+    <button class="modal-close" id="scanSheetClose" aria-label="Kapat">✕</button>
+    <h2 class="sheet-title" id="scanSheetTitle">Ne eklemek istersin?</h2>
+    <p class="muted" style="margin:0">Hiçbir ürün sen onaylamadan stoğa eklenmez.</p>
+    <div class="sheet-actions">
+      <button type="button" class="sheet-btn primary" data-scan="scanReceiptBtn"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6"/><path d="M9 12h6"/></svg></span><span><b>Fiş tara</b><small>Alışverişteki ürünleri tek seferde ekle</small></span></button>
+      <button type="button" class="sheet-btn" data-scan="scanBarcodeBtn"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6v12"/><path d="M7 6v12"/><path d="M11 6v12"/><path d="M14 6v12"/><path d="M17 6v12"/><path d="M20 6v12"/></svg></span><span><b>Barkod okut</b><small>Tek ürünü barkodundan bul</small></span></button>
+      <button type="button" class="sheet-btn" data-scan="scanExpBtn"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><path d="M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg></span><span><b>SKT oku</b><small>Ambalajdaki tarihi kamerayla oku</small></span></button>
+      <button type="button" class="sheet-btn" data-scan="manual"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span><span><b>Elle ekle</b><small>Ürün adını yazarak ekle</small></span></button>
+    </div>
+  </div>
+</div>
+
 <!-- BARKOD OKUTMA MODAL (v18) -->
 <div class="modal" id="barcodeModal">
   <div class="modal-content">
@@ -508,10 +545,12 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/config.js"></script>
+<script src="js/kitchen-core.js"></script>
 <script src="js/utils.js"></script>
 <script src="js/ui.js"></script>
 <script src="js/catalog.js"></script>
 <script src="js/data.js"></script>
+<script src="js/api.js"></script>
 <script src="js/auth.js"></script>
 <script src="js/kitchen.js"></script>
 <script src="js/sync.js"></script>
@@ -529,6 +568,8 @@
 <script src="js/print.js"></script>
 <script src="js/online.js"></script>
 <script src="js/backup.js"></script>
+<script src="js/migrate-v22.js"></script>
+<script src="js/home-v22.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

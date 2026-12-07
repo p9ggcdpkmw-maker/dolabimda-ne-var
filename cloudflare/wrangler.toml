@@ -5,8 +5,21 @@ compatibility_date = "2024-11-01"
 # ÖNEMLİ: Bu yapılandırma RADAR projesinden tamamen AYRI bir Cloudflare hesabında
 # çalıştırılmalıdır. `wrangler d1 create dnv_db` komutunu çalıştırdıktan sonra
 # üretilen `database_id` değerini aşağıya yapıştırın.
-
 [[d1_databases]]
 binding = "DB"
 database_name = "dnv_db"
 database_id = "67a6d63b-35f3-4fc0-85dc-5a782708bdc8"
+
+# Gizli olmayan ayarlar. GİZLİ ANAHTARLAR BURAYA YAZILMAZ (README: "Gizli anahtarlar").
+[vars]
+# Uygulamanızın yayınlandığı adres(ler), virgülle ayrılmış. Boş bırakılırsa hiçbir tarayıcı sitesi API'ye erişemez.
+# Örnek: ALLOWED_ORIGINS = "https://kullanici.github.io"
+ALLOWED_ORIGINS = ""
+# Platform yöneticisi e-postaları (virgülle). Yalnızca anonim sayıları görür. Boş = yönetici yok.
+PLATFORM_ADMIN_EMAILS = ""
+# Gönderen adresi (Resend'de doğrulanmış alan adı). Örnek: "Dolabımda Ne Var <noreply@alanadiniz.com>"
+MAIL_FROM = ""
+
+# Gizli anahtarlar (wrangler secret put ... ile ayarlanır, depoya GİRMEZ):
+#   SERVER_SECRET   (en az 32 karakter rastgele)
+#   RESEND_API_KEY  (e-posta servisi)

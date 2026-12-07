@@ -15,9 +15,18 @@ const STORAGE_LABELS = { fridge:'🧊 Buzdolabı', pantry:'🗄️ Kiler' };
 
 let pantry = [];   // [{id, name, cat, storage, unit, qty, full, min, netWeight, netUnit, expiryPolicy, dateType, batches: [{id, qty, pkgCount, netWeight, netUnit, expiryDate, dateType, addedAt}]}]
 let shop = [];     // [{id, name, cat, pantryId, auto, reason, done}]
+/* v22: aktif evin kullanıcı kategorileri/konumları (yerleşikler DNVCore.BUILTIN_GROUPS / BUILTIN_LOCS'tadır) */
+let homeMeta = { groups: [], locations: [] };
+const saveHomeMeta = () => { const ok = store.write(kitchenScopedKey(KEYS.meta), homeMeta); if(typeof trackKitchenChange === 'function') trackKitchenChange(); return ok; };
+function loadHomeMeta(){
+  const raw = store.read(kitchenScopedKey(KEYS.meta), null);
+  homeMeta = DNVCore.normalizeState({ meta: raw }).meta;
+}
 
-const savePantry = () => { store.write(kitchenScopedKey(KEYS.pantry), pantry); return store.write(KEYS.pantry, pantry); };
-const saveShop   = () => { store.write(kitchenScopedKey(KEYS.shop), shop); return store.write(KEYS.shop, shop); };
+/* Kayıt: yalnızca aktif mutfağın kendi anahtarına yazılır (kök anahtar yazımı v21'de kaldırıldı; yalnızca eski sürümden okunur).
+   Hesaplı mutfaklarda değişiklik farktan işlemlere çevrilip eşitleme kuyruğuna eklenir (js/sync.js). */
+const savePantry = () => { const ok = store.write(kitchenScopedKey(KEYS.pantry), pantry); if(typeof trackKitchenChange === 'function') trackKitchenChange(); return ok; };
+const saveShop   = () => { const ok = store.write(kitchenScopedKey(KEYS.shop), shop); if(typeof trackKitchenChange === 'function') trackKitchenChange(); return ok; };
 
 /* Tarif eşleşmesi buzdolabı/kiler listesini kullanıyor; stoğu olanlardan türetilir */
 function syncFridge(){
@@ -139,6 +148,7 @@ function makePantryItem(o){
       netUnit: String(b.netUnit || netUnit),
       expiryDate: String(b.expiryDate || ''),
       dateType: String(b.dateType || o.dateType || expMeta.dateType || 'SKT'),
+      lot: String(b.lot || ''),
       addedAt: String(b.addedAt || today())
     })).filter(b => b.qty > 0);
   }else if(rawQty > 0){
@@ -167,6 +177,11 @@ function makePantryItem(o){
     netUnit,
     expiryPolicy: o.expiryPolicy || expMeta.expiryPolicy,
     dateType: o.dateType || expMeta.dateType,
+    // v22: ek alanlar (eski veride boş/varsayılan; hiçbir mevcut alan değişmez)
+    group: String(o.group || 'mutfak'),
+    locId: String(o.locId || storage),
+    brand: String(o.brand || ''), barcode: String(o.barcode || ''), imageUrl: String(o.imageUrl || ''),
+    notes: String(o.notes || ''), lastPurchase: String(o.lastPurchase || ''),
     batches: sortBatchesFEFO(batches)
   };
   return item;
@@ -240,12 +255,20 @@ function addPantry(name, o = {}){
         addedAt: today()
       }];
     }else{
-      // Aynı SKT varsa onunla birleştir, yoksa ilk partiye ekle
-      const sameExp = o.expiryDate ? old.batches.find(b => b.expiryDate === o.expiryDate) : old.batches[0];
-      const target = sameExp || old.batches[0];
-      target.qty = Math.round((target.qty + addQ) * 1000) / 1000;
-      if(old.unit === 'paket') target.pkgCount = target.qty;
-      if(o.netWeight) target.netWeight = Number(o.netWeight);
+      // Yalnızca AYNI SKT'li (ya da ikisi de tarihsiz) partiyle birleşir; farklı SKT ayrı parti olur (FEFO bozulmasın)
+      const wantExp = String(o.expiryDate || '');
+      const target = old.batches.find(b => String(b.expiryDate || '') === wantExp);
+      if(target){
+        target.qty = Math.round((target.qty + addQ) * 1000) / 1000;
+        if(old.unit === 'paket') target.pkgCount = target.qty;
+        if(o.netWeight) target.netWeight = Number(o.netWeight);
+      }else{
+        old.batches.push({
+          id: 'b-' + uid(), qty: addQ, pkgCount: old.unit === 'paket' ? addQ : 0,
+          netWeight: Number(o.netWeight || old.netWeight) || 0, netUnit: o.netUnit || old.netUnit || 'g',
+          expiryDate: wantExp, dateType: o.dateType || old.dateType || 'SKT', addedAt: today()
+        });
+      }
     }
     recalcItemFromBatches(old);
     afterStockChange(old);
@@ -440,7 +463,7 @@ function loadPantry(){
   const scopedPKey = typeof kitchenScopedKey === 'function' ? kitchenScopedKey(KEYS.pantry) : KEYS.pantry;
   const scopedSKey = typeof kitchenScopedKey === 'function' ? kitchenScopedKey(KEYS.shop) : KEYS.shop;
   let rawPantry = store.read(scopedPKey, null);
-  if(rawPantry === null){
+  if(rawPantry === null && isRootFallbackKitchen()){
     rawPantry = store.read(KEYS.pantry, null);
   }
   // v15 verisi varsa ve henüz v16 yedeği alınmadıysa tam yedek al
@@ -454,9 +477,10 @@ function loadPantry(){
       }));
     }catch(e){}
   }
+  loadHomeMeta();
   const had = rawPantry !== null;
   pantry = arr(rawPantry || []).map(makePantryItem).filter(p => p.name);
-  shop = arr(store.read(scopedSKey, store.read(KEYS.shop, [])));
+  shop = arr(store.read(scopedSKey, isRootFallbackKitchen() ? store.read(KEYS.shop, []) : []));
   if(!had && fridge.length){
     pantry = fridge.map(n => {
       const c = typeof findCatalogExact === 'function' ? findCatalogExact(n) : null;

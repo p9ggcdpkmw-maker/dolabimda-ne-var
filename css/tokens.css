@@ -1,0 +1,56 @@
+/* Dolabımda Ne Var — v22 tasarım token'ları (tek kaynak)
+ * Yumuşak, ferah, premium: krem zemin + adaçayı + koyu orman yeşili + sıcak bej.
+ * Eski bileşen kuralları aşağıdaki "uyumluluk takma adlarını" (--accent, --card ...) kullanmaya devam eder;
+ * böylece tek yerden renk değişir, JS ile üretilen HTML'e dokunulmaz.
+ * Kontrast (WCAG AA ≥ 4.5:1, tests/contrast.test.js bunu her koşuda ölçer): açık tema en düşük 4.76, koyu tema en düşük 7.06.
+ */
+:root{
+  /* Yüzeyler */
+  --bg:#F7F2E8;            /* krem zemin */
+  --surface:#FFFDF8;       /* kart yüzeyi */
+  --surface-2:#FBF7EE;     /* yan çubuk, tablo başlığı, alanlar */
+  --line:#E8E0CE;          /* çizgi */
+  --soft:#EFE8D8;          /* sakin dolgu */
+  /* Metin */
+  --ink:#1F2F26;
+  --muted:#5F6859;
+  /* Marka */
+  --sage:#8DA88F;          /* adaçayı (süs, dolgu; metin rengi DEĞİL) */
+  --sage-soft:#E4EBDD;     /* adaçayı zemin */
+  --forest:#2F4A38;        /* koyu orman yeşili: düğme, vurgu, metin */
+  --forest-2:#243B2D;      /* basılı/hover */
+  --beige:#EFE5CE;         /* sıcak bej */
+  --on-forest:#FFFDF8;     /* orman yeşili üstünde yazı */
+  /* Durum (yalnız etiket ve uyarılarda) */
+  --ok:#3F7A52;  --ok-soft:#E4EBDD;
+  --amber:#9A6410; --amber-soft:#F6E6C4; --amber-ink:#7A4B06;
+  --danger:#A8452F; --danger-soft:#F5DDD3; --danger-ink:#8F3A24;
+  /* Biçim */
+  --r:20px; --r-md:16px; --r-sm:12px;
+  --shadow:0 1px 2px rgba(47,74,56,.05),0 10px 28px rgba(47,74,56,.06);
+  --shadow-up:0 12px 26px rgba(47,74,56,.22);
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif; /* sistem yazı tipi: dış istek yok, çevrimdışı çalışır */
+  --tap:48px;              /* en küçük dokunma hedefi */
+  --nav-h:76px;            /* mobil alt çubuk yüksekliği */
+  --side-w:264px;          /* masaüstü yan çubuk */
+
+  /* Uyumluluk takma adları (eski kurallar bunları kullanır) */
+  --card:var(--surface);
+  --input:var(--surface-2);
+  --accent:var(--forest);
+  --accent-2:var(--forest);
+  --accent-soft:var(--sage-soft);
+}
+
+/* Koyu tema: isteğe bağlı; varsayılan AÇIK (kullanıcı seçmedikçe uygulanmaz) */
+[data-theme="dark"]{
+  --bg:#131A15; --surface:#1B241E; --surface-2:#17201A; --line:#2D3A31; --soft:#25302A;
+  --ink:#EDEFE6; --muted:#A5B0A0;
+  --sage:#8DA88F; --sage-soft:#24322A; --forest:#9CC2A4; --forest-2:#B4D5BB; --beige:#2E2A1E;
+  --on-forest:#12201A;
+  --ok:#8CC49B; --ok-soft:#24322A;
+  --amber:#E2B15A; --amber-soft:#3A2E16; --amber-ink:#F0CE8A;
+  --danger:#E59A86; --danger-soft:#3E2620; --danger-ink:#F2B8A8;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.28);
+  --shadow-up:0 12px 26px rgba(0,0,0,.4);
+}

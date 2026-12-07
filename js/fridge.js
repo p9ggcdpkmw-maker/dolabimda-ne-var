@@ -77,6 +77,7 @@ function pantryRowHTML(p){
     : '';
 
   return `<div class="p-row ${st} ${exp.state === 'expired' ? 'row-expired' : ''}">
+    <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
     <div class="p-main">
       <div class="p-title-line">
         <b>${esc(p.name)}</b>
@@ -364,8 +365,15 @@ function openItemDetailModal(itemId){
   }).join('') : '<p class="muted">Aktif stok partisi yok.</p>';
 
   $('#itemDetailBody').innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">⚙️ ${esc(p.name)} — Parti, SKT ve Eşikler</h2>
-    <p class="muted" style="margin-bottom:14px">Farklı tarihlerde alınan ürünleri ayrı partiler olarak yönetebilir, saklama alanını ve "Azalıyor" uyarı eşiğini özelleştirebilirsin.</p>
+    <div class="d-hero">
+      <span class="p-tile lg" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
+      <div class="d-hero-main">
+        <h2>${esc(p.name)}</h2>
+        <div class="d-meta">${esc(p.cat || 'Diğer')} · ${esc(STORAGE_LABELS[p.storage] || '')}</div>
+        <div class="d-stock">${esc(fmtStock(p))}${(() => { const e = itemNearestExpiry(p); return e.date ? ` <span class="st st-${e.state === 'expired' ? 'out' : e.state === 'soon' ? 'low' : e.state}">${esc(e.dateType)}: ${esc(e.label)}</span>` : ''; })()}</div>
+      </div>
+    </div>
+    <p class="muted" style="margin-bottom:14px">Parti, SKT ve "Azalıyor" eşiğini buradan düzenle.</p>
     <div class="cols" style="margin-bottom:14px">
       <label class="field"><span>Saklama Alanı</span>
         <select id="idStorage">
