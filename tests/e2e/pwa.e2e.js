@@ -28,7 +28,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const missing = core.filter(f => !cached.includes('/' + (f === './' ? '' : f)));
   ok(`önyükleme listesi eksiksiz önbellekte (${core.length} dosya)`, missing.length === 0, missing);
   const diskJs = fs.readdirSync(path.join(ROOT, 'js')).map(f => 'js/' + f), diskRec = fs.readdirSync(path.join(ROOT, 'data/recipes')).map(f => 'data/recipes/' + f);
-  ok('diskteki TÜM js ve tarif dosyaları önyükleme listesinde', [...diskJs, ...diskRec].every(f => core.includes(f)), [...diskJs, ...diskRec].filter(f => !core.includes(f)));
+  const diskCss = fs.readdirSync(path.join(ROOT, 'css')).map(f => 'css/' + f);
+  ok('diskteki TÜM js, css ve tarif dosyaları önyükleme listesinde', [...diskJs, ...diskCss, ...diskRec].every(f => core.includes(f)), [...diskJs, ...diskCss, ...diskRec].filter(f => !core.includes(f)));
 
   console.log('\n[Çevrimdışı açılış (sunucu gerçekten kapalı)]');
   await page.evaluate(() => { addPantry('Çevrimdışı Test Ürünü', { qty:3, unit:'adet', storage:'pantry' }); });
