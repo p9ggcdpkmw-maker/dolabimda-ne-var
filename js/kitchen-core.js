@@ -30,7 +30,17 @@
 })(typeof self !== 'undefined' ? self : this, function(){
   'use strict';
 
-  const SCHEMA_VERSION = 1;
+  const SCHEMA_VERSION = 2;
+  /* v2: ev kategorisi (group), konum (locId), marka/barkod/görsel/not, parti no (lot) ve kullanıcı kategorileri/konumları (state.meta).
+   * Yerleşik kategori ve konumlar sabit kimliklidir, silinemez. Eski (v1) durum bellekte kayıpsız v2'ye çevrilir. */
+  const BUILTIN_GROUPS = [
+    { id: 'mutfak', name: 'Mutfak', icon: '🍽️' }, { id: 'temizlik', name: 'Temizlik', icon: '🧽' },
+    { id: 'banyo', name: 'Banyo', icon: '🛁' }, { id: 'kisisel', name: 'Kişisel Bakım', icon: '🧴' },
+    { id: 'evcil', name: 'Evcil Hayvan', icon: '🐾' }, { id: 'diger', name: 'Diğer', icon: '📦' }
+  ];
+  const BUILTIN_LOCS = [{ id: 'fridge', name: 'Buzdolabı' }, { id: 'pantry', name: 'Kiler' }];
+  const BUILTIN_GROUP_IDS = BUILTIN_GROUPS.map(g => g.id), BUILTIN_LOC_IDS = BUILTIN_LOCS.map(l => l.id);
+  const MAX_USER_GROUPS = 30, MAX_USER_LOCS = 50;
   const LIMITS = {
     maxItems: 2000, maxBatchesPerItem: 60, maxShop: 1000, maxMenus: 500, maxMenuItems: 80,
     maxOpsPerSync: 200, maxStateBytes: 900000, maxStr: 120, maxQty: 1e7
@@ -40,7 +50,8 @@
   const DATE_TYPES = ['SKT','TETT','NONE'];
   const POLICIES = ['recommended','optional'];
   const OP_TYPES = ['item.upsert','batch.add','batch.delta','batch.set','item.set','item.remove',
-    'shop.add','shop.set','shop.remove','menu.set','menu.remove'];
+    'shop.add','shop.set','shop.remove','menu.set','menu.remove',
+    'meta.group.set','meta.group.remove','meta.loc.set','meta.loc.remove'];
 
   /* ---------- Küçük yardımcılar ---------- */
   function fold(s){
@@ -80,7 +91,28 @@
     return prefix + rnd.slice(0, 10) + idCounter.toString(36);
   }
 
-  function emptyState(){ return { v: SCHEMA_VERSION, items: [], shop: [], menus: [] }; }
+  function emptyState(){ return { v: SCHEMA_VERSION, items: [], shop: [], menus: [], meta: { groups: [], locations: [] } }; }
+  function sanitizeGroup(g){
+    if(!g || typeof g !== 'object') return null;
+    const id = idStr(g.id), name = str(g.name, 40);
+    if(!id || !name || BUILTIN_GROUP_IDS.includes(id)) return null;
+    return { id, name, icon: str(g.icon, 8) || '📦' };
+  }
+  function sanitizeLoc(l){
+    if(!l || typeof l !== 'object') return null;
+    const id = idStr(l.id), name = str(l.name, 40);
+    if(!id || !name || BUILTIN_LOC_IDS.includes(id)) return null;
+    return { id, name, groupHint: BUILTIN_GROUP_IDS.includes(l.groupHint) || idStr(l.groupHint) ? String(l.groupHint) : '' };
+  }
+  /* storage (tarif/FEFO kodunun okuduğu uyumluluk alanı) ile locId tutarlı kalır */
+  function reconcileLoc(it){
+    if(it.locId === 'fridge') it.storage = 'fridge';
+    else if(it.locId === 'pantry') it.storage = 'pantry';
+    else if(!it.locId) it.locId = it.storage;
+    return it;
+  }
+  function cleanBarcode(v){ const d = String(v == null ? '' : v).replace(/\D/g, ''); return d.length >= 8 && d.length <= 14 ? d : ''; }
+  function cleanUrl(v){ const u = String(v == null ? '' : v).trim(); return /^https:\/\/[^\s"'<>]{4,290}$/.test(u) ? u : ''; }
   function cloneState(s){ return JSON.parse(JSON.stringify(s || emptyState())); }
 
   /* ---------- Temizleyiciler (sunucu istemciye güvenmez) ---------- */
@@ -97,6 +129,7 @@
       netUnit: ['g','ml','adet','kg','lt'].includes(b.netUnit) ? b.netUnit : 'g',
       expiryDate: dateStr(b.expiryDate),
       dateType: dt,
+      lot: str(b.lot, 40),
       addedAt: dateStr(b.addedAt) || dateStr(new Date().toISOString().slice(0, 10))
     };
   }
@@ -106,7 +139,7 @@
     const name = str(o.name, 80);
     if(!name) return null;
     const unit = UNITS.includes(o.unit) ? o.unit : 'adet';
-    return {
+    return reconcileLoc({
       id: idStr(o.id) || genId('p-'),
       key: normKey(name),
       name,
@@ -118,8 +151,12 @@
       netWeight: numIn(o.netWeight, 0, LIMITS.maxQty, 0),
       netUnit: ['g','ml','adet','kg','lt'].includes(o.netUnit) ? o.netUnit : 'g',
       expiryPolicy: POLICIES.includes(o.expiryPolicy) ? o.expiryPolicy : 'optional',
-      dateType: DATE_TYPES.includes(o.dateType) ? o.dateType : 'SKT'
-    };
+      dateType: DATE_TYPES.includes(o.dateType) ? o.dateType : 'SKT',
+      group: BUILTIN_GROUP_IDS.includes(o.group) ? o.group : (idStr(o.group) || 'mutfak'),
+      locId: idStr(o.locId),
+      brand: str(o.brand, 60), barcode: cleanBarcode(o.barcode), imageUrl: cleanUrl(o.imageUrl),
+      notes: str(o.notes, 300), lastPurchase: dateStr(o.lastPurchase)
+    });
   }
 
   function itemQty(item){
@@ -176,6 +213,14 @@
   function normalizeState(s){
     const out = emptyState();
     if(!s || typeof s !== 'object') return out;
+    const gSeen = new Set();
+    (s.meta && Array.isArray(s.meta.groups) ? s.meta.groups : []).forEach(raw => {
+      const g = sanitizeGroup(raw); if(g && !gSeen.has(g.id) && out.meta.groups.length < MAX_USER_GROUPS){ gSeen.add(g.id); out.meta.groups.push(g); }
+    });
+    const lSeen = new Set();
+    (s.meta && Array.isArray(s.meta.locations) ? s.meta.locations : []).forEach(raw => {
+      const l = sanitizeLoc(raw); if(l && !lSeen.has(l.id) && out.meta.locations.length < MAX_USER_LOCS){ lSeen.add(l.id); out.meta.locations.push(l); }
+    });
     const seen = new Set();
     // v20 Worker'ının yazdığı eski biçim: { fridge:[...], shopping:[...] } → kanonik biçime kayıpsız dönüştürülür
     const srcItems = Array.isArray(s.items) ? s.items : (Array.isArray(s.fridge) ? s.fridge : []);
@@ -192,6 +237,9 @@
       const ids = new Set();
       meta.batches = (Array.isArray(raw.batches) ? raw.batches : []).map(b => sanitizeBatch(b, meta.unit))
         .filter(b => b && !ids.has(b.id) && ids.add(b.id)).slice(0, LIMITS.maxBatchesPerItem);
+      // Silinmiş/bilinmeyen kategori ve konum: ürün kaybolmaz, 'diger' / storage'a düşer
+      if(!BUILTIN_GROUP_IDS.includes(meta.group) && !gSeen.has(meta.group)) meta.group = 'diger';
+      if(!BUILTIN_LOC_IDS.includes(meta.locId) && !lSeen.has(meta.locId)) meta.locId = meta.storage;
       recalcItem(meta);
       out.items.push(meta);
     });
@@ -251,6 +299,7 @@
           if('dateType' in f && DATE_TYPES.includes(f.dateType)) out.fields.dateType = f.dateType;
           if('netWeight' in f) out.fields.netWeight = numIn(f.netWeight, 0, LIMITS.maxQty, 0);
           if('netUnit' in f && ['g','ml','adet','kg','lt'].includes(f.netUnit)) out.fields.netUnit = f.netUnit;
+          if('lot' in f) out.fields.lot = str(f.lot, 40);
           if(!Object.keys(out.fields).length) throw new Error('fields boş.');
           break;
         }
@@ -266,9 +315,20 @@
           if('netUnit' in f && ['g','ml','adet','kg','lt'].includes(f.netUnit)) out.fields.netUnit = f.netUnit;
           if('expiryPolicy' in f && POLICIES.includes(f.expiryPolicy)) out.fields.expiryPolicy = f.expiryPolicy;
           if('dateType' in f && DATE_TYPES.includes(f.dateType)) out.fields.dateType = f.dateType;
+          if('group' in f && idStr(f.group)) out.fields.group = f.group;
+          if('locId' in f && idStr(f.locId)) out.fields.locId = f.locId;
+          if('brand' in f) out.fields.brand = str(f.brand, 60);
+          if('barcode' in f) out.fields.barcode = cleanBarcode(f.barcode);
+          if('imageUrl' in f) out.fields.imageUrl = cleanUrl(f.imageUrl);
+          if('notes' in f) out.fields.notes = str(f.notes, 300);
+          if('lastPurchase' in f) out.fields.lastPurchase = dateStr(f.lastPurchase);
           if(!Object.keys(out.fields).length) throw new Error('fields boş.');
           break;
         }
+        case 'meta.group.set': { const g = sanitizeGroup(op.group); if(!g) throw new Error('group geçersiz (yerleşik kategori değiştirilemez).'); out.group = g; break; }
+        case 'meta.group.remove': { const id = idStr(op.id); if(!id || BUILTIN_GROUP_IDS.includes(id)) throw new Error('Yerleşik kategori silinemez.'); out.id = id; break; }
+        case 'meta.loc.set': { const l = sanitizeLoc(op.loc); if(!l) throw new Error('konum geçersiz (yerleşik konum değiştirilemez).'); out.loc = l; break; }
+        case 'meta.loc.remove': { const id = idStr(op.id); if(!id || BUILTIN_LOC_IDS.includes(id)) throw new Error('Yerleşik konum silinemez.'); out.id = id; break; }
         case 'item.remove': {
           out.key = needKey();
           out.batchIds = (Array.isArray(op.batchIds) ? op.batchIds : []).map(idStr).filter(Boolean).slice(0, LIMITS.maxBatchesPerItem * 2);
@@ -344,7 +404,33 @@
       }
       case 'item.set': {
         const it = findItem(state, op.key); if(!it) return true;
-        Object.assign(it, op.fields); recalcItem(it); return true;
+        const f = Object.assign({}, op.fields);
+        // storage ile locId birlikte gelirse locId kazanır; yalnız storage gelirse yerleşik konuma çekilir
+        if('storage' in f && !('locId' in f) && BUILTIN_LOC_IDS.includes(it.locId)) f.locId = f.storage;
+        Object.assign(it, f); reconcileLoc(it);
+        if(!BUILTIN_GROUP_IDS.includes(it.group) && !state.meta.groups.some(g => g.id === it.group)) it.group = 'diger';
+        if(!BUILTIN_LOC_IDS.includes(it.locId) && !state.meta.locations.some(l => l.id === it.locId)) it.locId = it.storage;
+        recalcItem(it); return true;
+      }
+      case 'meta.group.set': {
+        const i = state.meta.groups.findIndex(g => g.id === op.group.id);
+        if(i >= 0) state.meta.groups[i] = op.group;
+        else { if(state.meta.groups.length >= MAX_USER_GROUPS) return false; state.meta.groups.push(op.group); }
+        return true;
+      }
+      case 'meta.group.remove': {
+        state.meta.groups = state.meta.groups.filter(g => g.id !== op.id);
+        state.items.forEach(i => { if(i.group === op.id) i.group = 'diger'; }); return true;
+      }
+      case 'meta.loc.set': {
+        const i = state.meta.locations.findIndex(l => l.id === op.loc.id);
+        if(i >= 0) state.meta.locations[i] = op.loc;
+        else { if(state.meta.locations.length >= MAX_USER_LOCS) return false; state.meta.locations.push(op.loc); }
+        return true;
+      }
+      case 'meta.loc.remove': {
+        state.meta.locations = state.meta.locations.filter(l => l.id !== op.id);
+        state.items.forEach(i => { if(i.locId === op.id) i.locId = i.storage; }); return true;
       }
       case 'item.remove': {
         const it = findItem(state, op.key); if(!it) return true;
@@ -385,18 +471,26 @@
   }
 
   /* ---------- Fark (diff): yerel değişikliği idempotent işlemlere çevirir ---------- */
-  const ITEM_META = ['cat','storage','unit','full','min','netWeight','netUnit','expiryPolicy','dateType'];
-  const BATCH_META = ['expiryDate','dateType','netWeight','netUnit'];
+  const ITEM_META = ['cat','storage','unit','full','min','netWeight','netUnit','expiryPolicy','dateType','group','locId','brand','barcode','imageUrl','notes','lastPurchase'];
+  const BATCH_META = ['expiryDate','dateType','netWeight','netUnit','lot'];
 
   function metaOf(item){
     return { id: item.id, name: item.name, cat: item.cat, storage: item.storage, unit: item.unit, full: item.full, min: item.min,
-      netWeight: item.netWeight, netUnit: item.netUnit, expiryPolicy: item.expiryPolicy, dateType: item.dateType };
+      netWeight: item.netWeight, netUnit: item.netUnit, expiryPolicy: item.expiryPolicy, dateType: item.dateType,
+      group: item.group, locId: item.locId, brand: item.brand, barcode: item.barcode, imageUrl: item.imageUrl, notes: item.notes, lastPurchase: item.lastPurchase };
   }
 
   function diffStates(prevIn, nextIn){
     const prev = normalizeState(prevIn), next = normalizeState(nextIn);
     const ops = [];
     const push = o => { o.opId = genId('op-'); ops.push(o); };
+    /* Kullanıcı kategorileri ve konumları (kimlik: id) */
+    [['groups', 'group', 'meta.group.set', 'meta.group.remove'], ['locations', 'loc', 'meta.loc.set', 'meta.loc.remove']].forEach(([arr, fld, setT, remT]) => {
+      const po = new Map(prev.meta[arr].map(x => [x.id, x])), nn = new Set(next.meta[arr].map(x => x.id));
+      next.meta[arr].forEach(x => { const o = po.get(x.id); if(!o || JSON.stringify(o) !== JSON.stringify(x)) push({ type: setT, [fld]: x }); });
+      prev.meta[arr].forEach(x => { if(!nn.has(x.id)) push({ type: remT, id: x.id }); });
+    });
+
     const pMap = new Map(prev.items.map(i => [i.key, i]));
     const nKeys = new Set(next.items.map(i => i.key));
 
@@ -474,7 +568,7 @@
   }
 
   return {
-    SCHEMA_VERSION, LIMITS, UNITS, OP_TYPES, normKey, fold, genId, r3,
+    SCHEMA_VERSION, BUILTIN_GROUPS, BUILTIN_LOCS, LIMITS, UNITS, OP_TYPES, normKey, fold, genId, r3,
     emptyState, cloneState, normalizeState, sanitizeItemMeta, sanitizeBatch, sanitizeShopEntry, sanitizeMenu,
     validateOp, applyOp, replay, diffStates, compactOps, recalcItem, itemQty
   };

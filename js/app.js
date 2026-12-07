@@ -1,8 +1,10 @@
 /* Başlatıcı: her şeyi doğru sırayla çalıştırır (v17) */
 async function start(){
+  try{ v22TakeBackup(); }catch(e){ console.warn('v22 yedeği hata', e); }   // her şeyden ÖNCE: uygulama açılışta stoğu yeniden kaydedebilir
   initUI();
   initInstall();
   await loadData();
+  try{ const m = runV22Migration(); if(m && m.ok === false) console.warn('v22 geçişi uygulanmadı:', m.reason); }catch(e){ console.warn('v22 geçişi hata', e); }
   if(typeof initAuth === 'function') initAuth();
   if(typeof initKitchen === 'function') initKitchen();
   initTips();

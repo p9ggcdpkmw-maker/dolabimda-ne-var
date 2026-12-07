@@ -37,7 +37,7 @@ python3 -m http.server 8080 --directory "$ROOT" >/dev/null 2>&1 & PIDS+=($!)
 sleep 1
 
 step "1) Birim testleri (kitchen-core, sürüm/dosya tutarlılığı, tasarım kontrastı)"
-run node --test "$ROOT/tests/core.test.js" "$ROOT/tests/consistency.test.js" "$ROOT/tests/contrast.test.js"
+run node --test "$ROOT/tests/core.test.js" "$ROOT/tests/core-v2.test.js" "$ROOT/tests/consistency.test.js" "$ROOT/tests/contrast.test.js"
 
 step "2) Worker + D1 (taze v21 şeması) — API, güvenlik, eşzamanlılık"
 d1 "$WORK/s1" "$ROOT/cloudflare/schema.sql" && start_worker "$WORK/s1" || { echo "kurulum hatası"; FAILED=$((FAILED+1)); }
@@ -53,6 +53,7 @@ run node "$ROOT/tests/e2e/logic.e2e.js"
 step "4b) v22 kabuk: alt gezinme/yan çubuk, Tara sayfası, taşma, dokunma hedefi, tema"
 run node "$ROOT/tests/e2e/shell.e2e.js"
 run node "$ROOT/tests/e2e/screens.e2e.js"
+run node "$ROOT/tests/e2e/migration22.e2e.js"
 
 step "5) PWA / Service Worker çevrimdışı açılış"
 run node "$ROOT/tests/e2e/pwa.e2e.js"

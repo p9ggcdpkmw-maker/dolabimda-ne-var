@@ -570,6 +570,7 @@ async function syncKitchen(request, env, user, kitchenId) {
   await rateLimit(env, 'sync:' + user.id, 240, 60000);
   const b = await readJson(request);
   const clientRev = Number.isInteger(b.rev) ? b.rev : -1;
+  const clientSchema = Number.isInteger(b.schema) ? b.schema : 1;
   const rawOps = Array.isArray(b.ops) ? b.ops : [];
   if (rawOps.length > Core.LIMITS.maxOpsPerSync) throw new HttpError(413, `Tek istekte en fazla ${Core.LIMITS.maxOpsPerSync} işlem gönderilebilir.`);
 
@@ -592,8 +593,10 @@ async function syncKitchen(request, env, user, kitchenId) {
     if (attempt > 0) await new Promise(r => setTimeout(r, 5 + Math.random() * 35 * attempt));   // çakışmada rastgele bekle
     const row = await env.DB.prepare('SELECT state_json, version FROM kitchens WHERE id = ?').bind(kitchenId).first();
     if (!row) throw new HttpError(404, 'Mutfak bulunamadı.');
-    let state;
-    try { state = Core.normalizeState(JSON.parse(row.state_json || '{}')); } catch (e) { state = Core.emptyState(); }
+    let state, storedV = 1;
+    try { const raw = JSON.parse(row.state_json || '{}'); storedV = Number(raw && raw.v) || 1; state = Core.normalizeState(raw); } catch (e) { state = Core.emptyState(); }
+    // R1: v22 alanlarına geçmiş bir eve eski (şema 1) istemci yazamaz; v22 verisini sessizce bozmasın diye net hata verilir
+    if (storedV >= 2 && clientSchema < 2) throw new HttpError(426, 'Bu ev uygulamanın yeni sürümüne geçti. Lütfen uygulamayı güncelleyin (sayfayı yenileyin).', 'upgrade_required');
 
     const done = new Map();
     if (valid.length) {

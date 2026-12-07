@@ -15,6 +15,13 @@ const STORAGE_LABELS = { fridge:'🧊 Buzdolabı', pantry:'🗄️ Kiler' };
 
 let pantry = [];   // [{id, name, cat, storage, unit, qty, full, min, netWeight, netUnit, expiryPolicy, dateType, batches: [{id, qty, pkgCount, netWeight, netUnit, expiryDate, dateType, addedAt}]}]
 let shop = [];     // [{id, name, cat, pantryId, auto, reason, done}]
+/* v22: aktif evin kullanıcı kategorileri/konumları (yerleşikler DNVCore.BUILTIN_GROUPS / BUILTIN_LOCS'tadır) */
+let homeMeta = { groups: [], locations: [] };
+const saveHomeMeta = () => { const ok = store.write(kitchenScopedKey(KEYS.meta), homeMeta); if(typeof trackKitchenChange === 'function') trackKitchenChange(); return ok; };
+function loadHomeMeta(){
+  const raw = store.read(kitchenScopedKey(KEYS.meta), null);
+  homeMeta = DNVCore.normalizeState({ meta: raw }).meta;
+}
 
 /* Kayıt: yalnızca aktif mutfağın kendi anahtarına yazılır (kök anahtar yazımı v21'de kaldırıldı; yalnızca eski sürümden okunur).
    Hesaplı mutfaklarda değişiklik farktan işlemlere çevrilip eşitleme kuyruğuna eklenir (js/sync.js). */
@@ -141,6 +148,7 @@ function makePantryItem(o){
       netUnit: String(b.netUnit || netUnit),
       expiryDate: String(b.expiryDate || ''),
       dateType: String(b.dateType || o.dateType || expMeta.dateType || 'SKT'),
+      lot: String(b.lot || ''),
       addedAt: String(b.addedAt || today())
     })).filter(b => b.qty > 0);
   }else if(rawQty > 0){
@@ -169,6 +177,11 @@ function makePantryItem(o){
     netUnit,
     expiryPolicy: o.expiryPolicy || expMeta.expiryPolicy,
     dateType: o.dateType || expMeta.dateType,
+    // v22: ek alanlar (eski veride boş/varsayılan; hiçbir mevcut alan değişmez)
+    group: String(o.group || 'mutfak'),
+    locId: String(o.locId || storage),
+    brand: String(o.brand || ''), barcode: String(o.barcode || ''), imageUrl: String(o.imageUrl || ''),
+    notes: String(o.notes || ''), lastPurchase: String(o.lastPurchase || ''),
     batches: sortBatchesFEFO(batches)
   };
   return item;
@@ -464,6 +477,7 @@ function loadPantry(){
       }));
     }catch(e){}
   }
+  loadHomeMeta();
   const had = rawPantry !== null;
   pantry = arr(rawPantry || []).map(makePantryItem).filter(p => p.name);
   shop = arr(store.read(scopedSKey, isRootFallbackKitchen() ? store.read(KEYS.shop, []) : []));

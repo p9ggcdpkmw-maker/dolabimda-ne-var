@@ -12,7 +12,8 @@ const KEYS = {
   kitchens: 'dnv_kitchens',     // Mutfaklar ve üyelikler listesi
   activeKitchen: 'dnv_active_kitchen', // Seçili mutfak ID'si
   invites: 'dnv_invites',       // (v20 kalıntısı; davetler artık sunucuda — silinmez)
-  transfers: 'dnv_transfers'    // Mutfaklar arası ürün aktarım geçmişi (log)
+  transfers: 'dnv_transfers',   // Mutfaklar arası ürün aktarım geçmişi (log)
+  meta: 'dnv_meta'              // v22: aktif evin kullanıcı kategorileri ve konumları { groups:[], locations:[] }
 };
 
 const store = {

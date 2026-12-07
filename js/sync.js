@@ -59,7 +59,8 @@ function readLocalKitchen(kid){
   return {
     pantry: arr(store.read(kitchenScopedKey(KEYS.pantry, kid), [])).map(makePantryItem).filter(p => p.name),
     shop:   arr(store.read(kitchenScopedKey(KEYS.shop, kid), [])),
-    menus:  arr(store.read(kitchenScopedKey(KEYS.menus, kid), []))
+    menus:  arr(store.read(kitchenScopedKey(KEYS.menus, kid), [])),
+    meta:   store.read(kitchenScopedKey(KEYS.meta, kid), null)
   };
 }
 function toCanonical(local){
@@ -67,7 +68,8 @@ function toCanonical(local){
   return DNVCore.normalizeState({
     items: local.pantry,
     shop: local.shop.map(s => Object.assign({}, s, { pantryKey: s.pantryId && keyById.get(s.pantryId) ? keyById.get(s.pantryId) : '' })),
-    menus: local.menus
+    menus: local.menus,
+    meta: local.meta
   });
 }
 
@@ -77,11 +79,13 @@ function applyCanonicalToLocal(kid, canon){
   const keyToId = new Map(items.map(p => [DNVCore.normKey(p.name), p.id]));
   const shopList = canon.shop.map(e => ({ id:e.id, name:e.name, cat:e.cat, pantryId: e.pantryKey ? (keyToId.get(e.pantryKey) || null) : null, auto:!!e.auto, reason:e.reason || '', done:!!e.done }));
   const menuList = canon.menus.map(m => Object.assign({}, m));
+  const metaVal = canon.meta || { groups: [], locations: [] };
 
-  const before = JSON.stringify(toCanonical({ pantry: store.read(kitchenScopedKey(KEYS.pantry, kid), []).map(makePantryItem), shop: store.read(kitchenScopedKey(KEYS.shop, kid), []), menus: store.read(kitchenScopedKey(KEYS.menus, kid), []) }));
+  const before = JSON.stringify(toCanonical({ pantry: store.read(kitchenScopedKey(KEYS.pantry, kid), []).map(makePantryItem), shop: store.read(kitchenScopedKey(KEYS.shop, kid), []), menus: store.read(kitchenScopedKey(KEYS.menus, kid), []), meta: store.read(kitchenScopedKey(KEYS.meta, kid), null) }));
   store.write(kitchenScopedKey(KEYS.pantry, kid), items);
   store.write(kitchenScopedKey(KEYS.shop, kid), shopList);
   store.write(kitchenScopedKey(KEYS.menus, kid), menuList);
+  store.write(kitchenScopedKey(KEYS.meta, kid), metaVal);
   store.write(kitchenScopedKey(KEYS.fridge, kid), items.filter(p => p.qty > 0).map(p => p.name));
   const changed = before !== JSON.stringify(DNVCore.normalizeState(canon));
 
@@ -98,6 +102,7 @@ function applyCanonicalToLocal(kid, canon){
       target.length = 0; out.forEach(o => target.push(o));
     };
     reconcile(pantry, items); reconcile(shop, shopList); reconcile(menus, menuList);
+    homeMeta = JSON.parse(JSON.stringify(metaVal));
     fridge = pantry.filter(p => p.qty > 0).map(p => p.name);
     if(changed){
       if(typeof refreshPantryViews === 'function') refreshPantryViews();
@@ -180,7 +185,7 @@ async function syncKitchenNow(kid){
       batch.forEach(o => syncInFlight.add(o.opId));
       let data;
       try{
-        data = await apiRequest(`/api/kitchens/${encodeURIComponent(kid)}/sync`, { method:'POST', body:{ rev: base.rev, ops: batch.map(stripOp) } });
+        data = await apiRequest(`/api/kitchens/${encodeURIComponent(kid)}/sync`, { method:'POST', body:{ rev: base.rev, schema: DNVCore.SCHEMA_VERSION, ops: batch.map(stripOp) } });
       }catch(e){
         batch.forEach(o => syncInFlight.delete(o.opId));
         return handleSyncError(kid, e);
@@ -218,7 +223,11 @@ function logRejected(kid, rejected, sentOps){
 function handleSyncError(kid, e){
   if(e && e.offline){ syncLastError = 'offline'; return { ok:false, offline:true }; }
   syncLastError = (e && e.message) || 'Hata';
-  if(e && e.status === 401){ return { ok:false, auth:true }; }                 // oturumu api.js ele alır
+  if(e && e.status === 401){ return { ok:false, auth:true }; }
+  if(e && e.status === 426){                                                   // bu ev v22'ye geçti, bu istemci eski: işlemler cihazda kalır
+    if(!syncAccessLostNotified['upgrade']){ syncAccessLostNotified['upgrade'] = true; toast('Bu ev uygulamanın yeni sürümüne geçti. Lütfen sayfayı yenileyin / uygulamayı güncelleyin. Bekleyen işlemler cihazda saklanıyor.'); }
+    return { ok:false, upgrade:true };
+  }                 // oturumu api.js ele alır
   if(e && e.status === 403){
     const all = getAllKitchens(); const k = all.find(x => x.id === kid);
     if(k && !syncAccessLostNotified[kid]){

@@ -4,7 +4,7 @@ function exportBackup(){
   const user = typeof getCurrentUser === 'function' ? getCurrentUser() : null;
   const data = {
     app: 'dolabimda-ne-var',
-    version: 21,
+    version: 22,
     appVersion: typeof APP_VERSION !== 'undefined' ? APP_VERSION : '',
     exported: new Date().toISOString(),
     kitchen: activeK ? { id: activeK.id, name: activeK.name, type: activeK.type } : null,
@@ -15,6 +15,7 @@ function exportBackup(){
     fridge,
     pantry,
     shop,
+    meta: typeof homeMeta !== 'undefined' ? homeMeta : { groups: [], locations: [] },
     transfers: typeof getAllTransfers === 'function' ? getAllTransfers() : []
   };
   const kSlug = activeK ? normIng(activeK.name).replace(/\s+/g, '-') : 'mutfak';
@@ -78,6 +79,7 @@ function importBackup(file){
         ? d.pantry.map(makePantryItem).filter(p => p.name)
         : fridge.map(n => makePantryItem({ name:n, unit:'seviye', qty:4 }));
       shop = Array.isArray(d.shop) ? d.shop.map(sanitizeShopItem).filter(Boolean) : [];
+      homeMeta = DNVCore.normalizeState({ meta: d.meta }).meta; saveHomeMeta();
 
       saveUser(); saveFavs(); saveMenus(); savePantry(); saveShop(); syncFridge();
       renderFilters(); refreshLists(); renderMenuItems(); renderSaved(); refreshPantryViews();
@@ -103,4 +105,10 @@ function initBackup(){
   $('#importBtn').addEventListener('click', () => $('#importInput').click());
   $('#importInput').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; if(f) importBackup(f); });
   $('#resetBtn').addEventListener('click', resetUserData);
+  $('#v21BackupBtn').addEventListener('click', downloadV21Backup);
+  $('#v21RestoreBtn').addEventListener('click', () => {
+    if(!confirm('Verilerin v22 geçişinden ÖNCEKİ haline döndürülecek (bu cihazdaki değişiklikler geri alınır). Devam edilsin mi?')) return;
+    const r = restoreV21Backup();
+    if(r.ok) location.reload(); else toast('Geri yükleme yapılamadı: ' + r.reason);
+  });
 }

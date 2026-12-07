@@ -37,6 +37,7 @@ const CORE = [
  "icons/icon-512.png",
  "icons/icon-maskable-512.png",
  "js/api.js",
+ "js/migrate-v22.js",
  "js/home-v22.js",
  "js/app.js",
  "js/auth.js",

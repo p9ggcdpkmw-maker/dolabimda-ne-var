@@ -149,3 +149,10 @@ Open Food Facts'ten gelen sonuç, kullanıcı onayladığında kataloğa `kaynak
 - **F4a Katalog altyapısı:** `0003` migration (yalnızca yeni tablolar), Worker uçları, durum makinesi, hız sınırı. Testler: GTIN dönüşümleri, yinelenen engeli (yarış), doğrulama/çelişki geçişleri, **gizlilik testi** (A'nın evi/alışverişi B'ye ve katalog yanıtlarına hiçbir yoldan sızmıyor; yanıtlarda `editor_ref` yok).
 - **F4b Tara akışı:** katalog → OFF → elle; tanınan üründe yalnızca miktar/SKT sorusu; çelişkili kayıtta uyarı.
 - Test edilemeyecekler (şimdiden): gerçek telefon kamerasıyla barkod okuma, canlı OFF'un tüm ürünlerdeki alan kalitesi, gerçek Cloudflare D1 yükü.
+
+## F2 uygulama notları (tamamlandı)
+- Çekirdek şema v2: `group`, `locId`, `brand`, `barcode`, `imageUrl`, `notes`, `lastPurchase`, parti `lot`, `state.meta`; yeni op'lar `meta.group.*` / `meta.loc.*`. v1 durum bellekte kayıpsız v2'ye çevrilir.
+- Yerel geçiş (`js/migrate-v22.js`): yedek `start()` başında, uygulama hiçbir şey yazmadan alınır; yazılıp geri okunmazsa geçiş başlamaz. Sayım/id/miktar doğrulaması tutmazsa hiçbir şey yazılmaz. Geri alma: Yedekleme panelindeki "v21 Verisine Dön".
+- Worker: `schema` < 2 gönderen istemci v2'ye geçmiş eve yazamaz (HTTP 426 `upgrade_required`); işlemleri cihazda kalır.
+- **Plandan sapma:** sunucuda "schema-upgrade anlık görüntüsü" yazılmadı (`kitchen_ops` durum saklamıyor; şema değişmeyecekti). Geri alma için dağıtımdan önce `wrangler d1 export` zorunlu adımdır.
+- `storage` korunur; kullanıcı konumuna taşınan ürünün `storage` değeri önceki değerinde kalır.

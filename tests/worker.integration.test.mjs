@@ -17,6 +17,8 @@ let ipCounter = 10;
 async function api(path, { method = 'GET', body, token, headers = {}, sameIp = false } = {}) {
   // Üretimde CF-Connecting-IP'yi Cloudflare belirler; yerelde her çağrıya ayrı IP vererek hız sınırlarının testleri bozmasını önleriz
   const ip = sameIp ? '203.0.113.250' : `198.51.${(ipCounter >> 8) & 255}.${ipCounter++ & 255}`;
+  // v22: istemci her eşitlemede şema sürümünü gönderir (açıkça verilmişse — örn. eski istemci benzetimi — olduğu gibi kalır)
+  if (path.endsWith('/sync') && body && typeof body === 'object' && body.schema === undefined) body = Object.assign({ schema: Core.SCHEMA_VERSION }, body);
   const res = await fetch(BASE + path, {
     method, headers: Object.assign({ 'Content-Type': 'application/json', Origin: ORIGIN, 'CF-Connecting-IP': ip },
       token ? { Authorization: 'Bearer ' + token } : {}, headers),
@@ -310,4 +312,31 @@ test('çekirdek: sunucu durumu istemci replay() ile aynı sonucu verir', async (
   const fin = (await api(`/api/kitchens/${S.shared}/sync`, { method: 'POST', token: S.a.accessToken, body: { ops: [] } })).data.state;
   const st = Core.normalizeState(fin);
   assert.deepEqual(Core.normalizeState(st), st);
+});
+
+test('F2: v22 alanları ve meta sunucuda saklanır; v2 eve eski (şema 1) istemci YAZAMAZ, v1 eve yazabilir', async () => {
+  const home = S.bKitchen, tok = S.b.accessToken;
+  // henüz v2 yazılmamış ev: eski istemci yazabilir
+  const w1 = await api(`/api/kitchens/${home}/sync`, { method: 'POST', token: tok, body: { schema: 1, rev: -1, ops: [{ opId: 'f2-old-1', type: 'shop.add', entry: { id: 's-f2', name: 'Ekmek', cat: 'Fırın & Hamur' } }] } });
+  // (önceki testlerde bu eve v2 yazılmış olabilir; bu durumda kapı zaten kapalıdır — iki durumda da veri korunur)
+  assert.ok([200, 426].includes(w1.status));
+  const ops = [
+    { opId: 'f2-g', type: 'meta.group.set', group: { id: 'c-garaj', name: 'Garaj', icon: '🔧' } },
+    { opId: 'f2-l', type: 'meta.loc.set', loc: { id: 'l-raf', name: 'Raf 2' } },
+    { opId: 'f2-i', type: 'batch.add', key: 'vida', item: { id: 'p-vida', name: 'Vida', unit: 'paket', storage: 'pantry', group: 'c-garaj', locId: 'l-raf', brand: 'Marka', barcode: '869-0000-000017', imageUrl: 'javascript:x', notes: 'not' }, batch: { id: 'b-vida', qty: 2, lot: 'L1' } },
+    { opId: 'f2-bad', type: 'meta.group.remove', id: 'mutfak' }
+  ];
+  const w2 = await api(`/api/kitchens/${home}/sync`, { method: 'POST', token: tok, body: { schema: 2, ops } });
+  assert.equal(w2.status, 200); assert.deepEqual(w2.data.acked.sort(), ['f2-g', 'f2-i', 'f2-l']); assert.equal(w2.data.rejected[0].opId, 'f2-bad');
+  const it = w2.data.state.items.find(i => i.key === 'vida');
+  assert.equal(it.group, 'c-garaj'); assert.equal(it.locId, 'l-raf'); assert.equal(it.barcode, '8690000000017'); assert.equal(it.imageUrl, ''); assert.equal(it.batches[0].lot, 'L1');
+  assert.equal(w2.data.state.v, 2); assert.equal(w2.data.state.meta.groups[0].id, 'c-garaj');
+  // eski istemci artık yazamaz ve net hata alır; veri değişmez
+  const old = await api(`/api/kitchens/${home}/sync`, { method: 'POST', token: tok, body: { schema: 1, ops: [{ opId: 'f2-old-2', type: 'shop.add', entry: { id: 's-x', name: 'Yok', cat: 'Diğer' } }] } });
+  assert.equal(old.status, 426); assert.equal(old.data.code, 'upgrade_required');
+  const noSchema = await api(`/api/kitchens/${home}/sync`, { method: 'POST', token: tok, body: { schema: 0, ops: [] } });
+  assert.equal(noSchema.status, 426);
+  const after = await api(`/api/kitchens/${home}/sync`, { method: 'POST', token: tok, body: { schema: 2, ops: [] } });
+  assert.ok(!after.data.state.shop.some(x => x.name === 'Yok'));
+  assert.equal(after.data.state.items.find(i => i.key === 'vida').group, 'c-garaj');
 });

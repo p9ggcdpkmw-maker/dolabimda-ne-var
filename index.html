@@ -369,6 +369,8 @@
           <div class="row">
             <button class="btn ghost sm" id="exportBtn">📥 Yedek Al</button>
             <button class="btn ghost sm" id="importBtn">📂 Yedek Yükle</button>
+            <button class="btn ghost sm" id="v21BackupBtn" type="button" title="v22 geçişinden önce otomatik alınan tam yerel yedeği indir">🗂️ v21 Yedeğini İndir</button>
+            <button class="btn ghost sm" id="v21RestoreBtn" type="button" title="Verilerini v22 geçişinden önceki haline döndür">↩️ v21 Verisine Dön</button>
             <button class="btn danger sm" id="resetBtn">🔄 Kendi Verilerimi Sıfırla</button>
             <input type="file" id="importInput" accept=".json,application/json" hidden>
           </div>
@@ -566,6 +568,7 @@
 <script src="js/print.js"></script>
 <script src="js/online.js"></script>
 <script src="js/backup.js"></script>
+<script src="js/migrate-v22.js"></script>
 <script src="js/home-v22.js"></script>
 <script src="js/app.js"></script>
 </body>
