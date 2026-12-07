@@ -1,0 +1,12 @@
+name = "dolabimda-ne-var-api"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# ÖNEMLİ: Bu yapılandırma RADAR projesinden tamamen AYRI bir Cloudflare hesabında
+# çalıştırılmalıdır. `wrangler d1 create dnv_db` komutunu çalıştırdıktan sonra
+# üretilen `database_id` değerini aşağıya yapıştırın.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dnv_db"
+database_id = "BURAYA_YENI_D1_DATABASE_ID_YAZIN"

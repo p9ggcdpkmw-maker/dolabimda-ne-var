@@ -278,7 +278,6 @@ function addPantry(name, o = {}){
   const item = makePantryItem({ ...o, name });
   pantry.push(item);
   afterStockChange(item);
-  if(typeof enqueueSyncMutation === "function") enqueueSyncMutation({ operation:"ADD_ITEM", entityType:"pantry", entityId:item.id, payload:{ name:item.name, qty:item.qty, unit:item.unit, storage:item.storage } });
   return item;
 }
 
@@ -286,8 +285,7 @@ function addPantry(name, o = {}){
 function setQty(id, q){
   const p = pantry.find(x => x.id === id); if(!p) return;
   const target = p.unit === 'seviye' ? Math.min(4, Math.max(0, Math.round(q))) : Math.max(0, Math.round(q * 1000) / 1000);
-  const diff = Math.round((target - p.qty) * 1000) / 1000;
-  if(diff !== 0 && typeof enqueueSyncMutation === "function") enqueueSyncMutation({ operation:"DELTA_QTY", entityType:"pantry", entityId:p.id, payload:{ name:p.name, delta:diff, unit:p.unit } });
+  const diff = target - p.qty;
 
   if(target <= 0){
     p.qty = 0;

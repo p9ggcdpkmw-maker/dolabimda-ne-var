@@ -1,4 +1,4 @@
-# 🧊 Dolabımda Ne Var (v19)
+# 🧊 Dolabımda Ne Var (v20)
 
 **Dolabımda Ne Var**; bireylerin, çiftlerin ve ailelerin mutfak stoklarını, buzdolaplarını, kilerlerini, alışveriş listelerini ve yemek planlarını en az dokunuşla yönetebileceği, çok kullanıcılı ve çevrimdışı/çevrimiçi senkronize çalışan bir **PWA (Progressive Web App)** platformudur.
 
@@ -34,3 +34,39 @@
 5. **Çevrimdışı Kullanım ve Çakışma Çözücü (`js/sync.js`, `sw.js`)**
    - İnternet yokken yapılan tüm işlemler yerel kuyrukta (`dnv_sync_queue`) bekletilir.
    - İki kullanıcı aynı üründe işlem yaptığında **Delta (Fark) Birleştirme** ve **Parti Koruma** stratejisiyle veri kaybı önlenir.
+
+
+---
+
+## ☁️ Cloudflare Workers + D1 Bulut Kurulum Rehberi (`cloudflare/` Klasörü)
+
+> **⚠️ Kritik İzolasyon Kuralı:** Bu proje, `RADAR` projenizle kota veya veri paylaşmaması için **tamamen ayrı bir Cloudflare hesabında**, ayrı bir D1 veritabanında ve ayrı bir Worker üzerinde çalıştırılmalıdır.
+
+### Adım 1: Yeni Cloudflare Hesabını Açın ve Giriş Yapın
+1. Yeni/ayrı bir e-posta adresiyle ücretsiz bir Cloudflare hesabı oluşturun.
+2. Bilgisayarınızda terminal açıp Wrangler ile bu yeni hesaba giriş yapın:
+   ```bash
+   npx wrangler login
+   ```
+
+### Adım 2: D1 Veritabanını (`dnv_db`) Oluşturun
+```bash
+cd cloudflare
+npx wrangler d1 create dnv_db
+```
+Komut çıktısında verilen `database_id` değerini kopyalayın ve `cloudflare/wrangler.toml` dosyasındaki `BURAYA_YENI_D1_DATABASE_ID_YAZIN` alanına yapıştırın.
+
+### Adım 3: 11 Tabloluk Veritabanı Şemasını (`schema.sql`) Yükleyin
+```bash
+npx wrangler d1 execute dnv_db --remote --file=./schema.sql
+```
+
+### Adım 4: Cloudflare Worker API'sini Yayınlayın
+```bash
+npx wrangler deploy
+```
+Yayınlandığında size `https://dolabimda-ne-var-api.<alt-alan-adiniz>.workers.dev` şeklinde bir adres verilecektir.
+
+### Adım 5: Uygulamaya Bağlayın
+1. **Dolabımda Ne Var** uygulamasını açın ve üst bardaki **☁️ Senkron** düğmesine tıklayın.
+2. **Cloudflare Worker Senkronizasyon Uç Noktası** kutusuna Worker URL adresinizi yapıştırıp **Kaydet** ve **Bağlantıyı Test Et** düğmesine basın.

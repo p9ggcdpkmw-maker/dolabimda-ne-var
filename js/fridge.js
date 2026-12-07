@@ -26,60 +26,12 @@ function ingAvailable(ing, list){
   return list.some(f => { const fn = normIng(f); return fn && phraseMatch(n, fn); });
 }
 
-/* Tarif malzemesinin sadece varlığını değil, stokta yeterli miktarda olup olmadığını da kontrol eder (v19)
- * Döndürür: { status: 'ok' | 'partial' | 'miss', haveText: '', needText: '', deficitUnitQty: 0, item: p }
- */
-function checkIngredientSufficiency(ingObj, scaleK = 1){
-  const name = typeof ingObj === 'string' ? ingObj : (ingObj.name || '');
-  const rawAmt = typeof ingObj === 'string' ? '' : (ingObj.amount || '');
-  const scaledAmtStr = scaleK !== 1 ? scaleAmount(rawAmt, scaleK) : rawAmt;
-
-  if(isPantry(name)) return { status:'ok', haveText:'Evde var', needText:scaledAmtStr, deficitUnitQty:0, item:null };
-  const p = typeof findPantry === 'function' ? findPantry(name) : null;
-  if(!p || p.qty <= 0){
-    return { status:'miss', haveText:'Yok', needText:scaledAmtStr, deficitUnitQty:null, item:null };
-  }
-  if(p.unit === 'seviye' || !scaledAmtStr || typeof amountToUnit !== 'function'){
-    return { status:'ok', haveText:fmtStock(p), needText:scaledAmtStr, deficitUnitQty:0, item:p };
-  }
-  const neededInItemUnit = amountToUnit(scaledAmtStr, p.unit, p);
-  if(neededInItemUnit === null || neededInItemUnit <= 0){
-    return { status:'ok', haveText:fmtStock(p), needText:scaledAmtStr, deficitUnitQty:0, item:p };
-  }
-  if(p.qty + 1e-6 >= neededInItemUnit){
-    return { status:'ok', haveText:fmtStock(p), needText:scaledAmtStr, deficitUnitQty:0, item:p };
-  }
-  const deficit = Math.max(0.1, Math.round((neededInItemUnit - p.qty) * 100) / 100);
-  return {
-    status: 'partial',
-    haveText: `${num(p.qty)} ${p.unit} var`,
-    needText: scaledAmtStr,
-    deficitUnitQty: deficit,
-    deficitLabel: `${num(deficit)} ${p.unit} eksik`,
-    item: p
-  };
-}
-
 function foodMatch(food, list){
-  const ings = (food.ingredients || []).filter(i => !isPantry(i.name));
-  if(!ings.length) return { score:0.35, missing:[], matched:[], partial:[], noIng:true };
-  const missing = [], matched = [], partial = [];
-  let weightedSum = 0;
-
-  ings.forEach(i => {
-    const check = checkIngredientSufficiency(i, 1);
-    if(check.status === 'ok'){
-      matched.push(i.name);
-      weightedSum += 1;
-    }else if(check.status === 'partial'){
-      partial.push(`${i.name} (${check.deficitLabel})`);
-      missing.push(`${i.name} (${check.deficitLabel})`);
-      weightedSum += 0.55; // Ürün var ama miktarı az: kısmi puan
-    }else{
-      missing.push(i.name);
-    }
-  });
-  return { score: weightedSum / ings.length, missing, matched, partial, noIng:false };
+  const ings = food.ingredients.map(i => i.name).filter(i => !isPantry(i));
+  if(!ings.length) return { score:0.35, missing:[], matched:[], noIng:true };
+  const missing = [], matched = [];
+  ings.forEach(i => (ingAvailable(i, list) ? matched : missing).push(i));
+  return { score: matched.length / ings.length, missing, matched, noIng:false };
 }
 
 /* Ürünün en yakın SKT durumunu döndürür */

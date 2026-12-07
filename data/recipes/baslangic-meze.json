@@ -1,905 +1,681 @@
 [
-  {
-    "id": "humus",
-    "name": "Humus",
-    "cat": "Başlangıç",
-    "cuisine": "Orta Doğu",
-    "cal": 180,
-    "price": 55,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 6,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "nohut",
-        "amount": "1.5 su bardağı"
-      },
-      {
-        "name": "tahin",
-        "amount": "3 yemek kaşığı"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "1 diş"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "2 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Haşlanmış nohudu blenderdan geçirin.",
-      "Tahin, limon ve sarımsağı ekleyin.",
-      "Zeytinyağı ile servis edin."
-    ],
-    "tip": "Nohut haşlama suyu püreyi yumuşatır."
-  },
-  {
-    "id": "haydari",
-    "name": "Haydari",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 110,
-    "price": 40,
-    "prepTime": 8,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "süzme yoğurt",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "1 diş"
-      },
-      {
-        "name": "dereotu",
-        "amount": "0.5 demet"
-      },
-      {
-        "name": "beyaz peynir",
-        "amount": "50 gram"
-      }
-    ],
-    "steps": [
-      "Peyniri ezin.",
-      "Yoğurt, sarımsak ve dereotunu ekleyip karıştırın.",
-      "Tuzunu ayarlayıp 15 dakika buzdolabında dinlendirin."
-    ],
-    "tip": "Süzme yoğurt kullanın."
-  },
-  {
-    "id": "cacik",
-    "name": "Cacık",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 90,
-    "price": 30,
-    "prepTime": 8,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Hafif"
-    ],
-    "ingredients": [
-      {
-        "name": "yoğurt",
-        "amount": "2 su bardağı"
-      },
-      {
-        "name": "salatalık",
-        "amount": "2 adet"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "1 diş"
-      },
-      {
-        "name": "nane",
-        "amount": "1 tatlı kaşığı"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Salatalığı rendeleyin veya küp doğrayın.",
-      "Yoğurt ve sarımsakla karıştırın.",
-      "Nane ve zeytinyağı ile servis edin."
-    ],
-    "tip": "Salatalığın suyunu sıkın."
-  },
-  {
-    "id": "babaganus",
-    "name": "Babaganuş",
-    "cat": "Başlangıç",
-    "cuisine": "Orta Doğu",
-    "cal": 150,
-    "price": 50,
-    "prepTime": 10,
-    "cookTime": 20,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "patlıcan",
-        "amount": "3 adet"
-      },
-      {
-        "name": "tahin",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "2 diş"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "2 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Patlıcanları közleyip soyun.",
-      "Ezin, tahin ve sarımsak ekleyin.",
-      "Limon ve zeytinyağı ile servis edin."
-    ],
-    "tip": "Közlenmiş patlıcan suyunu iyi süzün."
-  },
-  {
-    "id": "acili-ezme",
-    "name": "Acılı Ezme",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 90,
-    "price": 35,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Acı"
-    ],
-    "ingredients": [
-      {
-        "name": "domates",
-        "amount": "3 adet"
-      },
-      {
-        "name": "biber",
-        "amount": "2 adet"
-      },
-      {
-        "name": "soğan",
-        "amount": "1 adet"
-      },
-      {
-        "name": "nar ekşisi",
-        "amount": "1 yemek kaşığı"
-      },
-      {
-        "name": "maydanoz",
-        "amount": "0.5 demet"
-      },
-      {
-        "name": "pul biber",
-        "amount": "1 tatlı kaşığı"
-      }
-    ],
-    "steps": [
-      "Tüm malzemeyi çok ince doğrayın.",
-      "Nar ekşisi ve baharat ekleyin.",
-      "Dinlendirip servis edin."
-    ],
-    "tip": "Malzemeyi robotta fazla ezmeyin."
-  },
-  {
-    "id": "atom",
-    "name": "Atom",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 120,
-    "price": 40,
-    "prepTime": 5,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Acı"
-    ],
-    "ingredients": [
-      {
-        "name": "süzme yoğurt",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "2 diş"
-      },
-      {
-        "name": "acı biber",
-        "amount": "1 tatlı kaşığı"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Yoğurt ve sarımsağı karıştırın.",
-      "Acı biber ve zeytinyağı ekleyin.",
-      "Pürüzsüz olana kadar çırpıp soğuk servis edin."
-    ],
-    "tip": "Üzerine pul biberli yağ gezdirebilirsiniz."
-  },
-  {
-    "id": "girit-ezmesi",
-    "name": "Girit Ezmesi",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 190,
-    "price": 60,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "beyaz peynir",
-        "amount": "150 gram"
-      },
-      {
-        "name": "ceviz",
-        "amount": "0.25 su bardağı"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "dereotu",
-        "amount": "0.5 demet"
-      }
-    ],
-    "steps": [
-      "Peyniri çatalla ezin.",
-      "Cevizi ve dereotunu ekleyin.",
-      "Zeytinyağı ile karıştırın."
-    ],
-    "tip": "Peynirin tuzunu kontrol edin."
-  },
-  {
-    "id": "muhammara",
-    "name": "Muhammara",
-    "cat": "Başlangıç",
-    "cuisine": "Orta Doğu",
-    "cal": 200,
-    "price": 60,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Acı"
-    ],
-    "ingredients": [
-      {
-        "name": "közlenmiş kırmızı biber",
-        "amount": "3 adet"
-      },
-      {
-        "name": "ceviz",
-        "amount": "0.5 su bardağı"
-      },
-      {
-        "name": "galeta unu",
-        "amount": "3 yemek kaşığı"
-      },
-      {
-        "name": "nar ekşisi",
-        "amount": "1 yemek kaşığı"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "3 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Tüm malzemeyi robotta pürüzlü ezin.",
-      "Tuz, kimyon ve pul biberle tatlandırın.",
-      "Zeytinyağı gezdirerek servis edin."
-    ],
-    "tip": "Soğuk servis edilebilir."
-  },
-  {
-    "id": "fava",
-    "name": "Fava",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 170,
-    "price": 50,
-    "prepTime": 10,
-    "cookTime": 40,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "kuru bakla",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "soğan",
-        "amount": "1 adet"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "3 yemek kaşığı"
-      },
-      {
-        "name": "dereotu",
-        "amount": "0.5 demet"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Baklayı soğanla haşlayın.",
-      "Ezip zeytinyağı ekleyin.",
-      "Kalıba dökün, soğutun.",
-      "Dereotuyla servis edin."
-    ],
-    "tip": "Soğuyunca kıvam alır."
-  },
-  {
-    "id": "mucver",
-    "name": "Mücver",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 180,
-    "price": 55,
-    "prepTime": 15,
-    "cookTime": 15,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen"
-    ],
-    "ingredients": [
-      {
-        "name": "kabak",
-        "amount": "3 adet"
-      },
-      {
-        "name": "yumurta",
-        "amount": "2 adet"
-      },
-      {
-        "name": "un",
-        "amount": "4 yemek kaşığı"
-      },
-      {
-        "name": "beyaz peynir",
-        "amount": "100 gram"
-      },
-      {
-        "name": "dereotu",
-        "amount": "0.5 demet"
-      },
-      {
-        "name": "sıvı yağ",
-        "amount": "0.5 su bardağı"
-      }
-    ],
-    "steps": [
-      "Kabakları rendeleyip suyunu sıkın.",
-      "Yumurta, un, peynir ve dereotu ekleyin.",
-      "Kaşıkla yağda kızartın."
-    ],
-    "tip": "Kabağın suyunu iyice sıkın."
-  },
-  {
-    "id": "sogan-halkasi",
-    "name": "Soğan Halkası",
-    "cat": "Başlangıç",
-    "cuisine": "Amerikan",
-    "cal": 260,
-    "price": 40,
-    "prepTime": 10,
-    "cookTime": 10,
-    "servings": 3,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen"
-    ],
-    "ingredients": [
-      {
-        "name": "soğan",
-        "amount": "2 adet"
-      },
-      {
-        "name": "un",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "yumurta",
-        "amount": "1 adet"
-      },
-      {
-        "name": "galeta unu",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "sıvı yağ",
-        "amount": "1 su bardağı"
-      }
-    ],
-    "steps": [
-      "Soğanı halka kesin.",
-      "Un, yumurta ve galeta ununa bulayın.",
-      "Kızgın yağda kızartın."
-    ],
-    "tip": "Kızartmadan önce dondurucuda dinlendirin."
-  },
-  {
-    "id": "midye-dolma",
-    "name": "Midye Dolma",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 180,
-    "price": 150,
-    "prepTime": 40,
-    "cookTime": 30,
-    "servings": 4,
-    "difficulty": "Zor",
-    "tags": [
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "midye",
-        "amount": "20 adet"
-      },
-      {
-        "name": "pirinç",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "soğan",
-        "amount": "3 adet"
-      },
-      {
-        "name": "kuş üzümü",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "çam fıstığı",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Midyeleri temizleyin.",
-      "Pirinç harcını soğan, fıstık ve baharatla hazırlayın.",
-      "Midyeleri doldurup dizin.",
-      "Su ile buharda pişirin."
-    ],
-    "tip": "Midyeleri taze alın."
-  },
-  {
-    "id": "cig-kofte",
-    "name": "Çiğ Köfte",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 230,
-    "price": 60,
-    "prepTime": 45,
-    "cookTime": 0,
-    "servings": 6,
-    "difficulty": "Orta",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Acı"
-    ],
-    "ingredients": [
-      {
-        "name": "ince bulgur",
-        "amount": "2 su bardağı"
-      },
-      {
-        "name": "salça",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "soğan",
-        "amount": "2 adet"
-      },
-      {
-        "name": "isot",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "maydanoz",
-        "amount": "1 demet"
-      },
-      {
-        "name": "nar ekşisi",
-        "amount": "2 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Bulguru sıcak suyla ıslatın.",
-      "Soğanı salçayla kavurup ekleyin.",
-      "İsot ve baharatları ekleyip 30 dakika yoğurun.",
-      "Yeşillikle servis edin."
-    ],
-    "tip": "Ne kadar yoğurulursa o kadar lezzetli olur."
-  },
-  {
-    "id": "mercimek-koftesi",
-    "name": "Mercimek Köftesi",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 140,
-    "price": 50,
-    "prepTime": 20,
-    "cookTime": 25,
-    "servings": 6,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan"
-    ],
-    "ingredients": [
-      {
-        "name": "kırmızı mercimek",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "ince bulgur",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "soğan",
-        "amount": "1 adet"
-      },
-      {
-        "name": "salça",
-        "amount": "1 yemek kaşığı"
-      },
-      {
-        "name": "yeşil soğan",
-        "amount": "3 dal"
-      },
-      {
-        "name": "maydanoz",
-        "amount": "0.5 demet"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Mercimeği haşlayıp bulguru ekleyin, kapağı kapatıp bekletin.",
-      "Soğanı salçayla kavurup karışıma ekleyin.",
-      "Yeşillikleri ve baharatları ekleyip yoğurun.",
-      "Köfte şekli verin, marul ve limonla servis edin."
-    ],
-    "tip": "Ellerinizi ıslatarak şekil verin."
-  },
-  {
-    "id": "patates-ezmesi",
-    "name": "Patates Ezmesi",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 170,
-    "price": 35,
-    "prepTime": 10,
-    "cookTime": 20,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen"
-    ],
-    "ingredients": [
-      {
-        "name": "patates",
-        "amount": "3 adet"
-      },
-      {
-        "name": "yoğurt",
-        "amount": "0.5 su bardağı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "1 diş"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "dereotu",
-        "amount": "0.5 demet"
-      }
-    ],
-    "steps": [
-      "Patatesleri haşlayıp ezin.",
-      "Yoğurt ve sarımsağı ekleyin.",
-      "Zeytinyağı ve dereotuyla karıştırın."
-    ],
-    "tip": "Patatesleri soğumadan ezin."
-  },
-  {
-    "id": "baba-ganus",
-    "name": "Babagannuş (Köz Patlıcan ve Biber Mezesi)",
-    "cat": "Başlangıç",
-    "cuisine": "Orta Doğu",
-    "cal": 145,
-    "price": 55,
-    "prepTime": 15,
-    "cookTime": 20,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Glutensiz",
-      "Düşük Kalori"
-    ],
-    "ingredients": [
-      {
-        "name": "patlıcan",
-        "amount": "3 adet"
-      },
-      {
-        "name": "kapya biber",
-        "amount": "2 adet"
-      },
-      {
-        "name": "domates",
-        "amount": "1 adet"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "2 diş"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "nar ekşisi & sirke",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Patlıcan ve kapya biberleri fırında közleyip kabuklarını soyun.",
-      "Bıçakla ince kıyıp sarımsak, zeytinyağı ve nar ekşisiyle harmanlayın."
-    ],
-    "tip": "Blender yerine bıçakla doğramak gerçek babagannuş dokusunu verir."
-  },
-  {
-    "id": "guacamole-meksika",
-    "name": "Guacamole (Meksika Avokado Ezmesi)",
-    "cat": "Başlangıç",
-    "cuisine": "Meksika",
-    "cal": 160,
-    "price": 70,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Glutensiz",
-      "Fit / Sağlıklı"
-    ],
-    "ingredients": [
-      {
-        "name": "avokado",
-        "amount": "2 adet"
-      },
-      {
-        "name": "domates",
-        "amount": "1 adet"
-      },
-      {
-        "name": "kuru soğan",
-        "amount": "0.5 adet"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      },
-      {
-        "name": "maydanoz",
-        "amount": "0.25 demet"
-      }
-    ],
-    "steps": [
-      "Olgun avokadoları çatalla ezin.",
-      "Çok ince doğranmış soğan, çekirdeksiz domates, yeşillik ve bol limon suyuyla karıştırın."
-    ],
-    "tip": "Bol limon suyu avokadonun kararmasını önler."
-  },
-  {
-    "id": "atom-meze",
-    "name": "Yoğurtlu ve Tereyağlı Acı Biberli Atom Mezesi",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 165,
-    "price": 50,
-    "prepTime": 10,
-    "cookTime": 5,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Acı"
-    ],
-    "ingredients": [
-      {
-        "name": "süzme yoğurt",
-        "amount": "1.5 su bardağı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "2 diş"
-      },
-      {
-        "name": "tereyağı",
-        "amount": "1 yemek kaşığı"
-      },
-      {
-        "name": "kapya biber",
-        "amount": "2 adet"
-      }
-    ],
-    "steps": [
-      "Sarımsaklı süzme yoğurdu servis tabağına yayın.",
-      "Tereyağında doğranmış biberleri ve pul biberi kızdırıp yoğurdun üzerine dökün."
-    ],
-    "tip": "Yoğurdun sulanmaması için mutlaka süzme yoğurt kullanın."
-  },
-  {
-    "id": "fava-ege",
-    "name": "Zeytinyağlı ve Dereotlu Ege Favası",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 170,
-    "price": 55,
-    "prepTime": 10,
-    "cookTime": 40,
-    "servings": 6,
-    "difficulty": "Orta",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Glutensiz",
-      "Fit / Sağlıklı"
-    ],
-    "ingredients": [
-      {
-        "name": "barbunya / börülce",
-        "amount": "2 su bardağı"
-      },
-      {
-        "name": "kuru soğan",
-        "amount": "1 adet"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "0.5 su bardağı"
-      },
-      {
-        "name": "dereotu / roka / taze nane",
-        "amount": "0.5 adet"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Kuru baklayı soğan, zeytinyağı ve suyla tamamen yumuşayana kadar haşlayın.",
-      "Blenderdan geçirip cam kaba dökün, soğuyup sertleşince dilimleyip dereotuyla servis edin."
-    ],
-    "tip": "Dinlendikçe kıvamı güzelleşir; bir gün önceden hazırlayabilirsiniz."
-  },
-  {
-    "id": "kabak-borani",
-    "name": "Cevizli ve Süzme Yoğurtlu Kabak Borani",
-    "cat": "Başlangıç",
-    "cuisine": "Türk",
-    "cal": 140,
-    "price": 45,
-    "prepTime": 10,
-    "cookTime": 10,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Düşük Kalori",
-      "Fit / Sağlıklı"
-    ],
-    "ingredients": [
-      {
-        "name": "kabak",
-        "amount": "3 adet"
-      },
-      {
-        "name": "süzme yoğurt",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "2 diş"
-      },
-      {
-        "name": "ceviz içi",
-        "amount": "30 gram"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Rendelenmiş kabakları zeytinyağında suyunu çekene kadar 8 dakika soteleyip soğutun.",
-      "Sarımsaklı süzme yoğurt ve cevizle karıştırıp servis edin."
-    ],
-    "tip": "Kabaklar tamamen soğumadan yoğurtla karıştırmayın."
-  }
+ {
+  "id": "humus",
+  "name": "Humus",
+  "cat": "Başlangıç",
+  "cuisine": "Orta Doğu",
+  "cal": 180,
+  "price": 55,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "nohut",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "tahin",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Haşlanmış nohudu blenderdan geçirin.",
+   "Tahin, limon ve sarımsağı ekleyin.",
+   "Zeytinyağı ile servis edin."
+  ],
+  "tip": "Nohut haşlama suyu püreyi yumuşatır."
+ },
+ {
+  "id": "haydari",
+  "name": "Haydari",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 110,
+  "price": 40,
+  "prepTime": 8,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "süzme yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "50 gram"
+   }
+  ],
+  "steps": [
+   "Peyniri ezin.",
+   "Yoğurt, sarımsak ve dereotunu ekleyip karıştırın.",
+   "Tuzunu ayarlayıp 15 dakika buzdolabında dinlendirin."
+  ],
+  "tip": "Süzme yoğurt kullanın."
+ },
+ {
+  "id": "cacik",
+  "name": "Cacık",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 90,
+  "price": 30,
+  "prepTime": 8,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "salatalık",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Salatalığı rendeleyin veya küp doğrayın.",
+   "Yoğurt ve sarımsakla karıştırın.",
+   "Nane ve zeytinyağı ile servis edin."
+  ],
+  "tip": "Salatalığın suyunu sıkın."
+ },
+ {
+  "id": "babaganus",
+  "name": "Babaganuş",
+  "cat": "Başlangıç",
+  "cuisine": "Orta Doğu",
+  "cal": 150,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "3 adet"
+   },
+   {
+    "name": "tahin",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Patlıcanları közleyip soyun.",
+   "Ezin, tahin ve sarımsak ekleyin.",
+   "Limon ve zeytinyağı ile servis edin."
+  ],
+  "tip": "Közlenmiş patlıcan suyunu iyi süzün."
+ },
+ {
+  "id": "acili-ezme",
+  "name": "Acılı Ezme",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 90,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Tüm malzemeyi çok ince doğrayın.",
+   "Nar ekşisi ve baharat ekleyin.",
+   "Dinlendirip servis edin."
+  ],
+  "tip": "Malzemeyi robotta fazla ezmeyin."
+ },
+ {
+  "id": "atom",
+  "name": "Atom",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 40,
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "süzme yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "acı biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Yoğurt ve sarımsağı karıştırın.",
+   "Acı biber ve zeytinyağı ekleyin.",
+   "Pürüzsüz olana kadar çırpıp soğuk servis edin."
+  ],
+  "tip": "Üzerine pul biberli yağ gezdirebilirsiniz."
+ },
+ {
+  "id": "girit-ezmesi",
+  "name": "Girit Ezmesi",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 190,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "beyaz peynir",
+    "amount": "150 gram"
+   },
+   {
+    "name": "ceviz",
+    "amount": "0.25 su bardağı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Peyniri çatalla ezin.",
+   "Cevizi ve dereotunu ekleyin.",
+   "Zeytinyağı ile karıştırın."
+  ],
+  "tip": "Peynirin tuzunu kontrol edin."
+ },
+ {
+  "id": "muhammara",
+  "name": "Muhammara",
+  "cat": "Başlangıç",
+  "cuisine": "Orta Doğu",
+  "cal": 200,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "közlenmiş kırmızı biber",
+    "amount": "3 adet"
+   },
+   {
+    "name": "ceviz",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "galeta unu",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tüm malzemeyi robotta pürüzlü ezin.",
+   "Tuz, kimyon ve pul biberle tatlandırın.",
+   "Zeytinyağı gezdirerek servis edin."
+  ],
+  "tip": "Soğuk servis edilebilir."
+ },
+ {
+  "id": "fava",
+  "name": "Fava",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuru bakla",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Baklayı soğanla haşlayın.",
+   "Ezip zeytinyağı ekleyin.",
+   "Kalıba dökün, soğutun.",
+   "Dereotuyla servis edin."
+  ],
+  "tip": "Soğuyunca kıvam alır."
+ },
+ {
+  "id": "mucver",
+  "name": "Mücver",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 55,
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "3 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "100 gram"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kabakları rendeleyip suyunu sıkın.",
+   "Yumurta, un, peynir ve dereotu ekleyin.",
+   "Kaşıkla yağda kızartın."
+  ],
+  "tip": "Kabağın suyunu iyice sıkın."
+ },
+ {
+  "id": "sogan-halkasi",
+  "name": "Soğan Halkası",
+  "cat": "Başlangıç",
+  "cuisine": "Amerikan",
+  "cal": 260,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "galeta unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Soğanı halka kesin.",
+   "Un, yumurta ve galeta ununa bulayın.",
+   "Kızgın yağda kızartın."
+  ],
+  "tip": "Kızartmadan önce dondurucuda dinlendirin."
+ },
+ {
+  "id": "midye-dolma",
+  "name": "Midye Dolma",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 150,
+  "prepTime": 40,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Zor",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "midye",
+    "amount": "20 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "3 adet"
+   },
+   {
+    "name": "kuş üzümü",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "çam fıstığı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Midyeleri temizleyin.",
+   "Pirinç harcını soğan, fıstık ve baharatla hazırlayın.",
+   "Midyeleri doldurup dizin.",
+   "Su ile buharda pişirin."
+  ],
+  "tip": "Midyeleri taze alın."
+ },
+ {
+  "id": "cig-kofte",
+  "name": "Çiğ Köfte",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 60,
+  "prepTime": 45,
+  "cookTime": 0,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Acı"
+  ],
+  "ingredients": [
+   {
+    "name": "ince bulgur",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "salça",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "isot",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "1 demet"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Bulguru sıcak suyla ıslatın.",
+   "Soğanı salçayla kavurup ekleyin.",
+   "İsot ve baharatları ekleyip 30 dakika yoğurun.",
+   "Yeşillikle servis edin."
+  ],
+  "tip": "Ne kadar yoğurulursa o kadar lezzetli olur."
+ },
+ {
+  "id": "mercimek-koftesi",
+  "name": "Mercimek Köftesi",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 50,
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "kırmızı mercimek",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "ince bulgur",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "3 dal"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Mercimeği haşlayıp bulguru ekleyin, kapağı kapatıp bekletin.",
+   "Soğanı salçayla kavurup karışıma ekleyin.",
+   "Yeşillikleri ve baharatları ekleyip yoğurun.",
+   "Köfte şekli verin, marul ve limonla servis edin."
+  ],
+  "tip": "Ellerinizi ıslatarak şekil verin."
+ },
+ {
+  "id": "patates-ezmesi",
+  "name": "Patates Ezmesi",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Patatesleri haşlayıp ezin.",
+   "Yoğurt ve sarımsağı ekleyin.",
+   "Zeytinyağı ve dereotuyla karıştırın."
+  ],
+  "tip": "Patatesleri soğumadan ezin."
+ }
 ]
