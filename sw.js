@@ -7,7 +7,7 @@
  *  - Başka siteler (Cloudflare Worker API, Open Food Facts, OCR CDN) ve POST istekleri servis çalışanından GEÇMEZ.
  *  - Eski sürüm önbellekleri yeni sürüm etkinleşince silinir (yalnızca "dnv-" ile başlayanlar).
  */
-const VERSION = 'dnv-v22';
+const VERSION = 'dnv-v23';
 const NET_TIMEOUT_MS = 4000;
 const CORE = [
  "./",
@@ -40,6 +40,7 @@ const CORE = [
  "js/migrate-v22.js",
  "js/homemeta.js",
  "js/varieties.js",
+ "js/receipt-v23.js",
  "js/bulk-exp.js",
  "js/home-v22.js",
  "js/app.js",
