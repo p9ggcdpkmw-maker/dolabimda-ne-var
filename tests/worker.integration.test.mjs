@@ -37,7 +37,7 @@ const S = {};   // paylaşılan durum
 
 test('sağlık kontrolü ve yapılandırma', async () => {
   const r = await api('/api/health');
-  assert.equal(r.status, 200); assert.equal(r.data.version, 'v23');
+  assert.equal(r.status, 200); assert.equal(r.data.version, 'v24');
 });
 
 test('CORS: yalnızca izinli origin yansıtılır', async () => {

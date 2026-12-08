@@ -487,7 +487,7 @@ function loadPantry(){
       }));
     }catch(e){}
   }
-  loadHomeMeta();
+  loadHomeMeta(); if(typeof loadPrices === 'function') loadPrices();
   const had = rawPantry !== null;
   pantry = arr(rawPantry || []).map(makePantryItem).filter(p => p.name);
   shop = arr(store.read(scopedSKey, isRootFallbackKitchen() ? store.read(KEYS.shop, []) : []));

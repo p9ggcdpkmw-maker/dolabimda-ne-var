@@ -1,10 +1,10 @@
-# ❄️ Dolabımda Ne Var (v23)
+# ❄️ Dolabımda Ne Var (v24)
 
 **Dolabımda Ne Var**; bireylerin, çiftlerin ve ailelerin mutfak stoklarını, buzdolaplarını, kilerlerini, alışveriş listelerini ve yemek planlarını en az dokunuşla yönetebileceği, çok kullanıcılı ve çevrimdışı çalışabilen, cihazlar arası **periyodik eşitleme** yapan bir **PWA (Progressive Web App)** uygulamasıdır.
 
 > **Temel Felsefe:** İnsanlara yeni bir iş çıkarmak değil, zaten yaptıkları mutfak işlerini kolaylaştırmak.
 
-**Sürüm:** v23 — uygulama (`js/config.js` `APP_VERSION`), Service Worker önbelleği (`sw.js` → `dnv-v23`), Worker (`/api/health`) ve bu belge aynı sürümü gösterir; `tests/consistency.test.js` bunu denetler.
+**Sürüm:** v24 — uygulama (`js/config.js` `APP_VERSION`), Service Worker önbelleği (`sw.js` → `dnv-v24`), Worker (`/api/health`) ve bu belge aynı sürümü gösterir; `tests/consistency.test.js` bunu denetler.
 
 ---
 
@@ -98,6 +98,11 @@ tests/run-all.sh        # bkz. tests/README.md
 - Tesseract'ın çalışan betiği, çekirdeği ve Türkçe dil verisi CDN'den iner (ilk kullanımda internet gerekir; SRI yalnızca ana betiği kapsar). OCR doğruluğu fotoğraf kalitesine bağlıdır; sonuçlar her zaman sizin onayınıza sunulur.
 - Open Food Facts verisi topluluk kaynaklıdır; eksik/hatalı olabilir. Tarayıcıdan özel `User-Agent` gönderilemez.
 - Besin değerleri, kaloriler ve fiyatlar tahminidir.
+
+## v24 özeti (fiş fiyat geçmişi)
+- Fiş onaylanınca her ürünün birim fiyatı (₺/kg, ₺/lt, ₺/adet) tarihle kaydedilir (`js/prices.js`). Ürün detayında "Fiyat Geçmişi" (son fiyat, değişim %, en düşük/en yüksek, son 8 kayıt), fiş onay ekranında "son kayıt → şimdi" karşılaştırması görünür.
+- Yalnızca kullanıcının kendi fişleri; dış fiyat kaynağı yok. Bu cihazda ve aktif mutfakta saklanır, **sunucuya eşitlenmez** (ortak mutfakta her üye kendi taradığı fişleri görür); yedek dosyasına dahildir.
+- Birim fiyat satır toplamından hesaplanır (ör. 160,47 ₺ / 0,845 kg = 189,91 ₺/kg); yalnızca aynı birimdeki kayıtlar karşılaştırılır.
 
 ## v23 özeti (fiş okuma ve SKT güvenilirliği)
 - **Fiş ayrıştırma yenilendi** (`js/receipt-v23.js`): iki satırlı ağırlıklı ürün (`DOMATES / 1,250 KG X 39,90`), `3 AD … *3x59,90`, `2 X …`, poşet/depozito/indirim/ödeme satırları ürün sayılmaz (kullanıcıya "ürün saymadığım satırlar" olarak gösterilir), mağaza başlığı atlanır, `M0RTADELLA` gibi 0↔O OCR hataları düzeltilir.

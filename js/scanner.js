@@ -539,6 +539,7 @@ function openReceiptModal(){
                 ${r.existingInKitchen ? `<span class="st st-batch">🏠 Mutfakta var: ${esc(fmtStock(r.existingInKitchen))}</span>` : ''}
               </div>
               <div class="p-sub">Fiş: "${esc(r.rawLine)}" ${r.price !== null ? `· ₺${r.price.toFixed(2).replace(".", ",")}` : '· fiyat okunamadı'}</div>
+              ${(() => { const u = r.price > 0 ? unitPriceOf(r.price, r.qty, r.unit, r.netWeight, r.netUnit) : null; const t = u ? priceTrend(r.name, u.per) : null; return t ? `<div class="p-sub">💰 Son kayıt: ${fmtTL(t.last.v)}/${u.per} (${fmtDay(t.last.d)}) → şimdi ${fmtTL(u.v)}/${u.per} ${trendBadge(Math.round((u.v - t.last.v) / t.last.v * 1000) / 10)}</div>` : ''; })()}
               ${r.ocrNote ? `<div class="p-sub" style="color:var(--amber);font-weight:700">⚠️ ${esc(r.ocrNote)}</div>` : ''}
             </div>
             <div class="p-ctl rc-ctl">
@@ -597,6 +598,7 @@ function openReceiptModal(){
         });
         // Kullanıcı düzelttiyse bir dahaki fişte tekrar sormasın
         if(r.key && (finalName !== r.name || finalGroup !== r.group || finalUnit !== r.unit)) rcLearnSave(r.key, { name: finalName, group: finalGroup, unit: finalUnit, storage: finalStorage });
+        if(r.price > 0) recordPrice(finalName, r.price, finalQty, finalUnit, r.netWeight || 0, r.netUnit || 'g');
         recordProductUsage(finalName);
         addedCount++;
       });

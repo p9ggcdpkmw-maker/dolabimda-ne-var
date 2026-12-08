@@ -395,6 +395,7 @@ function openItemDetailModal(itemId){
     </div>
     <h3 style="font-size:15px;margin:14px 0 8px">📦 Stok Partileri (Önce tarihi yaklaşan tüketilir)</h3>
     <div id="idBatchList">${batchRows}</div>
+    ${typeof priceSectionHtml === 'function' ? priceSectionHtml(p) : ''}
     <div class="card pad" style="background:var(--soft);margin-top:12px">
       <b style="font-size:14px">➕ Yeni Stok Partisi Ekle</b>
       <div class="cols" style="margin-top:8px">

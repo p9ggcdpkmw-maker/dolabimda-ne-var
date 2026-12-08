@@ -21,10 +21,10 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
   console.log('\n[Service Worker]');
   const info = await page.evaluate(async () => ({ keys: await caches.keys(), ver: APP_VERSION }));
-  ok('önbellek adı dnv-v23 ve uygulama sürümüyle aynı', info.keys.includes('dnv-v23') && info.ver === 'v23', info);
+  ok('önbellek adı dnv-v24 ve uygulama sürümüyle aynı', info.keys.includes('dnv-v24') && info.ver === 'v24', info);
   ok('eski sürüm önbelleği (dnv-v17) temizlendi', !info.keys.includes('dnv-v17'), info.keys);
   const core = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').match(/const CORE = \[([\s\S]*?)\];/)[1].match(/"([^"]+)"/g).map(s => s.slice(1, -1));
-  const cached = await page.evaluate(async () => (await (await caches.open('dnv-v23')).keys()).map(r => new URL(r.url).pathname));
+  const cached = await page.evaluate(async () => (await (await caches.open('dnv-v24')).keys()).map(r => new URL(r.url).pathname));
   const missing = core.filter(f => !cached.includes('/' + (f === './' ? '' : f)));
   ok(`önyükleme listesi eksiksiz önbellekte (${core.length} dosya)`, missing.length === 0, missing);
   const diskJs = fs.readdirSync(path.join(ROOT, 'js')).map(f => 'js/' + f), diskRec = fs.readdirSync(path.join(ROOT, 'data/recipes')).map(f => 'data/recipes/' + f);
