@@ -24,7 +24,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   console.log('\n[ekleme formu]');
   await ev(() => switchTab('fridge'));
   await page.fill('#pName', 'Bulaşık deterjanı'); await page.selectOption('#pUnit', 'adet'); await page.click('#pAddBtn'); await sleep(200);
-  await page.fill('#pName', 'Tuz'); await page.selectOption('#pUnit', 'paket'); await page.click('#pAddBtn'); await sleep(200);
+  await page.fill('#pName', 'Tuz'); await page.selectOption('#pUnit', 'paket'); await page.click('#pAddBtn'); await page.click('#varBody [data-vname=""]'); await sleep(200);
   const items = await ev(() => pantry.map(p => ({ n: p.name, g: p.group, loc: p.locId, st: p.storage, dt: p.dateType, pol: p.expiryPolicy })));
   const det = items.find(i => i.n === 'Bulaşık deterjanı'), tuz = items.find(i => i.n === 'Tuz');
   ok('deterjan otomatik "temizlik", SKT zorunlu değil (dateType NONE)', det && det.g === 'temizlik' && det.dt === 'NONE' && det.pol === 'optional', det);
