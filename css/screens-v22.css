@@ -141,3 +141,8 @@
 .pr-list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13px}
 .pr-list li{display:flex;justify-content:space-between}
 .pr-up{color:#b3472f;font-weight:700}.pr-down{color:#2f7d4f;font-weight:700}.pr-same{color:var(--muted)}
+
+/* iPhone Safari (tarayıcı modu): adres çubuğu altında kalan pencere üstünü önle — görünen alanın yüksekliğine göre sınırla */
+@media (max-width:640px){
+  .modal-content{max-height:min(92vh, calc(100dvh - 76px)); overscroll-behavior:contain}
+}
