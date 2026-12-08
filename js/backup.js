@@ -15,6 +15,7 @@ function exportBackup(){
     fridge,
     pantry,
     shop,
+    prices: typeof priceBook !== 'undefined' ? priceBook : {},
     meta: typeof homeMeta !== 'undefined' ? homeMeta : { groups: [], locations: [] },
     transfers: typeof getAllTransfers === 'function' ? getAllTransfers() : []
   };
@@ -80,6 +81,7 @@ function importBackup(file){
         : fridge.map(n => makePantryItem({ name:n, unit:'seviye', qty:4 }));
       shop = Array.isArray(d.shop) ? d.shop.map(sanitizeShopItem).filter(Boolean) : [];
       homeMeta = DNVCore.normalizeState({ meta: d.meta }).meta; saveHomeMeta();
+      if(d.prices && typeof sanitizePrices === 'function'){ priceBook = sanitizePrices(d.prices); savePrices(); }
 
       saveUser(); saveFavs(); saveMenus(); savePantry(); saveShop(); syncFridge();
       renderFilters(); refreshLists(); renderMenuItems(); renderSaved(); refreshPantryViews();

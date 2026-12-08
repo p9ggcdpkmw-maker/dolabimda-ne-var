@@ -134,3 +134,10 @@
 
 /* Açılır pencerelerde kapat düğmesi kaydırınca kaybolmasın (Safari tarayıcı modu dahil) */
 .modal-content .modal-close{position:sticky; top:0; float:right; margin:-8px -6px 0 8px; z-index:10; box-shadow:0 2px 8px rgba(0,0,0,.18)}
+
+/* Fiyat geçmişi */
+.pr-box{background:var(--soft);border-radius:14px;padding:12px}
+.pr-top{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.pr-list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13px}
+.pr-list li{display:flex;justify-content:space-between}
+.pr-up{color:#b3472f;font-weight:700}.pr-down{color:#2f7d4f;font-weight:700}.pr-same{color:var(--muted)}

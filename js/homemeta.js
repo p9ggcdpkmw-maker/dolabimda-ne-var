@@ -77,6 +77,7 @@ function afterMetaChange(){
 }
 function initHomeMeta(){
   if(typeof initBulkExp === 'function') initBulkExp();
+  if(typeof loadPrices === 'function') loadPrices();
   fillGroupLocSelects(); renderGroupTabs();
   document.addEventListener('click', e => {
     const t = e.target.closest('button'); if(!t) return;

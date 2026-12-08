@@ -84,6 +84,22 @@ PARA USTU                      *48,97`;
   await page.click('#rcApproveAllBtn'); await sleep(200);
   ok('iki satır aynı süt → toplam 2 lt, tek ürün', await ev(() => pantry.filter(p => /S[üu]t/.test(p.name)).length === 1 && pantry.find(p => /S[üu]t/.test(p.name)).qty === 2));
 
+  console.log('\n[fiyat geçmişi]');
+  const pr = await ev(() => { priceBook = {}; return {
+    kg: unitPriceOf(160.47, 0.845, 'kg'), pk: unitPriceOf(119.9, 1, 'paket', 500, 'g'), ad: unitPriceOf(179.7, 3, 'adet'), bad: unitPriceOf(0, 1, 'kg') }; });
+  ok('birim fiyat: kg, paket(500 g)→kg, adet; sıfır tutar null', pr.kg.v === 189.91 && pr.kg.per === 'kg' && pr.pk.v === 239.8 && pr.pk.per === 'kg' && pr.ad.v === 59.9 && pr.bad === null, pr);
+  await ev(() => { pantry = []; priceBook = {}; recordPrice('Süt', 34.95, 1, 'lt', 0, 'g', '2026-11-01'); recordPrice('Süt', 39.9, 1, 'lt', 0, 'g', '2026-12-01'); recordPrice('Süt', 41, 1, 'lt', 0, 'g', '2026-12-01'); });
+  const tr = await ev(() => priceTrend('süt', 'lt'));
+  ok('aynı gün aynı ürün tek kayıt (son değer), iki tarih sıralı', tr.count === 2 && tr.last.v === 41 && tr.prev.v === 34.95, tr);
+  ok('değişim yüzdesi doğru (34,95 → 41 = %17,3)', tr.change === 17.3, tr.change);
+  ok('büyük/küçük harf ve Türkçe fark etmez', await ev(() => !!priceTrend('SÜT') && !!priceTrend('sut')));
+  await ev(() => { pantry = []; openReceiptModal(); $('#rcRawText').value = 'PINAR TAM YAGLI SUT 1L *45,00'; $('#rcParseTextBtn').click(); });
+  ok('fiş onay ekranında önceki fiyat ve değişim gösterilir', await ev(() => /Son kayıt/.test(document.querySelector('#rcTableWrap').textContent)));
+  await page.click('#rcApproveAllBtn'); await sleep(200);
+  ok('fiş onayında fiyat kaydedildi, onaylanmayan satır kaydedilmedi', await ev(() => priceTrend('Süt', 'lt').last.v === 45 && !priceBook[normIng('Komsu')]));
+  ok('ürün detayında fiyat geçmişi tablosu görünür', await ev(() => { openItemDetailModal(pantry.find(p => /S[üu]t/.test(p.name)).id); return /Fiyat Geçmişi/.test(document.querySelector('#itemDetailBody').textContent) && /₺45,00/.test(document.querySelector('#itemDetailBody').textContent); }));
+  ok('bozuk yedek verisi temizlenir', await ev(() => { const x = sanitizePrices({ a: [{ d: 'x', v: 5 }, { d: '2026-01-01', v: -3 }, { d: '2026-01-02', v: 7, per: 'kg' }], b: 'zz' }); return Object.keys(x).length === 1 && x.a.length === 1 && x.a[0].v === 7; }));
+
   console.log('\n[SKT adayları: Türkçe etiketler]');
   const c = await ev(() => { const f = t => parseExpiryCandidates(t, new Date(2026, 5, 10)).map(x => ({ d: x.date, l: x.label, u: !!x.uncertain, p: !!x.past })); return {
     a: f('SON KULLANMA TARIHI 01.06.2027'), b: f('URETIM TARIHI 01.06.2026 SON KULLANMA TARIHI 01.06.2027'), c: f('SKT 12 12 2026'), d: f('TETT: 12.2026'), e: f('12 ARALIK 2026'), g: f('SKT 12.12.2099'), h: f('S.K.T. 12/12/26') }; });

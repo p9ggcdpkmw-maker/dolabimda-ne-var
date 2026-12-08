@@ -1,7 +1,7 @@
 /* Sabitler: kategori, mutfak, etiket ve diğer ayarlar */
 
 /* Uygulama sürümü: sw.js (VERSION), README, manifest ve Worker sağlık yanıtıyla aynı olmalıdır */
-const APP_VERSION = 'v23';
+const APP_VERSION = 'v24';
 
 /* Bulut API'si (Cloudflare Worker) adresi. GİZLİ DEĞİLDİR (herkese açık URL); gizli anahtarlar yalnızca Worker'da durur.
    Boş bırakılırsa uygulama yalnızca yerel (hesapsız) çalışır. Kullanıcı bunu "☁️ Senkron" ekranından da girebilir. */
