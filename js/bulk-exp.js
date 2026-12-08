@@ -32,7 +32,8 @@ function saveBulkExp(){
 function initBulkExp(){
   document.addEventListener('click', e => {
     const t = e.target.closest('button'); if(!t) return;
-    if(t.id === 'bulkExpBtn') openBulkExp();
+    if(t.id === 'jumpAddBtn'){ const n = $('#pName'); n.scrollIntoView({ behavior: 'smooth', block: 'center' }); n.focus(); }
+    else if(t.id === 'bulkExpBtn') openBulkExp();
     else if(t.id === 'bulkExpSave') saveBulkExp();
   });
   if($('#bulkExpClose')) $('#bulkExpClose').addEventListener('click', () => closeModal('bulkExpModal'));
