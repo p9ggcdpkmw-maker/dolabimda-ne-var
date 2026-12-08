@@ -27,6 +27,18 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const after = await ev(() => ({ peynir: pantry.find(x => x.name === 'Peynir').batches[0].expiryDate, zeytin: pantry.find(x => x.name === 'Zeytin').batches[0].expiryDate }));
   ok('doldurulan kaydedilir, boş kalan uydurulmaz', after.peynir === '2027-03-01' && after.zeytin === '', after);
 
+  console.log('\n[genel ad: cins seçici]');
+  await ev(() => switchTab('fridge'));
+  await page.fill('#pName', 'KAŞAR'); await page.click('#pAddBtn');
+  ok('KAŞAR (büyük harf) yazınca cins sorulur, ürün hemen eklenmez', await ev(() => document.querySelector('#varModal').classList.contains('open') || getComputedStyle(document.querySelector('#varModal')).display !== 'none') && !(await ev(() => pantry.some(p => /^ka/i.test(p.name) && /kaşar/i.test(p.name)))));
+  await page.click('#varBody [data-vname="Tost Kaşarı"]'); await sleep(200);
+  ok('seçilen cinsle eklenir ve tarif eşleşmesi korunur', await ev(() => pantry.some(p => p.name === 'Tost Kaşarı') && phraseMatch(normIng('kaşar'), normIng('Tost Kaşarı'))));
+  await page.fill('#pName', 'dana kıyma'); await page.click('#pAddBtn'); await sleep(150);
+  ok('"dana kıyma" gibi belirli ad soru çıkarmaz', await ev(() => pantry.some(p => p.name === 'Dana kıyma' || p.name === 'Dana Kıyma')));
+  await page.fill('#pName', 'tavuk'); await page.click('#pAddBtn');
+  await page.click('#varBody [data-vname=""]'); await sleep(150);
+  ok('"Olduğu gibi ekle" genel adla ekler (ilk harf büyük)', await ev(() => pantry.some(p => p.name === 'Tavuk')));
+
   console.log('\n[barkod: evde kayıtlı ürün]');
   await ev(() => { const it = addPantry('Pınar Süt', { unit: 'lt', qty: 1, storage: 'fridge', barcode: '8690000000012', brand: 'Pınar' }); });
   const r = await ev(async () => { const x = await lookupBarcode('8690000000012'); return { f: x.found, s: x.source, n: x.name, b: x.brand, own: x.ownItem }; });

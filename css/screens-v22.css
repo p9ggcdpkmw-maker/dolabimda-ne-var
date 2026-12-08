@@ -105,3 +105,6 @@
 .bulk-list{display:flex;flex-direction:column;gap:8px;margin:12px 0;max-height:55vh;overflow:auto}
 .bulk-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .bulk-row input{padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--input)}
+
+/* Cins seçici */
+.var-grid{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}

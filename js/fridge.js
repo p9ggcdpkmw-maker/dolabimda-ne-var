@@ -477,8 +477,20 @@ function addDaysToToday(days){
 }
 
 function initFridge(){
+  let skipVariety = false;
   const addNew = () => {
-    const name = $('#pName').value.trim(); if(!name) return;
+    let name = $('#pName').value.trim(); if(!name) return;
+    const vk = !skipVariety && typeof varietyKey === 'function' ? varietyKey(name) : null;
+    skipVariety = false;
+    if(vk){   // "dana", "kaşar" gibi genel ad: önce hangisi olduğunu sor (büyük/küçük harf fark etmez)
+      const v = VARIETIES[vk];
+      $('#varBody').innerHTML = `<h2>Hangi ${esc(name)}?</h2><p class="muted">Cinsini seçersen tarifler ve stok daha doğru çalışır.</p>
+        <div class="var-grid">${v.names.map(n => `<button type="button" class="chip" data-vname="${esc(n)}">${esc(n)}</button>`).join('')}</div>
+        <button type="button" class="btn ghost" data-vname="">Olduğu gibi "${esc(name)}" ekle</button>`;
+      openModal('varModal');
+      return;
+    }
+    name = name.charAt(0).toLocaleUpperCase('tr-TR') + name.slice(1);
     const unit = $('#pUnit').value;
     const qtyBox = $('#pQty');
     const storageSel = $('#pStorage');
@@ -523,6 +535,16 @@ function initFridge(){
   };
 
   $('#pAddBtn').addEventListener('click', addNew);
+  $('#varBody').addEventListener('click', e => {
+    const b = e.target.closest('button[data-vname]'); if(!b) return;
+    const key = varietyKey($('#pName').value.trim());
+    if(b.dataset.vname){
+      $('#pName').value = b.dataset.vname;
+      applyCatalogMetaToAddForm(findCatalogExact(b.dataset.vname) ? b.dataset.vname : (VARIETIES[key] || {}).base || b.dataset.vname);
+    }
+    closeModal('varModal'); skipVariety = true; addNew();
+  });
+  if($('#varClose')) $('#varClose').addEventListener('click', () => closeModal('varModal'));
   $('#pName').addEventListener('keydown', e => {
     if(e.key === 'Enter'){ e.preventDefault(); addNew(); }
     else if(e.key === 'Escape' && $('#pSuggest')) $('#pSuggest').hidden = true;
