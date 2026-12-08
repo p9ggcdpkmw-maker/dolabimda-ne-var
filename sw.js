@@ -39,6 +39,7 @@ const CORE = [
  "js/api.js",
  "js/migrate-v22.js",
  "js/homemeta.js",
+ "js/bulk-exp.js",
  "js/home-v22.js",
  "js/app.js",
  "js/auth.js",

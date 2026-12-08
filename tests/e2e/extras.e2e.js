@@ -15,6 +15,18 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   await page.goto(APP); await page.waitForFunction(() => typeof baseFoods !== 'undefined' && baseFoods.length > 0);
   const ev = f => page.evaluate(f);
 
+  console.log('\n[toplu SKT girişi]');
+  await ev(() => { addPantry('Peynir', { unit: 'kg', qty: 1, storage: 'fridge' }); addPantry('Zeytin', { unit: 'kg', qty: 1, storage: 'fridge' }); addPantry('Deterjan', { unit: 'adet', qty: 1, group: 'temizlik' }); renderPantry(); });
+  const miss = await ev(() => missingExpiryRows().map(r => r.p.name));
+  ok('tarihsiz yemekler listelenir, temizlik ve tarihli olanlar değil', miss.includes('Peynir') && miss.includes('Zeytin') && !miss.includes('Deterjan') && !miss.includes('Yoğurt'), miss);
+  ok('SKT eksik çipi görünür', await ev(() => !!document.querySelector('#bulkExpBtn')));
+  await ev(() => { switchTab('fridge'); renderPantry(); }); await sleep(300);
+  await page.click('#bulkExpBtn');
+  await page.fill('input[aria-label="Peynir SKT"]', '2027-03-01');
+  await page.click('#bulkExpSave'); await sleep(200);
+  const after = await ev(() => ({ peynir: pantry.find(x => x.name === 'Peynir').batches[0].expiryDate, zeytin: pantry.find(x => x.name === 'Zeytin').batches[0].expiryDate }));
+  ok('doldurulan kaydedilir, boş kalan uydurulmaz', after.peynir === '2027-03-01' && after.zeytin === '', after);
+
   console.log('\n[barkod: evde kayıtlı ürün]');
   await ev(() => { const it = addPantry('Pınar Süt', { unit: 'lt', qty: 1, storage: 'fridge', barcode: '8690000000012', brand: 'Pınar' }); });
   const r = await ev(async () => { const x = await lookupBarcode('8690000000012'); return { f: x.found, s: x.source, n: x.name, b: x.brand, own: x.ownItem }; });

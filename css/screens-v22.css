@@ -100,3 +100,8 @@
 @media(min-width:700px){ .hv-cook{grid-template-columns:repeat(3,minmax(0,1fr))} }
 .hv-recipe{display:flex; flex-direction:column; gap:4px; align-items:flex-start; text-align:left; padding:14px 16px; border-radius:20px; border:1px solid var(--line); background:var(--sage-soft); color:var(--ink); min-height:44px}
 .hv-recipe small{color:var(--muted)}
+
+/* Toplu SKT girişi */
+.bulk-list{display:flex;flex-direction:column;gap:8px;margin:12px 0;max-height:55vh;overflow:auto}
+.bulk-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bulk-row input{padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--input)}
