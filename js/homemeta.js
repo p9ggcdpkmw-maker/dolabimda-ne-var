@@ -49,6 +49,7 @@ function renderGroupTabs(){
   const tabs = [{ id: 'all', icon: '🏠', name: 'Tüm Ürünler', n: pantry.length }]
     .concat(allGroups().filter(g => counts[g.id] || g.id === 'mutfak' || homeMeta.groups.some(u => u.id === g.id)).map(g => ({ id: g.id, icon: g.icon, name: g.name, n: counts[g.id] || 0 })));
   box.innerHTML = tabs.map(t => `<button type="button" class="chip ${groupTab === t.id ? 'on' : ''}" data-gtab="${esc(t.id)}">${esc(t.icon)} ${esc(t.name)} <small>${t.n}</small></button>`).join('')
+    + (typeof missingExpiryRows === 'function' && missingExpiryRows().length ? `<button type="button" class="chip" id="bulkExpBtn">📅 SKT eksik <small>${missingExpiryRows().length}</small></button>` : '')
     + '<button type="button" class="chip" id="metaBtn" title="Kategori ve konumları düzenle">⚙️ Kategori &amp; Konumlar</button>';
 }
 
@@ -75,6 +76,7 @@ function afterMetaChange(){
   openMetaModal();
 }
 function initHomeMeta(){
+  if(typeof initBulkExp === 'function') initBulkExp();
   fillGroupLocSelects(); renderGroupTabs();
   document.addEventListener('click', e => {
     const t = e.target.closest('button'); if(!t) return;
