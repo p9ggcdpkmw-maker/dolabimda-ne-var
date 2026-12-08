@@ -1,4 +1,4 @@
-# 🧊 Dolabımda Ne Var (v23)
+# ❄️ Dolabımda Ne Var (v23)
 
 **Dolabımda Ne Var**; bireylerin, çiftlerin ve ailelerin mutfak stoklarını, buzdolaplarını, kilerlerini, alışveriş listelerini ve yemek planlarını en az dokunuşla yönetebileceği, çok kullanıcılı ve çevrimdışı çalışabilen, cihazlar arası **periyodik eşitleme** yapan bir **PWA (Progressive Web App)** uygulamasıdır.
 

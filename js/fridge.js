@@ -61,7 +61,7 @@ function pantryRowHTML(p){
   const batchBadge = (p.batches && p.batches.length > 1)
     ? `<span class="st st-batch" title="Farklı tarihli stok partileri">${p.batches.length} parti</span>` : '';
 
-  const storageChip = `<button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${(p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? '🧊 Dolap' : '🗄️ Kiler')}</button>`;
+  const storageChip = `<button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${(p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? '❄️ Dolap' : '🫙 Kiler')}</button>`;
 
   const bar = p.unit === 'seviye'
     ? `<div class="lvl">${[1,2,3,4].map(i => `<i class="${p.qty >= i ? 'on ' + st : ''}"></i>`).join('')}</div>`
@@ -121,7 +121,7 @@ function renderPantry(){
   if($('#tabCountPantry')) $('#tabCountPantry').textContent = pantryTotal;
 
   if(!pantry.length){
-    box.innerHTML = '<div class="empty"><span class="big">🧊</span>Mutfağın boş. Yukarıdan ürün arayıp ekle ya da aşağıdaki hızlı düğmelere dokun.</div>';
+    box.innerHTML = '<div class="empty"><span class="big">❄️</span>Mutfağın boş. Yukarıdan ürün arayıp ekle ya da aşağıdaki hızlı düğmelere dokun.</div>';
   }else if(!list.length){
     box.innerHTML = '<div class="empty"><span class="big">👍</span>Bu görünümde veya filtrede ürün yok.</div>';
   }else{
@@ -281,7 +281,7 @@ function renderCatalogSuggestions(q){
 
   box.innerHTML = hits.map(item => {
     const existing = findExactPantryItem(item.name);
-    const locTxt = item.storage === 'fridge' ? '🧊 Buzdolabı' : '🗄️ Kiler';
+    const locTxt = item.storage === 'fridge' ? '❄️ Buzdolabı' : '🫙 Kiler';
     const pkgTxt = (item.packages && item.packages.length) ? ` · ${item.packages.map(p => p.label).slice(0,2).join(', ')}` : '';
     return `<div class="ps-item ${existing ? 'has' : ''}" data-psname="${esc(item.name)}">
       <div>

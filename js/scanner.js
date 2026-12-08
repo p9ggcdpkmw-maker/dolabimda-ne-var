@@ -303,8 +303,8 @@ function openBarcodeModal(){
             ${res.netWeight ? '' : `<label class="field"><span>Paket Net Ağırlık (g/ml) — bilinmiyor</span><input type="number" id="bcAddNet" placeholder="İsteğe bağlı"></label>`}
             <label class="field"><span>Saklama Alanı</span>
               <select id="bcAddStorage">
-                <option value="fridge" ${res.storage === 'fridge' ? 'selected' : ''}>🧊 Buzdolabı</option>
-                <option value="pantry" ${res.storage === 'pantry' ? 'selected' : ''}>🗄️ Kiler</option>
+                <option value="fridge" ${res.storage === 'fridge' ? 'selected' : ''}>❄️ Buzdolabı</option>
+                <option value="pantry" ${res.storage === 'pantry' ? 'selected' : ''}>🫙 Kiler</option>
               </select>
             </label>
             <label class="field"><span>SKT (İsteğe Bağlı)</span>
@@ -544,8 +544,8 @@ function openReceiptModal(){
             <div class="p-ctl rc-ctl">
               <select data-rcgroup="${i}" aria-label="Kategori">${allGroups().map(g => `<option value="${esc(g.id)}" ${r.group === g.id ? 'selected' : ''}>${esc(g.icon)} ${esc(g.name)}</option>`).join('')}</select>
               <select data-rcstorage="${i}" aria-label="Konum">
-                <option value="fridge" ${r.storage === 'fridge' ? 'selected' : ''}>🧊 Dolap</option>
-                <option value="pantry" ${r.storage === 'pantry' ? 'selected' : ''}>🗄️ Kiler</option>
+                <option value="fridge" ${r.storage === 'fridge' ? 'selected' : ''}>❄️ Dolap</option>
+                <option value="pantry" ${r.storage === 'pantry' ? 'selected' : ''}>🫙 Kiler</option>
               </select>
               <input type="number" step="0.25" min="0.1" value="${r.qty}" data-rcqty="${i}" aria-label="Miktar">
               <select data-rcunit="${i}" aria-label="Birim">${['adet','kg','lt','paket','seviye'].map(u => `<option value="${u}" ${r.unit === u ? 'selected' : ''}>${u}</option>`).join('')}</select>

@@ -60,7 +60,7 @@ function suggestMenus(){
 function renderSuggestions(out){
   const wrap = $('#sugResults');
   if(out.error === 'few'){
-    wrap.innerHTML = '<div class="empty"><span class="big">🧊</span>Bu seçimler için yeterli tarif yok.<br><small>Öğünü "Herhangi" yapın, çeşit sayısını azaltın veya "sadece yapılabilenler" seçeneğini kapatın.</small></div>';
+    wrap.innerHTML = '<div class="empty"><span class="big">❄️</span>Bu seçimler için yeterli tarif yok.<br><small>Öğünü "Herhangi" yapın, çeşit sayısını azaltın veya "sadece yapılabilenler" seçeneğini kapatın.</small></div>';
     return;
   }
   const res = out.results;

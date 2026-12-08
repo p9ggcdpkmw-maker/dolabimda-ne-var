@@ -44,7 +44,7 @@
       <div class="hv-head"><h3>Son Kullanma Yaklaşanlar</h3><button type="button" class="btn ghost sm" data-go="fridge">Tümü</button></div>
       <div class="hv-row">${expCards}</div>
       ${cookNow.length ? `<div class="hv-head"><h3>Bunları Önce Tüket</h3></div><div class="hv-cook">${cookNow.map(c => `<button type="button" class="hv-recipe" data-recipe="${esc(c.f.id)}"><b>${esc(c.f.name)}</b><small>${esc(c.use.slice(0, 3).join(', '))} kullanır${c.m.missing.length ? ' · eksik: ' + esc(c.m.missing.join(', ')) : ' · eksik yok'}</small></button>`).join('')}</div>` : ''}
-      ${pantry.length ? `<div class="hv-head"><h3>Dolabımdaki Kategoriler</h3></div><div class="hv-cats">${catTiles}</div>` : '<div class="empty"><span class="big">🧊</span>Mutfağın boş. Envanterden ürün ekleyerek başla.</div>'}`;
+      ${pantry.length ? `<div class="hv-head"><h3>Dolabımdaki Kategoriler</h3></div><div class="hv-cats">${catTiles}</div>` : '<div class="empty"><span class="big">❄️</span>Mutfağın boş. Envanterden ürün ekleyerek başla.</div>'}`;
   }
   document.addEventListener('click', e => {
     const box = document.getElementById('homeV22'); if(!box || !box.contains(e.target)) return;
