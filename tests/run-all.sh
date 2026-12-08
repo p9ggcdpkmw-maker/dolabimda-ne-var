@@ -55,6 +55,7 @@ run node "$ROOT/tests/e2e/shell.e2e.js"
 run node "$ROOT/tests/e2e/screens.e2e.js"
 run node "$ROOT/tests/e2e/inventory.e2e.js"
 run node "$ROOT/tests/e2e/extras.e2e.js"
+run node "$ROOT/tests/e2e/receipt23.e2e.js"
 run node "$ROOT/tests/e2e/migration22.e2e.js"
 
 step "5) PWA / Service Worker çevrimdışı açılış"

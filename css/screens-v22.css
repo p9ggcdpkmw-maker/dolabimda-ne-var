@@ -108,3 +108,22 @@
 
 /* Cins seçici */
 .var-grid{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+
+/* Fiş onay ekranı (v23) */
+.rc-summary{margin:6px 0 8px;display:flex;flex-direction:column;gap:2px}
+.rc-warn{background:var(--soft);border-left:4px solid var(--amber,#c98a00);padding:10px 12px;border-radius:10px;margin-bottom:8px;font-weight:700}
+.rc-tools{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.rc-name{font-weight:700;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--input);min-width:0;width:100%;max-width:260px}
+.rc-ctl{display:flex;flex-wrap:wrap;gap:6px}
+.rc-ctl select,.rc-ctl input{padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--input);min-width:0}
+.rc-skipped{margin-top:10px;font-size:13px}
+.rc-skipped ul{margin:6px 0 0 18px}
+@media (max-width:640px){
+  .rc-row{flex-wrap:wrap;align-items:flex-start}
+  .rc-row .p-main{flex:1 1 calc(100% - 40px)}
+  .rc-list{max-height:none;overflow:visible}
+  .rc-ctl{flex:1 1 100%;margin-left:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .rc-ctl input[type=date]{grid-column:1 / -1;width:100%}
+  .rc-ctl select,.rc-ctl input{width:100%}
+  .rc-actions{position:sticky;bottom:0;background:var(--card,#fff);padding:10px 0}
+}

@@ -444,109 +444,7 @@ function openBarcodeModal(){
  * - Ürünler katalogla eşleştirilir, bilinmeyen ürünler açıkça işaretlenir.
  * - Aynı ürünün mutfakta zaten bulunup bulunmadığı gösterilir.
  * ============================================================================ */
-function matchReceiptLineToCatalog(rawText){
-  const clean = fold(rawText);
-  for(const rule of RECEIPT_ALIASES){
-    if(rule.re.test(clean)){
-      return findCatalogExact(rule.name);
-    }
-  }
-  // Doğrudan katalog ürün isimleriyle veya anahtar kelimelerle eşleştir
-  for(const item of CATALOG){
-    const itemNorm = normIng(item.name);
-    if(clean.includes(itemNorm)) return item;
-  }
-  const tokens = clean.replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(t => t.length >= 3);
-  for(const tok of tokens){
-    const hit = CATALOG.find(c => normIng(c.name) === tok || normIng(c.name).startsWith(tok));
-    if(hit) return hit;
-  }
-  return null;
-}
-
-/* Fiş metnini satır satır ayrıştır (Miktar, Paket Gramajı, Fiyat ve Katalog Eşleşmesi) */
-function parseReceiptText(rawText){
-  const lines = String(rawText || '').split(/\r?\n/).map(l => l.trim()).filter(l => l.length >= 3);
-  const items = [];
-
-  for(const line of lines){
-    if(RECEIPT_IGNORE_RE.test(fold(line))) continue;
-    // Sadece rakam veya tarih olan satırları atla
-    if(/^[\d\s.,/*%-]+$/.test(line)) continue;
-
-    // Satır sonundaki fiyatı yakala (Örn: *45,90 veya 125.00 TL)
-    const priceMatch = line.match(/[*%]?\s*(\d{1,4}[.,]\d{2})\s*(?:tl|₺)?$/i);
-    const price = priceMatch ? parseFloat(priceMatch[1].replace(',', '.')) : null;
-
-    // Fiyat ve KDV yüzdelerini (%01, %10, %20) temizle
-    let body = line
-      .replace(/[*%]?\s*\d{1,4}[.,]\d{2}\s*(?:tl|₺)?$/i, '')
-      .replace(/%\s*\d{1,2}\b/g, '')
-      .trim();
-
-    if(body.length < 2) continue;
-
-    // Çarpan veya ağırlık yakala (Örn: "2 X", "1,250 KG", "500 G", "1 L", "400GR")
-    let qty = 1;
-    let unit = null;
-    let netWeight = 0;
-    let netUnit = 'g';
-
-    const multMatch = body.match(/^(\d+)\s*[xX*]\s*(.+)$/);
-    if(multMatch){
-      qty = parseInt(multMatch[1], 10) || 1;
-      body = multMatch[2].trim();
-    }
-
-    // OCR'ın sık yaptığı hata: "400G" → "4006" (G→6). Yalnızca 0 ile biten 2-3 haneli sayı + 6 için düzeltilir ve satırda UYARI gösterilir.
-    let ocrNote = '';
-    body = body.replace(/\b(\d{2,3}0)6\b(?![.,]\d)/g, (m, n) => { ocrNote = `OCR "${m}" okudu; "${n} G" olarak düzeltildi — kontrol edin`; return n + ' G'; });
-
-    const weightMatch = body.match(/\b(\d+(?:[.,]\d+)?)\s*(kg|kilo|gr|gram|g|lt|litre|l|ml|ad|adet)\b/i);
-    if(weightMatch){
-      const val = parseFloat(weightMatch[1].replace(',', '.'));
-      const uRaw = weightMatch[2].toLowerCase();
-      if(uRaw === 'kg' || uRaw === 'kilo'){
-        unit = 'kg'; qty = val;
-      }else if(uRaw === 'gr' || uRaw === 'gram' || uRaw === 'g'){
-        if(val >= 1000){ unit = 'kg'; qty = val / 1000; }
-        else { unit = 'paket'; netWeight = val; netUnit = 'g'; }
-      }else if(uRaw === 'lt' || uRaw === 'litre' || uRaw === 'l'){
-        unit = 'lt'; qty = val;
-      }else if(uRaw === 'ml'){
-        if(val >= 1000){ unit = 'lt'; qty = val / 1000; }
-        else { unit = 'paket'; netWeight = val; netUnit = 'ml'; }
-      }else if(uRaw === 'ad' || uRaw === 'adet'){
-        unit = 'adet'; qty = val;
-      }
-    }
-
-    const catMatch = matchReceiptLineToCatalog(body);
-    const resolvedName = catMatch ? catMatch.name : body.replace(/\b\d+(?:[.,]\d+)?\s*(kg|gr|g|lt|l|ml)\b/gi, '').trim();
-    if(!resolvedName || resolvedName.length < 2) continue;
-
-    const finalUnit = unit || (catMatch ? catMatch.unit : 'adet');
-    const finalStorage = catMatch ? catMatch.storage : guessStorage(resolvedName);
-    const existing = findExactPantryItem(resolvedName);
-
-    items.push({
-      id: 'rc-' + uid(),
-      rawLine: line,
-      name: resolvedName,
-      matchedCatalog: !!catMatch,
-      unit: finalUnit,
-      qty: qty || (catMatch ? catMatch.qty : 1),
-      netWeight: netWeight || (catMatch && catMatch.netWeight) || 0,
-      netUnit: netUnit || (catMatch && catMatch.netUnit) || 'g',
-      price,
-      storage: finalStorage,
-      existingInKitchen: existing,
-      selected: true,
-      ocrNote
-    });
-  }
-  return items;
-}
+/* Fiş eşleştirme ve ayrıştırma: js/receipt-v23.js (matchReceiptLineToCatalog, parseReceiptText) */
 
 /* Cihaz Üzerinde OCR Çalıştırıcı (Görüntü saklanmaz, yalnızca metin çıkarılır) */
 async function extractTextFromImageFile(file, statusCallback){
@@ -572,6 +470,7 @@ async function extractTextFromImageFile(file, statusCallback){
       statusCallback('Fiş üzerindeki yazılar okunuyor (OCR)...');
       const result = await window.Tesseract.recognize(file, 'tur+eng');
       if(result && result.data && result.data.text){
+        window.rcOcrConf = typeof result.data.confidence === 'number' ? result.data.confidence : null;
         return result.data.text;
       }
     }catch(e){}
@@ -609,7 +508,7 @@ function openReceiptModal(){
 
   openModal('receiptModal');
 
-  const renderParsedTable = (text) => {
+  const renderParsedTable = (text, ocrConf) => {
     $('#rcRawText').value = text;
     receiptParsedRows = parseReceiptText(text);
     const wrap = $('#rcTableWrap');
@@ -618,45 +517,53 @@ function openReceiptModal(){
       return;
     }
 
+    const lowOcr = typeof ocrConf === 'number' && ocrConf < 70;
+    if(lowOcr) receiptParsedRows.forEach(r => { r.selected = false; });
+    const cnt = c => receiptParsedRows.filter(r => r.confidence === c).length;
+    const CONF = { high:['✓ Güvenilir', 'st-ok'], mid:['≈ Kontrol et', 'st-batch'], low:['❓ Emin değilim', 'st-warn'] };
+    const skipped = receiptParsedRows.skipped || [];
     wrap.innerHTML = `
-      <div class="row spread" style="margin-bottom:8px">
-        <b>Bulunan Ürünler (${receiptParsedRows.length}) — Kontrol Edip Onaylayın</b>
-        <small class="muted">SKT fişte yazmaz, tahmin edilmez. Biliyorsanız satırdaki SKT kutusunu doldurun; aynı ürünün farklı SKT'si ayrı parti olur.</small>
-      </div>
+      ${lowOcr ? `<div class="rc-warn">⚠️ Fotoğraf zor okundu (okuma güveni %${Math.round(ocrConf)}). Hiçbir satır işaretli gelmedi; her satırı kontrol edip seçin.</div>` : ''}
+      <div class="rc-summary"><b>${receiptParsedRows.length} satır</b> · ${cnt('high')} güvenilir · ${cnt('mid')} kontrol edilmeli · ${cnt('low')} emin değilim
+        <small class="muted">Emin olmadıklarım işaretsiz geldi, stoğa siz onaylayana kadar hiçbir şey eklenmez. SKT fişte yazmaz; eklemeden sonra “SKT eksik” listesinden girebilirsiniz.</small></div>
+      <div class="rc-tools"><button type="button" class="chip" id="rcSelOk">Güvenilir olanları seç</button><button type="button" class="chip" id="rcSelAll">Hepsini seç</button><button type="button" class="chip" id="rcSelNone">Hiçbirini seçme</button></div>
       <div class="rc-list">
         ${receiptParsedRows.map((r, i) => `
-          <div class="p-row ${r.matchedCatalog ? '' : 'row-unknown'}" data-rcidx="${i}">
-            <input type="checkbox" data-rcsel="${i}" ${r.selected ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--accent)">
+          <div class="p-row rc-row ${r.confidence === 'low' ? 'row-unknown' : ''}" data-rcidx="${i}">
+            <input type="checkbox" data-rcsel="${i}" ${r.selected ? 'checked' : ''} aria-label="Seç" style="width:20px;height:20px;accent-color:var(--accent)">
             <div class="p-main">
               <div class="p-title-line">
-                <input value="${esc(r.name)}" data-rcname="${i}" style="font-weight:700;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--input);width:170px">
-                ${r.matchedCatalog
-                  ? '<span class="st st-ok">✓ Katalog Eşleşti</span>'
-                  : '<span class="st st-warn">❓ Bilinmeyen Ürün (Adı kontrol edin)</span>'}
-                ${r.existingInKitchen
-                  ? `<span class="st st-batch">🏠 Mutfakta var: ${esc(fmtStock(r.existingInKitchen))}</span>`
-                  : ''}
+                <input value="${esc(r.name)}" data-rcname="${i}" aria-label="Ürün adı" class="rc-name">
+                <span class="st ${CONF[r.confidence][1]}">${CONF[r.confidence][0]}</span>
+                ${r.learned ? '<span class="st st-ok">🧠 Daha önce öğrendim</span>' : ''}
+                ${r.existingInKitchen ? `<span class="st st-batch">🏠 Mutfakta var: ${esc(fmtStock(r.existingInKitchen))}</span>` : ''}
               </div>
-              <div class="p-sub">Fiş satırı: "${esc(r.rawLine)}" ${r.price ? `· ₺${num(r.price)}` : ''}</div>
+              <div class="p-sub">Fiş: "${esc(r.rawLine)}" ${r.price !== null ? `· ₺${r.price.toFixed(2).replace(".", ",")}` : '· fiyat okunamadı'}</div>
               ${r.ocrNote ? `<div class="p-sub" style="color:var(--amber);font-weight:700">⚠️ ${esc(r.ocrNote)}</div>` : ''}
             </div>
-            <div class="p-ctl" style="gap:6px">
-              <input type="number" step="0.25" min="0.1" value="${r.qty}" data-rcqty="${i}" style="width:64px;padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input)">
-              <select data-rcunit="${i}" style="padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input)">
-                ${['adet','kg','lt','paket','seviye'].map(u => `<option value="${u}" ${r.unit === u ? 'selected' : ''}>${u}</option>`).join('')}
-              </select>
-              <input type="date" data-rcexp="${i}" title="SKT (isteğe bağlı — boş bırakılırsa tarihsiz eklenir)" style="padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input);width:135px">
-              <select data-rcstorage="${i}" style="padding:5px;border:1px solid var(--line);border-radius:8px;background:var(--input)">
+            <div class="p-ctl rc-ctl">
+              <select data-rcgroup="${i}" aria-label="Kategori">${allGroups().map(g => `<option value="${esc(g.id)}" ${r.group === g.id ? 'selected' : ''}>${esc(g.icon)} ${esc(g.name)}</option>`).join('')}</select>
+              <select data-rcstorage="${i}" aria-label="Konum">
                 <option value="fridge" ${r.storage === 'fridge' ? 'selected' : ''}>🧊 Dolap</option>
                 <option value="pantry" ${r.storage === 'pantry' ? 'selected' : ''}>🗄️ Kiler</option>
               </select>
+              <input type="number" step="0.25" min="0.1" value="${r.qty}" data-rcqty="${i}" aria-label="Miktar">
+              <select data-rcunit="${i}" aria-label="Birim">${['adet','kg','lt','paket','seviye'].map(u => `<option value="${u}" ${r.unit === u ? 'selected' : ''}>${u}</option>`).join('')}</select>
+              <input type="date" data-rcexp="${i}" class="rc-exp" title="SKT (isteğe bağlı — boş bırakılırsa tarihsiz eklenir)" ${r.group === 'mutfak' ? '' : 'hidden'}>
             </div>
           </div>`).join('')}
       </div>
-      <div class="recipe-actions" style="margin-top:14px">
-        <button type="button" class="btn" id="rcApproveAllBtn">✅ Seçili Ürünleri Toplu Olarak Mutfağa Ekle</button>
+      ${skipped.length ? `<details class="rc-skipped"><summary>Ürün saymadığım ${skipped.length} satır (toplam, KDV, poşet, indirim…)</summary><ul>${skipped.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
+      <div class="recipe-actions rc-actions" style="margin-top:14px">
+        <button type="button" class="btn" id="rcApproveAllBtn">✅ Seçili Ürünleri Mutfağa Ekle</button>
         <button type="button" class="btn ghost sm" id="rcCancelBtn">Vazgeç</button>
       </div>`;
+
+    const setSel = fn => receiptParsedRows.forEach((r, i) => { const el = wrap.querySelector(`[data-rcsel="${i}"]`); if(el) el.checked = fn(r); });
+    $('#rcSelOk').onclick = () => setSel(r => r.confidence !== 'low');
+    $('#rcSelAll').onclick = () => setSel(() => true);
+    $('#rcSelNone').onclick = () => setSel(() => false);
+    wrap.querySelectorAll('[data-rcgroup]').forEach(el => { el.onchange = () => { const d = wrap.querySelector(`[data-rcexp="${el.dataset.rcgroup}"]`); if(d){ d.hidden = el.value !== 'mutfak'; if(d.hidden) d.value = ''; } }; });
 
     $('#rcApproveAllBtn').onclick = () => {
       let addedCount = 0;
@@ -668,12 +575,14 @@ function openReceiptModal(){
         const unitEl = wrap.querySelector(`[data-rcunit="${i}"]`);
         const stEl = wrap.querySelector(`[data-rcstorage="${i}"]`);
         const expEl = wrap.querySelector(`[data-rcexp="${i}"]`);
+        const grEl = wrap.querySelector(`[data-rcgroup="${i}"]`);
 
         const finalName = (nameEl ? nameEl.value : r.name).trim();
         if(!finalName) return;
         const finalQty = Math.max(0.1, parseFloat(qtyEl ? qtyEl.value : r.qty) || 1);
         const finalUnit = unitEl ? unitEl.value : r.unit;
         const finalStorage = stEl ? stEl.value : r.storage;
+        const finalGroup = grEl ? grEl.value : r.group;
 
         const existing = findExactPantryItem(finalName);
         addPantry(finalName, {
@@ -683,14 +592,17 @@ function openReceiptModal(){
           netWeight: r.netWeight || 0,
           netUnit: r.netUnit || 'g',
           storage: finalStorage,
-          expiryDate: expEl && expEl.value ? expEl.value : ''
+          group: finalGroup,
+          expiryDate: finalGroup === 'mutfak' && expEl && expEl.value ? expEl.value : ''
         });
+        // Kullanıcı düzelttiyse bir dahaki fişte tekrar sormasın
+        if(r.key && (finalName !== r.name || finalGroup !== r.group || finalUnit !== r.unit)) rcLearnSave(r.key, { name: finalName, group: finalGroup, unit: finalUnit, storage: finalStorage });
         recordProductUsage(finalName);
         addedCount++;
       });
       closeModal('receiptModal');
       afterFridgeChange();
-      toast(`${addedCount} ürün fişten toplu olarak mutfağa eklendi ✓`);
+      toast(addedCount ? `${addedCount} ürün fişten mutfağa eklendi ✓` : 'Hiç ürün seçilmedi, stok değişmedi.');
     };
 
     $('#rcCancelBtn').onclick = () => closeModal('receiptModal');
@@ -724,7 +636,7 @@ function openReceiptModal(){
     const txt = await extractTextFromImageFile(file, msg => { st.textContent = msg; });
     if(txt && txt.trim()){
       st.textContent = '✅ Fiş okundu. Lütfen aşağıdaki listeyi kontrol edip onaylayın.';
-      renderParsedTable(txt);
+      renderParsedTable(txt, window.rcOcrConf);
     }else{
       st.textContent = '⚠️ Otomatik OCR metin çıkaramadı (İnternet kapalı olabilir veya görüntü bulanık). Fiş satırlarını kutuya yazıp çözümleyebilirsiniz.';
     }
@@ -751,8 +663,8 @@ function parseExpiryCandidates(text, refDate = new Date()){
   const today0 = new Date(refDate.getFullYear(), refDate.getMonth(), refDate.getDate());
   const labelAt = idx => {
     const before = fold(s.slice(Math.max(0, idx - 24), idx));
-    if(/(skt|s\.?k\.?t|tett|t\.?e\.?t\.?t|son\s*kul|best\s*before|bbe|exp|use\s*by)[^a-z0-9]*$/.test(before)) return 'skt';
-    if(/(utt|u\.?t\.?t|uretim|ur\.?\s*tar|prod|mfd|manuf|pack)[^a-z0-9]*$/.test(before)) return 'uretim';
+    if(/(skt|s\.?k\.?t|tett|t\.?e\.?t\.?t|son\s*kul\w*|son\s*tuketim|best\s*before|bbe|exp|use\s*by)(?:\s*(?:tarihi|tarih|tar\.?))?[^a-z0-9]*$/.test(before)) return 'skt';
+    if(/(utt|u\.?t\.?t|uretim|ur\.?\s*tar|prod|mfd|manuf|pack)(?:\s*(?:tarihi|tarih|tar\.?))?[^a-z0-9]*$/.test(before)) return 'uretim';
     return '';
   };
   const push = (y, m, d, precision, raw, idx) => {

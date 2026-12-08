@@ -19,7 +19,7 @@
  */
 import Core from '../js/kitchen-core.js';
 
-const VERSION = 'v22';
+const VERSION = 'v23';
 const ACCESS_TTL_MS = 60 * 60 * 1000;               // 1 saat
 const REFRESH_TTL_MS = 30 * 24 * 60 * 60 * 1000;    // 30 gün
 const REFRESH_GRACE_MS = 60 * 1000;                 // yanıtı kaybolan yenilemeyi tolere et
