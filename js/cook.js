@@ -79,7 +79,7 @@ function openCook(foodId, servings){
   $('#cookBody').innerHTML = `
     <h2 style="font-size:20px;margin-bottom:6px">🍳 ${esc(f.name)} yapıldı</h2>
     <p class="muted" style="margin-bottom:14px">Stoktan ne kadar kullandığını kontrol et. Birden fazla stok partisi varsa önce SKT'si yaklaşan parti tüketilir.</p>
-    ${rows || '<div class="empty"><span class="big">🧊</span>Bu tarifin malzemelerinden mutfağında kayıtlı olan yok.</div>'}
+    ${rows || '<div class="empty"><span class="big">❄️</span>Bu tarifin malzemelerinden mutfağında kayıtlı olan yok.</div>'}
     ${skipped.length ? `<p class="muted" style="margin-top:10px">Stokta kayıtlı olmayan: ${esc(skipped.join(', '))}</p>` : ''}
     <div class="recipe-actions">
       ${cookRows.length ? '<button type="button" class="btn sm" id="cookApply">✅ Stoktan düş</button>' : ''}

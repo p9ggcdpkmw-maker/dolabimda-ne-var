@@ -1,6 +1,6 @@
 /* v22 F3: ev kategorisi (group) ve konum (locId) yardımcıları + "Kategori & Konumlar" yönetimi.
  * Veri: ürünün group/locId alanları ve homeMeta (kullanıcı kategorileri/konumları). Yerleşikler DNVCore'dadır, silinemez. */
-const LOC_EMOJI = { fridge:'🧊', pantry:'🗄️' };
+const LOC_EMOJI = { fridge:'❄️', pantry:'🫙' };
 const allGroups = () => DNVCore.BUILTIN_GROUPS.concat(homeMeta.groups);
 const allLocs = () => DNVCore.BUILTIN_LOCS.concat(homeMeta.locations);
 const groupOf = p => (p && p.group) || 'mutfak';

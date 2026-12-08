@@ -127,3 +127,7 @@
   .rc-ctl select,.rc-ctl input{width:100%}
   .rc-actions{position:sticky;bottom:0;background:var(--card,#fff);padding:10px 0}
 }
+
+/* Envanter ekranında süzgeç/kategori çipleri daha küçük (mobilde 3 satır çip ekranı kaplıyordu) */
+#view-fridge .chip{min-height:34px; padding:0 12px; font-size:13px; gap:4px}
+#view-fridge .chip small{font-size:11px; opacity:.8}

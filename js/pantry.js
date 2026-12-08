@@ -11,7 +11,7 @@ const PANTRY_EMOJI = {'Et & Tavuk & Balık':'🥩','Süt & Yumurta':'🥛','Sebz
 const LEVELS = ['Bitti','Az','Yarım','Çok','Dolu'];
 const P_UNITS = ['seviye','adet','kg','g','lt','ml','paket'];
 const DEF_MIN = { seviye:1, adet:2, kg:0.3, g:200, lt:0.3, ml:250, paket:0.5 };
-const STORAGE_LABELS = { fridge:'🧊 Buzdolabı', pantry:'🗄️ Kiler' };
+const STORAGE_LABELS = { fridge:'❄️ Buzdolabı', pantry:'🫙 Kiler' };
 
 let pantry = [];   // [{id, name, cat, storage, unit, qty, full, min, netWeight, netUnit, expiryPolicy, dateType, batches: [{id, qty, pkgCount, netWeight, netUnit, expiryDate, dateType, addedAt}]}]
 let shop = [];     // [{id, name, cat, pantryId, auto, reason, done}]
