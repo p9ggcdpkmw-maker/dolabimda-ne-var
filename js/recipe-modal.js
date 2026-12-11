@@ -22,7 +22,8 @@ function ingListHTML(f, k){
 function openRecipe(id){
   const f = getFood(id); if(!f) return;
   openId = id; openServings = f.servings;
-  const img = f.photo ? `<div class="recipe-photo">${foodVisual(f, false)}</div>`
+  const mine = typeof myPhotoFor === 'function' ? myPhotoFor(f.id) : '';
+  const img = (mine || f.photo) ? `<div class="recipe-photo">${foodVisual(f, false)}</div>`
                       : `<div class="recipe-photo-placeholder">${foodPlaceholder(f.cat)}</div>`;
   const isFav = favs.has(f.id);
   const hasMissing = fridge.length && f.ingredients.some(i => (typeof checkIngredientSufficiency === 'function' ? checkIngredientSufficiency(i, 1).status !== 'ok' : !ingAvailable(i.name, fridge)));
@@ -35,7 +36,8 @@ function openRecipe(id){
         <h2>${esc(f.name)}</h2>
         <div class="recipe-tags">${f.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
         ${f.source ? `<div class="muted" style="margin-top:8px">Kaynak: ${esc(f.source)}</div>` : ''}
-        ${f.photo && f.photoCredit ? `<div class="muted photo-credit">Fotoğraf: ${f.photoPage ? `<a href="${esc(f.photoPage)}" target="_blank" rel="noopener noreferrer">${esc(f.photoCredit)}</a>` : esc(f.photoCredit)}</div>` : ''}
+        ${mine ? '<div class="muted photo-credit">Fotoğraf: senin fotoğrafın</div>' : f.photo && f.photoCredit ? `<div class="muted photo-credit">Fotoğraf: ${f.photoPage ? `<a href="${esc(f.photoPage)}" target="_blank" rel="noopener noreferrer">${esc(f.photoCredit)}</a>` : esc(f.photoCredit)}</div>` : ''}
+        ${typeof myPhotoControlsHTML === 'function' ? myPhotoControlsHTML(f) : ''}
       </div>
     </div>
     <div class="recipe-meta-grid">
@@ -100,6 +102,7 @@ function bindRecipeModal(f){
   if(shopBtn) shopBtn.onclick = () => { closeModal('recipeModal'); openShoppingFor([{ foodId:f.id, qty:1 }]); };
   const del = $('#rmDel');
   if(del) del.onclick = () => deleteFood(f.id);
+  if(typeof bindMyPhotoControls === 'function') bindMyPhotoControls(f);
 }
 
 function initRecipeModal(){

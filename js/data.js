@@ -123,6 +123,7 @@ async function loadData(){
   fridge = arr(store.read(kitchenScopedKey(KEYS.fridge), isRootFallbackKitchen() ? store.read(KEYS.fridge, []) : [])).map(String);
 
   try{ await loadBase(); }catch(e){ loadError = e; console.error(e); }
+  if(typeof loadMyPhotos === 'function') await loadMyPhotos();
   try{ tips = arr(await fetchJSON('data/tips.json')); }catch(e){ tips = []; }
   loadPantry();
 }

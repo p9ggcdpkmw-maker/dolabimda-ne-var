@@ -22,6 +22,7 @@ const UI_ICONS = {
   'beef':'<path d="M16.4 13.7A6.5 6.5 0 1 0 6.28 6.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3"/><path d="m18.5 6 1.754 3.5a6.48 6.48 0 0 1-1.854 8.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5"/><circle cx="12.5" cy="8.5" r="2.5"/>',
   'brain':'<path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294"/><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.465"/><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/>',
   'calendar':'<path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/>',
+  'image':'<rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>',
   'camera':'<path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/>',
   'carrot':'<path d="M15 16a1 1 0 0 0-7-7q-4 4-5.987 12.385a.5.5 0 0 0 .602.602Q11 20 15 16l-3-3"/><path d="M15 9q4 4 7 0-3-4-7 0 4-4 0-7-4 3 0 7"/><path d="m8 15-2.58-2.58"/>',
   'circle-alert':'<circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/>',
@@ -115,8 +116,9 @@ function foodPlaceholder(cat){
   return `<span class="food-ph" style="--ph-h:${h}" aria-hidden="true">${uiIcon(CAT_ICON[cat] || 'utensils-crossed')}</span>`;
 }
 function foodVisual(f, lazy = true){
-  if(!f.photo) return foodPlaceholder(f.cat);
-  return `<img src="${esc(f.photo)}" alt="${esc(f.name)}"${lazy ? ' loading="lazy"' : ''} data-phcat="${esc(f.cat)}">`;
+  const src = (typeof myPhotoFor === 'function' && myPhotoFor(f.id)) || f.photo;
+  if(!src) return foodPlaceholder(f.cat);
+  return `<img src="${esc(src)}" alt="${esc(f.name)}"${lazy ? ' loading="lazy"' : ''} data-phcat="${esc(f.cat)}">`;
 }
 /* Fotoğraf yüklenemezse (çevrimdışı vb.) yer tutucuya dön */
 document.addEventListener('error', e => {
