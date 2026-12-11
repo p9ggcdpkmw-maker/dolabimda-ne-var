@@ -4312,5 +4312,662 @@
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kag%C4%B1t_kebab%C4%B1.jpg/500px-Kag%C4%B1t_kebab%C4%B1.jpg",
   "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
   "photoPage": "https://commons.wikimedia.org/wiki/File:Kag%C4%B1t_kebab%C4%B1.jpg"
+ },
+ {
+  "id": "kuru-patlican-dolmasi",
+  "name": "Kuru Patlıcan Dolması",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 140,
+  "prepTime": 40,
+  "cookTime": 50,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuru patlıcan",
+    "amount": "20 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber salçası",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kuru patlıcanları kaynar suda 5 dakika haşlayıp yumuşatın ve süzün.",
+   "Kıyma, yıkanmış pirinç, rendelenmiş soğan, doğranmış domates, yarım kaşık salça ve baharatları yoğurun.",
+   "Patlıcanları harçla dörtte üçüne kadar doldurup tencereye dik dizin.",
+   "Kalan salça, nar ekşisi, yağ ve iki su bardağı sıcak suyu karıştırıp üzerine dökün; kısık ateşte 50 dakika pişirin."
+  ],
+  "tip": "Pirinç pişerken şişeceği için dolmaları ağzına kadar doldurmayın."
+ },
+ {
+  "id": "islama-kofte",
+  "name": "Islama Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 590,
+  "price": 170,
+  "prepTime": 30,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "bayat ekmek",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sivri biber",
+    "amount": "4 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "kemik suyu",
+    "amount": "2 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kıymayı rendelenmiş soğan, ufalanmış bayat ekmek, tuz ve kimyonla yoğurup 30 dakika dinlendirin.",
+   "Yassı köfteler yapıp ızgarada ya da döküm tavada iki yüzünü pişirin; domates ve biberleri de közleyin.",
+   "Kemik suyunu tereyağı, pul biber ve biraz salçayla kaynatın.",
+   "Pide ya da ekmek dilimlerini tabağa dizip sıcak sosla ıslatın, üzerine köfte, domates ve biberleri yerleştirin."
+  ],
+  "tip": "Sos ekmeği ıslatmalı ama dağıtmamalı; servisten hemen önce dökün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Islama_k%C3%B6fte_in_Kad%C4%B1k%C3%B6y.jpg/500px-Islama_k%C3%B6fte_in_Kad%C4%B1k%C3%B6y.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Islama_k%C3%B6fte_in_Kad%C4%B1k%C3%B6y.jpg"
+ },
+ {
+  "id": "sultan-kebabi",
+  "name": "Sultan Kebabı",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 640,
+  "price": 210,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "500 gram"
+   },
+   {
+    "name": "milföy hamuru",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "mantar",
+    "amount": "200 gram"
+   },
+   {
+    "name": "bezelye",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "beşamel sos",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kaşar",
+    "amount": "100 gram"
+   },
+   {
+    "name": "yumurta sarısı",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Tavuğu küp doğrayıp soğanla kavurun, mantar ve bezelyeyi ekleyip suyunu çekene kadar pişirin.",
+   "Harcı beşamel sosla karıştırıp soğutun.",
+   "Milföy karelerinin ortasına harç ve biraz kaşar koyup bohça şeklinde kapatın.",
+   "Üzerine yumurta sarısı sürüp 190 derece fırında kabarıp kızarana kadar 25 dakika pişirin."
+  ],
+  "tip": "Harç soğumadan milföye koyarsanız hamur kabarmaz."
+ },
+ {
+  "id": "testi-kebabi",
+  "name": "Testi Kebabı",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 560,
+  "price": 260,
+  "prepTime": 25,
+  "cookTime": 120,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuşbaşı dana eti",
+    "amount": "600 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sivri biber",
+    "amount": "4 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "6 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Eti, doğranmış soğan, domates, biber, sarımsak, salça, tereyağı ve baharatlarla karıştırın.",
+   "Karışımı ıslatılmış toprak testiye ya da güvece doldurun.",
+   "Ağzını alüminyum folyo veya hamurla kapatıp soğuk fırına koyun.",
+   "200 derecede yaklaşık 2 saat pişirin, testiyi ağzından kırarak ya da açarak servis edin."
+  ],
+  "tip": "Toprak kabı sıcak fırına koymayın; fırınla birlikte ısınması çatlamasını önler.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hatay_usul%C3%BC_testi_kebab%C4%B1.jpg/500px-Hatay_usul%C3%BC_testi_kebab%C4%B1.jpg",
+  "photoCredit": "Masisoz · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hatay_usul%C3%BC_testi_kebab%C4%B1.jpg"
+ },
+ {
+  "id": "ciftlik-kebabi",
+  "name": "Çiftlik Kebabı",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 190,
+  "prepTime": 20,
+  "cookTime": 60,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu eti",
+    "amount": "500 gram"
+   },
+   {
+    "name": "arpacık soğan",
+    "amount": "10 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "bezelye",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Eti tereyağında suyunu salıp çekene kadar kavurun.",
+   "Arpacık soğanları bütün olarak ekleyip pembeleşene kadar çevirin.",
+   "Rendelenmiş domates ve bir su bardağı sıcak suyu ekleyip et yumuşayana kadar 40 dakika pişirin.",
+   "Küp doğranmış patates, havuç ve bezelyeyi ekleyip sebzeler yumuşayana kadar 20 dakika daha pişirin."
+  ],
+  "tip": "Arpacık soğanları kabuğuyla 1 dakika kaynar suda tutarsanız kolay soyulur."
+ },
+ {
+  "id": "sac-kavurma",
+  "name": "Sac Kavurma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 230,
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuşbaşı kuzu eti",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sivri biber",
+    "amount": "4 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Sacı ya da geniş döküm tavayı iyice kızdırın.",
+   "Eti tereyağıyla yüksek ateşte suyunu salıp çekene kadar kavurun.",
+   "Doğranmış soğan ve biberi ekleyip birkaç dakika çevirin.",
+   "Domatesleri ekleyip 5 dakika daha kavurun, baharatları serpip sacıyla servis edin."
+  ],
+  "tip": "Et suyunu çekmeden sebze eklemeyin, yoksa kavurma haşlamaya döner.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sac_kavurma_with_fries.jpg/500px-Sac_kavurma_with_fries.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sac_kavurma_with_fries.jpg"
+ },
+ {
+  "id": "dana-rosto",
+  "name": "Dana Rosto",
+  "cat": "Ana Yemek",
+  "cuisine": "Avrupa",
+  "cal": 540,
+  "price": 330,
+  "prepTime": 20,
+  "cookTime": 120,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "dana kontrfile",
+    "amount": "1 kilogram"
+   },
+   {
+    "name": "havuç",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "4 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "defne yaprağı",
+    "amount": "2 adet"
+   }
+  ],
+  "steps": [
+   "Eti tuz ve karabiberle ovup döküm tencerede zeytinyağı ve tereyağında her yüzü kızarana kadar mühürleyin.",
+   "İri doğranmış havuç, soğan, sarımsak ve defne yaprağını ekleyip birkaç dakika çevirin.",
+   "Etin yarısına gelecek kadar sıcak su ekleyip kapağı kapalı kısık ateşte 2 saat pişirin.",
+   "Eti dinlendirip ince dilimleyin; tencerenin suyunu unla koyulaştırıp sos olarak üzerine dökün."
+  ],
+  "tip": "Eti pişince 10 dakika dinlendirirseniz dilimlerken suyunu kaybetmez.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Roast_beef_dish.jpg/500px-Roast_beef_dish.jpg",
+  "photoCredit": "Akahito Yamabe · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Roast_beef_dish.jpg"
+ },
+ {
+  "id": "firin-icli-kofte-oruk",
+  "name": "Fırın İçli Köfte (Oruk)",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 160,
+  "prepTime": 45,
+  "cookTime": 35,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "ince bulgur",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "isot",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "biber salçası",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Bulguru sıcak suyla ıslatıp 20 dakika bekletin; 250 gram kıyma, salça ve baharatla uzun süre yoğurun.",
+   "Kalan kıymayı soğanla kavurup ceviz ve isotla iç harç hazırlayın.",
+   "Yağlanmış tepsiye hamurun yarısını yayın, iç harcı serpip kalan hamurla kapatın.",
+   "Dilimleyip üzerine yağ gezdirin ve 200 derece fırında 35 dakika pişirin."
+  ],
+  "tip": "Hamuru elinizi ıslatarak yayarsanız yapışmadan düzgün açılır."
+ },
+ {
+  "id": "etli-enginar",
+  "name": "Etli Enginar",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 230,
+  "prepTime": 30,
+  "cookTime": 50,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "enginar",
+    "amount": "6 adet"
+   },
+   {
+    "name": "kuşbaşı kuzu eti",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "2 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Enginarları temizleyip limonlu suda bekletin.",
+   "Eti soğanla tereyağında kavurup biraz suyla yarı yumuşayana kadar pişirin.",
+   "Küp doğranmış havuç ve patatesi ekleyip enginarları tencereye yerleştirin.",
+   "Limon suyu ve sıcak su ekleyip kısık ateşte 30 dakika pişirin, dereotuyla servis edin."
+  ],
+  "tip": "Enginarlar kararmasın diye kesildiği anda limonlu suya atın."
+ },
+ {
+  "id": "kiymali-borulce",
+  "name": "Kıymalı Taze Börülce",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 310,
+  "price": 110,
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "taze börülce",
+    "amount": "750 gram"
+   },
+   {
+    "name": "kıyma",
+    "amount": "200 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Börülcelerin uçlarını ayıklayıp ikiye kırın ve yıkayın.",
+   "Soğanı yağda kavurup kıymayı ekleyin, suyunu çekene kadar pişirin.",
+   "Salça ve rendelenmiş domatesi ekleyip birkaç dakika çevirin.",
+   "Börülceyi ve bir su bardağı sıcak suyu ekleyip kısık ateşte yumuşayana kadar 30 dakika pişirin."
+  ],
+  "tip": "Börülceyi tencereye koyduktan sonra sık karıştırmayın, ezilmez.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/B%C3%B6r%C3%BClce_yeme%C4%9Fi.jpg/500px-B%C3%B6r%C3%BClce_yeme%C4%9Fi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:B%C3%B6r%C3%BClce_yeme%C4%9Fi.jpg"
+ },
+ {
+  "id": "firinda-tavuk-gogsu-dolmasi",
+  "name": "Fırında Tavuk Göğsü Dolması",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 150,
+  "prepTime": 25,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "4 adet"
+   },
+   {
+    "name": "ıspanak",
+    "amount": "250 gram"
+   },
+   {
+    "name": "lor peyniri",
+    "amount": "150 gram"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kaşar",
+    "amount": "80 gram"
+   }
+  ],
+  "steps": [
+   "Ispanağı sarımsakla zeytinyağında söndürüp suyunu süzün, lor peyniriyle karıştırın.",
+   "Tavuk göğüslerini yanından yarıp cep açın, tuz ve baharatla ovun.",
+   "Ceplere harcı doldurup kürdanla kapatın ve fırın kabına dizin.",
+   "Üzerine kaşar serpip 190 derece fırında 30-35 dakika pişirin."
+  ],
+  "tip": "Tavuğu fırından alınca 5 dakika bekletirseniz kesince harç dağılmaz."
+ },
+ {
+  "id": "firinda-kuzu-kol",
+  "name": "Fırında Kuzu Kol",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 650,
+  "price": 380,
+  "prepTime": 20,
+  "cookTime": 150,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu kol",
+    "amount": "1.5 kilogram"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "6 diş"
+   },
+   {
+    "name": "biberiye",
+    "amount": "2 dal"
+   },
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kuzu kola bıçakla küçük yarıklar açıp sarımsak dişlerini yerleştirin; zeytinyağı, tuz, karabiber ve biberiyeyle ovun.",
+   "İri doğranmış patates ve soğanı fırın kabına yayın, eti üzerine koyun.",
+   "Bir su bardağı sıcak su ekleyip kabın üstünü folyoyla kapatın ve 170 derece fırında 2 saat pişirin.",
+   "Folyoyu açıp üzerine tereyağı sürün ve 200 derecede 25 dakika kızartın."
+  ],
+  "tip": "Eti bir gece önceden marine ederseniz daha lezzetli ve yumuşak olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cocina_Palentina_-_Cordero_Asado_001.JPG/500px-Cocina_Palentina_-_Cordero_Asado_001.JPG",
+  "photoCredit": "Valdavia · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Cocina_Palentina_-_Cordero_Asado_001.JPG"
  }
 ]

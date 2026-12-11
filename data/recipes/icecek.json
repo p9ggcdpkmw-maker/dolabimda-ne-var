@@ -41,51 +41,6 @@
   "tip": "Sürekli karıştırın; topaklanmasın."
  },
  {
-  "id": "limonata",
-  "name": "Limonata",
-  "cat": "İçecek",
-  "cuisine": "Akdeniz",
-  "cal": 110,
-  "price": 25,
-  "prepTime": 10,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Vegan",
-   "Glutensiz"
-  ],
-  "ingredients": [
-   {
-    "name": "limon",
-    "amount": "4 adet"
-   },
-   {
-    "name": "şeker",
-    "amount": "0.5 su bardağı"
-   },
-   {
-    "name": "su",
-    "amount": "4 su bardağı"
-   },
-   {
-    "name": "nane",
-    "amount": "1 tutam"
-   }
-  ],
-  "steps": [
-   "Limonları sıkın.",
-   "Şekerle suyu karıştırıp eritin.",
-   "Limon suyunu ekleyin.",
-   "Buz ve naneyle servis edin."
-  ],
-  "tip": "Limon kabuğunun beyaz kısmı acılık verir; sadece suyunu kullanın.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lemon_drink.jpg/500px-Lemon_drink.jpg",
-  "photoCredit": "Shubamjamwal1996 · CC BY-SA 3.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Lemon_drink.jpg"
- },
- {
   "id": "komposto",
   "name": "Komposto",
   "cat": "İçecek",
@@ -131,41 +86,97 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Kompot_z_suszonych_sliwek.JPG"
  },
  {
-  "id": "sicak-cikolata",
-  "name": "Sıcak Çikolata",
+  "id": "boza",
+  "name": "Boza",
   "cat": "İçecek",
-  "cuisine": "Fransız",
-  "cal": 290,
-  "price": 55,
-  "prepTime": 3,
-  "cookTime": 8,
-  "servings": 2,
-  "difficulty": "Kolay",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 40,
+  "prepTime": 20,
+  "cookTime": 60,
+  "servings": 8,
+  "difficulty": "Zor",
   "tags": [
-   "Vejetaryen"
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Vegan"
   ],
   "ingredients": [
    {
-    "name": "süt",
-    "amount": "2 su bardağı"
+    "name": "darı",
+    "amount": "1 su bardağı"
    },
    {
-    "name": "çikolata",
-    "amount": "60 gram"
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
    },
    {
-    "name": "şeker",
+    "name": "toz şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yaş maya",
+    "amount": "10 gram"
+   },
+   {
+    "name": "su",
+    "amount": "8 su bardağı"
+   },
+   {
+    "name": "tarçın",
     "amount": "1 tatlı kaşığı"
    }
   ],
   "steps": [
-   "Sütü ısıtın.",
-   "Doğranmış çikolatayı ekleyip eriyene kadar karıştırın.",
-   "Şekeri ekleyip sıcak servis edin."
+   "Darı ve pirinci yıkayıp suyla kısık ateşte bir saat, lapa olana kadar pişirin.",
+   "Lapayı süzgeçten bastırarak süzün ve ılınmaya bırakın.",
+   "Ilınan karışıma şeker ve az suda açılmış mayayı ekleyip üzerini örtün.",
+   "Oda sıcaklığında bir gün mayalandırıp buzdolabında soğutun; tarçın ve leblebiyle servis edin."
   ],
-  "tip": "Süt kaynamadan ısıtın.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Hahndorf_Hot_Chocolate.jpg/500px-Hahndorf_Hot_Chocolate.jpg",
-  "photoCredit": "Alpha from Melbourne, Australia · CC BY-SA 2.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Hahndorf_Hot_Chocolate.jpg"
+  "tip": "Mayalandıktan sonra buzdolabında saklayın; dışarıda bekledikçe ekşir."
+ },
+ {
+  "id": "lohusa-serbeti",
+  "name": "Lohusa Şerbeti",
+  "cat": "İçecek",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 30,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "lohusa şekeri",
+    "amount": "1 paket"
+   },
+   {
+    "name": "karanfil",
+    "amount": "6 adet"
+   },
+   {
+    "name": "tarçın çubuğu",
+    "amount": "2 adet"
+   },
+   {
+    "name": "su",
+    "amount": "6 su bardağı"
+   }
+  ],
+  "steps": [
+   "Suyu tencereye alın, karanfil ve tarçın çubuklarını ekleyip kaynatın.",
+   "Lohusa şekerini ekleyip eriyene kadar karıştırın.",
+   "Kısık ateşte 10 dakika demlendirin.",
+   "Süzüp sıcak ya da soğuk olarak servis edin."
+  ],
+  "tip": "Lohusa şekeri bulamazsanız kırmızı renkli kesme şekerle de yapılabilir."
  }
 ]

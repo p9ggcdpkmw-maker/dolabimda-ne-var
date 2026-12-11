@@ -1482,5 +1482,107 @@
    "Dereotu ve limonla soğuk servis edin."
   ],
   "tip": "Yer elması çabuk kararır, soyduktan hemen sonra limonlu suya atın."
+ },
+ {
+  "id": "zeytinyagli-semizotu",
+  "name": "Zeytinyağlı Semizotu",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 45,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "semizotu",
+    "amount": "2 demet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   }
+  ],
+  "steps": [
+   "Semizotunu iyice yıkayıp kalın saplarını ayıklayın ve iri doğrayın.",
+   "Soğan ve sarımsağı zeytinyağında kavurun, rendelenmiş domatesi ekleyin.",
+   "Semizotunu, yıkanmış pirinci ve yarım su bardağı sıcak suyu ekleyin.",
+   "Kapağı kapalı kısık ateşte pirinç pişene kadar 20 dakika pişirin; sarımsaklı yoğurtla servis edin."
+  ],
+  "tip": "Semizotu kendi suyunu salar, fazla su eklemeyin."
+ },
+ {
+  "id": "zeytinyagli-ebegumeci",
+  "name": "Zeytinyağlı Ebegümeci",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 160,
+  "price": 35,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "ebegümeci",
+    "amount": "1 kilogram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "5 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Ebegümecinin yapraklarını ayıklayıp yıkayın ve doğrayın.",
+   "Soğanları zeytinyağında pembeleşene kadar kavurun.",
+   "Ebegümeci, pirinç, pul biber ve yarım su bardağı sıcak suyu ekleyin.",
+   "Kısık ateşte 20 dakika pişirin, limonla servis edin."
+  ],
+  "tip": "Genç yaprakları tercih edin; yaşlı yapraklar sert ve lifli olur."
  }
 ]

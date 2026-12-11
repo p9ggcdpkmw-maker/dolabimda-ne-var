@@ -371,50 +371,6 @@
     "photoPage": "https://commons.wikimedia.org/wiki/File:Albanian_liver.jpg"
   },
   {
-    "id": "bruschetta",
-    "name": "Domatesli ve Fesleğenli Bruschetta",
-    "cat": "Ara Sıcak",
-    "cuisine": "İtalyan",
-    "cal": 165,
-    "price": 40,
-    "prepTime": 10,
-    "cookTime": 5,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Vegan",
-      "Hafif"
-    ],
-    "ingredients": [
-      {
-        "name": "ekmek",
-        "amount": "4 dilim"
-      },
-      {
-        "name": "domates",
-        "amount": "3 adet"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "2 diş"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "2 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Ekmek dilimlerini fırında veya tavada kızartıp üzerlerine ortadan kesilmiş sarımsak sürün.",
-      "Kabukları soyulup küçük doğranmış domatesleri zeytinyağı ve tuzla harmanlayın.",
-      "Kızarmış ekmeklerin üzerine paylaştırıp bekletmeden servis edin."
-    ],
-    "tip": "Domateslerin çekirdek yataklarını çıkarırsanız ekmekler yumuşamaz.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bruschetta_dans_un_resto_italien_%C3%A0_Orlando_%28Floride%29_en_f%C3%A9vrier_2022.JPG/500px-Bruschetta_dans_un_resto_italien_%C3%A0_Orlando_%28Floride%29_en_f%C3%A9vrier_2022.JPG",
-    "photoCredit": "Benoît Prieur · CC0 · Wikimedia Commons",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Bruschetta_dans_un_resto_italien_%C3%A0_Orlando_(Floride)_en_f%C3%A9vrier_2022.JPG"
-  },
-  {
     "id": "arancini",
     "name": "Arancini (Peynir Dolgulu Pirinç Topları)",
     "cat": "Ara Sıcak",
@@ -459,52 +415,6 @@
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arancini-Lipari.jpg/500px-Arancini-Lipari.jpg",
     "photoCredit": "Ji-Elle · CC BY-SA 3.0 · Wikimedia Commons",
     "photoPage": "https://commons.wikimedia.org/wiki/File:Arancini-Lipari.jpg"
-  },
-  {
-    "id": "quesadilla",
-    "name": "Tavuklu ve Kaşarlı Quesadilla",
-    "cat": "Ara Sıcak",
-    "cuisine": "Meksika",
-    "cal": 380,
-    "price": 95,
-    "prepTime": 10,
-    "cookTime": 10,
-    "servings": 2,
-    "difficulty": "Kolay",
-    "tags": [
-      "Yüksek Protein"
-    ],
-    "ingredients": [
-      {
-        "name": "lavaş / tortilla",
-        "amount": "2 adet"
-      },
-      {
-        "name": "tavuk göğsü (fileto)",
-        "amount": "200 gram"
-      },
-      {
-        "name": "kaşar peyniri",
-        "amount": "100 gram"
-      },
-      {
-        "name": "kapya biber",
-        "amount": "1 adet"
-      },
-      {
-        "name": "dondurulmuş mısır",
-        "amount": "0.5 su bardağı"
-      }
-    ],
-    "steps": [
-      "Jülyen doğranmış tavuk göğsü ve kapya biberi baharatlarla soteleyin.",
-      "Tavaya bir lavaş serip yarısına kaşar, tavuklu harç ve mısır koyup ikiye katlayın.",
-      "İki yüzünü peynir eriyip lavaş çıtırlaşana kadar kızartıp üçgen dilimleyin."
-    ],
-    "tip": "Yanında yoğurt veya avokado sosla servis edebilirsiniz.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cheese_quesadilla.jpg/500px-Cheese_quesadilla.jpg",
-    "photoCredit": "Corn cheese · CC0 · Wikimedia Commons",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Cheese_quesadilla.jpg"
   },
   {
     "id": "gyoza-manti",
@@ -803,49 +713,6 @@
     "tip": "Harcı şekillendirmeden önce 15 dakika soğutursanız kolay şekil alır."
   },
   {
-    "id": "hellim-izgara",
-    "name": "Izgara Peynir ve Köz Kapya Biber",
-    "cat": "Ara Sıcak",
-    "cuisine": "Akdeniz",
-    "cal": 240,
-    "price": 75,
-    "prepTime": 5,
-    "cookTime": 8,
-    "servings": 2,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Yüksek Protein"
-    ],
-    "ingredients": [
-      {
-        "name": "kaşar peyniri",
-        "amount": "200 gram"
-      },
-      {
-        "name": "kapya biber",
-        "amount": "2 adet"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      },
-      {
-        "name": "limon",
-        "amount": "0.5 adet"
-      }
-    ],
-    "steps": [
-      "Dilimlenmiş peyniri ve biberleri yağsız döküm veya teflon tavada iki yüzü kızarana dek pişirin.",
-      "Zeytinyağı ve limon gezdirip sıcak servis edin."
-    ],
-    "tip": "Tavayı iyice ısıtırsanız peynir dağılmadan mühürlenir.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Grilled_halloumi%2C_%CE%A0%CE%BB%CE%AC%CE%BA%CE%B1%2C_31st_Ave.jpg/500px-Grilled_halloumi%2C_%CE%A0%CE%BB%CE%AC%CE%BA%CE%B1%2C_31st_Ave.jpg",
-    "photoCredit": "Elyaqim Mosheh Adam אליקים משה אדם · CC BY-SA 4.0 · Wikimedia Commons",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Grilled_halloumi,_%CE%A0%CE%BB%CE%AC%CE%BA%CE%B1,_31st_Ave.jpg"
-  },
-  {
     "id": "firinda-baharatli-patates-elma",
     "name": "Fırında Kekikli Elma Dilim Patates",
     "cat": "Ara Sıcak",
@@ -1026,51 +893,6 @@
     "tip": "İçindeki ince bulgur ve ceviz böreğe içli köfte lezzeti katar."
   },
   {
-    "id": "kasarli-pide-dilimleri",
-    "name": "Evde Pratik Sarımsaklı ve Kaşarlı Ekmek Dilimleri",
-    "cat": "Ara Sıcak",
-    "cuisine": "İtalyan",
-    "cal": 220,
-    "price": 40,
-    "prepTime": 5,
-    "cookTime": 10,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen"
-    ],
-    "ingredients": [
-      {
-        "name": "ekmek / pide",
-        "amount": "6 adet"
-      },
-      {
-        "name": "tereyağı",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "3 diş"
-      },
-      {
-        "name": "kaşar peyniri",
-        "amount": "120 gram"
-      },
-      {
-        "name": "maydanoz",
-        "amount": "0.25 demet"
-      }
-    ],
-    "steps": [
-      "Oda sıcaklığındaki tereyağını ezilmiş sarımsak ve ince kıyılmış maydanozla karıştırıp ekmeklere sürün.",
-      "Üzerine kaşar peyniri serpip 200 derece fırında 8-10 dakika kızartın."
-    ],
-    "tip": "Çorbaların ve makarnaların yanında harika bir eşlikçidir.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cheese_filled_Garlic_Bread.jpg/500px-Cheese_filled_Garlic_Bread.jpg",
-    "photoCredit": "Mrudit161187 · CC BY-SA 4.0 · Wikimedia Commons",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Cheese_filled_Garlic_Bread.jpg"
-  },
-  {
     "id": "firinda-ispanakli-mantar",
     "name": "Ispanak ve Lor Dolgulu Fırın Mantar",
     "cat": "Ara Sıcak",
@@ -1118,49 +940,6 @@
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Stuffed_mushrooms%2C_2015-06-25.jpg/500px-Stuffed_mushrooms%2C_2015-06-25.jpg",
     "photoCredit": "Crisco 1492 · CC BY-SA 4.0 · Wikimedia Commons",
     "photoPage": "https://commons.wikimedia.org/wiki/File:Stuffed_mushrooms,_2015-06-25.jpg"
-  },
-  {
-    "id": "meksika-nachos-firin",
-    "name": "Fırında Kıymalı ve Peynirli Tortilla Cipsi (Nachos)",
-    "cat": "Ara Sıcak",
-    "cuisine": "Meksika",
-    "cal": 365,
-    "price": 95,
-    "prepTime": 10,
-    "cookTime": 12,
-    "servings": 4,
-    "difficulty": "Kolay",
-    "tags": [],
-    "ingredients": [
-      {
-        "name": "lavaş / tortilla",
-        "amount": "3 adet"
-      },
-      {
-        "name": "dana kıyma",
-        "amount": "200 gram"
-      },
-      {
-        "name": "kaşar peyniri",
-        "amount": "100 gram"
-      },
-      {
-        "name": "dondurulmuş mısır",
-        "amount": "0.5 su bardağı"
-      },
-      {
-        "name": "domates",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Lavaşları üçgen cips şeklinde kesip fırında 5 dakika kıtırlaştırın.",
-      "Üzerine kavrulmuş kıyma, mısır, küp domates ve kaşar peyniri yayıp 7 dakika daha fırınlayın."
-    ],
-    "tip": "Ev yapımı lavaş cipsi hazır paketli cipslere göre çok daha az yağlıdır.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Beanery_Nachos.jpg/500px-The_Beanery_Nachos.jpg",
-    "photoCredit": "Navajcmer · CC BY-SA 4.0 · Wikimedia Commons",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:The_Beanery_Nachos.jpg"
   },
   {
     "id": "humus-pastirmali",

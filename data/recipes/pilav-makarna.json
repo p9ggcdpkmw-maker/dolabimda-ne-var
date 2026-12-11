@@ -1635,5 +1635,164 @@
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Pasta_primavera.jpg/500px-Pasta_primavera.jpg",
   "photoCredit": "Jeremy Keith · CC BY 2.0 · Wikimedia Commons",
   "photoPage": "https://commons.wikimedia.org/wiki/File:Pasta_primavera.jpg"
+ },
+ {
+  "id": "ozbek-pilavi",
+  "name": "Özbek Pilavı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Özbek",
+  "cal": 560,
+  "price": 210,
+  "prepTime": 20,
+  "cookTime": 50,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "kuzu eti",
+    "amount": "400 gram"
+   },
+   {
+    "name": "havuç",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "nohut",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuş üzümü",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinci ılık tuzlu suda 30 dakika bekletin.",
+   "Kuşbaşı eti yağda kızartın, soğanı ve kibrit çöpü doğranmış havucu ekleyip yumuşayana kadar kavurun.",
+   "Haşlanmış nohut, kuş üzümü ve kimyonu ekleyip pirinci süzerek üzerine yayın.",
+   "Üç su bardağı sıcak su ekleyip kapağı kapalı kısık ateşte suyunu çekene kadar pişirin, 15 dakika demlendirin."
+  ],
+  "tip": "Pirinci ekledikten sonra karıştırmayın; katmanlar servis tabağında karıştırılır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Plov.jpg/500px-Plov.jpg",
+  "photoCredit": "Utilisateur:Atilin · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Plov.jpg"
+ },
+ {
+  "id": "firin-manti",
+  "name": "Fırın Mantı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 140,
+  "prepTime": 40,
+  "cookTime": 40,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tavuk suyu",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, yumurta, tuz ve suyla sert bir hamur yoğurup ince açın ve küçük kareler kesin.",
+   "Rendelenmiş soğan ve kıymalı harcı karelere koyup dört köşesini açık bırakarak kayık şeklinde kapatın.",
+   "Mantıları yağlanmış tepsiye dizip 200 derece fırında kızarana kadar 20 dakika pişirin.",
+   "Üzerine sıcak tavuk suyu dökün, suyunu çekene kadar 15 dakika daha pişirin; sarımsaklı yoğurt ve biberli tereyağıyla servis edin."
+  ],
+  "tip": "Tavuk suyunu fırından çıkan sıcak mantıya dökerseniz daha iyi çeker."
+ },
+ {
+  "id": "tavuklu-eriste",
+  "name": "Tavuklu Erişte",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 470,
+  "price": 120,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "erişte",
+    "amount": "300 gram"
+   },
+   {
+    "name": "tavuk göğsü",
+    "amount": "300 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tavuk suyu",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kaşar",
+    "amount": "50 gram"
+   }
+  ],
+  "steps": [
+   "Tavuğu haşlayıp didikleyin, suyunu ayırın.",
+   "Erişteyi tereyağında birkaç dakika çevirin.",
+   "Kaynar tavuk suyunu ekleyip erişte suyunu çekene kadar kısık ateşte pişirin.",
+   "Didiklenmiş tavuğu ekleyip karıştırın; ceviz ve rendelenmiş kaşarla servis edin."
+  ],
+  "tip": "Erişteyi suya atmadan tereyağında kavurmak tane tane olmasını sağlar."
  }
 ]

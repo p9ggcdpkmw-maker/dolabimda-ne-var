@@ -989,5 +989,163 @@
    "15 dakika daha pişirin."
   ],
   "tip": "Somon pişince kolayca katmanlara ayrılır."
+ },
+ {
+  "id": "uskumru-dolmasi",
+  "name": "Uskumru Dolması",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 240,
+  "prepTime": 60,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "uskumru",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuş üzümü",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dolmalık fıstık",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "galeta unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Uskumruların kılçığını kafasından çekip çıkarın; derisini yırtmadan, oklava ile bastırarak içindeki eti boşaltın.",
+   "Balık etini soğanla kavurup ceviz, kuş üzümü, fıstık, tarçın ve dereotuyla harç yapın.",
+   "Harcı derilere geri doldurup balığa şeklini verin.",
+   "Yumurtaya ve galeta ununa bulayıp kızgın yağda iki yüzü kızarana kadar kızartın."
+  ],
+  "tip": "Deriyi zedelememek için balığı ezerken kuyruktan başa doğru hafifçe bastırın."
+ },
+ {
+  "id": "kilic-sis",
+  "name": "Kılıç Şiş",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 280,
+  "prepTime": 20,
+  "cookTime": 12,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Yüksek Protein",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kılıç balığı",
+    "amount": "600 gram"
+   },
+   {
+    "name": "kırmızı biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "defne yaprağı",
+    "amount": "8 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Kılıç balığını iri küpler halinde kesin.",
+   "Zeytinyağı, limon suyu, tuz ve karabiberle 30 dakika marine edin.",
+   "Balığı biber, soğan ve defne yaprağıyla sırayla şişlere dizin.",
+   "Kızgın ızgarada her yüzünü 2-3 dakika çevirerek pişirin."
+  ],
+  "tip": "Kılıç balığı çabuk kurur; içi pembeliğini kaybeder kaybetmez ızgaradan alın."
+ },
+ {
+  "id": "tuzda-levrek",
+  "name": "Tuzda Levrek",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 260,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "levrek",
+    "amount": "2 adet"
+   },
+   {
+    "name": "kaya tuzu",
+    "amount": "2 kilogram"
+   },
+   {
+    "name": "yumurta akı",
+    "amount": "2 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "defne yaprağı",
+    "amount": "4 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Levreklerin içini temizleyin ama pullarını bırakın; karınlarına limon dilimi ve defne yaprağı koyun.",
+   "Kaya tuzunu yumurta akı ve az suyla ıslak kum kıvamına getirin.",
+   "Tepsiye bir kat tuz yayıp balıkları koyun ve üzerini tamamen tuzla kapatın.",
+   "200 derece fırında 25-30 dakika pişirin; tuz kabuğunu kırıp derisini soyarak zeytinyağı ve limonla servis edin."
+  ],
+  "tip": "Pullar tuzun balığa geçmesini önler; balığı pullu pişirin."
  }
 ]

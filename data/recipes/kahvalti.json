@@ -322,85 +322,6 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Stack_of_buckwheat_pancakes.jpg"
  },
  {
-  "id": "peynirli-tost",
-  "name": "Peynirli Tost",
-  "cat": "Kahvaltılık",
-  "cuisine": "Türk",
-  "cal": 240,
-  "price": 50,
-  "prepTime": 2,
-  "cookTime": 4,
-  "servings": 1,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen"
-  ],
-  "ingredients": [
-   {
-    "name": "ekmek",
-    "amount": "2 dilim"
-   },
-   {
-    "name": "kaşar",
-    "amount": "60 gram"
-   },
-   {
-    "name": "tereyağı",
-    "amount": "1 tatlı kaşığı"
-   }
-  ],
-  "steps": [
-   "Ekmek dilimlerinin iç yüzüne tereyağı sürün.",
-   "Kaşar dilimlerini ekmeğin arasına yerleştirin.",
-   "Tost makinesinde kaşar eriyene kadar 3-4 dakika pişirin."
-  ],
-  "tip": "Kaşarı çok kalın kesmeyin; eşit erisin.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grilled_cheese_sandwich.jpg/500px-Grilled_cheese_sandwich.jpg",
-  "photoCredit": "Maggie Hoffman · CC BY 2.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich.jpg"
- },
- {
-  "id": "karisik-tost",
-  "name": "Karışık Tost",
-  "cat": "Kahvaltılık",
-  "cuisine": "Türk",
-  "cal": 380,
-  "price": 85,
-  "prepTime": 3,
-  "cookTime": 5,
-  "servings": 1,
-  "difficulty": "Kolay",
-  "tags": [],
-  "ingredients": [
-   {
-    "name": "ekmek",
-    "amount": "2 dilim"
-   },
-   {
-    "name": "kaşar",
-    "amount": "50 gram"
-   },
-   {
-    "name": "sucuk",
-    "amount": "40 gram"
-   },
-   {
-    "name": "domates",
-    "amount": "2 dilim"
-   },
-   {
-    "name": "tereyağı",
-    "amount": "1 tatlı kaşığı"
-   }
-  ],
-  "steps": [
-   "Ekmeklere tereyağı sürün.",
-   "Kaşar, sucuk ve domates dilimlerini yerleştirin.",
-   "Tost makinesinde 4-5 dakika pişirin."
-  ],
-  "tip": "Domatesi en son ekleyin ki ekmek ıslanmasın."
- },
- {
   "id": "firinda-sahanda-yumurta",
   "name": "Fırında Sahanda Yumurta",
   "cat": "Kahvaltılık",
@@ -929,46 +850,6 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Past%C4%B1rmal%C4%B1_yumurta.jpg"
  },
  {
-  "id": "sucuklu-tost",
-  "name": "Sucuklu Tost",
-  "cat": "Kahvaltılık",
-  "cuisine": "Türk",
-  "cal": 420,
-  "price": 50,
-  "prepTime": 5,
-  "cookTime": 5,
-  "servings": 1,
-  "difficulty": "Kolay",
-  "tags": [
-   "Glutensiz"
-  ],
-  "ingredients": [
-   {
-    "name": "tost ekmeği",
-    "amount": "2 dilim"
-   },
-   {
-    "name": "sucuk",
-    "amount": "6 dilim"
-   },
-   {
-    "name": "kaşar peyniri",
-    "amount": "2 dilim"
-   },
-   {
-    "name": "tereyağı",
-    "amount": "1 çay kaşığı"
-   }
-  ],
-  "steps": [
-   "Ekmeğin arasına kaşar ve sucuk dizin.",
-   "Dış yüzlerine tereyağı sürün.",
-   "Tost makinesinde kızarana kadar pişirin.",
-   "Sıcak servis edin."
-  ],
-  "tip": "Sucuğu önce tavada hafifçe çevirirseniz yağını bırakır."
- },
- {
   "id": "peynirli-krep",
   "name": "Peynirli Krep",
   "cat": "Kahvaltılık",
@@ -1142,5 +1023,136 @@
    "Kekik serpip servis edin."
   ],
   "tip": "Mantarı tuzu en sona ekleyin, suyunu erken salmaz."
+ },
+ {
+  "id": "kiymali-yumurta",
+  "name": "Kıymalı Yumurta",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 80,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "150 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı tereyağında pembeleştirin, kıymayı ekleyip suyunu çekene kadar kavurun.",
+   "Doğranmış biber ve domatesi ekleyip 5 dakika pişirin.",
+   "Harçta çukurlar açıp yumurtaları kırın.",
+   "Kapağı kapalı kısık ateşte yumurtalar istenen kıvama gelince pul biberle servis edin."
+  ],
+  "tip": "Sarısı akışkan kalsın isterseniz kapağı kapattıktan 3 dakika sonra ocağı kapatın."
+ },
+ {
+  "id": "cilek-receli",
+  "name": "Çilek Reçeli",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 60,
+  "price": 90,
+  "prepTime": 20,
+  "cookTime": 40,
+  "servings": 20,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "çilek",
+    "amount": "1 kilogram"
+   },
+   {
+    "name": "toz şeker",
+    "amount": "800 gram"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Çilekleri yıkayıp saplarını ayıklayın, şekerle karıştırıp bir gece suyunu salması için bekletin.",
+   "Tencereyi ocağa alıp kaynayana kadar orta ateşte pişirin, köpüğünü alın.",
+   "Kısık ateşte koyulaşana kadar 30-35 dakika pişirin; sonunda limon suyunu ekleyin.",
+   "Sıcakken temiz kavanozlara doldurup kapaklarını kapatın ve ters çevirerek soğutun."
+  ],
+  "tip": "Kıvamı anlamak için bir damlayı soğuk tabağa damlatın; akmıyorsa reçel olmuştur."
+ },
+ {
+  "id": "visne-receli",
+  "name": "Vişne Reçeli",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 60,
+  "price": 85,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 20,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "vişne",
+    "amount": "1 kilogram"
+   },
+   {
+    "name": "toz şeker",
+    "amount": "1 kilogram"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Vişnelerin çekirdeklerini çıkarıp şekerle kat kat dizin ve bir gece bekletin.",
+   "Ertesi gün şerbetiyle birlikte ocağa alıp kaynatın, köpüğünü alın.",
+   "Kısık ateşte şerbeti koyulaşana kadar 30 dakika pişirin.",
+   "Limon suyunu ekleyip sıcakken kavanozlara doldurun."
+  ],
+  "tip": "Çekirdek çıkarırken akan suyu da tencereye ekleyin, reçelin rengi koyulaşır."
  }
 ]

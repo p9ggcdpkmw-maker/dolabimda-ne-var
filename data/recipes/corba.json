@@ -1443,5 +1443,277 @@
    "Nane serpip servis edin."
   ],
   "tip": "Hasta olunca mideyi yormayan pratik bir çorbadır."
+ },
+ {
+  "id": "anali-kizli-corbasi",
+  "name": "Analı Kızlı Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 120,
+  "prepTime": 50,
+  "cookTime": 40,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "ince bulgur",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "irmik",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kıyma",
+    "amount": "200 gram"
+   },
+   {
+    "name": "nohut",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "süzme yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kuru nane",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Bulgur, irmik ve kıymanın bir kısmını tuzla yoğurup bir kısmından içi boş büyük toplar (analar), bir kısmından nohut büyüklüğünde misketler (kızlar) yapın.",
+   "Kalan kıymayı soğanla kavurup büyük topların içine doldurup kapatın.",
+   "Haşlanmış nohutla birlikte tencereye su koyup kaynatın, köfteleri atıp 15 dakika pişirin.",
+   "Yoğurdu yumurtayla çırpıp çorbayı terbiye edin, kaynayınca naneli tereyağı dökün."
+  ],
+  "tip": "Yoğurdu kesilmemesi için çorbadan aldığınız sıcak suyla ılıtıp ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Anal%C4%B1_K%C4%B1zl%C4%B1_K%C3%B6fte.jpg/500px-Anal%C4%B1_K%C4%B1zl%C4%B1_K%C3%B6fte.jpg",
+  "photoCredit": "Yemekta · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Anal%C4%B1_K%C4%B1zl%C4%B1_K%C3%B6fte.jpg"
+ },
+ {
+  "id": "arabasi-corbasi",
+  "name": "Arabaşı Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 90,
+  "prepTime": 20,
+  "cookTime": 50,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "tavuk but",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "8 su bardağı"
+   }
+  ],
+  "steps": [
+   "Tavuğu haşlayıp didikleyin, suyunu ayırın.",
+   "Hamuru için bir su bardağı unu üç su bardağı suyla koyulaşana kadar pişirip tepsiye yayın ve soğuyunca küp kesin.",
+   "Tereyağında salçayı kavurun, tavuk suyunu ve didiklenmiş tavuğu ekleyip kaynatın.",
+   "Limon suyu ve pul biber ekleyin; çorbayı küp hamurlarla birlikte servis edin."
+  ],
+  "tip": "Hamuru bir gün önceden hazırlayıp buzdolabında bekletirseniz daha kolay kesilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Araba%C5%9F%C4%B1_soup.jpg/500px-Araba%C5%9F%C4%B1_soup.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Araba%C5%9F%C4%B1_soup.jpg"
+ },
+ {
+  "id": "yuksuk-corbasi",
+  "name": "Yüksük Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 100,
+  "prepTime": 40,
+  "cookTime": 30,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "150 gram"
+   },
+   {
+    "name": "yeşil mercimek",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nohut",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kuru nane",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, yumurta, tuz ve suyla sert bir hamur yoğurup ince açın ve küçük kareler kesin.",
+   "Karelere nohut kadar kıyma koyup yüksük gibi kapatın.",
+   "Mercimek ve haşlanmış nohutu suda pişirin, salçalı tereyağını ekleyin.",
+   "Yüksükleri ekleyip 15 dakika pişirin; naneli tereyağıyla servis edin."
+  ],
+  "tip": "Yüksükleri kuruması için önceden tepside bir saat bekletirseniz pişerken dağılmaz."
+ },
+ {
+  "id": "beyran-corbasi",
+  "name": "Beyran Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 210,
+  "prepTime": 20,
+  "cookTime": 120,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu incik",
+    "amount": "2 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "6 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "8 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kuzu incikleri tuzlu suda kısık ateşte iki saat, kemikten ayrılana kadar haşlayın.",
+   "Eti didikleyip suyunu süzün, pirinci ayrı haşlayın.",
+   "Kaselere pirinç, didiklenmiş et ve ezilmiş sarımsağı koyun.",
+   "Kaynar et suyunu üzerine döküp pul biberle kızdırılmış tereyağı gezdirin."
+  ],
+  "tip": "Et suyunun yüzündeki köpüğü haşlarken alırsanız çorba duru olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Beyran_%28details%29.jpg/500px-Beyran_%28details%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Beyran_(details).jpg"
+ },
+ {
+  "id": "mahluta-corbasi",
+  "name": "Mahluta Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 240,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "kırmızı mercimek",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "bulgur",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Soğanı tereyağında kavurup salçayı ekleyin.",
+   "Yıkanmış mercimek, bulgur, rendelenmiş havuç ve 7 su bardağı sıcak suyu ekleyin.",
+   "Mercimek dağılana kadar kısık ateşte 30 dakika pişirin.",
+   "Kimyon ve tuz ekleyip pürüzsüz olması için çırpın; limonla servis edin."
+  ],
+  "tip": "Bulgur çorbaya diş hissi verir, tamamen pürüzsüz isterseniz blenderdan geçirin."
  }
 ]

@@ -1508,5 +1508,210 @@
    "Kızgın yağda kabarana kadar kızartın."
   ],
   "tip": "Kenarlarını çatalla bastırırsanız kızarırken açılmaz."
+ },
+ {
+  "id": "cig-borek",
+  "name": "Çiğ Börek",
+  "cat": "Hamur İşi",
+  "cuisine": "Tatar",
+  "cal": 480,
+  "price": 110,
+  "prepTime": 40,
+  "cookTime": 20,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "karabiber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, tuz ve ılık suyla yumuşak bir hamur yoğurup 30 dakika dinlendirin.",
+   "Çiğ kıymayı rendelenmiş soğan, maydanoz, tuz, karabiber ve iki kaşık suyla yoğurun.",
+   "Hamuru bezelere ayırıp ince açın, yarısına harç yayıp yarım ay şeklinde kapatın ve kenarlarını bastırın.",
+   "Kızgın yağda iki yüzü kabarıp kızarana kadar kısa sürede kızartın."
+  ],
+  "tip": "Harca biraz su eklemek böreğin içini sulu ve lezzetli yapar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%C3%87i%C4%9F_b%C3%B6rek_and_cac%C4%B1k.jpg/500px-%C3%87i%C4%9F_b%C3%B6rek_and_cac%C4%B1k.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87i%C4%9F_b%C3%B6rek_and_cac%C4%B1k.jpg"
+ },
+ {
+  "id": "kayseri-yaglamasi",
+  "name": "Kayseri Yağlaması",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 620,
+  "price": 160,
+  "prepTime": 50,
+  "cookTime": 30,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "biber salçası",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sarımsaklı yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, tuz ve suyla hamur yoğurup 8-10 bezeye ayırın; her birini ince açıp yağsız sacda ya da tavada pişirin.",
+   "Kıymayı soğanla kavurup domates ve salçayla sulu bir harç olarak pişirin.",
+   "Pişmiş yufkaları üst üste koyarken aralarına harç ve az yoğurt sürün.",
+   "En üste harç ve eritilmiş tereyağı gezdirip dilimleyerek sarımsaklı yoğurtla servis edin."
+  ],
+  "tip": "Harç sulu olmalı; yufkaları ıslatarak katmanları yumuşatır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kayseri_ya%C4%9Flamas%C4%B1_in_Ankara.jpg/500px-Kayseri_ya%C4%9Flamas%C4%B1_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kayseri_ya%C4%9Flamas%C4%B1_in_Ankara.jpg"
+ },
+ {
+  "id": "kete",
+  "name": "Kete",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 410,
+  "price": 70,
+  "prepTime": 40,
+  "cookTime": 30,
+  "servings": 10,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "yaş maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "200 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, maya, ılık süt, yumurta, şeker ve tuzla yumuşak bir hamur yoğurup bir saat mayalandırın.",
+   "İç için 100 gram tereyağını eritip iki su bardağı unla kokusu çıkana kadar kavurun ve soğutun.",
+   "Hamuru açıp kavrulmuş unu yayın, rulo yapıp salyangoz gibi sarın ve hafifçe bastırın.",
+   "Üzerine yumurta sarısı sürüp 180 derece fırında kızarana kadar 30 dakika pişirin."
+  ],
+  "tip": "Kavrulmuş un soğumadan hamura sürülürse hamur erir, mutlaka soğutun."
+ },
+ {
+  "id": "kiymali-bohca-boregi",
+  "name": "Kıymalı Bohça Böreği",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 120,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "yufka",
+    "amount": "3 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kıymayı soğanla kavurup küp doğranmış patatesi ekleyerek pişirin ve soğutun.",
+   "Süt, yumurta ve yağı çırparak sos hazırlayın.",
+   "Yufkaları dörde kesip sosla ıslatın, ortalarına harç koyup bohça şeklinde katlayın.",
+   "Kalan sosu üzerine sürüp 190 derece fırında 35 dakika pişirin."
+  ],
+  "tip": "Bohçaların kapanan tarafı tepsiye gelecek şekilde dizin, açılmaz."
  }
 ]

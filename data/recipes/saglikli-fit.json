@@ -102,57 +102,6 @@
     "tip": "Tahmini besin değeri: Porsiyon başı ~34g protein, Omega-3 açısından zengin."
   },
   {
-    "id": "ton-balikli-nohut-kasesi",
-    "name": "Ton Balıklı ve Nohutlu Akdeniz Protein Kasesi",
-    "cat": "Salata",
-    "cuisine": "Akdeniz",
-    "cal": 340,
-    "price": 95,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 2,
-    "difficulty": "Kolay",
-    "tags": [
-      "Yüksek Protein",
-      "Fit / Sağlıklı",
-      "Sağlıklı Kase",
-      "Düşük Kalori",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "ton balığı (konserve)",
-        "amount": "1 paket"
-      },
-      {
-        "name": "nohut",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "salatalık",
-        "amount": "2 adet"
-      },
-      {
-        "name": "kapya biber",
-        "amount": "1 adet"
-      },
-      {
-        "name": "maydanoz",
-        "amount": "0.5 demet"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Haşlanmış nohut, doğranmış salatalık, kapya biber ve maydanozu karıştırın.",
-      "Üzerine yağı süzülmüş ton balığını ekleyin.",
-      "Limon suyu ile tatlandırıp pişirme gerektirmeden 5 dakikada hazırlayın."
-    ],
-    "tip": "Tahmini besin değeri: Porsiyon başı ~31g protein, 340 kcal."
-  },
-  {
     "id": "meksika-fasulyeli-burrito-kase",
     "name": "Meksika Usulü Kıymalı Fit Burrito Kasesi",
     "cat": "Ana Yemek",
@@ -396,101 +345,6 @@
       "Az tereyağı sürülmüş tavada kısık ateşte kapağı kapalı olarak iki yüzünü pişirin."
     ],
     "tip": "Tahmini besin değeri: ~26g protein, 315 kcal."
-  },
-  {
-    "id": "cottage-avokado-tost",
-    "name": "Avokadolu ve Haşlanmış Yumurtalı Fit Kahvaltı Tabağı",
-    "cat": "Kahvaltılık",
-    "cuisine": "Akdeniz",
-    "cal": 290,
-    "price": 60,
-    "prepTime": 10,
-    "cookTime": 8,
-    "servings": 1,
-    "difficulty": "Kolay",
-    "tags": [
-      "Fit / Sağlıklı",
-      "Düşük Kalori",
-      "Vejetaryen"
-    ],
-    "ingredients": [
-      {
-        "name": "yumurta",
-        "amount": "2 adet"
-      },
-      {
-        "name": "avokado",
-        "amount": "0.5 adet"
-      },
-      {
-        "name": "beyaz peynir",
-        "amount": "50 gram"
-      },
-      {
-        "name": "domates",
-        "amount": "1 adet"
-      },
-      {
-        "name": "salatalık",
-        "amount": "1 adet"
-      },
-      {
-        "name": "ekmek / pide",
-        "amount": "1 adet"
-      }
-    ],
-    "steps": [
-      "Yumurtaları kayısı kıvamında (6-7 dakika) haşlayın.",
-      "Yarım avokadoyu limon ve tuzla ezip kızarmış tam buğday ekmeğinin üzerine sürün.",
-      "Dilimlenmiş yumurta, peynir ve söğüş sebzelerle servis edin."
-    ],
-    "tip": "Sağlıklı yağlar ve kaliteli protein ile kan şekerini dengeler."
-  },
-  {
-    "id": "chiali-meyveli-yogurt-kasesi",
-    "name": "Yulaflı, Cevizli ve Çilekli Fit Yoğurt Kasesi",
-    "cat": "Kahvaltılık",
-    "cuisine": "Akdeniz",
-    "cal": 265,
-    "price": 55,
-    "prepTime": 5,
-    "cookTime": 0,
-    "servings": 1,
-    "difficulty": "Kolay",
-    "tags": [
-      "Fit / Sağlıklı",
-      "Sağlıklı Kase",
-      "Düşük Kalori",
-      "Vejetaryen"
-    ],
-    "ingredients": [
-      {
-        "name": "süzme yoğurt",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "yulaf ezmesi",
-        "amount": "3 yemek kaşığı"
-      },
-      {
-        "name": "çilek",
-        "amount": "100 gram"
-      },
-      {
-        "name": "ceviz içi",
-        "amount": "20 gram"
-      },
-      {
-        "name": "bal",
-        "amount": "1 tatlı kaşığı"
-      }
-    ],
-    "steps": [
-      "Süzme yoğurdu kaseye alın.",
-      "Üzerine yulaf ezmesi, dilimlenmiş çilek ve ceviz içini dizin.",
-      "1 tatlı kaşığı bal gezdirip servis edin."
-    ],
-    "tip": "Tatlı krizlerini bastıran yüksek proteinli sağlıklı ara öğün veya kahvaltı."
   },
   {
     "id": "tikka-masala-tavuk",
@@ -1204,56 +1058,6 @@
     "tip": "Demir ve protein açısından çok zengin, düşük kalorili bir öğündür."
   },
   {
-    "id": "semizotlu-nohutlu-yogurt-kasesi",
-    "name": "Nohutlu ve Cevizli Semizotu Salatası",
-    "cat": "Salata",
-    "cuisine": "Türk",
-    "cal": 245,
-    "price": 50,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 3,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Fit / Sağlıklı",
-      "Sağlıklı Kase",
-      "Düşük Kalori"
-    ],
-    "ingredients": [
-      {
-        "name": "semizotu",
-        "amount": "1 adet"
-      },
-      {
-        "name": "süzme yoğurt",
-        "amount": "1.5 su bardağı"
-      },
-      {
-        "name": "nohut",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "ceviz içi",
-        "amount": "30 gram"
-      },
-      {
-        "name": "sarımsak",
-        "amount": "1 diş"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Yıkanıp ayıklanmış semizotunu sarımsaklı süzme yoğurtla karıştırın.",
-      "Üzerine haşlanmış nohut, ceviz içi ve zeytinyağı ekleyip servis edin."
-    ],
-    "tip": "Semizotu bitkisel Omega-3 deposudur; nohutla birleşince tam öğün olur."
-  },
-  {
     "id": "brokoli-corbasi-fit",
     "name": "Kremasız Sütlü Fit Brokoli Çorbası",
     "cat": "Çorba",
@@ -1538,59 +1342,6 @@
     "tip": "Porsiyon başı 38 gram protein ve düşük karbonhidrat içerir."
   },
   {
-    "id": "kirmizi-fasulyeli-meksika-salatasi",
-    "name": "Mısırlı, Kapya Biberli ve Peynirli Meksika Salatası",
-    "cat": "Salata",
-    "cuisine": "Meksika",
-    "cal": 240,
-    "price": 60,
-    "prepTime": 10,
-    "cookTime": 0,
-    "servings": 3,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Fit / Sağlıklı",
-      "Sağlıklı Kase"
-    ],
-    "ingredients": [
-      {
-        "name": "barbunya / börülce",
-        "amount": "1.5 su bardağı"
-      },
-      {
-        "name": "dondurulmuş mısır",
-        "amount": "1 su bardağı"
-      },
-      {
-        "name": "kapya biber",
-        "amount": "2 adet"
-      },
-      {
-        "name": "dereotu / roka / taze nane",
-        "amount": "0.5 adet"
-      },
-      {
-        "name": "beyaz peynir",
-        "amount": "80 gram"
-      },
-      {
-        "name": "limon",
-        "amount": "1 adet"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Haşlanmış barbunya/fasulye, mısır, doğranmış köz kapya biber ve yeşillikleri karıştırın.",
-      "Üzerine küp beyaz peynir ekleyip limon-zeytinyağı sosuyla servis edin."
-    ],
-    "tip": "Buzdolabında 2 gün tazeliğini korur; işe/okula götürmek için idealdir."
-  },
-  {
     "id": "firinda-sebze-mucver-fit",
     "name": "Fırında Karnabahar ve Brokoli Mücveri",
     "cat": "Ara Sıcak",
@@ -1834,56 +1585,6 @@
     "tip": "Klasik kısıra tavuk göğsü ekleyerek protein değerini 35 grama çıkarabilirsiniz."
   },
   {
-    "id": "yumurtali-peynirli-avokado-salata",
-    "name": "Yumurtalı, Beyaz Peynirli ve Cevizli Yeşil Salata",
-    "cat": "Salata",
-    "cuisine": "Akdeniz",
-    "cal": 285,
-    "price": 65,
-    "prepTime": 10,
-    "cookTime": 8,
-    "servings": 2,
-    "difficulty": "Kolay",
-    "tags": [
-      "Vejetaryen",
-      "Glutensiz",
-      "Yüksek Protein",
-      "Düşük Kalori",
-      "Fit / Sağlıklı"
-    ],
-    "ingredients": [
-      {
-        "name": "yumurta",
-        "amount": "2 adet"
-      },
-      {
-        "name": "beyaz peynir",
-        "amount": "80 gram"
-      },
-      {
-        "name": "marul / kıvırcık",
-        "amount": "1 adet"
-      },
-      {
-        "name": "ceviz içi",
-        "amount": "30 gram"
-      },
-      {
-        "name": "domates",
-        "amount": "2 adet"
-      },
-      {
-        "name": "zeytinyağı",
-        "amount": "1 yemek kaşığı"
-      }
-    ],
-    "steps": [
-      "Marul ve domatesleri doğrayıp kaseye alın.",
-      "Üzerine küp beyaz peynir, ceviz içi ve dilimlenmiş haşlanmış yumurtaları ekleyin."
-    ],
-    "tip": "Düşük karbonhidratlı (Keto/Low-Carb) beslenenler için idealdir."
-  },
-  {
     "id": "firinda-yogurtlu-karnabahar-graten-fit",
     "name": "Un ve Kremasız Fit Karnabahar Graten",
     "cat": "Ana Yemek",
@@ -2025,51 +1726,6 @@
       "Sıcak su ve zencefil/köri ekleyip 20 dakika kaynatın ve pürüzsüz olana dek çekin."
     ],
     "tip": "Bağışıklık güçlendirici ve metabolizma hızlandırıcı bir çorbadır."
-  },
-  {
-    "id": "ton-balikli-avokadolu-sandvic-fit",
-    "name": "Yoğurtlu Ton Balığı ve Avokado Salatası",
-    "cat": "Salata",
-    "cuisine": "Amerikan",
-    "cal": 310,
-    "price": 105,
-    "prepTime": 8,
-    "cookTime": 0,
-    "servings": 2,
-    "difficulty": "Kolay",
-    "tags": [
-      "Yüksek Protein",
-      "Düşük Kalori",
-      "Fit / Sağlıklı",
-      "Glutensiz"
-    ],
-    "ingredients": [
-      {
-        "name": "ton balığı (konserve)",
-        "amount": "1 paket"
-      },
-      {
-        "name": "avokado",
-        "amount": "1 adet"
-      },
-      {
-        "name": "süzme yoğurt",
-        "amount": "2 yemek kaşığı"
-      },
-      {
-        "name": "dereotu / roka / taze nane",
-        "amount": "0.5 adet"
-      },
-      {
-        "name": "limon",
-        "amount": "0.5 adet"
-      }
-    ],
-    "steps": [
-      "Yağı süzülmüş ton balığını küp doğranmış avokado, süzme yoğurt ve ince kıyılmış dereotuyla karıştırın.",
-      "Limon suyu ekleyip marul yaprakları içinde servis edin."
-    ],
-    "tip": "Mayonez yerine avokado ve süzme yoğurt kullanılarak hazırlanır."
   },
   {
     "id": "kاكaolu-chia-yulaf-puding",

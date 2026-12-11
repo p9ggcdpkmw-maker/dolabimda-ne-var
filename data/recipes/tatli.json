@@ -981,55 +981,6 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Brownies_with_Chocolate_Chip.jpg"
  },
  {
-  "id": "meyveli-salata",
-  "name": "Meyveli Salata",
-  "cat": "Tatlı",
-  "cuisine": "Akdeniz",
-  "cal": 140,
-  "price": 60,
-  "prepTime": 10,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Vegan",
-   "Glutensiz",
-   "Hafif"
-  ],
-  "ingredients": [
-   {
-    "name": "elma",
-    "amount": "1 adet"
-   },
-   {
-    "name": "muz",
-    "amount": "1 adet"
-   },
-   {
-    "name": "portakal",
-    "amount": "1 adet"
-   },
-   {
-    "name": "çilek",
-    "amount": "100 gram"
-   },
-   {
-    "name": "bal",
-    "amount": "1 yemek kaşığı"
-   }
-  ],
-  "steps": [
-   "Meyveleri yıkayıp küçük doğrayın.",
-   "Karıştırıp bal gezdirin.",
-   "Soğuk servis edin."
-  ],
-  "tip": "Elma ve muzu servis anında doğrayın.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Fruit_salads.jpg/500px-Fruit_salads.jpg",
-  "photoCredit": "Bukky658 · CC BY-SA 4.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Fruit_salads.jpg"
- },
- {
   "id": "sutlu-nuriye",
   "name": "Sütlü Nuriye",
   "cat": "Tatlı",
@@ -2003,5 +1954,217 @@
    "Şerbetiyle soğuk servis edin."
   ],
   "tip": "Kaymak yerine süzme yoğurt da kullanabilirsiniz."
+ },
+ {
+  "id": "zerde",
+  "name": "Zerde",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "toz şeker",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "zerdeçal",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "gül suyu",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dolmalık fıstık",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "nar",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Pirinci 6 su bardağı suda tamamen yumuşayana kadar pişirin.",
+   "Şeker ve zerdeçalı ekleyip 10 dakika daha kaynatın.",
+   "Nişastayı az suda açıp ekleyin ve koyulaşana kadar karıştırın; gül suyunu ilave edin.",
+   "Kaselere paylaştırıp soğutun, fıstık ve narla süsleyin."
+  ],
+  "tip": "Zerdeçalı az kullanın; fazlası tatlıya acımsı bir tat verir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Zerde.jpg/500px-Zerde.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zerde.jpg"
+ },
+ {
+  "id": "incir-tatlisi",
+  "name": "İncir Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 110,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "kuru incir",
+    "amount": "20 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "toz şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kaymak",
+    "amount": "100 gram"
+   }
+  ],
+  "steps": [
+   "İncirleri sıcak suda 10 dakika yumuşatın, saplarını kesip altlarından delin ve içine ceviz yerleştirin.",
+   "Tencereye dizip şeker ve bir su bardağı suyla kısık ateşte 20 dakika pişirin.",
+   "Kaynayan sütü incirlerin üzerine döküp 10 dakika daha pişirin.",
+   "Soğutup kaymakla servis edin."
+  ],
+  "tip": "Sütü incirlere sıcakken eklemek kesilmesini önler; incir ve süt aynı sıcaklıkta olmalı.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Incir_tatlisi.jpg/500px-Incir_tatlisi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Incir_tatlisi.jpg"
+ },
+ {
+  "id": "kadayif-dolmasi",
+  "name": "Kadayıf Dolması",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 150,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 8,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "tel kadayıf",
+    "amount": "300 gram"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "150 gram"
+   },
+   {
+    "name": "toz şeker",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Şeker ve suyu kaynatıp limon ekleyerek şerbeti hazırlayın ve soğutun.",
+   "Kadayıfı eritilmiş tereyağıyla iyice harmanlayın.",
+   "Avuç içi kadar kadayıf alıp üzerine ceviz koyun ve rulo şeklinde sarıp tepsiye dizin.",
+   "180 derece fırında altın rengi olana kadar 30-35 dakika pişirin; sıcak tatlıya soğuk şerbeti dökün."
+  ],
+  "tip": "Sararken kadayıfı sıkı bastırın, pişerken açılmaz."
+ },
+ {
+  "id": "lor-tatlisi",
+  "name": "Lor Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 90,
+  "prepTime": 20,
+  "cookTime": 35,
+  "servings": 8,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "lor peyniri",
+    "amount": "250 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "toz şeker",
+    "amount": "2.5 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "irmik",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Şeker ve suyu kaynatıp limon ekleyerek şerbeti hazırlayın ve soğutun.",
+   "Lor, yumurta ve yarım su bardağı şekeri ezerek karıştırın; un, irmik ve kabartma tozunu ekleyip yumuşak hamur yapın.",
+   "Ceviz büyüklüğünde parçalar alıp yuvarlayın ve yağlı tepsiye dizin.",
+   "180 derece fırında kızarana kadar pişirip sıcakken soğuk şerbeti dökün."
+  ],
+  "tip": "Hamur ele yapışırsa elinizi yağlayın; un eklerseniz tatlı sertleşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lor_tatl%C4%B1s%C4%B1.jpg/500px-Lor_tatl%C4%B1s%C4%B1.jpg",
+  "photoCredit": "Samizambak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lor_tatl%C4%B1s%C4%B1.jpg"
  }
 ]

@@ -48,97 +48,6 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Lebanese_Hummus.jpg"
  },
  {
-  "id": "haydari",
-  "name": "Haydari",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 110,
-  "price": 40,
-  "prepTime": 8,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Glutensiz"
-  ],
-  "ingredients": [
-   {
-    "name": "süzme yoğurt",
-    "amount": "1 su bardağı"
-   },
-   {
-    "name": "sarımsak",
-    "amount": "1 diş"
-   },
-   {
-    "name": "dereotu",
-    "amount": "0.5 demet"
-   },
-   {
-    "name": "beyaz peynir",
-    "amount": "50 gram"
-   }
-  ],
-  "steps": [
-   "Peyniri ezin.",
-   "Yoğurt, sarımsak ve dereotunu ekleyip karıştırın.",
-   "Tuzunu ayarlayıp 15 dakika buzdolabında dinlendirin."
-  ],
-  "tip": "Süzme yoğurt kullanın.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ezme_and_Haydari.jpg/500px-Ezme_and_Haydari.jpg",
-  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Ezme_and_Haydari.jpg"
- },
- {
-  "id": "cacik",
-  "name": "Cacık",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 90,
-  "price": 30,
-  "prepTime": 8,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Glutensiz",
-   "Hafif"
-  ],
-  "ingredients": [
-   {
-    "name": "yoğurt",
-    "amount": "2 su bardağı"
-   },
-   {
-    "name": "salatalık",
-    "amount": "2 adet"
-   },
-   {
-    "name": "sarımsak",
-    "amount": "1 diş"
-   },
-   {
-    "name": "nane",
-    "amount": "1 tatlı kaşığı"
-   },
-   {
-    "name": "zeytinyağı",
-    "amount": "1 yemek kaşığı"
-   }
-  ],
-  "steps": [
-   "Salatalığı rendeleyin veya küp doğrayın.",
-   "Yoğurt ve sarımsakla karıştırın.",
-   "Nane ve zeytinyağı ile servis edin."
-  ],
-  "tip": "Salatalığın suyunu sıkın.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cacik-1.jpg/500px-Cacik-1.jpg",
-  "photoCredit": "Rainer Zenz · CC BY-SA 3.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg"
- },
- {
   "id": "babaganus",
   "name": "Babaganuş",
   "cat": "Başlangıç",
@@ -237,86 +146,6 @@
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ac%C4%B1l%C4%B1_Ezme.jpg/500px-Ac%C4%B1l%C4%B1_Ezme.jpg",
   "photoCredit": "Garrett Ziegler · CC BY-SA 4.0 · Wikimedia Commons",
   "photoPage": "https://commons.wikimedia.org/wiki/File:Ac%C4%B1l%C4%B1_Ezme.jpg"
- },
- {
-  "id": "atom",
-  "name": "Atom",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 120,
-  "price": 40,
-  "prepTime": 5,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Acı"
-  ],
-  "ingredients": [
-   {
-    "name": "süzme yoğurt",
-    "amount": "1 su bardağı"
-   },
-   {
-    "name": "sarımsak",
-    "amount": "2 diş"
-   },
-   {
-    "name": "acı biber",
-    "amount": "1 tatlı kaşığı"
-   },
-   {
-    "name": "zeytinyağı",
-    "amount": "1 yemek kaşığı"
-   }
-  ],
-  "steps": [
-   "Yoğurt ve sarımsağı karıştırın.",
-   "Acı biber ve zeytinyağı ekleyin.",
-   "Pürüzsüz olana kadar çırpıp soğuk servis edin."
-  ],
-  "tip": "Üzerine pul biberli yağ gezdirebilirsiniz."
- },
- {
-  "id": "girit-ezmesi",
-  "name": "Girit Ezmesi",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 190,
-  "price": 60,
-  "prepTime": 10,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Glutensiz"
-  ],
-  "ingredients": [
-   {
-    "name": "beyaz peynir",
-    "amount": "150 gram"
-   },
-   {
-    "name": "ceviz",
-    "amount": "0.25 su bardağı"
-   },
-   {
-    "name": "zeytinyağı",
-    "amount": "2 yemek kaşığı"
-   },
-   {
-    "name": "dereotu",
-    "amount": "0.5 demet"
-   }
-  ],
-  "steps": [
-   "Peyniri çatalla ezin.",
-   "Cevizi ve dereotunu ekleyin.",
-   "Zeytinyağı ile karıştırın."
-  ],
-  "tip": "Peynirin tuzunu kontrol edin."
  },
  {
   "id": "muhammara",
@@ -757,51 +586,6 @@
   "tip": "Havuçları soteleyince tadı tatlılaşır."
  },
  {
-  "id": "yogurtlu-semizotu",
-  "name": "Yoğurtlu Semizotu",
-  "cat": "Başlangıç",
-  "cuisine": "Türk",
-  "cal": 110,
-  "price": 35,
-  "prepTime": 10,
-  "cookTime": 0,
-  "servings": 4,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Glutensiz",
-   "Düşük Kalori"
-  ],
-  "ingredients": [
-   {
-    "name": "semizotu",
-    "amount": "1 demet"
-   },
-   {
-    "name": "yoğurt",
-    "amount": "1.5 su bardağı"
-   },
-   {
-    "name": "sarımsak",
-    "amount": "1 diş"
-   },
-   {
-    "name": "zeytinyağı",
-    "amount": "1 yemek kaşığı"
-   }
-  ],
-  "steps": [
-   "Semizotunu ayıklayıp yıkayın ve iri doğrayın.",
-   "Yoğurdu ezilmiş sarımsakla çırpın.",
-   "Semizotunu yoğurtla karıştırın.",
-   "Üzerine zeytinyağı gezdirin."
-  ],
-  "tip": "Semizotunun sadece yaprak ve ince saplarını kullanın.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Semizotu_with_yogurt.jpg/500px-Semizotu_with_yogurt.jpg",
-  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Semizotu_with_yogurt.jpg"
- },
- {
   "id": "yogurtlu-ispanak",
   "name": "Yoğurtlu Ispanak",
   "cat": "Başlangıç",
@@ -931,15 +715,63 @@
   "tip": "Buzdolabında kapalı kapta birkaç gün saklanır."
  },
  {
-  "id": "zeytin-ezmesi",
-  "name": "Zeytin Ezmesi",
+  "id": "cerkez-tavugu",
+  "name": "Çerkez Tavuğu",
   "cat": "Başlangıç",
   "cuisine": "Türk",
-  "cal": 210,
-  "price": 60,
-  "prepTime": 10,
-  "cookTime": 0,
+  "cal": 380,
+  "price": 140,
+  "prepTime": 25,
+  "cookTime": 40,
   "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "500 gram"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "bayat ekmek",
+    "amount": "3 dilim"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "kırmızı toz biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tavuğu tuzlu suda haşlayıp ince didikleyin, suyunu saklayın.",
+   "Ekmeği tavuk suyuyla ıslatıp sıkın; cevizi, sarımsağı ve ekmeği robottan geçirin.",
+   "Karışıma azar azar tavuk suyu ekleyerek kremamsı bir sos yapın.",
+   "Tavukla sosu karıştırıp tabağa alın, üzerine kırmızı biberli tereyağı gezdirin."
+  ],
+  "tip": "Cevizin yağını salması için robotta uzun çekin; sos daha parlak olur."
+ },
+ {
+  "id": "patlican-sogurme",
+  "name": "Patlıcan Söğürme",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 190,
+  "price": 55,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 4,
   "difficulty": "Kolay",
   "tags": [
    "Vejetaryen",
@@ -948,35 +780,99 @@
   ],
   "ingredients": [
    {
-    "name": "zeytin",
-    "amount": "1 su bardağı"
+    "name": "patlıcan",
+    "amount": "3 adet"
    },
    {
-    "name": "ceviz içi",
-    "amount": "0.5 su bardağı"
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sivri biber",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    },
    {
     "name": "zeytinyağı",
     "amount": "3 yemek kaşığı"
    },
    {
-    "name": "sarımsak",
-    "amount": "1 diş"
+    "name": "nar ekşisi",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Patlıcan, domates ve biberleri ocakta ya da mangalda kabukları yanana kadar közleyin.",
+   "Kabuklarını soyup bıçakla iri kıyın.",
+   "İnce doğranmış soğan ve maydanozu ekleyin.",
+   "Zeytinyağı, nar ekşisi ve tuzla harmanlayıp ılık servis edin."
+  ],
+  "tip": "Közlenmiş sebzeleri kapalı kapta 5 dakika terletirseniz kabuklar kolay soyulur."
+ },
+ {
+  "id": "topik",
+  "name": "Topik",
+  "cat": "Başlangıç",
+  "cuisine": "Ermeni",
+  "cal": 320,
+  "price": 90,
+  "prepTime": 40,
+  "cookTime": 60,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "nohut",
+    "amount": "2 su bardağı"
    },
    {
-    "name": "pul biber",
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "4 adet"
+   },
+   {
+    "name": "tahin",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuş üzümü",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dolmalık fıstık",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "yenibahar",
     "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Zeytinlerin çekirdeklerini çıkarın.",
-   "Ceviz ve sarımsakla rondodan geçirin.",
-   "Zeytinyağı ve pul biberi ekleyip karıştırın.",
-   "Kahvaltıda ekmekle servis edin."
+   "Bir gece ıslatılan nohutu haşlayıp kabuklarını ayıklayın, haşlanmış patatesle birlikte püre yapın.",
+   "Soğanları ince doğrayıp az suyla yumuşayana kadar pişirin; kuş üzümü, fıstık, tarçın ve yenibaharı ekleyin.",
+   "Islak bir tülbent üzerine püreyi yayın, ortasına soğanlı harcı koyup bohça gibi bağlayın.",
+   "Buzdolabında bir gece dinlendirin; dilimleyip tahin ve tarçınla servis edin."
   ],
-  "tip": "Kuru siyah zeytinle de yeşil zeytinle de yapılabilir.",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tapenade_01.jpg/500px-Tapenade_01.jpg",
-  "photoCredit": "Arnaud 25 · CC BY-SA 4.0 · Wikimedia Commons",
-  "photoPage": "https://commons.wikimedia.org/wiki/File:Tapenade_01.jpg"
+  "tip": "Soğanı yağsız, kendi suyuyla pişirmek topiğin geleneksel tatlımsı tadını verir."
  }
 ]
