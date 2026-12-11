@@ -524,6 +524,14 @@
     <button class="modal-close" id="scanSheetClose" aria-label="Kapat">✕</button>
     <h2 class="sheet-title" id="scanSheetTitle">Ne eklemek istersin?</h2>
     <p class="muted" style="margin:0">Hiçbir ürün sen onaylamadan stoğa eklenmez.</p>
+    <form class="qa-form" id="qaForm" autocomplete="off">
+      <input id="qaName" type="text" placeholder="Ürün adı yaz, ör. süt" aria-label="Eklenecek ürünün adı" enterkeyhint="done">
+      <button type="submit" class="btn">Ekle</button>
+    </form>
+    <div class="qa-chips-wrap" id="qaChipsWrap" hidden>
+      <h3>Sık eklediklerin</h3>
+      <div class="qa-chips" id="qaChips"></div>
+    </div>
     <div class="sheet-actions">
       <button type="button" class="sheet-btn primary" data-scan="scanReceiptBtn"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6"/><path d="M9 12h6"/></svg></span><span><b>Fiş tara</b><small>Alışverişteki ürünleri tek seferde ekle</small></span></button>
       <button type="button" class="sheet-btn" data-scan="scanBarcodeBtn"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6v12"/><path d="M7 6v12"/><path d="M11 6v12"/><path d="M14 6v12"/><path d="M17 6v12"/><path d="M20 6v12"/></svg></span><span><b>Barkod okut</b><small>Tek ürünü barkodundan bul</small></span></button>

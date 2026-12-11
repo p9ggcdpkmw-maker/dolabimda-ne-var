@@ -60,6 +60,32 @@ function initScanSheet(){
   const tab = $('#scanTab'), sheet = $('#scanSheet');
   if(!tab || !sheet) return;
   tab.addEventListener('click', () => openModal('scanSheet'));
+  // v25: hızlı ekleme — yazılan ad ya da sık eklenen bir ürün, mevcut "Elle ekle" formundan geçer
+  // (katalog birimi, çeşit sorusu ve "zaten var" penceresi aynen çalışır).
+  const quickAdd = name => {
+    name = String(name || '').trim(); const box = $('#pName'), add = $('#pAddBtn');
+    if(!name || !box || !add) return;
+    closeModal('scanSheet');
+    box.value = name;
+    box.dispatchEvent(new Event('input', { bubbles: true }));
+    if($('#pSuggest')) $('#pSuggest').hidden = true;
+    add.click();
+    if(typeof renderPantry === 'function') renderPantry();
+  };
+  const fillChips = () => {
+    const wrap = $('#qaChipsWrap'), list = $('#qaChips'); if(!wrap || !list) return;
+    let names = [];
+    try{ const rf = getRecentAndFrequentProducts(); names = [...rf.frequent, ...rf.recent]; }catch(_){ names = []; }
+    const seen = new Set(); names = names.filter(n => { const k = normIng(n); if(seen.has(k)) return false; seen.add(k); return true; }).slice(0, 8);
+    list.innerHTML = names.map(n => `<button type="button" class="qa-chip" data-qa="${esc(n)}">+ ${esc(n)}</button>`).join('');
+    wrap.hidden = !names.length;
+  };
+  const sheetObs = new MutationObserver(() => { if(sheet.classList.contains('show')){ fillChips(); const i = $('#qaName'); if(i) i.value = ''; } });
+  sheetObs.observe(sheet, { attributes: true, attributeFilter: ['class'] });
+  const qaForm = $('#qaForm');
+  if(qaForm) qaForm.addEventListener('submit', e => { e.preventDefault(); quickAdd($('#qaName').value); });
+  const qaChips = $('#qaChips');
+  if(qaChips) qaChips.addEventListener('click', e => { const c = e.target.closest('[data-qa]'); if(c) quickAdd(c.dataset.qa); });
   $('#scanSheetClose').addEventListener('click', () => closeModal('scanSheet'));
   sheet.addEventListener('click', e => { if(e.target.id === 'scanSheet') closeModal('scanSheet'); });
   $$('#scanSheet [data-scan]').forEach(b => b.addEventListener('click', () => {

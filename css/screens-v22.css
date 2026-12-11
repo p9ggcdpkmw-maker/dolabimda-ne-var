@@ -146,3 +146,57 @@
 @media (max-width:640px){
   .modal-content{max-height:min(92vh, calc(100dvh - 76px)); overscroll-behavior:contain}
 }
+
+/* ===== v25 düzeni: "Bugün" akışı + 7 günlük SKT şeridi + hızlı ekleme ===== */
+.tf-hero{display:flex; align-items:flex-end; justify-content:space-between; gap:12px; margin:4px 0 14px}
+.tf-hero small{display:block; font-size:13px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.04em}
+.tf-hero h2{margin:2px 0 0; font-size:24px; line-height:1.2; color:var(--ink)}
+.tf-strip{display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:6px; margin-bottom:12px}
+.tf-day{display:flex; flex-direction:column; align-items:center; gap:2px; min-height:72px; padding:8px 2px; border-radius:var(--r-sm); border:1px solid var(--line); background:var(--surface); color:var(--ink)}
+.tf-day small{font-size:11px; font-weight:700; color:var(--muted)}
+.tf-day b{font-size:17px; line-height:1.1}
+.tf-day i{font-style:normal; font-size:12px; font-weight:800; min-width:22px; padding:1px 6px; border-radius:999px; color:var(--muted)}
+.tf-day.has i{background:var(--amber-soft); color:var(--amber-ink)}
+.tf-day.late i,.tf-day.today i{background:var(--danger-soft); color:var(--danger-ink)}
+.tf-day.today{border-color:var(--forest)}
+.tf-day.on{background:var(--forest); border-color:var(--forest); color:var(--on-forest)}
+.tf-day.on small{color:var(--on-forest)}
+.tf-day:focus-visible,.tf-btn:focus-visible,.tf-main:focus-visible,.qa-chip:focus-visible{outline:3px solid var(--forest); outline-offset:2px}
+.tf-clear{margin:0 0 10px}
+.tf-feed{display:flex; flex-direction:column; gap:10px; margin-bottom:18px}
+.tf-group{display:flex; align-items:center; gap:8px; margin:8px 0 0; font-size:14px; font-weight:800; color:var(--muted)}
+.tf-group span{font-size:12px; padding:1px 8px; border-radius:999px; background:var(--soft); color:var(--ink)}
+.tf-row{display:flex; flex-direction:column; gap:10px; padding:12px; border-radius:var(--r); border:1px solid var(--line); background:var(--surface); box-shadow:var(--shadow)}
+.tf-row.expired{border-color:color-mix(in srgb,var(--danger) 40%,var(--line))}
+.tf-main{display:flex; align-items:center; gap:12px; width:100%; min-height:52px; padding:0; border:0; background:none; color:var(--ink); text-align:left}
+.tf-main .p-tile{width:48px; height:48px; font-size:24px; border-radius:14px}
+.tf-txt{flex:1; min-width:0; display:flex; flex-direction:column; gap:2px}
+.tf-txt b{font-size:16px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.tf-txt small{font-size:13px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.tf-main .st{flex:none; margin-left:0}
+.tf-acts{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+.tf-btn{min-height:44px; border-radius:var(--r-sm); font-weight:700; font-size:14px; border:1.5px solid var(--line); background:var(--surface-2); color:var(--ink)}
+.tf-btn.use{background:var(--sage-soft); border-color:color-mix(in srgb,var(--forest) 30%,var(--line)); color:var(--forest)}
+.tf-btn.toss{color:var(--danger-ink)}
+.tf-btn.toss.armed{background:var(--danger-soft); border-color:var(--danger)}
+.tf-empty{padding:18px; border-radius:var(--r); background:var(--sage-soft); color:var(--ink); font-weight:600}
+@media(min-width:700px){
+  .tf-feed{display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tf-group{grid-column:1/-1}
+}
+@media(max-width:380px){ .tf-strip{gap:4px} .tf-day{min-height:64px} .tf-day b{font-size:15px} }
+
+/* Hızlı ekleme sayfası: yaz-ekle kutusu + sık eklenenler */
+.qa-form{display:flex; gap:8px; margin-top:16px}
+.qa-form input{flex:1; min-width:0; min-height:48px; padding:0 14px; border-radius:var(--r-md); border:1.5px solid var(--line); background:var(--surface-2); color:var(--ink); font-size:16px}
+.qa-form .btn{flex:none}
+.qa-chips-wrap{margin-top:14px}
+.qa-chips-wrap h3{margin:0 0 8px; font-size:13px; font-weight:800; color:var(--muted)}
+.qa-chips{display:flex; flex-wrap:wrap; gap:8px}
+.qa-chip{min-height:44px; padding:0 14px; border-radius:999px; border:1.5px solid color-mix(in srgb,var(--forest) 25%,var(--line)); background:var(--surface); color:var(--ink); font-weight:700; font-size:14px}
+.qa-chip:hover{background:var(--sage-soft)}
+#scanSheet .sheet-actions{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+#scanSheet .sheet-btn{flex-direction:column; align-items:flex-start; justify-content:center; gap:8px; min-height:96px; padding:12px 14px}
+#scanSheet .sheet-btn .si{width:40px; height:40px}
+#scanSheet .sheet-btn b{font-size:15px}
+#scanSheet .sheet-btn small{font-size:12px}
