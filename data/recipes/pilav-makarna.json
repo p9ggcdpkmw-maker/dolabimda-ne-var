@@ -858,5 +858,229 @@
    "Fıstık ve yeşil soğanla servis edin."
   ],
   "tip": "Erişteyi fazla haşlamayın; tavada pişmeye devam eder."
+ },
+ {
+  "id": "mercimekli-bulgur-pilavi",
+  "name": "Mercimekli Bulgur Pilavı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 320,
+  "price": 40,
+  "prepTime": 5,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "bulgur",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "yeşil mercimek",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Mercimeği yarı yumuşayana kadar haşlayıp süzün.",
+   "Soğanı yağda kavurup salçayı ekleyin.",
+   "Bulgur ve mercimeği ekleyip karıştırın, üç su bardağı sıcak su ekleyin.",
+   "Suyunu çekene kadar kısık ateşte pişirip 10 dakika demlendirin."
+  ],
+  "tip": "Yanına cacık veya yoğurt yakışır."
+ },
+ {
+  "id": "sebzeli-bulgur-pilavi",
+  "name": "Sebzeli Bulgur Pilavı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "bulgur",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğan, biber ve havucu yağda kavurun.",
+   "Rendelenmiş domatesi ekleyip suyunu çekene kadar pişirin.",
+   "Bulguru ekleyip karıştırın, üç su bardağı sıcak su ekleyin.",
+   "Suyunu çekene kadar pişirip 10 dakika demlendirin."
+  ],
+  "tip": "Domates yerine bir kaşık salça da kullanabilirsiniz."
+ },
+ {
+  "id": "kiymali-makarna",
+  "name": "Kıymalı Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 80,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "makarna",
+    "amount": "1 paket"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Makarnayı tuzlu suda haşlayıp süzün.",
+   "Kıymayı soğanla kavurun, salça ve rendelenmiş domatesi ekleyin.",
+   "Sosu 10 dakika pişirin.",
+   "Makarnayla karıştırıp servis edin."
+  ],
+  "tip": "Üzerine rendelenmiş kaşar serpebilirsiniz."
+ },
+ {
+  "id": "yogurtlu-makarna",
+  "name": "Yoğurtlu Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 45,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "makarna",
+    "amount": "1 paket"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Makarnayı tuzlu suda haşlayıp süzün.",
+   "Yoğurdu ezilmiş sarımsakla çırpın.",
+   "Makarnayı tabağa alıp üzerine yoğurdu dökün.",
+   "Tereyağında pul biberi kızdırıp üzerine gezdirin."
+  ],
+  "tip": "Mantı tadı isteyenler için üzerine biraz nane serpin."
+ },
+ {
+  "id": "arpa-sehriye-pilavi",
+  "name": "Arpa Şehriye Pilavı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 30,
+  "prepTime": 5,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "şehriye",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Arpa şehriyeyi yağda kızarana kadar kavurun.",
+   "Rendelenmiş domatesi ekleyin.",
+   "Üç su bardağı sıcak su ekleyip suyunu çekene kadar pişirin.",
+   "Ocaktan alıp 10 dakika demlendirin."
+  ],
+  "tip": "Tavuk suyuyla pişirirseniz daha lezzetli olur."
  }
 ]

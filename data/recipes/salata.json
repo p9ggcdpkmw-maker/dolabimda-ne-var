@@ -871,5 +871,98 @@
    "Zeytinyağı, limon ve nane ile karıştırın."
   ],
   "tip": "Kuskusu çatalla ayırın."
+ },
+ {
+  "id": "pancar-salatasi",
+  "name": "Pancar Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 30,
+  "prepTime": 10,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vegan",
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "pancar",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Pancarları kabuklarıyla yumuşayana kadar haşlayın.",
+   "Soğuyunca kabuklarını soyup küp doğrayın.",
+   "Sarımsak, limon ve zeytinyağıyla sosu hazırlayın.",
+   "Pancarları sosla karıştırıp maydanozla servis edin."
+  ],
+  "tip": "Yoğurtla karıştırırsanız pembe renkli bir meze olur."
+ },
+ {
+  "id": "yogurtlu-kabak-salatasi",
+  "name": "Yoğurtlu Kabak Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 130,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "3 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kabakları rendeleyip suyunu sıkın.",
+   "Zeytinyağında suyunu çekene kadar soteleyip soğutun.",
+   "Sarımsaklı yoğurt ve dereotuyla karıştırın.",
+   "Soğuk servis edin."
+  ],
+  "tip": "Kabakları soteleyince yoğurt sulanmaz."
  }
 ]

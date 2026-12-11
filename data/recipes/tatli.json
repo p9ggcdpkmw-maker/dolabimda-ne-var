@@ -1015,5 +1015,329 @@
    "Pişen tatlının üzerine dökün."
   ],
   "tip": "Şerbeti ılık dökün."
+ },
+ {
+  "id": "muhallebi",
+  "name": "Muhallebi",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 35,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Süt, şeker, nişasta ve unu tencerede çırpın.",
+   "Orta ateşte sürekli karıştırarak koyulaşana kadar pişirin.",
+   "Tereyağını ekleyip ocaktan alın.",
+   "Kaselere paylaştırıp soğutun, tarçınla servis edin."
+  ],
+  "tip": "Topaklanmaması için ocak açılmadan önce iyice çırpın."
+ },
+ {
+  "id": "islak-kek",
+  "name": "Islak Kek",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 50,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 8,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "kakao",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   },
+   {
+    "name": "çikolata",
+    "amount": "50 gram"
+   }
+  ],
+  "steps": [
+   "Yumurta ve şekeri köpürene kadar çırpın.",
+   "Süt, yağ, un, kakao ve kabartma tozunu ekleyip karıştırın, bir bardağını sos için ayırın.",
+   "Kalan karışımı 170 derece fırında 30 dakika pişirin.",
+   "Ayırdığınız karışımı çikolata ve biraz sütle koyulaştırıp sıcak kekin üzerine dökün."
+  ],
+  "tip": "Sosu kek sıcakken dökerseniz iyice çeker."
+ },
+ {
+  "id": "sutlu-irmik-tatlisi",
+  "name": "Sütlü İrmik Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 30,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "irmik",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.75 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Sütü şekerle ısıtın.",
+   "İrmiği yavaşça ekleyip sürekli karıştırarak koyulaşana kadar pişirin.",
+   "Tereyağını ekleyip karıştırın.",
+   "Islatılmış kalıba döküp soğutun, ters çevirerek servis edin."
+  ],
+  "tip": "Üzerine çikolata sosu veya hindistan cevizi yakışır."
+ },
+ {
+  "id": "un-helvasi",
+  "name": "Un Helvası",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 390,
+  "price": 35,
+  "prepTime": 5,
+  "cookTime": 25,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "125 gram"
+   },
+   {
+    "name": "süt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Süt ve şekeri ısıtıp şerbet hazırlayın.",
+   "Tereyağını eritip unu kısık ateşte rengi koyulaşana kadar kavurun.",
+   "Sıcak şerbeti yavaşça ekleyip karıştırın.",
+   "Kapağını kapatıp 10 dakika demlendirin."
+  ],
+  "tip": "Unu sabırla kavurmak helvanın asıl lezzetini verir."
+ },
+ {
+  "id": "mozaik-pasta",
+  "name": "Mozaik Pasta",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 55,
+  "prepTime": 20,
+  "cookTime": 0,
+  "servings": 8,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "bisküvi",
+    "amount": "2 paket"
+   },
+   {
+    "name": "süt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kakao",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "100 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Süt, şeker, kakao ve yumurtayı kısık ateşte koyulaşana kadar pişirin.",
+   "Tereyağını ekleyip eritin.",
+   "Kırılmış bisküvileri sosla karıştırın.",
+   "Streç filme sarıp rulo yapın ve buzdolabında en az 3 saat bekletin."
+  ],
+  "tip": "Yumurtasız yapmak isterseniz bir kaşık nişasta ekleyin."
+ },
+ {
+  "id": "kalburabasti",
+  "name": "Kalburabastı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 410,
+  "price": 60,
+  "prepTime": 30,
+  "cookTime": 30,
+  "servings": 10,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "125 gram"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "ceviz",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "2.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Şeker ve iki buçuk su bardağı suyla şerbeti kaynatıp soğutun.",
+   "Un, eritilmiş tereyağı, yoğurt ve yumurtayla yumuşak bir hamur yoğurun.",
+   "Ceviz büyüklüğünde parçalar alıp içine ceviz koyun, rende üzerinde bastırarak şekil verin.",
+   "180 derece fırında kızarana kadar pişirip sıcakken soğuk şerbeti dökün."
+  ],
+  "tip": "Şerbetle tatlıdan biri sıcak diğeri soğuk olmalı."
+ },
+ {
+  "id": "trilece",
+  "name": "Trileçe",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 70,
+  "prepTime": 25,
+  "cookTime": 30,
+  "servings": 9,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "4 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   },
+   {
+    "name": "süt",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "krema",
+    "amount": "200 ml"
+   }
+  ],
+  "steps": [
+   "Yumurta ve bir su bardağı şekeri köpürtüp unu ve kabartma tozunu ekleyin, 170 derecede 30 dakika pişirin.",
+   "Kekin üzerini çatalla delin.",
+   "Süt, krema ve kalan şekeri karıştırıp ılık kekin üzerine dökün.",
+   "Buzdolabında bir gece bekletip karamel sosla servis edin."
+  ],
+  "tip": "Sütlü karışımı ılık keke dökün, sıcak kek dağılabilir."
  }
 ]

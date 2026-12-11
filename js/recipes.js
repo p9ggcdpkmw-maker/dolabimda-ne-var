@@ -15,7 +15,7 @@ function matches(f){
   if(rf.tag && !f.tags.includes(rf.tag)) return false;
   if(rf.favOnly && !favs.has(f.id)) return false;
   if(rf.have !== 'all'){
-    const m = haveOf(f); if(!m || m.noIng) return false;
+    const m = haveOf(f); if(!m || m.noIng || f.cat === 'İçecek') return false;
     if(rf.have === 'now' && m.missing.length !== 0) return false;
     if(rf.have === 'few' && (m.missing.length < 1 || m.missing.length > 2)) return false;
   }
@@ -37,7 +37,7 @@ function sortFoods(list){
 }
 
 function foodCard(f){
-  const img = f.photo ? `<img src="${esc(f.photo)}" alt="${esc(f.name)}" loading="lazy">` : (CAT_EMOJI[f.cat] || '🍴');
+  const img = foodVisual(f);
   const t = totalTime(f);
   const isFav = favs.has(f.id);
   const ings = ingNames(f).join(', ');
@@ -45,8 +45,8 @@ function foodCard(f){
   <article class="food-card">
     <div class="img" data-open="${esc(f.id)}">
       ${img}
-      ${t ? `<span class="img-badge">⏱️ ${fmtTime(t)}</span>` : ''}
-      <button type="button" class="fav-btn ${isFav ? 'on' : ''}" data-fav="${esc(f.id)}" aria-label="Favori" title="Favorilere ekle / çıkar">${isFav ? '⭐' : '☆'}</button>
+      ${t ? `<span class="img-badge">${uiIcon('clock')} ${fmtTime(t)}</span>` : ''}
+      <button type="button" class="fav-btn ${isFav ? 'on' : ''}" data-fav="${esc(f.id)}" aria-label="Favori" title="Favorilere ekle / çıkar">${uiIcon('star')}</button>
     </div>
     <div class="body">
       <div class="row" style="gap:6px">
@@ -56,16 +56,16 @@ function foodCard(f){
       </div>
       <h3 data-open="${esc(f.id)}">${esc(f.name)}</h3>
       <div class="meta">
-        <span>🔥 <b>${Math.round(f.cal)}</b> kcal</span>
-        <span>💰 <b>${money(f.price)}</b></span>
-        <span>👥 <b>${f.servings}</b></span>
+        <span>${uiIcon('flame')} <b>${Math.round(f.cal)}</b> kcal</span>
+        <span>${uiIcon('wallet')} <b>${money(f.price)}</b></span>
+        <span>${uiIcon('users')} <b>${f.servings}</b></span>
       </div>
       ${f.tags.length ? `<div class="tagline">${f.tags.slice(0, 3).map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}
-      <div class="ing-line" title="${esc(ings)}">🧾 ${esc(ings) || 'malzeme yok'}</div>
+      <div class="ing-line" title="${esc(ings)}">${uiIcon('list')} ${esc(ings) || 'malzeme yok'}</div>
       ${haveLine(f)}
       <div class="card-actions">
-        <button type="button" class="btn ghost sm" data-open="${esc(f.id)}">📖 Tarif</button>
-        <button type="button" class="btn ghost sm" data-addmenu="${esc(f.id)}" title="Menüye ekle">➕ Menü</button>
+        <button type="button" class="btn ghost sm" data-open="${esc(f.id)}">${uiIcon('book-open')} Tarif</button>
+        <button type="button" class="btn ghost sm" data-addmenu="${esc(f.id)}" title="Menüye ekle">${uiIcon('plus')} Menü</button>
       </div>
     </div>
   </article>`;
@@ -74,7 +74,7 @@ function foodCard(f){
 /* v25: kartta evdekine göre durum — hepsi evde ya da eksikler + listeye ekle */
 function haveLine(f){
   const m = haveOf(f); if(!m || m.noIng) return '';
-  if(!m.missing.length) return '<div class="have-line ok">✓ Malzemelerin hepsi evde</div>';
+  if(!m.missing.length) return `<div class="have-line ok">${uiIcon('check')} Malzemelerin hepsi evde</div>`;
   return `<div class="have-line"><span>${m.missing.length} eksik: ${esc(m.missing.slice(0, 3).join(', '))}${m.missing.length > 3 ? '…' : ''}</span><button type="button" class="btn ghost sm" data-addmissing="${esc(f.id)}">Eksikleri listeye ekle</button></div>`;
 }
 
@@ -84,7 +84,7 @@ document.addEventListener('click', e => {
   if(fav){
     e.preventDefault(); e.stopPropagation();
     const on = toggleFav(fav.dataset.fav);
-    toast(on ? 'Favorilere eklendi ⭐' : 'Favorilerden çıkarıldı');
+    toast(on ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı');
     refreshLists();
     return;
   }
@@ -111,7 +111,7 @@ function renderRecipes(){
   const haveBox = document.getElementById('rHave');
   if(haveBox){
     let now = 0, few = 0;
-    if(haveCache) haveCache.forEach(m => { if(m.noIng) return; if(!m.missing.length) now++; else if(m.missing.length <= 2) few++; });
+    if(haveCache) haveCache.forEach((m, id) => { const hf = getFood(id); if(m.noIng || (hf && hf.cat === 'İçecek')) return; if(!m.missing.length) now++; else if(m.missing.length <= 2) few++; });
     if(!haveCache) rf.have = 'all';
     haveBox.hidden = !haveCache;
     const nEl = document.getElementById('rHaveNow'), fEl = document.getElementById('rHaveFew');
@@ -185,7 +185,7 @@ function renderHome(){
   $('#catTiles').innerHTML = CATS.filter(c => foods.some(f => f.cat === c)).map(c => {
     const n = foods.filter(f => f.cat === c).length;
     return `<button type="button" class="cat-tile" data-gocat="${esc(c)}">
-      <span class="em">${CAT_EMOJI[c]}</span><b>${esc(c)}</b><small>${n} tarif</small></button>`;
+      <span class="em">${foodPlaceholder(c)}</span><b>${esc(c)}</b><small>${n} tarif</small></button>`;
   }).join('');
 
   $('#homeFeatured').innerHTML = pickDaily(6).map(foodCard).join('');

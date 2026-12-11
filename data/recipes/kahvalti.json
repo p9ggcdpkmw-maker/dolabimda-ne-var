@@ -159,42 +159,6 @@
   "tip": "Mantarın suyunu iyice çektirin, yoksa omlet sulanır."
  },
  {
-  "id": "haslanmis-yumurta",
-  "name": "Haşlanmış Yumurta",
-  "cat": "Kahvaltılık",
-  "cuisine": "Türk",
-  "cal": 78,
-  "price": 10,
-  "prepTime": 1,
-  "cookTime": 10,
-  "servings": 1,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Glutensiz"
-  ],
-  "ingredients": [
-   {
-    "name": "yumurta",
-    "amount": "4 adet"
-   },
-   {
-    "name": "su",
-    "amount": "1 litre"
-   },
-   {
-    "name": "tuz",
-    "amount": "1 tutam"
-   }
-  ],
-  "steps": [
-   "Yumurtaları kaynar suya yavaşça bırakın.",
-   "Rahat akışkan sarı için 6, orta için 8, katı için 10 dakika haşlayın.",
-   "Hemen soğuk suya alıp kabuğunu soyun."
-  ],
-  "tip": "Soğuk suya almak yeşil halkayı önler ve kabuğu kolay soyar."
- },
- {
   "id": "cilbir",
   "name": "Çılbır",
   "cat": "Kahvaltılık",
@@ -501,42 +465,6 @@
   "tip": "Fazla yağlanmaması için kağıt havlu üzerinde süzdürün."
  },
  {
-  "id": "bal-kaymak",
-  "name": "Bal Kaymak",
-  "cat": "Kahvaltılık",
-  "cuisine": "Türk",
-  "cal": 290,
-  "price": 110,
-  "prepTime": 2,
-  "cookTime": 0,
-  "servings": 2,
-  "difficulty": "Kolay",
-  "tags": [
-   "Vejetaryen",
-   "Glutensiz"
-  ],
-  "ingredients": [
-   {
-    "name": "kaymak",
-    "amount": "100 gram"
-   },
-   {
-    "name": "bal",
-    "amount": "3 yemek kaşığı"
-   },
-   {
-    "name": "ekmek",
-    "amount": "2 dilim"
-   }
-  ],
-  "steps": [
-   "Kaymağı servis tabağına alın.",
-   "Üzerine balı gezdirin.",
-   "Taze ekmekle servis edin."
-  ],
-  "tip": "Kaymak ve bal oda sıcaklığında daha lezzetlidir."
- },
- {
   "id": "yumurtali-ekmek",
   "name": "Yumurtalı Ekmek",
   "cat": "Kahvaltılık",
@@ -662,5 +590,172 @@
    "Üzerine yumurta sarısı sürüp 180 derece fırında 25 dakika pişirin."
   ],
   "tip": "Hamuru fazla yoğurmayın; poğaça sertleşir."
+ },
+ {
+  "id": "patatesli-yumurta",
+  "name": "Patatesli Yumurta",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Patatesleri küp doğrayıp yağda yumuşayana kadar kızartın.",
+   "Doğranmış soğanı ekleyip pembeleştirin.",
+   "Yumurtaları üzerine kırıp karıştırın.",
+   "Tuz ve pul biber ekleyip yumurtalar pişince servis edin."
+  ],
+  "tip": "Haşlanmış patates kullanırsanız 5 dakikada hazır olur."
+ },
+ {
+  "id": "ispanakli-yumurta",
+  "name": "Ispanaklı Yumurta",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 220,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 12,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Hafif"
+  ],
+  "ingredients": [
+   {
+    "name": "ıspanak",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Ispanağı yıkayıp doğrayın.",
+   "Soğanı tereyağında kavurun, ıspanağı ekleyip söndürün.",
+   "Ispanakta çukurlar açıp yumurtaları kırın.",
+   "Kapağını kapatıp yumurtalar istediğiniz kıvama gelene kadar pişirin."
+  ],
+  "tip": "Üzerine sarımsaklı yoğurt da çok yakışır."
+ },
+ {
+  "id": "pisi",
+  "name": "Pişi",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 30,
+  "prepTime": 70,
+  "cookTime": 15,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 su bardağı"
+   }
+  ],
+  "steps": [
+   "Un, maya, şeker, tuz ve ılık suyla yumuşak bir hamur yoğurun.",
+   "Üzerini örtüp bir saat mayalandırın.",
+   "Ceviz büyüklüğünde parçalar alıp elinizle açın.",
+   "Kızgın yağda iki yüzü kabarıp kızarana kadar kızartın."
+  ],
+  "tip": "Hamuru açarken elinizi yağlarsanız yapışmaz."
+ },
+ {
+  "id": "mihlama",
+  "name": "Mıhlama",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 80,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "mısır unu",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "kaşar",
+    "amount": "200 gram"
+   },
+   {
+    "name": "su",
+    "amount": "1.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Tereyağını eritip mısır ununu kokusu çıkana kadar kavurun.",
+   "Suyu ekleyip koyulaşana kadar karıştırın.",
+   "Rendelenmiş kaşarı ekleyip uzayana kadar karıştırmadan pişirin.",
+   "Tavada sıcak servis edin."
+  ],
+  "tip": "Kaşarın yanına biraz tulum peyniri eklerseniz daha iyi uzar."
  }
 ]

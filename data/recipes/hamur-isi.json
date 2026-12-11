@@ -788,49 +788,6 @@
   "tip": "Fıstığı iri kırın."
  },
  {
-  "id": "borek-cig",
-  "name": "Börek Çiğ",
-  "cat": "Hamur İşi",
-  "cuisine": "Türk",
-  "cal": 390,
-  "price": 85,
-  "prepTime": 20,
-  "cookTime": 25,
-  "servings": 6,
-  "difficulty": "Orta",
-  "tags": [
-   "Vejetaryen"
-  ],
-  "ingredients": [
-   {
-    "name": "yufka",
-    "amount": "4 adet"
-   },
-   {
-    "name": "kıyma",
-    "amount": "200 gram"
-   },
-   {
-    "name": "soğan",
-    "amount": "1 adet"
-   },
-   {
-    "name": "yumurta",
-    "amount": "1 adet"
-   },
-   {
-    "name": "süt",
-    "amount": "1 su bardağı"
-   }
-  ],
-  "steps": [
-   "Kıymayı soğanla kavurun.",
-   "Yufkaları tepsiye serip harcı yayın.",
-   "Süt ve yumurta karışımı döküp pişirin."
-  ],
-  "tip": "Yufkaları önceden nemlendirin."
- },
- {
   "id": "pirasali-borek",
   "name": "Pırasalı Börek",
   "cat": "Hamur İşi",
@@ -925,5 +882,95 @@
    "Çok sıcak fırında 8-10 dakika pişirin."
   ],
   "tip": "Harcı ince yayın; hamur çıtır çıksın."
+ },
+ {
+  "id": "kiymali-tepsi-boregi",
+  "name": "Kıymalı Tepsi Böreği",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 410,
+  "price": 90,
+  "prepTime": 25,
+  "cookTime": 35,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "yufka",
+    "amount": "4 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kıymayı soğanla kavurup soğutun.",
+   "Süt, yumurta ve yağı çırpın.",
+   "Yufkaları sosla ıslatarak tepsiye katlayın, arasına kıymalı harcı yayın.",
+   "Kalan sosu üstüne sürüp 180 derece fırında 35 dakika pişirin."
+  ],
+  "tip": "Üzerine susam veya çörek otu serpebilirsiniz."
+ },
+ {
+  "id": "patatesli-gozleme",
+  "name": "Patatesli Gözleme",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 40,
+  "prepTime": 20,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yufka",
+    "amount": "2 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Patatesleri haşlayıp ezin.",
+   "Soğanı tereyağında kavurup patatese ekleyin, baharatlayın.",
+   "Yufkaları dörde bölüp harcı koyun ve zarf gibi kapatın.",
+   "Yağlanmış tavada iki yüzü kızarana kadar pişirin."
+  ],
+  "tip": "Pişerken üzerine tereyağı sürerseniz yumuşak kalır."
  }
 ]
