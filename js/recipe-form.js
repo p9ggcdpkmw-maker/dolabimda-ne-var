@@ -60,7 +60,7 @@ function fillForm(f){
   $('#fTip').value = f.tip || '';
   formTags = new Set(f.tags || []);
   photoData = f.photo || '';
-  $('#photoThumb').innerHTML = photoData ? `<img src="${esc(photoData)}" alt="">` : '📷';
+  $('#photoThumb').innerHTML = photoData ? `<img src="${esc(photoData)}" alt="">` : uiIcon('camera');
   renderFormTags();
 }
 
@@ -70,7 +70,7 @@ function openForm(prefill = null, editId = null){
   formMeta = prefill ? { source:prefill.source || '', photo:prefill.photo || '', photoCredit:prefill.photoCredit || '', photoPage:prefill.photoPage || '' } : {};
   $('#foodForm').reset();
   fillForm(prefill || {});
-  $('#formTitle').textContent = editId ? '✏️ Tarifi Düzenle' : (prefill ? '📥 Tarifi Kontrol Et ve Ekle' : '➕ Yeni Tarif Ekle');
+  $('#formTitle').textContent = editId ? 'Tarifi Düzenle' : (prefill ? 'Tarifi Kontrol Et ve Ekle' : 'Yeni Tarif Ekle');
   $('#submitBtn').textContent = editId ? 'Değişiklikleri Kaydet' : 'Tarifi Ekle';
   openModal('formModal');
 }

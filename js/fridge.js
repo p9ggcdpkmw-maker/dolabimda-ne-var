@@ -56,15 +56,15 @@ function pantryRowHTML(p){
     : st === 'low' ? '<span class="st st-low">Azalıyor</span>' : '';
 
   let expBadge = '';
-  if(exp.state === 'expired') expBadge = `<span class="st st-out" title="${esc(exp.dateType)}: ${esc(exp.date)}">⚠️ ${esc(exp.dateType)}: ${esc(exp.label)}</span>`;
-  else if(exp.state === 'soon') expBadge = `<span class="st st-low" title="${esc(exp.dateType)}: ${esc(exp.date)}">⏳ ${esc(exp.dateType)}: ${esc(exp.label)}</span>`;
-  else if(exp.state === 'warn') expBadge = `<span class="st st-warn" title="${esc(exp.dateType)}: ${esc(exp.date)}">📅 ${esc(exp.label)}</span>`;
-  else if(exp.state === 'ok') expBadge = `<span class="st st-ok">📅 ${esc(exp.label)}</span>`;
+  if(exp.state === 'expired') expBadge = `<span class="st st-out" title="${esc(exp.dateType)}: ${esc(exp.date)}">${uiIcon('triangle-alert')} ${esc(exp.dateType)}: ${esc(exp.label)}</span>`;
+  else if(exp.state === 'soon') expBadge = `<span class="st st-low" title="${esc(exp.dateType)}: ${esc(exp.date)}">${uiIcon('hourglass')} ${esc(exp.dateType)}: ${esc(exp.label)}</span>`;
+  else if(exp.state === 'warn') expBadge = `<span class="st st-warn" title="${esc(exp.dateType)}: ${esc(exp.date)}">${uiIcon('calendar')} ${esc(exp.label)}</span>`;
+  else if(exp.state === 'ok') expBadge = `<span class="st st-ok">${uiIcon('calendar')} ${esc(exp.label)}</span>`;
 
   const batchBadge = (p.batches && p.batches.length > 1)
     ? `<span class="st st-batch" title="Farklı tarihli stok partileri">${p.batches.length} parti</span>` : '';
 
-  const storageChip = `<button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${(p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? '❄️ Dolap' : '🫙 Kiler')}</button>`;
+  const storageChip = `<button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${(p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? 'Dolap' : 'Kiler')}</button>`;
 
   const bar = p.unit === 'seviye'
     ? `<div class="lvl">${[1,2,3,4].map(i => `<i class="${p.qty >= i ? 'on ' + st : ''}"></i>`).join('')}</div>`
@@ -75,12 +75,12 @@ function pantryRowHTML(p){
     ? `<div class="p-batches">${sortBatchesFEFO(p.batches).map((b, idx) => {
         const bs = expiryStatus(b.expiryDate);
         const dtTxt = b.expiryDate ? `${esc(b.dateType || 'SKT')}: ${esc(bs.label)}` : 'Tarihsiz parti';
-        return `<span class="b-pill ${bs.state}">${idx === 0 && b.expiryDate ? '👉 Önce tüket: ' : ''}${num(b.qty)} ${esc(p.unit)} (${dtTxt})</span>`;
+        return `<span class="b-pill ${bs.state}">${idx === 0 && b.expiryDate ? uiIcon('arrow-right') + ' Önce tüket: ' : ''}${num(b.qty)} ${esc(p.unit)} (${dtTxt})</span>`;
       }).join('')}</div>`
     : '';
 
   return `<div class="p-row ${st} ${exp.state === 'expired' ? 'row-expired' : ''}">
-    <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
+    <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${pantryIcon(p.cat)}</span>
     <div class="p-main">
       <div class="p-title-line">
         <b>${esc(p.name)}</b>
@@ -96,9 +96,9 @@ function pantryRowHTML(p){
     <div class="p-ctl">
       <button type="button" data-pdec="${esc(p.id)}" aria-label="Azalt" title="Azalt (Önce yakın SKT düşer)">−</button>
       <button type="button" data-pinc="${esc(p.id)}" aria-label="Artır" title="Artır">+</button>
-      <button type="button" class="p-more" data-ptransfer="${esc(p.id)}" aria-label="Başka mutfağa aktar" title="Başka mutfağa Kopyala / Taşı">🔄</button>
-      <button type="button" class="p-more" data-pedit="${esc(p.id)}" aria-label="Detay ve SKT" title="Parti / SKT / Eşik Düzenle">⚙️</button>
-      <button type="button" class="p-more" data-pdel="${esc(p.id)}" aria-label="Sil" title="Mutfaktan sil">🗑️</button>
+      <button type="button" class="p-more" data-ptransfer="${esc(p.id)}" aria-label="Başka mutfağa aktar" title="Başka mutfağa Kopyala / Taşı">${uiIcon('arrow-left-right')}</button>
+      <button type="button" class="p-more" data-pedit="${esc(p.id)}" aria-label="Detay ve SKT" title="Parti / SKT / Eşik Düzenle">${uiIcon('settings')}</button>
+      <button type="button" class="p-more" data-pdel="${esc(p.id)}" aria-label="Sil" title="Mutfaktan sil">${uiIcon('trash-2')}</button>
     </div></div>`;
 }
 
@@ -114,10 +114,10 @@ function pantryCardHTML(p){
   else if(st === 'low') badge = '<span class="st st-low">Azalıyor</span>';
   else if(exp.state === 'ok') badge = `<span class="st st-ok">${esc(exp.label)}</span>`;
   const qty = p.unit === 'seviye' ? stockLevelLabel(p) : `${num(p.qty)} ${p.unit}`;
-  const loc = (p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? '❄️ Dolap' : '🫙 Kiler');
+  const loc = (p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? 'Dolap' : 'Kiler');
   return `<div class="p-row p-card ${st} ${exp.state === 'expired' ? 'row-expired' : ''}">
     <button type="button" class="p-card-main" data-pedit="${esc(p.id)}" aria-label="${esc(p.name)}: detay ve SKT">
-      <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
+      <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${pantryIcon(p.cat)}</span>
       <b>${esc(p.name)}</b>
       <small>${esc(qty)}${p.batches && p.batches.length > 1 ? ` · ${p.batches.length} parti` : ''}</small>
       ${badge}
@@ -126,7 +126,7 @@ function pantryCardHTML(p){
     <div class="p-ctl">
       <button type="button" data-pdec="${esc(p.id)}" aria-label="Azalt" title="Azalt (Önce yakın SKT düşer)">−</button>
       <button type="button" data-pinc="${esc(p.id)}" aria-label="Artır" title="Artır">+</button>
-      <button type="button" class="p-more" data-pdel="${esc(p.id)}" aria-label="Sil" title="Mutfaktan sil">🗑️</button>
+      <button type="button" class="p-more" data-pdel="${esc(p.id)}" aria-label="Sil" title="Mutfaktan sil">${uiIcon('trash-2')}</button>
     </div></div>`;
 }
 
@@ -152,25 +152,25 @@ function renderPantry(){
   if($('#tabCountPantry')) $('#tabCountPantry').textContent = pantryTotal;
 
   if(!pantry.length){
-    box.innerHTML = '<div class="empty"><span class="big">❄️</span>Mutfağın boş. Yukarıdan ürün arayıp ekle ya da aşağıdaki hızlı düğmelere dokun.</div>';
+    box.innerHTML = '<div class="empty"><span class="big">' + uiIcon('snowflake') + '</span>Mutfağın boş. Yukarıdan ürün arayıp ekle ya da aşağıdaki hızlı düğmelere dokun.</div>';
   }else if(!list.length){
-    box.innerHTML = '<div class="empty"><span class="big">👍</span>Bu görünümde veya filtrede ürün yok.</div>';
+    box.innerHTML = '<div class="empty"><span class="big">' + uiIcon('thumbs-up') + '</span>Bu görünümde veya filtrede ürün yok.</div>';
   }else{
     const rowFn = pView === 'grid' ? pantryCardHTML : pantryRowHTML;
     const wrapItems = items => pView === 'grid' ? `<div class="p-grid">${items.map(rowFn).join('')}</div>` : items.map(rowFn).join('');
     // SKT filtresinde ya da "SKT sırası"nda önce tarihi geçen/yaklaşanlar
     if(pFilter === 'exp' || pSort === 'exp'){
       const sorted = [...list].sort((a, b) => (itemNearestExpiry(a).days ?? 999) - (itemNearestExpiry(b).days ?? 999) || a.name.localeCompare(b.name, 'tr'));
-      box.innerHTML = `<div class="p-group"><h4>⏳ ${pFilter === 'exp' ? 'SKT Yaklaşan &amp; Geçen Ürünler' : 'SKT sırasıyla'} <small>${sorted.length}</small></h4>${wrapItems(sorted)}</div>`;
+      box.innerHTML = `<div class="p-group"><h4>${uiIcon('hourglass')} ${pFilter === 'exp' ? 'SKT Yaklaşan &amp; Geçen Ürünler' : 'SKT sırasıyla'} <small>${sorted.length}</small></h4>${wrapItems(sorted)}</div>`;
     }else if(pSort === 'name'){
       const sorted = [...list].sort((a, b) => a.name.localeCompare(b.name, 'tr'));
-      box.innerHTML = `<div class="p-group"><h4>🔤 Ada göre <small>${sorted.length}</small></h4>${wrapItems(sorted)}</div>`;
+      box.innerHTML = `<div class="p-group"><h4>${uiIcon('arrow-down-a-z')} Ada göre <small>${sorted.length}</small></h4>${wrapItems(sorted)}</div>`;
     }else{
       const sec = (icon, title, items) => items.length ? `<div class="p-group"><h4>${icon} ${esc(title)} <small>${items.length}</small></h4>${wrapItems(items)}</div>` : '';
       const food = list.filter(isFoodItem);
-      box.innerHTML = PANTRY_CATS.map(c => sec(PANTRY_EMOJI[c], c, food.filter(p => p.cat === c))).join('')
-        + allGroups().filter(g => g.id !== 'mutfak').map(g => sec(g.icon, g.name, list.filter(p => groupOf(p) === g.id))).join('')
-        + sec('📦', 'Diğer', list.filter(p => !isFoodItem(p) && !allGroups().some(g => g.id === groupOf(p))));
+      box.innerHTML = PANTRY_CATS.map(c => sec(pantryIcon(c), c, food.filter(p => p.cat === c))).join('')
+        + allGroups().filter(g => g.id !== 'mutfak').map(g => sec(groupIcon(g), g.name, list.filter(p => groupOf(p) === g.id))).join('')
+        + sec(uiIcon('package'), 'Diğer', list.filter(p => !isFoodItem(p) && !allGroups().some(g => g.id === groupOf(p))));
     }
   }
   // Görünüm ve sıralama düğmelerinin durumu
@@ -205,15 +205,15 @@ function renderFridge(){
 
   let html = '';
   if(rf.recent.length){
-    html += '<div class="muted" style="margin:12px 0 6px">🕒 Son eklenenler:</div><div class="chips" style="margin-bottom:8px">' +
+    html += '<div class="muted" style="margin:12px 0 6px">' + uiIcon('clock') + ' Son eklenenler:</div><div class="chips" style="margin-bottom:8px">' +
       rf.recent.map(q => `<button type="button" class="chip sm" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') + '</div>';
   }
   if(rf.frequent.length){
-    html += '<div class="muted" style="margin:10px 0 6px">⭐ Sık kullanılanlar:</div><div class="chips" style="margin-bottom:8px">' +
+    html += '<div class="muted" style="margin:10px 0 6px">' + uiIcon('star') + ' Sık kullanılanlar:</div><div class="chips" style="margin-bottom:8px">' +
       rf.frequent.map(q => `<button type="button" class="chip sm" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('') + '</div>';
   }
   if(left.length){
-    html += '<div class="muted" style="margin:12px 0 6px">⚡ Hızlı ekle (tek dokunuş):</div>' +
+    html += '<div class="muted" style="margin:12px 0 6px">' + uiIcon('zap') + ' Hızlı ekle (tek dokunuş):</div>' +
       left.map(q => `<button type="button" data-qadd="${esc(q)}">+ ${esc(q)}</button>`).join('');
   }
   $('#quickAdd').innerHTML = html;
@@ -242,17 +242,17 @@ function renderFridgeRecipes(){
   const only = $('#sOnlyCookable').checked;
   const list = fridgeCandidates(only ? 2 : 99);
   if(!list.length){
-    wrap.innerHTML = '<div class="empty"><span class="big">🍽️</span>Bu malzemelerle eşleşen tarif bulunamadı. Başka malzemeler eklemeyi dene.</div>';
+    wrap.innerHTML = '<div class="empty"><span class="big">' + uiIcon('utensils') + '</span>Bu malzemelerle eşleşen tarif bulunamadı. Başka malzemeler eklemeyi dene.</div>';
     return;
   }
   const cards = list.slice(0, fridgeShown).map(c => {
     const pct = Math.round(c.score * 100);
     const extra = `<div class="meta"><b class="${scoreClass(pct)}">%${pct} uyum</b>
-      ${c.missing.length ? `<span>${c.missing.length} eksik</span>` : '<span>🎉 hepsi var</span>'}</div>
+      ${c.missing.length ? `<span>${c.missing.length} eksik</span>` : '<span>' + uiIcon('party-popper') + ' hepsi var</span>'}</div>
       ${c.missing.length ? `<div class="miss">${c.missing.slice(0, 5).map(m => `<span>${esc(m)}</span>`).join('')}</div>` : ''}`;
     return foodCard(c.f).replace('<div class="card-actions">', extra + '<div class="card-actions">');
   }).join('');
-  wrap.innerHTML = `<h3 class="section-title" style="margin-top:0">🍽️ Elindekilerle yapabileceklerin <span class="muted">(${list.length} tarif)</span></h3>
+  wrap.innerHTML = `<h3 class="section-title" style="margin-top:0">${uiIcon('utensils')} Elindekilerle yapabileceklerin <span class="muted">(${list.length} tarif)</span></h3>
     <div class="food-grid">${cards}</div>
     ${list.length > fridgeShown ? '<div class="center" style="margin:16px 0"><button type="button" class="btn ghost" id="fridgeMore">Daha fazla göster</button></div>' : ''}`;
   const more = $('#fridgeMore');
@@ -301,7 +301,7 @@ function applyCatalogMetaToAddForm(name){
   // SKT öneri ipucu
   if(expHint){
     if(c && c.expiryPolicy === 'recommended'){
-      expHint.textContent = '💡 Bu ürün için SKT takibi önerilir';
+      expHint.textContent = 'Bu ürün için SKT takibi önerilir';
       expHint.className = 'exp-pill rec';
     }else{
       expHint.textContent = 'SKT isteğe bağlı';
@@ -320,7 +320,7 @@ function renderCatalogSuggestions(q){
 
   box.innerHTML = hits.map(item => {
     const existing = findExactPantryItem(item.name);
-    const locTxt = item.storage === 'fridge' ? '❄️ Buzdolabı' : '🫙 Kiler';
+    const locTxt = item.storage === 'fridge' ? 'Buzdolabı' : 'Kiler';
     const pkgTxt = (item.packages && item.packages.length) ? ` · ${item.packages.map(p => p.label).slice(0,2).join(', ')}` : '';
     return `<div class="ps-item ${existing ? 'has' : ''}" data-psname="${esc(item.name)}">
       <div>
@@ -341,7 +341,7 @@ function openDuplicateModal(existingItem, newOpts){
   const expTxt = newOpts.expiryDate ? ` (SKT: ${fmtDate(newOpts.expiryDate)})` : '';
 
   $('#dupBody').innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:8px">ℹ️ Bu ürün zaten mutfakta bulunuyor</h2>
+    <h2 style="font-size:20px;margin-bottom:8px">${uiIcon('info')} Bu ürün zaten mutfakta bulunuyor</h2>
     <div class="card pad" style="background:var(--soft);margin-bottom:14px">
       <div><b>${esc(existingItem.name)}</b></div>
       <div class="muted" style="margin-top:4px">
@@ -351,8 +351,8 @@ function openDuplicateModal(existingItem, newOpts){
     </div>
     <p class="muted" style="margin-bottom:14px">Eklemek istediğin <b>${num(addQty)} ${esc(newOpts.unit || existingItem.unit)}${esc(expTxt)}</b> için nasıl devam edilsin?</p>
     <div class="dup-actions">
-      <button type="button" class="btn" id="dupMergeBtn">➕ Mevcut stoğa miktar ekle</button>
-      <button type="button" class="btn ghost" id="dupBatchBtn">📅 Yeni stok partisi oluştur (Ayrı SKT takibi)</button>
+      <button type="button" class="btn" id="dupMergeBtn">${uiIcon('plus')} Mevcut stoğa miktar ekle</button>
+      <button type="button" class="btn ghost" id="dupBatchBtn">${uiIcon('calendar')} Yeni stok partisi oluştur (Ayrı SKT takibi)</button>
       <button type="button" class="btn ghost sm" id="dupCancelBtn">Vazgeç</button>
     </div>`;
   openModal('dupModal');
@@ -407,7 +407,7 @@ function openItemDetailModal(itemId){
 
   $('#itemDetailBody').innerHTML = `
     <div class="d-hero">
-      <span class="p-tile lg" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
+      <span class="p-tile lg" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${pantryIcon(p.cat)}</span>
       <div class="d-hero-main">
         <h2>${esc(p.name)}</h2>
         <div class="d-meta">${esc(p.cat || 'Diğer')} · ${esc(STORAGE_LABELS[p.storage] || '')}</div>
@@ -417,7 +417,7 @@ function openItemDetailModal(itemId){
     <p class="muted" style="margin-bottom:14px">Parti, SKT ve "Azalıyor" eşiğini buradan düzenle.</p>
     <div class="cols" style="margin-bottom:14px">
       <label class="field"><span>Kategori</span>
-        <select id="idGroup">${allGroups().map(g => `<option value="${esc(g.id)}" ${groupOf(p) === g.id ? 'selected' : ''}>${esc(g.icon)} ${esc(g.name)}</option>`).join('')}</select>
+        <select id="idGroup">${allGroups().map(g => `<option value="${esc(g.id)}" ${groupOf(p) === g.id ? 'selected' : ''}>${esc(g.name)}</option>`).join('')}</select>
       </label>
       <label class="field"><span>Konum</span>
         <select id="idStorage">${allLocs().map(l => `<option value="${esc(l.id)}" ${(p.locId || p.storage) === l.id ? 'selected' : ''}>${esc(locLabel(l.id))}</option>`).join('')}</select>
@@ -432,11 +432,11 @@ function openItemDetailModal(itemId){
         <input type="number" id="idFull" step="0.5" min="0.1" value="${p.full}">
       </label>
     </div>
-    <h3 style="font-size:15px;margin:14px 0 8px">📦 Stok Partileri (Önce tarihi yaklaşan tüketilir)</h3>
+    <h3 style="font-size:15px;margin:14px 0 8px">${uiIcon('package')} Stok Partileri (Önce tarihi yaklaşan tüketilir)</h3>
     <div id="idBatchList">${batchRows}</div>
     ${typeof priceSectionHtml === 'function' ? priceSectionHtml(p) : ''}
     <div class="card pad" style="background:var(--soft);margin-top:12px">
-      <b style="font-size:14px">➕ Yeni Stok Partisi Ekle</b>
+      <b style="font-size:14px">${uiIcon('plus')} Yeni Stok Partisi Ekle</b>
       <div class="cols" style="margin-top:8px">
         <label class="field"><span>Miktar (${esc(p.unit)})</span>
           <input type="number" id="newBQty" step="0.25" min="0.1" value="1">
@@ -450,7 +450,7 @@ function openItemDetailModal(itemId){
       </div>
     </div>
     <div class="recipe-actions" style="margin-top:16px">
-      <button type="button" class="btn sm" id="idSaveBtn">💾 Kaydet</button>
+      <button type="button" class="btn sm" id="idSaveBtn">${uiIcon('save')} Kaydet</button>
       <button type="button" class="btn ghost sm" id="idCancelBtn">Kapat</button>
     </div>`;
 

@@ -204,7 +204,7 @@ async function createKitchen({ name, type = 'shared' }){
   const kType = type === 'personal' ? 'personal' : 'shared';
 
   if(user.isGuest){
-    if(kType === 'shared') return { error:'Ortak mutfak için önce hesap oluşturup giriş yapın (👤 Giriş / Kayıt).' };
+    if(kType === 'shared') return { error:'Ortak mutfak için önce hesap oluşturup giriş yapın (Giriş / Kayıt).' };
     const newK = { id:'k-' + uid(), name, type:'personal', ownerId:user.id, createdAt:new Date().toISOString(),
       members:[{ userId:user.id, displayName:user.displayName, email:user.email, role:'kitchen_admin', status:'active', joinedAt:new Date().toISOString() }] };
     const all = getAllKitchens(); all.push(newK); saveAllKitchens(all);
@@ -421,16 +421,15 @@ function renderTopBarKitchenAndAuth(){
   const sel = $('#kitchenSwitcher');
   if(sel && active){
     sel.innerHTML = kitchens.map(k => {
-      const icon = k.type === 'shared' ? '👨‍👩‍👧‍👦' : '🔒';
-      return `<option value="${esc(k.id)}" ${k.id === active.id ? 'selected' : ''}>${icon} ${esc(k.name)}</option>`;
+      return `<option value="${esc(k.id)}" ${k.id === active.id ? 'selected' : ''}>${esc(k.name)}${k.type === 'shared' ? ' (Ortak)' : ''}</option>`;
     }).join('');
   }
 
   const authBtn = $('#authBtn');
   if(authBtn && user){
     authBtn.innerHTML = user.isGuest
-      ? '👤 Giriş / Kayıt'
-      : `👤 ${esc(user.displayName.split(' ')[0])}`;
+      ? uiIcon('user') + ' Giriş / Kayıt'
+      : `${uiIcon('user')} ${esc(user.displayName.split(' ')[0])}`;
   }
 }
 
@@ -456,7 +455,7 @@ function renderKitchenModalContent(){
   ).slice(0, 15);
 
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">🏠 Mutfaklarım, Davetler &amp; Aktarım Geçmişi</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('house')} Mutfaklarım, Davetler &amp; Aktarım Geçmişi</h2>
     <p class="muted" style="margin-bottom:14px">Ortak aile mutfağı veya kişisel mutfak oluşturabilir, davet koduyla eşini/aileni ekleyebilirsin.</p>
 
     <!-- 1. MUTFAKLARIM LİSTESİ VE HIZLI GEÇİŞ -->
@@ -470,17 +469,17 @@ function renderKitchenModalContent(){
           const isAct = active && k.id === active.id;
           const myRole = getUserKitchenRole(k.id, user.id);
           const typeBadge = k.type === 'shared'
-            ? '<span class="st st-batch">👨‍👩‍👧‍👦 Ortak Mutfak</span>'
-            : '<span class="st st-ok">🔒 Kişisel Mutfak</span>';
+            ? '<span class="st st-batch">' + uiIcon('users') + ' Ortak Mutfak</span>'
+            : '<span class="st st-ok">' + uiIcon('lock') + ' Kişisel Mutfak</span>';
           const roleBadge = myRole === 'kitchen_admin' ? '<span class="badge">Yönetici</span>' : '<span class="badge">Üye</span>';
           const activeMembers = (k.members || []).filter(m => m.status === 'active').length;
           return `<div class="p-row ${isAct ? 'k-active-row' : ''}">
             <div class="p-main">
               <div class="p-title-line"><b>${esc(k.name)}</b> ${typeBadge} ${roleBadge}</div>
-              <div class="p-sub">${activeMembers} aktif üye${k.remote ? ' · ☁️ eşitleniyor' : ' · 💾 yalnızca bu cihaz'}</div>
+              <div class="p-sub">${activeMembers} aktif üye${k.remote ? ' · ' + uiIcon('cloud') + ' eşitleniyor' : ' · ' + uiIcon('save') + ' yalnızca bu cihaz'}</div>
             </div>
             <div class="p-ctl">
-              ${isAct ? '<span class="st st-ok">✅ Seçili</span>' : `<button type="button" class="btn sm" data-kswitch="${esc(k.id)}">Geçiş Yap</button>`}
+              ${isAct ? '<span class="st st-ok">' + uiIcon('circle-check') + ' Seçili</span>' : `<button type="button" class="btn sm" data-kswitch="${esc(k.id)}">Geçiş Yap</button>`}
               ${k.remote && k.ownerId !== user.id ? `<button type="button" class="btn ghost sm" data-kleave="${esc(k.id)}">Ayrıl</button>` : ''}
             </div>
           </div>`;
@@ -489,15 +488,15 @@ function renderKitchenModalContent(){
 
       <!-- Yeni Mutfak Oluştur -->
       <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--line)">
-        <b style="font-size:14px">➕ Yeni Mutfak Oluştur</b>
+        <b style="font-size:14px">${uiIcon('plus')} Yeni Mutfak Oluştur</b>
         <div class="cols" style="margin-top:8px">
           <label class="field"><span>Mutfak Adı</span>
             <input id="newKName" placeholder="Örn: Necat &amp; Deniz Ortak Mutfak">
           </label>
           <label class="field"><span>Mutfak Türü</span>
             <select id="newKType">
-              <option value="shared">👨‍👩‍👧‍👦 Ortak Mutfak (Aile / Eşler)</option>
-              <option value="personal">🔒 Kişisel Mutfak (Sadece Bana Özel)</option>
+              <option value="shared">Ortak Mutfak (Aile / Eşler)</option>
+              <option value="personal">Kişisel Mutfak (Sadece Bana Özel)</option>
             </select>
           </label>
           <div class="field" style="justify-content:flex-end">
@@ -509,9 +508,9 @@ function renderKitchenModalContent(){
 
     <!-- 2. DAVET KODUYLA MUTFAĞA KATIL -->
     <div class="card pad" style="margin-bottom:14px;background:var(--soft)">
-      <b>🎟️ Davet Kodu ile Bir Mutfağa Katıl</b>
+      <b>${uiIcon('ticket')} Davet Kodu ile Bir Mutfağa Katıl</b>
       ${user.isGuest ? '<p class="muted" style="margin:4px 0 0">Davetle katılmak ve ortak mutfak kullanmak için önce hesap oluşturup giriş yapın.</p>' : ''}
-      ${pendingJoins.length ? `<p class="muted" style="margin:6px 0 0">⏳ Onay bekleyen isteğiniz: ${pendingJoins.map(k => esc(k.name)).join(', ')}</p>` : ''}
+      ${pendingJoins.length ? `<p class="muted" style="margin:6px 0 0">${uiIcon('hourglass')} Onay bekleyen isteğiniz: ${pendingJoins.map(k => esc(k.name)).join(', ')}</p>` : ''}
       <div class="add-row" style="margin-top:8px">
         <input id="joinKCodeInp" placeholder="Davet Kodu (Örn: DNV-AB12CD34)" ${user.isGuest ? 'disabled' : ''}>
         <button type="button" class="btn sm" id="joinKBtn">Katıl</button>
@@ -522,7 +521,7 @@ function renderKitchenModalContent(){
     ${active ? `
     <div class="card pad" style="margin-bottom:14px">
       <div class="row spread" style="margin-bottom:8px">
-        <b>👥 "${esc(active.name)}" Üyeleri ve Yetkiler</b>
+        <b>${uiIcon('users')} "${esc(active.name)}" Üyeleri ve Yetkiler</b>
         <small class="muted">${active.type === 'personal' ? 'Kişisel Mutfak (Özel)' : 'Ortak Mutfak'}</small>
       </div>
       <div>
@@ -531,7 +530,7 @@ function renderKitchenModalContent(){
             <div class="p-main">
               <b>${esc(m.displayName)}</b> ${m.email ? `<small class="muted">(${esc(m.email)})</small>` : ''}
               <span class="badge">${m.role === 'kitchen_admin' ? 'Mutfak Yöneticisi' : 'Mutfak Üyesi'}</span>
-              ${m.status === 'pending' ? '<span class="st st-warn">⏳ Onay Bekliyor</span>' : '<span class="st st-ok">Aktif</span>'}
+              ${m.status === 'pending' ? '<span class="st st-warn">' + uiIcon('hourglass') + ' Onay Bekliyor</span>' : '<span class="st st-ok">Aktif</span>'}
             </div>
             <div class="p-ctl">
               ${role === 'kitchen_admin' && m.status === 'pending' ? `<button type="button" class="btn sm" data-mapprove="${esc(m.userId)}">Onayla</button>` : ''}
@@ -542,7 +541,7 @@ function renderKitchenModalContent(){
 
       ${active.type === 'shared' && role === 'kitchen_admin' ? `
       <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--line)">
-        <b style="font-size:14px">🔗 Yeni Davet Bağlantısı / Kodu Oluştur</b>
+        <b style="font-size:14px">${uiIcon('link')} Yeni Davet Bağlantısı / Kodu Oluştur</b>
         <div class="cols" style="margin-top:8px">
           <label class="field"><span>Geçerlilik Süresi</span>
             <select id="invExpDays">
@@ -571,8 +570,8 @@ function renderKitchenModalContent(){
                   <div class="p-sub">Bitiş: ${esc(fmtDate(String(inv.expiresAt).slice(0,10)))} · ${inv.requiresApproval ? 'Onaylı' : 'Doğrudan'} · Kullanım: ${inv.uses || 0}/${inv.maxUses || '∞'}</div>
                 </div>
                 <div class="p-ctl">
-                  <button type="button" class="btn ghost sm" data-copyinv="${esc(inv.code)}">📋 Kodu Kopyala</button>
-                  <button type="button" class="btn ghost sm" data-copylink="${esc(link)}">🔗 Linki Kopyala</button>
+                  <button type="button" class="btn ghost sm" data-copyinv="${esc(inv.code)}">${uiIcon('clipboard-list')} Kodu Kopyala</button>
+                  <button type="button" class="btn ghost sm" data-copylink="${esc(link)}">${uiIcon('link')} Linki Kopyala</button>
                   <button type="button" class="btn danger sm" data-revinv="${esc(inv.code)}">İptal Et</button>
                 </div>
               </div>`;
@@ -583,14 +582,14 @@ function renderKitchenModalContent(){
 
     <!-- 4. MUTFAKLAR ARASI AKTARIM GEÇMİŞİ (LOG) -->
     <div class="card pad">
-      <b>🔄 Mutfaklar Arası Ürün Aktarım Geçmişi</b>
+      <b>${uiIcon('refresh-cw')} Mutfaklar Arası Ürün Aktarım Geçmişi</b>
       ${logs.length ? `
         <div style="margin-top:8px">
           ${logs.map(l => `
             <div class="p-row">
               <div class="p-main">
                 <b>${esc(l.itemName)}</b> — <b>${num(l.qty)} ${esc(l.unit)}</b>
-                <span class="badge">${l.transferType === 'move' ? '🚚 Taşıma' : '📋 Kopyalama'}</span>
+                <span class="badge">${l.transferType === 'move' ? uiIcon('truck') + ' Taşıma' : uiIcon('clipboard-list') + ' Kopyalama'}</span>
                 <div class="p-sub">${esc(l.sourceKitchenName)} → ${esc(l.targetKitchenName)} · Yapan: ${esc(l.performedByName)} · ${esc(new Date(l.createdAt).toLocaleString('tr-TR'))}</div>
               </div>
             </div>`).join('')}
@@ -650,14 +649,14 @@ function openTransferModal(itemId){
 
   if(!otherKitchens.length){
     box.innerHTML = `
-      <h2 style="font-size:20px;margin-bottom:8px">🔄 Mutfaklar Arası Ürün Aktarımı</h2>
+      <h2 style="font-size:20px;margin-bottom:8px">${uiIcon('refresh-cw')} Mutfaklar Arası Ürün Aktarımı</h2>
       <div class="empty">
-        <span class="big">🏠</span>
+        <span class="big">${uiIcon('house')}</span>
         Ürünü aktarabileceğiniz ikinci bir mutfağınız henüz yok.<br>
         <small>Önce "Mutfaklarım" ekranından bir Ortak Mutfak veya Kişisel Mutfak oluşturun.</small>
       </div>
       <div class="center" style="margin-top:12px">
-        <button type="button" class="btn sm" id="trGoKitchensBtn">🏠 Mutfak Oluştur / Yönet</button>
+        <button type="button" class="btn sm" id="trGoKitchensBtn">${uiIcon('house')} Mutfak Oluştur / Yönet</button>
       </div>`;
     openModal('transferModal');
     $('#trGoKitchensBtn').onclick = () => { closeModal('transferModal'); openKitchenModal(); };
@@ -666,7 +665,7 @@ function openTransferModal(itemId){
 
   const batches = sortBatchesFEFO(p.batches || []);
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">🔄 "${esc(p.name)}" Ürününü Başka Mutfağa Aktar</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('refresh-cw')} "${esc(p.name)}" Ürününü Başka Mutfağa Aktar</h2>
     <p class="muted" style="margin-bottom:14px">
       Kaynak Mutfak: <b>${esc(active.name)}</b> · Mevcut Stok: <b>${esc(fmtStock(p))}</b>
     </p>
@@ -674,13 +673,13 @@ function openTransferModal(itemId){
       <div class="cols">
         <label class="field"><span>Hedef Mutfak</span>
           <select id="trTargetK">
-            ${otherKitchens.map(k => `<option value="${esc(k.id)}">${k.type === 'shared' ? '👨‍👩‍👧‍👦' : '🔒'} ${esc(k.name)}</option>`).join('')}
+            ${otherKitchens.map(k => `<option value="${esc(k.id)}">${esc(k.name)}${k.type === 'shared' ? ' (Ortak)' : ''}</option>`).join('')}
           </select>
         </label>
         <label class="field"><span>İşlem Türü</span>
           <select id="trType">
-            <option value="move">🚚 Taşıma (Bu mutfaktan düşülür, hedefe eklenir)</option>
-            <option value="copy">📋 Kopyalama (Bu mutfakta kalır, hedefe de eklenir)</option>
+            <option value="move">Taşıma (Bu mutfaktan düşülür, hedefe eklenir)</option>
+            <option value="copy">Kopyalama (Bu mutfakta kalır, hedefe de eklenir)</option>
           </select>
         </label>
       </div>
@@ -696,10 +695,10 @@ function openTransferModal(itemId){
         </label>
       </div>
       <div class="card pad" style="background:var(--soft);font-size:13px">
-        ✅ Ürünün birimi (<b>${esc(p.unit)}</b>), paket net ağırlığı (${p.netWeight ? `${p.netWeight}${esc(p.netUnit)}` : 'standart'}) ve SKT/parti bilgileri korunarak aktarılır.
+        ${uiIcon('circle-check')} Ürünün birimi (<b>${esc(p.unit)}</b>), paket net ağırlığı (${p.netWeight ? `${p.netWeight}${esc(p.netUnit)}` : 'standart'}) ve SKT/parti bilgileri korunarak aktarılır.
       </div>
       <div class="recipe-actions">
-        <button type="button" class="btn sm" id="trSubmitBtn">✅ Aktarımı Tamamla</button>
+        <button type="button" class="btn sm" id="trSubmitBtn">${uiIcon('circle-check')} Aktarımı Tamamla</button>
         <button type="button" class="btn ghost sm" id="trCancelBtn">Vazgeç</button>
       </div>
     </div>`;

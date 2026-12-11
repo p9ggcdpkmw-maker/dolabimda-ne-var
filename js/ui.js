@@ -26,7 +26,7 @@ function switchTab(name){
 
 function applyTheme(t){
   document.documentElement.dataset.theme = t;
-  $('#themeBtn').textContent = t === 'dark' ? '☀️' : '🌙';
+  $('#themeBtn').innerHTML = uiIcon(t === 'dark' ? 'sun' : 'moon');
   const m = document.querySelector('meta[name="theme-color"]');
   if(m) m.content = t === 'dark' ? '#131A15' : '#F7F2E8';
 }

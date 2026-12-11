@@ -239,18 +239,18 @@ function openBarcodeModal(){
   stopCameraStream();
   const box = $('#barcodeBody'); if(!box) return;
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">🏷️ Barkod Okut veya Numara Gir</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('scan-barcode')} Barkod Okut veya Numara Gir</h2>
     <p class="muted" style="margin-bottom:12px">Ürün ambalajındaki barkodu kameraya gösterin veya barkod numarasını yazın. Ürün bilgisi Open Food Facts'ten gelir; hiçbir şey siz onaylamadan stoğa eklenmez.</p>
 
     <div class="cam-box" id="bcCamWrap" hidden>
       <video id="bcVideo" playsinline muted style="width:100%;max-height:220px;border-radius:12px;background:#000;object-fit:cover"></video>
       <div class="center" style="margin-top:6px">
-        <button type="button" class="btn ghost sm" id="bcStopCamBtn">⏹️ Kamerayı Kapat</button>
+        <button type="button" class="btn ghost sm" id="bcStopCamBtn">${uiIcon('circle-stop')} Kamerayı Kapat</button>
       </div>
     </div>
 
     <div class="row" style="margin-bottom:12px">
-      <button type="button" class="btn sm" id="bcStartCamBtn">📷 Kamerayı Aç</button>
+      <button type="button" class="btn sm" id="bcStartCamBtn">${uiIcon('camera')} Kamerayı Aç</button>
     </div>
 
     <div class="add-row" style="margin-bottom:14px">
@@ -274,7 +274,7 @@ function openBarcodeModal(){
       const nu = res.nutrition;
       const fmtN = (v, u) => v === null || v === undefined ? '<span class="muted">bilgi yok</span>' : `${num(v)} ${u}`;
       const nutriHtml = nu ? `
-        <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700">🥗 Besin değerleri (100 g / 100 ml)${res.nutriscore ? ` · Nutri-Score ${esc(res.nutriscore)}` : ''}</summary>
+        <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700">${uiIcon('salad')} Besin değerleri (100 g / 100 ml)${res.nutriscore ? ` · Nutri-Score ${esc(res.nutriscore)}` : ''}</summary>
           <div class="cols" style="margin-top:6px;font-size:13px">
             <div>Enerji: <b>${fmtN(nu.kcal, 'kcal')}</b></div><div>Yağ: <b>${fmtN(nu.fat, 'g')}</b></div><div>Doymuş yağ: <b>${fmtN(nu.saturatedFat, 'g')}</b></div>
             <div>Karbonhidrat: <b>${fmtN(nu.carbs, 'g')}</b></div><div>Şeker: <b>${fmtN(nu.sugars, 'g')}</b></div><div>Protein: <b>${fmtN(nu.protein, 'g')}</b></div><div>Tuz: <b>${fmtN(nu.salt, 'g')}</b></div>
@@ -286,8 +286,8 @@ function openBarcodeModal(){
               <span class="badge">${esc(res.source)} · ${esc(res.barcode)}</span>
               <h3 style="margin-top:6px">${esc(res.title || res.name)}</h3>
               <div class="muted">${res.nameMissing ? '<b>Ürün adı kayıtlı değil — aşağıya yazın.</b>' : `Katalog adı: <b>${esc(res.name)}</b>`} ${res.brand ? `· Marka: <b>${esc(res.brand)}</b>` : ''}${res.packaging ? ` · Ambalaj: ${esc(res.packaging)}` : ''}${res.cached ? ' · <small>(önbellekten)</small>' : ''}</div>
-              ${res.missing && res.missing.length ? `<div style="margin-top:4px;color:var(--amber);font-size:12px;font-weight:700">⚠️ Veritabanında eksik: ${esc(res.missing.join(', '))}. Eksik alanları kendiniz doldurabilirsiniz.</div>` : ''}
-              ${existing ? `<div style="margin-top:4px;color:var(--amber);font-size:12px;font-weight:700">ℹ️ Mutfakta zaten var: ${esc(fmtStock(existing))} (${STORAGE_LABELS[existing.storage]})</div>` : ''}
+              ${res.missing && res.missing.length ? `<div style="margin-top:4px;color:var(--amber);font-size:12px;font-weight:700">${uiIcon('triangle-alert')} Veritabanında eksik: ${esc(res.missing.join(', '))}. Eksik alanları kendiniz doldurabilirsiniz.</div>` : ''}
+              ${existing ? `<div style="margin-top:4px;color:var(--amber);font-size:12px;font-weight:700">${uiIcon('info')} Mutfakta zaten var: ${esc(fmtStock(existing))} (${STORAGE_LABELS[existing.storage]})</div>` : ''}
             </div>
             ${res.imageUrl ? `<img src="${esc(res.imageUrl)}" alt="" style="width:64px;height:64px;object-fit:contain;border-radius:8px;background:#fff">` : ''}
           </div>
@@ -303,8 +303,8 @@ function openBarcodeModal(){
             ${res.netWeight ? '' : `<label class="field"><span>Paket Net Ağırlık (g/ml) — bilinmiyor</span><input type="number" id="bcAddNet" placeholder="İsteğe bağlı"></label>`}
             <label class="field"><span>Saklama Alanı</span>
               <select id="bcAddStorage">
-                <option value="fridge" ${res.storage === 'fridge' ? 'selected' : ''}>❄️ Buzdolabı</option>
-                <option value="pantry" ${res.storage === 'pantry' ? 'selected' : ''}>🫙 Kiler</option>
+                <option value="fridge" ${res.storage === 'fridge' ? 'selected' : ''}>Buzdolabı</option>
+                <option value="pantry" ${res.storage === 'pantry' ? 'selected' : ''}>Kiler</option>
               </select>
             </label>
             <label class="field"><span>SKT (İsteğe Bağlı)</span>
@@ -312,7 +312,7 @@ function openBarcodeModal(){
             </label>
           </div>
           <div class="recipe-actions" style="margin-top:12px">
-            <button type="button" class="btn sm" id="bcConfirmAddBtn">✅ Mutfağa Ekle</button>
+            <button type="button" class="btn sm" id="bcConfirmAddBtn">${uiIcon('circle-check')} Mutfağa Ekle</button>
           </div>
           ${res.source === 'Open Food Facts' ? `<p class="muted" style="margin-top:10px;font-size:11px">Ürün verileri <a href="https://world.openfoodfacts.org/product/${esc(res.barcode)}" target="_blank" rel="noopener noreferrer">Open Food Facts</a> topluluğundan alınmıştır (ODbL lisansı; görseller CC BY-SA). Veriler hatalı/eksik olabilir.</p>` : ''}
         </div>`;
@@ -341,7 +341,7 @@ function openBarcodeModal(){
       // Barkod tanınmazsa kullanıcı ürünü hızlıca ekleyip barkodu kaydedebilmeli
       resBox.innerHTML = `
         <div class="card pad" style="background:var(--soft)">
-          <b>🔍 "${esc(res.barcode)}" barkodu ${res.offline ? 'çevrimdışıyken sorgulanamadı' : 'Open Food Facts\'te bulunamadı'} — Hızlıca Tanımla ve Ekle</b>
+          <b>${uiIcon('search')} "${esc(res.barcode)}" barkodu ${res.offline ? 'çevrimdışıyken sorgulanamadı' : 'Open Food Facts\'te bulunamadı'} — Hızlıca Tanımla ve Ekle</b>
           <div class="cols" style="margin-top:10px">
             <label class="field"><span>Ürün Adı (Katalogdan veya Yeni) *</span>
               <input id="bcNewName" placeholder="Örn: Beyaz Peynir">
@@ -360,7 +360,7 @@ function openBarcodeModal(){
             </label>
           </div>
           <div class="recipe-actions" style="margin-top:12px">
-            <button type="button" class="btn sm" id="bcSaveAndAddBtn">💾 Barkodu Kaydet &amp; Mutfağa Ekle</button>
+            <button type="button" class="btn sm" id="bcSaveAndAddBtn">${uiIcon('save')} Barkodu Kaydet &amp; Mutfağa Ekle</button>
           </div>
         </div>`;
 
@@ -482,7 +482,7 @@ function openReceiptModal(){
   receiptParsedRows = [];
   const box = $('#receiptBody'); if(!box) return;
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">🧾 Market Fişi Tarama &amp; Toplu Ürün Ekleme</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('receipt')} Market Fişi Tarama &amp; Toplu Ürün Ekleme</h2>
     <p class="muted" style="margin-bottom:12px">
       Alışverişten sonra ürünleri tek tek girmek yerine fişin fotoğrafını yükleyin veya fiş metnini yapıştırın.
       <b>Gizlilik:</b> Fiş fotoğrafınız hiçbir yerde saklanmaz, yalnızca cihaz üzerinde okunur. Fişte SKT yer almadığı için sistem sahte SKT üretmez.
@@ -490,18 +490,18 @@ function openReceiptModal(){
 
     <div class="row" style="margin-bottom:12px;flex-wrap:wrap">
       <label class="btn sm" style="cursor:pointer">
-        📷 Fiş Fotoğrafı Seç / Çek
+        ${uiIcon('camera')} Fiş Fotoğrafı Seç / Çek
         <input type="file" id="rcPhotoInput" accept="image/*" capture="environment" hidden>
       </label>
-      <button type="button" class="btn ghost sm" id="rcSampleBtn">🧪 Örnek Market Fişi Yükle (Test)</button>
+      <button type="button" class="btn ghost sm" id="rcSampleBtn">${uiIcon('flask-conical')} Örnek Market Fişi Yükle (Test)</button>
     </div>
 
     <div id="rcStatus" class="muted" style="margin-bottom:8px"></div>
 
     <details style="margin-bottom:12px">
-      <summary style="cursor:pointer;font-size:13px;font-weight:700;color:var(--accent-2)">📝 Fiş metnini görmek veya elle düzenlemek için dokunun</summary>
+      <summary style="cursor:pointer;font-size:13px;font-weight:700;color:var(--accent-2)">${uiIcon('notebook-pen')} Fiş metnini görmek veya elle düzenlemek için dokunun</summary>
       <textarea id="rcRawText" rows="5" style="width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--input);font-size:13px" placeholder="Örn:&#10;DOST SUT TAM YAGLI 1L   *34,50&#10;PINAR TAZE KASAR 400G   *149,00&#10;DANA KIYMA 500G         *245,00"></textarea>
-      <button type="button" class="btn ghost sm" id="rcParseTextBtn" style="margin-top:6px">🔄 Metni Yeniden Çözümle</button>
+      <button type="button" class="btn ghost sm" id="rcParseTextBtn" style="margin-top:6px">${uiIcon('refresh-cw')} Metni Yeniden Çözümle</button>
     </details>
 
     <div id="rcTableWrap"></div>`;
@@ -513,17 +513,17 @@ function openReceiptModal(){
     receiptParsedRows = parseReceiptText(text);
     const wrap = $('#rcTableWrap');
     if(!receiptParsedRows.length){
-      wrap.innerHTML = '<div class="empty"><span class="big">🧾</span>Fişten ürün okunamadı. Fotoğrafın net olduğundan emin olun veya yukarıdaki kutudan metni kontrol edin.</div>';
+      wrap.innerHTML = '<div class="empty"><span class="big">' + uiIcon('receipt') + '</span>Fişten ürün okunamadı. Fotoğrafın net olduğundan emin olun veya yukarıdaki kutudan metni kontrol edin.</div>';
       return;
     }
 
     const lowOcr = typeof ocrConf === 'number' && ocrConf < 70;
     if(lowOcr) receiptParsedRows.forEach(r => { r.selected = false; });
     const cnt = c => receiptParsedRows.filter(r => r.confidence === c).length;
-    const CONF = { high:['✓ Güvenilir', 'st-ok'], mid:['≈ Kontrol et', 'st-batch'], low:['❓ Emin değilim', 'st-warn'] };
+    const CONF = { high:['✓ Güvenilir', 'st-ok'], mid:['≈ Kontrol et', 'st-batch'], low:[uiIcon('circle-help') + ' Emin değilim', 'st-warn'] };
     const skipped = receiptParsedRows.skipped || [];
     wrap.innerHTML = `
-      ${lowOcr ? `<div class="rc-warn">⚠️ Fotoğraf zor okundu (okuma güveni %${Math.round(ocrConf)}). Hiçbir satır işaretli gelmedi; her satırı kontrol edip seçin.</div>` : ''}
+      ${lowOcr ? `<div class="rc-warn">${uiIcon('triangle-alert')} Fotoğraf zor okundu (okuma güveni %${Math.round(ocrConf)}). Hiçbir satır işaretli gelmedi; her satırı kontrol edip seçin.</div>` : ''}
       <div class="rc-summary"><b>${receiptParsedRows.length} satır</b> · ${cnt('high')} güvenilir · ${cnt('mid')} kontrol edilmeli · ${cnt('low')} emin değilim
         <small class="muted">Emin olmadıklarım işaretsiz geldi, stoğa siz onaylayana kadar hiçbir şey eklenmez. SKT fişte yazmaz; eklemeden sonra “SKT eksik” listesinden girebilirsiniz.</small></div>
       <div class="rc-tools"><button type="button" class="chip" id="rcSelOk">Güvenilir olanları seç</button><button type="button" class="chip" id="rcSelAll">Hepsini seç</button><button type="button" class="chip" id="rcSelNone">Hiçbirini seçme</button></div>
@@ -535,18 +535,18 @@ function openReceiptModal(){
               <div class="p-title-line">
                 <input value="${esc(r.name)}" data-rcname="${i}" aria-label="Ürün adı" class="rc-name">
                 <span class="st ${CONF[r.confidence][1]}">${CONF[r.confidence][0]}</span>
-                ${r.learned ? '<span class="st st-ok">🧠 Daha önce öğrendim</span>' : ''}
-                ${r.existingInKitchen ? `<span class="st st-batch">🏠 Mutfakta var: ${esc(fmtStock(r.existingInKitchen))}</span>` : ''}
+                ${r.learned ? '<span class="st st-ok">' + uiIcon('brain') + ' Daha önce öğrendim</span>' : ''}
+                ${r.existingInKitchen ? `<span class="st st-batch">${uiIcon('house')} Mutfakta var: ${esc(fmtStock(r.existingInKitchen))}</span>` : ''}
               </div>
               <div class="p-sub">Fiş: "${esc(r.rawLine)}" ${r.price !== null ? `· ₺${r.price.toFixed(2).replace(".", ",")}` : '· fiyat okunamadı'}</div>
-              ${(() => { const u = r.price > 0 ? unitPriceOf(r.price, r.qty, r.unit, r.netWeight, r.netUnit) : null; const t = u ? priceTrend(r.name, u.per) : null; return t ? `<div class="p-sub">💰 Son kayıt: ${fmtTL(t.last.v)}/${u.per} (${fmtDay(t.last.d)}) → şimdi ${fmtTL(u.v)}/${u.per} ${trendBadge(Math.round((u.v - t.last.v) / t.last.v * 1000) / 10)}</div>` : ''; })()}
-              ${r.ocrNote ? `<div class="p-sub" style="color:var(--amber);font-weight:700">⚠️ ${esc(r.ocrNote)}</div>` : ''}
+              ${(() => { const u = r.price > 0 ? unitPriceOf(r.price, r.qty, r.unit, r.netWeight, r.netUnit) : null; const t = u ? priceTrend(r.name, u.per) : null; return t ? `<div class="p-sub">${uiIcon('wallet')} Son kayıt: ${fmtTL(t.last.v)}/${u.per} (${fmtDay(t.last.d)}) → şimdi ${fmtTL(u.v)}/${u.per} ${trendBadge(Math.round((u.v - t.last.v) / t.last.v * 1000) / 10)}</div>` : ''; })()}
+              ${r.ocrNote ? `<div class="p-sub" style="color:var(--amber);font-weight:700">${uiIcon('triangle-alert')} ${esc(r.ocrNote)}</div>` : ''}
             </div>
             <div class="p-ctl rc-ctl">
-              <select data-rcgroup="${i}" aria-label="Kategori">${allGroups().map(g => `<option value="${esc(g.id)}" ${r.group === g.id ? 'selected' : ''}>${esc(g.icon)} ${esc(g.name)}</option>`).join('')}</select>
+              <select data-rcgroup="${i}" aria-label="Kategori">${allGroups().map(g => `<option value="${esc(g.id)}" ${r.group === g.id ? 'selected' : ''}>${esc(g.name)}</option>`).join('')}</select>
               <select data-rcstorage="${i}" aria-label="Konum">
-                <option value="fridge" ${r.storage === 'fridge' ? 'selected' : ''}>❄️ Dolap</option>
-                <option value="pantry" ${r.storage === 'pantry' ? 'selected' : ''}>🫙 Kiler</option>
+                <option value="fridge" ${r.storage === 'fridge' ? 'selected' : ''}>Dolap</option>
+                <option value="pantry" ${r.storage === 'pantry' ? 'selected' : ''}>Kiler</option>
               </select>
               <input type="number" step="0.25" min="0.1" value="${r.qty}" data-rcqty="${i}" aria-label="Miktar">
               <select data-rcunit="${i}" aria-label="Birim">${['adet','kg','lt','paket','seviye'].map(u => `<option value="${u}" ${r.unit === u ? 'selected' : ''}>${u}</option>`).join('')}</select>
@@ -556,7 +556,7 @@ function openReceiptModal(){
       </div>
       ${skipped.length ? `<details class="rc-skipped"><summary>Ürün saymadığım ${skipped.length} satır (toplam, KDV, poşet, indirim…)</summary><ul>${skipped.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
       <div class="recipe-actions rc-actions" style="margin-top:14px">
-        <button type="button" class="btn" id="rcApproveAllBtn">✅ Seçili Ürünleri Mutfağa Ekle</button>
+        <button type="button" class="btn" id="rcApproveAllBtn">${uiIcon('circle-check')} Seçili Ürünleri Mutfağa Ekle</button>
         <button type="button" class="btn ghost sm" id="rcCancelBtn">Vazgeç</button>
       </div>`;
 
@@ -637,10 +637,10 @@ function openReceiptModal(){
     const st = $('#rcStatus');
     const txt = await extractTextFromImageFile(file, msg => { st.textContent = msg; });
     if(txt && txt.trim()){
-      st.textContent = '✅ Fiş okundu. Lütfen aşağıdaki listeyi kontrol edip onaylayın.';
+      st.textContent = 'Fiş okundu. Lütfen aşağıdaki listeyi kontrol edip onaylayın.';
       renderParsedTable(txt, window.rcOcrConf);
     }else{
-      st.textContent = '⚠️ Otomatik OCR metin çıkaramadı (İnternet kapalı olabilir veya görüntü bulanık). Fiş satırlarını kutuya yazıp çözümleyebilirsiniz.';
+      st.textContent = 'Otomatik OCR metin çıkaramadı (İnternet kapalı olabilir veya görüntü bulanık). Fiş satırlarını kutuya yazıp çözümleyebilirsiniz.';
     }
   };
 }
@@ -706,14 +706,14 @@ function parseExpiryDateFromText(text){
 function openExpiryScannerModal(targetInputId = 'pExpDate'){
   const box = $('#expScanBody'); if(!box) return;
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">📅 Ambalajdan SKT / TETT Tarihi Okuma</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('calendar')} Ambalajdan SKT / TETT Tarihi Okuma</h2>
     <p class="muted" style="margin-bottom:12px">
       Ambalaj üzerindeki Son Kullanma Tarihinin fotoğrafını çekin veya üzerindeki tarih metnini okutun.
       <b>Kural:</b> Kamera tarihi net okuyamazsa sistem tahmini tarih uydurmaz; okunan tarih her zaman onayınıza sunulur.
     </p>
     <div class="row" style="margin-bottom:12px">
       <label class="btn sm" style="cursor:pointer">
-        📷 Ambalaj Tarih Fotoğrafı Çek
+        ${uiIcon('camera')} Ambalaj Tarih Fotoğrafı Çek
         <input type="file" id="expPhotoInp" accept="image/*" capture="environment" hidden>
       </label>
     </div>
@@ -733,7 +733,7 @@ function openExpiryScannerModal(targetInputId = 'pExpDate'){
     const cBox = $('#expConfirmBox');
     if(!cands.length){
       cBox.innerHTML = `<div class="card pad" style="background:var(--soft);color:var(--danger)">
-        ⚠️ Tarih okunamadı. Sistem tahmini tarih oluşturmaz. Tarihi takvimden kendiniz seçin veya daha net/yakın bir fotoğraf çekin.
+        ${uiIcon('triangle-alert')} Tarih okunamadı. Sistem tahmini tarih oluşturmaz. Tarihi takvimden kendiniz seçin veya daha net/yakın bir fotoğraf çekin.
       </div>`;
       return;
     }
@@ -749,7 +749,7 @@ function openExpiryScannerModal(targetInputId = 'pExpDate'){
           </label>`).join('')}
         <small class="muted">Hiçbir tarih sizin seçip onaylamadan forma yazılmaz.</small>
         <div class="recipe-actions" style="margin-top:10px">
-          <button type="button" class="btn sm" id="expApproveBtn">✅ Seçileni Onayla ve Kullan</button>
+          <button type="button" class="btn sm" id="expApproveBtn">${uiIcon('circle-check')} Seçileni Onayla ve Kullan</button>
           <button type="button" class="btn ghost sm" id="expCancelBtn">Vazgeç</button>
         </div>
       </div>`;

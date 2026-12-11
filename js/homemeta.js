@@ -1,11 +1,13 @@
 /* v22 F3: ev kategorisi (group) ve konum (locId) yardımcıları + "Kategori & Konumlar" yönetimi.
  * Veri: ürünün group/locId alanları ve homeMeta (kullanıcı kategorileri/konumları). Yerleşikler DNVCore'dadır, silinemez. */
-const LOC_EMOJI = { fridge:'❄️', pantry:'🫙' };
+/* Hazır kategorilerde simge çizilir; kullanıcının kendi eklediği kategoride kendi yazdığı simge kalır */
+const GROUP_ICON = { mutfak:'utensils', temizlik:'spray-can', banyo:'bath', kisisel:'hand-heart', evcil:'paw-print', diger:'package' };
+const groupIcon = g => GROUP_ICON[g.id] ? uiIcon(GROUP_ICON[g.id]) : (g.icon && g.icon !== '📦' ? esc(g.icon) : uiIcon('package'));
 const allGroups = () => DNVCore.BUILTIN_GROUPS.concat(homeMeta.groups);
 const allLocs = () => DNVCore.BUILTIN_LOCS.concat(homeMeta.locations);
 const groupOf = p => (p && p.group) || 'mutfak';
 const groupInfo = id => allGroups().find(g => g.id === id) || { id, name: id === 'mutfak' ? 'Mutfak' : 'Diğer', icon: '📦' };
-const locLabel = id => { const l = allLocs().find(x => x.id === id); return l ? (LOC_EMOJI[l.id] || '📍') + ' ' + l.name : '📍 ' + (id || ''); };
+const locLabel = id => { const l = allLocs().find(x => x.id === id); return l ? l.name : (id || ''); };
 const isFoodItem = p => groupOf(p) === 'mutfak';
 /* Tarif eşleşmesi yalnızca mutfak ürünlerini görür (temizlik ürünü "tuz" gibi eşleşmesin) */
 const fridgeNames = list => list.filter(p => p.qty > 0 && isFoodItem(p)).map(p => p.name);
@@ -32,7 +34,7 @@ function fillGroupLocSelects(){
   const gs = $('#pGroup');
   if(gs){
     const cur = gs.value || 'auto';
-    gs.innerHTML = '<option value="auto">🔎 Kategori: Otomatik</option>' + allGroups().map(g => `<option value="${esc(g.id)}">${esc(g.icon)} ${esc(g.name)}</option>`).join('');
+    gs.innerHTML = '<option value="auto">Kategori: Otomatik</option>' + allGroups().map(g => `<option value="${esc(g.id)}">${esc(g.name)}</option>`).join('');
     gs.value = [...gs.options].some(o => o.value === cur) ? cur : 'auto';
   }
   const ls = $('#pStorage');
@@ -46,25 +48,25 @@ function renderGroupTabs(){
   const box = $('#groupTabs'); if(!box) return;
   const counts = {}; pantry.forEach(p => { const g = groupOf(p); counts[g] = (counts[g] || 0) + 1; });
   if(groupTab !== 'all' && !allGroups().some(g => g.id === groupTab)) groupTab = 'all';
-  const tabs = [{ id: 'all', icon: '🏠', name: 'Tüm Ürünler', n: pantry.length }]
-    .concat(allGroups().filter(g => counts[g.id] || g.id === 'mutfak' || homeMeta.groups.some(u => u.id === g.id)).map(g => ({ id: g.id, icon: g.icon, name: g.name, n: counts[g.id] || 0 })));
-  box.innerHTML = tabs.map(t => `<button type="button" class="chip ${groupTab === t.id ? 'on' : ''}" data-gtab="${esc(t.id)}">${esc(t.icon)} ${esc(t.name)} <small>${t.n}</small></button>`).join('')
-    + (typeof missingExpiryRows === 'function' && missingExpiryRows().length ? `<button type="button" class="chip" id="bulkExpBtn">📅 SKT eksik <small>${missingExpiryRows().length}</small></button>` : '')
-    + '<button type="button" class="chip" id="metaBtn" title="Kategori ve konumları düzenle">⚙️ Kategori &amp; Konumlar</button>';
+  const tabs = [{ id: 'all', ico: uiIcon('house'), name: 'Tüm Ürünler', n: pantry.length }]
+    .concat(allGroups().filter(g => counts[g.id] || g.id === 'mutfak' || homeMeta.groups.some(u => u.id === g.id)).map(g => ({ id: g.id, ico: groupIcon(g), name: g.name, n: counts[g.id] || 0 })));
+  box.innerHTML = tabs.map(t => `<button type="button" class="chip ${groupTab === t.id ? 'on' : ''}" data-gtab="${esc(t.id)}">${t.ico} ${esc(t.name)} <small>${t.n}</small></button>`).join('')
+    + (typeof missingExpiryRows === 'function' && missingExpiryRows().length ? `<button type="button" class="chip" id="bulkExpBtn">${uiIcon('calendar')} SKT eksik <small>${missingExpiryRows().length}</small></button>` : '')
+    + '<button type="button" class="chip" id="metaBtn" title="Kategori ve konumları düzenle">' + uiIcon('settings') + ' Kategori &amp; Konumlar</button>';
 }
 
 /* ---------- Yönetim penceresi ---------- */
 function openMetaModal(){
   const row = (kind, o, locked) => `<div class="meta-row" data-kind="${kind}" data-id="${esc(o.id)}">
-      ${kind === 'g' ? `<span class="meta-ico">${esc(o.icon)}</span>` : '<span class="meta-ico">📍</span>'}
+      ${kind === 'g' ? `<span class="meta-ico">${groupIcon(o)}</span>` : `<span class="meta-ico">${uiIcon('map-pin')}</span>`}
       <input value="${esc(o.name)}" maxlength="40" aria-label="Ad" ${locked ? 'disabled' : `data-mname="${esc(o.id)}"`}>
       ${locked ? '<span class="muted">yerleşik</span>' : `<button type="button" class="btn danger sm" data-mdel="${esc(o.id)}" data-mkind="${kind}">Sil</button>`}</div>`;
   $('#metaBody').innerHTML = `
-    <h2>⚙️ Kategoriler &amp; Konumlar</h2>
+    <h2>${uiIcon('settings')} Kategoriler &amp; Konumlar</h2>
     <p class="muted">Yerleşik olanlar silinemez. Sildiğin kategorideki ürünler "Diğer"e, konumdaki ürünler Kiler/Buzdolabı'na taşınır; hiçbir ürün silinmez.</p>
     <h3 class="meta-h">Kategoriler</h3>
     ${DNVCore.BUILTIN_GROUPS.map(g => row('g', g, true)).join('')}${homeMeta.groups.map(g => row('g', g, false)).join('')}
-    <div class="add-row"><input id="mgName" maxlength="40" placeholder="Yeni kategori (örn. Garaj)"><input id="mgIcon" maxlength="2" placeholder="📦" style="max-width:70px" aria-label="Simge"><button type="button" class="btn sm" id="mgAdd">Ekle</button></div>
+    <div class="add-row"><input id="mgName" maxlength="40" placeholder="Yeni kategori (örn. Garaj)"><input id="mgIcon" maxlength="2" placeholder="Simge" style="max-width:70px" aria-label="Simge (isteğe bağlı)"><button type="button" class="btn sm" id="mgAdd">Ekle</button></div>
     <h3 class="meta-h">Konumlar</h3>
     ${DNVCore.BUILTIN_LOCS.map(l => row('l', l, true)).join('')}${homeMeta.locations.map(l => row('l', l, false)).join('')}
     <div class="add-row"><input id="mlName" maxlength="40" placeholder="Yeni konum (örn. Üst dolap)"><button type="button" class="btn sm" id="mlAdd">Ekle</button></div>`;
@@ -87,7 +89,7 @@ function initHomeMeta(){
       const name = $('#mgName').value.trim(); if(!name) return;
       if(homeMeta.groups.length >= 30){ toast('En fazla 30 özel kategori eklenebilir.'); return; }
       if(allGroups().some(g => DNVCore.normKey(g.name) === DNVCore.normKey(name))){ toast('Bu adla bir kategori var.'); return; }
-      homeMeta.groups.push({ id: 'c-' + uid(), name: name.slice(0, 40), icon: ($('#mgIcon').value.trim() || '📦').slice(0, 8) });
+      homeMeta.groups.push({ id: 'c-' + uid(), name: name.slice(0, 40), icon: $('#mgIcon').value.trim().slice(0, 8) });
       afterMetaChange(); return;
     }
     if(t.id === 'mlAdd'){

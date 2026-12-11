@@ -97,7 +97,7 @@ function onlineCard(r, i){
     ${r.thumb ? `<img src="${esc(r.thumb)}/preview" alt="" loading="lazy" style="width:100%;height:110px;object-fit:cover;border-radius:10px">` : ''}
     <div><b>${esc(f.name)}</b><br><small>${esc(r.site)} · ${r.lang === 'tr' ? 'Türkçe' : 'İngilizce'} · ${f.ingredients.length} malzeme · ${f.steps.length} adım</small></div>
     <div class="row">
-      <button type="button" class="btn sm" data-oadd="${i}">➕ Kontrol et ve ekle</button>
+      <button type="button" class="btn sm" data-oadd="${i}">${uiIcon('plus')} Kontrol et ve ekle</button>
       ${r.url ? `<a class="btn ghost sm" href="${esc(r.url)}" target="_blank" rel="noopener">Kaynak</a>` : ''}
     </div></div>`;
 }
