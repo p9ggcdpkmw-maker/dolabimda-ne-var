@@ -25,14 +25,8 @@
           .filter(c => !c.m.noIng && c.use.length && c.m.missing.length <= 2).sort((a, b) => b.use.length - a.use.length || a.m.missing.length - b.m.missing.length).slice(0, 6);
       }catch(_){ cookNow = []; }
     }
-    const catName = c => c.startsWith('g:') ? groupInfo(c.slice(2)).name : c;
-    const catIcon = c => c.startsWith('g:') ? groupIcon(groupInfo(c.slice(2))) : pantryIcon(c);
     const stat = (n, l, go) => `<button type="button" class="hv-stat" data-go="${go}"><b>${n}</b><span>${l}</span></button>`;
-    const catTiles = Object.keys(counts).map(c => `
-      <button type="button" class="hv-cat" data-cat="${esc(c)}" data-go-cat="${esc(c)}">
-        <span class="p-tile lg" data-cat="${esc(c.startsWith('g:') ? 'Diğer' : c)}" aria-hidden="true">${esc(catIcon(c))}</span>
-        <b>${esc(catName(c))}</b><span class="hv-count">${counts[c]}</span>
-      </button>`).join('');
+    const catTiles = Object.keys(counts).map(c => homeCatTileHtml(c, counts[c])).join('');
     // 7 günlük SKT şeridi: her gün için o gün biten parti sayısı (gerçek parti tarihlerinden)
     const dayOff = d => { const st = expiryStatus(d); return st.days; };
     const perDay = {}; let overdue = 0;

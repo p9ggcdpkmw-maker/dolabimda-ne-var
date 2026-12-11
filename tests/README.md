@@ -14,6 +14,7 @@ Gereksinimler: node 20+, python3, `wrangler` (`WRANGLER=/yol/wrangler` ya da oto
 | `e2e/legacy.e2e.js` | v20 `localStorage` verisi (sahte jetonlu yerel hesap, stok, liste, menü) kayıpsız açılıyor ve hesaba aktarılıyor | Playwright |
 | `e2e/logic.e2e.js` | 311 tarif/Fit filtresi, birim çevirme, SKT'li parti ve FEFO, pişirme düşümü, alışveriş listesi, fiş ayrıştırma + toplu ekleme, SKT aday çözümleme, **barkod: gerçek Open Food Facts v3 çağrısı** (bulundu/404/önbellek/hata) | Playwright (+ internet) |
 | `contrast.test.js` | **Tasarım kontrastı**: `css/tokens.css` okunur, açık ve koyu temada tüm yazı/zemin çiftleri WCAG AA (≥ 4.5:1) mı ölçülür; açık tema varsayılan | node:test |
+| `icons.test.js` | **Simgeler**: simge HTML'i `esc()`, `toast()` ya da `textContent` ile yazı olarak basılmıyor mu, koddaki her `uiIcon('ad')` tanımlı mı, Özet kategori kutuları simgeyi SVG olarak mı çiziyor | node:test |
 | `e2e/shell.e2e.js` | **v22 kabuk**: 390 px alt sabit gezinme, 1280 px yan çubuk, 6 görünümde 390/768/1280 yatay taşma yok, dokunma hedefi ≥ 44 px, Tarifler grubu, Tara sayfası mevcut tarama düğmelerini tetikler, gezinme veriyi değiştirmez, açık tema varsayılan | Playwright |
 | `e2e/pwa.e2e.js` | Service Worker: önbellek adı/sürümü, eski önbellek temizliği, eksiksiz önyükleme, **sunucu kapatılarak çevrimdışı açılış**, çevrimdışı stok değişikliği kalıcılığı, eski JS sunulmaması | Playwright |
 | `e2e/ocr.e2e.js` | **Gerçek OCR** (Tesseract.js): canvas'ta çizilmiş fiş ve SKT görüntüsü → metin → ayrıştırma | Playwright (+ internet, ~10–30 sn) |

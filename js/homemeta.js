@@ -9,6 +9,17 @@ const groupOf = p => (p && p.group) || 'mutfak';
 const groupInfo = id => allGroups().find(g => g.id === id) || { id, name: id === 'mutfak' ? 'Mutfak' : 'Diğer', icon: '📦' };
 const locLabel = id => { const l = allLocs().find(x => x.id === id); return l ? l.name : (id || ''); };
 const isFoodItem = p => groupOf(p) === 'mutfak';
+/* Özet ekranındaki kategori kutusu. Simge HTML olarak girer; esc() ile sarılmamalı (yoksa SVG kodu yazı olarak görünür). */
+function homeCatTileHtml(c, n){
+  const isGroup = c.startsWith('g:');
+  const name = isGroup ? groupInfo(c.slice(2)).name : c;
+  const icon = isGroup ? groupIcon(groupInfo(c.slice(2))) : pantryIcon(c);
+  return `
+      <button type="button" class="hv-cat" data-cat="${esc(c)}" data-go-cat="${esc(c)}">
+        <span class="p-tile lg" data-cat="${esc(isGroup ? 'Diğer' : c)}" aria-hidden="true">${icon}</span>
+        <b>${esc(name)}</b><span class="hv-count">${n}</span>
+      </button>`;
+}
 /* Tarif eşleşmesi yalnızca mutfak ürünlerini görür (temizlik ürünü "tuz" gibi eşleşmesin) */
 const fridgeNames = list => list.filter(p => p.qty > 0 && isFoodItem(p)).map(p => p.name);
 
