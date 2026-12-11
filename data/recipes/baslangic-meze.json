@@ -42,7 +42,10 @@
    "Tahin, limon ve sarımsağı ekleyin.",
    "Zeytinyağı ile servis edin."
   ],
-  "tip": "Nohut haşlama suyu püreyi yumuşatır."
+  "tip": "Nohut haşlama suyu püreyi yumuşatır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lebanon%2C_Baalbek%2C_Lebanese_Hummus.jpg/500px-Lebanon%2C_Baalbek%2C_Lebanese_Hummus.jpg",
+  "photoCredit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Lebanese_Hummus.jpg"
  },
  {
   "id": "haydari",
@@ -82,7 +85,10 @@
    "Yoğurt, sarımsak ve dereotunu ekleyip karıştırın.",
    "Tuzunu ayarlayıp 15 dakika buzdolabında dinlendirin."
   ],
-  "tip": "Süzme yoğurt kullanın."
+  "tip": "Süzme yoğurt kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ezme_and_Haydari.jpg/500px-Ezme_and_Haydari.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ezme_and_Haydari.jpg"
  },
  {
   "id": "cacik",
@@ -127,7 +133,10 @@
    "Yoğurt ve sarımsakla karıştırın.",
    "Nane ve zeytinyağı ile servis edin."
   ],
-  "tip": "Salatalığın suyunu sıkın."
+  "tip": "Salatalığın suyunu sıkın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cacik-1.jpg/500px-Cacik-1.jpg",
+  "photoCredit": "Rainer Zenz · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg"
  },
  {
   "id": "babaganus",
@@ -172,7 +181,10 @@
    "Ezin, tahin ve sarımsak ekleyin.",
    "Limon ve zeytinyağı ile servis edin."
   ],
-  "tip": "Közlenmiş patlıcan suyunu iyi süzün."
+  "tip": "Közlenmiş patlıcan suyunu iyi süzün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Baba_ghanoush_food.jpg/500px-Baba_ghanoush_food.jpg",
+  "photoCredit": "CNEcija12345 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Baba_ghanoush_food.jpg"
  },
  {
   "id": "acili-ezme",
@@ -221,7 +233,10 @@
    "Nar ekşisi ve baharat ekleyin.",
    "Dinlendirip servis edin."
   ],
-  "tip": "Malzemeyi robotta fazla ezmeyin."
+  "tip": "Malzemeyi robotta fazla ezmeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ac%C4%B1l%C4%B1_Ezme.jpg/500px-Ac%C4%B1l%C4%B1_Ezme.jpg",
+  "photoCredit": "Garrett Ziegler · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ac%C4%B1l%C4%B1_Ezme.jpg"
  },
  {
   "id": "atom",
@@ -346,7 +361,10 @@
    "Tuz, kimyon ve pul biberle tatlandırın.",
    "Zeytinyağı gezdirerek servis edin."
   ],
-  "tip": "Soğuk servis edilebilir."
+  "tip": "Soğuk servis edilebilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tanoreen_muhammara.jpg/500px-Tanoreen_muhammara.jpg",
+  "photoCredit": "Krista · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tanoreen_muhammara.jpg"
  },
  {
   "id": "fava",
@@ -439,7 +457,10 @@
    "Yumurta, un, peynir ve dereotu ekleyin.",
    "Kaşıkla yağda kızartın."
   ],
-  "tip": "Kabağın suyunu iyice sıkın."
+  "tip": "Kabağın suyunu iyice sıkın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Turkish_fritters.jpg/500px-Turkish_fritters.jpg",
+  "photoCredit": "Christian Kadluba from Vienna, Austria · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_fritters.jpg"
  },
  {
   "id": "sogan-halkasi",
@@ -482,7 +503,10 @@
    "Un, yumurta ve galeta ununa bulayın.",
    "Kızgın yağda kızartın."
   ],
-  "tip": "Kızartmadan önce dondurucuda dinlendirin."
+  "tip": "Kızartmadan önce dondurucuda dinlendirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flickr_pancakejess_677476794--Onion_rings.jpg/500px-Flickr_pancakejess_677476794--Onion_rings.jpg",
+  "photoCredit": "Jess Sawrey from Los Angeles, California, USA · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Flickr_pancakejess_677476794--Onion_rings.jpg"
  },
  {
   "id": "midye-dolma",
@@ -530,7 +554,10 @@
    "Midyeleri doldurup dizin.",
    "Su ile buharda pişirin."
   ],
-  "tip": "Midyeleri taze alın."
+  "tip": "Midyeleri taze alın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Midye_dolma_%286%29.JPG/500px-Midye_dolma_%286%29.JPG",
+  "photoCredit": "Fenerli1978 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Midye_dolma_(6).JPG"
  },
  {
   "id": "cig-kofte",
@@ -580,7 +607,10 @@
    "İsot ve baharatları ekleyip 30 dakika yoğurun.",
    "Yeşillikle servis edin."
   ],
-  "tip": "Ne kadar yoğurulursa o kadar lezzetli olur."
+  "tip": "Ne kadar yoğurulursa o kadar lezzetli olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%C3%87i%C4%9F_k%C3%B6fte_in_Fatih.jpg/500px-%C3%87i%C4%9F_k%C3%B6fte_in_Fatih.jpg",
+  "photoCredit": "Kadı · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87i%C4%9F_k%C3%B6fte_in_Fatih.jpg"
  },
  {
   "id": "mercimek-koftesi",
@@ -633,7 +663,10 @@
    "Yeşillikleri ve baharatları ekleyip yoğurun.",
    "Köfte şekli verin, marul ve limonla servis edin."
   ],
-  "tip": "Ellerinizi ıslatarak şekil verin."
+  "tip": "Ellerinizi ıslatarak şekil verin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Izmir_mercimek_k%C3%B6ftesi.jpg/500px-Izmir_mercimek_k%C3%B6ftesi.jpg",
+  "photoCredit": "Samizambak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Izmir_mercimek_k%C3%B6ftesi.jpg"
  },
  {
   "id": "patates-ezmesi",

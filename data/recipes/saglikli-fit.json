@@ -200,7 +200,10 @@
       "Haşlanmış bulgur, mısır, doğranmış marul ve domatesle kaseleri hazırlayın.",
       "Üzerine sıcak kıymayı ve 1 kaşık süzme/ev yoğurdunu ekleyip servis edin."
     ],
-    "tip": "Tahmini besin değeri: Porsiyon başı ~32g protein, 420 kcal."
+    "tip": "Tahmini besin değeri: Porsiyon başı ~32g protein, 420 kcal.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Steak_burrito_bowl_at_La_Casa_Restaurant_in_Sonoma%2C_California_-_Sarah_Stierch_03.jpg/500px-Steak_burrito_bowl_at_La_Casa_Restaurant_in_Sonoma%2C_California_-_Sarah_Stierch_03.jpg",
+    "photoCredit": "Missvain · CC BY 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Steak_burrito_bowl_at_La_Casa_Restaurant_in_Sonoma,_California_-_Sarah_Stierch_03.jpg"
   },
   {
     "id": "yesil-mercimekli-fit-salata",
@@ -535,7 +538,10 @@
       "Ayrı tavada soğan, zencefil ve domates püresini pişirip sos yapın.",
       "Tavukları sosa ekleyip 10 dakika kısık ateşte özdeşleştirin."
     ],
-    "tip": "Krema yerine süzme yoğurt kullanarak kalorisini düşürüp proteinini artırabilirsiniz."
+    "tip": "Krema yerine süzme yoğurt kullanarak kalorisini düşürüp proteinini artırabilirsiniz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Chicken_Tikka_Masala_%40_Indian%27s_Food_%40_Annecy_%2838894403364%29.jpg/500px-Chicken_Tikka_Masala_%40_Indian%27s_Food_%40_Annecy_%2838894403364%29.jpg",
+    "photoCredit": "Guilhem Vellut from Annecy, France · CC BY 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Chicken_Tikka_Masala_@_Indian%27s_Food_@_Annecy_(38894403364).jpg"
   },
   {
     "id": "chana-masala-nohut",
@@ -585,7 +591,10 @@
       "Rendelenmiş domatesleri ekleyip koyulaşana kadar pişirin.",
       "Haşlanmış nohutları ve yarım bardak sıcak suyu ekleyip 15 dakika kaynatın."
     ],
-    "tip": "Üzerine taze kişniş veya maydanoz ve limon sıkarak servis edin."
+    "tip": "Üzerine taze kişniş veya maydanoz ve limon sıkarak servis edin.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chole_Masala_India.jpg/500px-Chole_Masala_India.jpg",
+    "photoCredit": "Divya Kudua · CC BY 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Chole_Masala_India.jpg"
   },
   {
     "id": "teriyaki-soslu-tavuk",
@@ -633,7 +642,10 @@
       "İnce doğranmış havuç ve küçük brokoli çiçeklerini ekleyip 5 dakika diri kalacak şekilde kavurun.",
       "Soya sosu, sarımsak ve 1 tatlı kaşığı bal karışımını döküp 2 dakika karamelize edin."
     ],
-    "tip": "Az tuzlu soya sosu kullanırsanız ayrıca tuz eklemenize gerek kalmaz."
+    "tip": "Az tuzlu soya sosu kullanırsanız ayrıca tuz eklemenize gerek kalmaz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicken_stir_fry_with_asparagus_and_carrots_%284924060833%29.jpg/500px-Chicken_stir_fry_with_asparagus_and_carrots_%284924060833%29.jpg",
+    "photoCredit": "jeffreyw · CC BY 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Chicken_stir_fry_with_asparagus_and_carrots_(4924060833).jpg"
   },
   {
     "id": "ratatouille-fransiz",
@@ -688,7 +700,10 @@
       "Patlıcan, kabak ve domatesleri ince yuvarlak halkalar halinde doğrayıp sırayla yan yana dizin.",
       "Üzerine zeytinyağı ve kekik gezdirip 190 derece fırında 35 dakika pişirin."
     ],
-    "tip": "Çok düşük kalorili ve görsel olarak sofranın yıldızı olan bir Fransız klasiğidir."
+    "tip": "Çok düşük kalorili ve görsel olarak sofranın yıldızı olan bir Fransız klasiğidir.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Espadon_Ratatouille.JPG/500px-Espadon_Ratatouille.JPG",
+    "photoCredit": "Arnaud 25 · CC BY-SA 3.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Espadon_Ratatouille.JPG"
   },
   {
     "id": "tavuklu-fajita-fit",
@@ -736,7 +751,10 @@
       "Önce tavukları yüksek ateşte kızartıp kenara alın, aynı tavada soğan ve biberleri hafif diri kalacak şekilde soteleyin.",
       "Tavukları tekrar ekleyip limon suyu ve kimyonla 1 dakika çevirip servis edin."
     ],
-    "tip": "Lavaşsız tüketildiğinde tamamen glutensiz ve düşük karbonhidratlı bir öğündür."
+    "tip": "Lavaşsız tüketildiğinde tamamen glutensiz ve düşük karbonhidratlı bir öğündür.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Chicken_fajitas.jpg/500px-Chicken_fajitas.jpg",
+    "photoCredit": "jeffreyw · CC BY 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Chicken_fajitas.jpg"
   },
   {
     "id": "italyan-minestrone-corbasi",
@@ -789,7 +807,10 @@
       "Rendelenmiş domates, sıcak su ve haşlanmış kuru fasulyeyi ekleyip 15 dakika kaynatın.",
       "Yarım bardak küçük makarna ekleyip 8 dakika daha pişirin."
     ],
-    "tip": "Bol lifli ve doyurucu olduğu için tek başına hafif bir akşam yemeği yerine geçer."
+    "tip": "Bol lifli ve doyurucu olduğu için tek başına hafif bir akşam yemeği yerine geçer.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Italian_minestrone_soup.jpg/500px-Italian_minestrone_soup.jpg",
+    "photoCredit": "Katelikesbees · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Italian_minestrone_soup.jpg"
   },
   {
     "id": "firinda-kabak-spagetti-bolonez",
@@ -839,7 +860,10 @@
       "Kabakları ince uzun şeritler halinde doğrayıp tavada sadece 3 dakika soteleyin.",
       "Kabak şeritlerinin üzerine sıcak kıymalı bolonez sosu dökerek servis edin."
     ],
-    "tip": "Makarna yerine kabak kullanarak porsiyon başı ~250 kalori tasarruf edersiniz."
+    "tip": "Makarna yerine kabak kullanarak porsiyon başı ~250 kalori tasarruf edersiniz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Zucchini_Zoodles.jpg/500px-Zucchini_Zoodles.jpg",
+    "photoCredit": "Wellness Wildflower · CC BY 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Zucchini_Zoodles.jpg"
   },
   {
     "id": "firinda-sebze-koftesi-fit",
@@ -933,7 +957,10 @@
       "Levrekleri zeytinyağı ve limonla yağlayıp 200 derece fırında veya ızgarada 18 dakika pişirin.",
       "Yanında bol roka, kırmızı soğan halkaları ve limonla servis edin."
     ],
-    "tip": "Porsiyon başı ~36g saf protein ve sadece 320 kcal."
+    "tip": "Porsiyon başı ~36g saf protein ve sadece 320 kcal.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/GOC_Wheathampstead_Xmas_2013_061_Grilled_sea_bass_%2811476849023%29.jpg/500px-GOC_Wheathampstead_Xmas_2013_061_Grilled_sea_bass_%2811476849023%29.jpg",
+    "photoCredit": "Peter O'Connor aka anemoneprojectors · CC BY-SA 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:GOC_Wheathampstead_Xmas_2013_061_Grilled_sea_bass_(11476849023).jpg"
   },
   {
     "id": "firinda-cipura-sebzeli",
@@ -1269,7 +1296,10 @@
       "Doğranmış brokoli, patates, havuç ve soğanı üzerini geçecek sıcak suyla 18 dakika haşlayın.",
       "Blenderdan geçirip 1 bardak süt ve zeytinyağı ekleyerek 2 dakika daha kaynatın."
     ],
-    "tip": "Ağır krema yerine süt ve 1 küçük patates kullanarak ipeksi kıvam elde edilir."
+    "tip": "Ağır krema yerine süt ve 1 küçük patates kullanarak ipeksi kıvam elde edilir.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Broccoli_cheddar_soup_and_grilled_cheese_sandwich.jpg/500px-Broccoli_cheddar_soup_and_grilled_cheese_sandwich.jpg",
+    "photoCredit": "Photos of Japan · CC0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Broccoli_cheddar_soup_and_grilled_cheese_sandwich.jpg"
   },
   {
     "id": "kabak-detoks-corbasi",

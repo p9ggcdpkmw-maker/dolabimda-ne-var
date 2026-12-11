@@ -52,7 +52,10 @@
    "Blenderdan geçirip tuz ekleyin.",
    "Limon sıkarak servis edin."
   ],
-  "tip": "Mercimeği iyice yıkayın ve köpüğünü alın."
+  "tip": "Mercimeği iyice yıkayın ve köpüğünü alın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mercimek_%C3%A7orbasi.jpg/500px-Mercimek_%C3%A7orbasi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbasi.jpg"
  },
  {
   "id": "ezogelin-corbasi",
@@ -105,7 +108,10 @@
    "Sıcak su ekleyip 30 dakika pişirin.",
    "Tuz ve nane ekleyip 5 dakika daha kaynatın."
   ],
-  "tip": "Nane ve pul biberi yağda yakıp üzerine gezdirin."
+  "tip": "Nane ve pul biberi yağda yakıp üzerine gezdirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20230430_Ezogelin_%C3%A7orbas%C4%B1.jpg/500px-20230430_Ezogelin_%C3%A7orbas%C4%B1.jpg",
+  "photoCredit": "Basak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:20230430_Ezogelin_%C3%A7orbas%C4%B1.jpg"
  },
  {
   "id": "yayla-corbasi",
@@ -153,7 +159,10 @@
    "Karışımı pirincin üzerine yavaşça ekleyip karıştırarak 10 dakika pişirin.",
    "Tereyağında nane yakıp üzerine ekleyin."
   ],
-  "tip": "Karışımı soğuk eklemeyin; çorba kesilir."
+  "tip": "Karışımı soğuk eklemeyin; çorba kesilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yayla_%C3%A7orbas%C4%B1_of_Turkey.jpg/500px-Yayla_%C3%A7orbas%C4%B1_of_Turkey.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Yayla_%C3%A7orbas%C4%B1_of_Turkey.jpg"
  },
  {
   "id": "domates-corbasi",
@@ -198,7 +207,10 @@
    "Blenderdan geçirip tuzlayın.",
    "Rendelenmiş kaşarla servis edin."
   ],
-  "tip": "Domatesin kabuklarını soymak çorbayı daha pürüzsüz yapar."
+  "tip": "Domatesin kabuklarını soymak çorbayı daha pürüzsüz yapar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/TOMATO_SOUP.JPG/500px-TOMATO_SOUP.JPG",
+  "photoCredit": "Mkr.lines · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:TOMATO_SOUP.JPG"
  },
  {
   "id": "tarhana-corbasi",
@@ -380,7 +392,10 @@
    "Sıcak su ekleyip sebzeler yumuşayana kadar pişirin.",
    "İsteğe göre blenderdan geçirin."
   ],
-  "tip": "Mevsim sebzeleriyle çeşitlendirebilirsiniz."
+  "tip": "Mevsim sebzeleriyle çeşitlendirebilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vegetable_soup_7.jpg/500px-Vegetable_soup_7.jpg",
+  "photoCredit": "Gannu03 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Vegetable_soup_7.jpg"
  },
  {
   "id": "kremali-mantar-corbasi",
@@ -428,7 +443,10 @@
    "Süt ve suyu ekleyip 10 dakika pişirin.",
    "Blenderdan geçirip krema ekleyin."
   ],
-  "tip": "Birkaç mantarı ayırıp süs olarak soteleyin."
+  "tip": "Birkaç mantarı ayırıp süs olarak soteleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mushroom_soup_at_S%C3%A4vel.jpg/500px-Mushroom_soup_at_S%C3%A4vel.jpg",
+  "photoCredit": "JIP · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mushroom_soup_at_S%C3%A4vel.jpg"
  },
  {
   "id": "kabak-corbasi",
@@ -517,7 +535,10 @@
    "Su ekleyip balkabağı yumuşayana kadar pişirin.",
    "Blenderdan geçirip krema ile servis edin."
   ],
-  "tip": "Üzerine kavrulmuş kabak çekirdeği yakışır."
+  "tip": "Üzerine kavrulmuş kabak çekirdeği yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cremas_de_calabaza-2.jpg/500px-Cremas_de_calabaza-2.jpg",
+  "photoCredit": "Cremas_de_calabaza.jpg: Boca Dorada derivative work: Itzuvit · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Cremas_de_calabaza-2.jpg"
  },
  {
   "id": "brokoli-corbasi",
@@ -560,7 +581,10 @@
    "Brokoli ve patatesi ekleyip su ile pişirin.",
    "Süt ekleyip blenderdan geçirin."
   ],
-  "tip": "Brokoliyi fazla pişirmeyin; rengi solar."
+  "tip": "Brokoliyi fazla pişirmeyin; rengi solar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Broccoli_Soup.JPG/500px-Broccoli_Soup.JPG",
+  "photoCredit": "ParentingPatch · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Broccoli_Soup.JPG"
  },
  {
   "id": "iskembe-corbasi",
@@ -606,7 +630,10 @@
    "Yumurta sarısı ve limonlu terbiyeyi ilave edin.",
    "Sirkeli sarımsakla servis edin."
   ],
-  "tip": "Haşlama suyunun köpüğünü sürekli alın."
+  "tip": "Haşlama suyunun köpüğünü sürekli alın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tripe_soup_and_mezes_from_Turkey.jpg/500px-Tripe_soup_and_mezes_from_Turkey.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tripe_soup_and_mezes_from_Turkey.jpg"
  },
  {
   "id": "kelle-paca-corbasi",
@@ -726,7 +753,10 @@
    "Mısır ve süt ekleyip 10 dakika pişirin.",
    "Blenderdan yarı yarıya geçirip tuzlayın."
   ],
-  "tip": "Bir kısım mısır tanesi kalması dokusunu güzelleştirir."
+  "tip": "Bir kısım mısır tanesi kalması dokusunu güzelleştirir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%E3%82%AC%E3%82%B9%E3%83%88%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%97.jpg/500px-%E3%82%AC%E3%82%B9%E3%83%88%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%97.jpg",
+  "photoCredit": "Kyu3a · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%E3%82%AC%E3%82%B9%E3%83%88%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%97.jpg"
  },
  {
   "id": "miso-corbasi",
@@ -767,7 +797,10 @@
    "Küp tofuyu ekleyin.",
    "Yeşil soğanla servis edin."
   ],
-  "tip": "Misoyu kaynatmayın; probiyotikleri ve aroması kaybolur."
+  "tip": "Misoyu kaynatmayın; probiyotikleri ve aroması kaybolur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pholiota_microspora_miso_soup_001.jpg/500px-Pholiota_microspora_miso_soup_001.jpg",
+  "photoCredit": "Ocdp · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pholiota_microspora_miso_soup_001.jpg"
  },
  {
   "id": "patates-corbasi",
@@ -812,7 +845,10 @@
    "Dört su bardağı sıcak su ekleyip sebzeler yumuşayana kadar pişirin.",
    "Blenderdan geçirip sütü ekleyin ve bir taşım kaynatın."
   ],
-  "tip": "Üzerine kızarmış ekmek küpleri koyabilirsiniz."
+  "tip": "Üzerine kızarmış ekmek küpleri koyabilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Potato_soup_%2813637439843%29.jpg/500px-Potato_soup_%2813637439843%29.jpg",
+  "photoCredit": "Thomas Quine · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Potato_soup_(13637439843).jpg"
  },
  {
   "id": "yesil-mercimek-corbasi",

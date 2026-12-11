@@ -80,7 +80,10 @@
    "Limon suyunu ekleyin.",
    "Buz ve naneyle servis edin."
   ],
-  "tip": "Limon kabuğunun beyaz kısmı acılık verir; sadece suyunu kullanın."
+  "tip": "Limon kabuğunun beyaz kısmı acılık verir; sadece suyunu kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lemon_drink.jpg/500px-Lemon_drink.jpg",
+  "photoCredit": "Shubamjamwal1996 · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lemon_drink.jpg"
  },
  {
   "id": "komposto",
@@ -122,7 +125,10 @@
    "Kaynadıktan sonra kısık ateşte 15 dakika pişirin.",
    "Soğutup servis edin."
   ],
-  "tip": "Meyve kabuklarıyla pişerse rengi daha güzel olur."
+  "tip": "Meyve kabuklarıyla pişerse rengi daha güzel olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kompot_z_suszonych_sliwek.JPG/500px-Kompot_z_suszonych_sliwek.JPG",
+  "photoCredit": "Djdeaka · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kompot_z_suszonych_sliwek.JPG"
  },
  {
   "id": "sicak-cikolata",
@@ -157,6 +163,9 @@
    "Doğranmış çikolatayı ekleyip eriyene kadar karıştırın.",
    "Şekeri ekleyip sıcak servis edin."
   ],
-  "tip": "Süt kaynamadan ısıtın."
+  "tip": "Süt kaynamadan ısıtın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Hahndorf_Hot_Chocolate.jpg/500px-Hahndorf_Hot_Chocolate.jpg",
+  "photoCredit": "Alpha from Melbourne, Australia · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hahndorf_Hot_Chocolate.jpg"
  }
 ]

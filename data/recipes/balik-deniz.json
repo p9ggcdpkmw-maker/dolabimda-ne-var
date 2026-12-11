@@ -37,7 +37,10 @@
    "Kızgın yağda iki yüzünü altın rengi olana kadar kızartın.",
    "Limonla servis edin."
   ],
-  "tip": "Yağ yeterince kızgın olsun; balık yağ çekmesin."
+  "tip": "Yağ yeterince kızgın olsun; balık yağ çekmesin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Hamsi_tava%2C_roka%2C_lemon_and_red_onions.jpg/500px-Hamsi_tava%2C_roka%2C_lemon_and_red_onions.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hamsi_tava,_roka,_lemon_and_red_onions.jpg"
  },
  {
   "id": "hamsi-bugulama",
@@ -170,7 +173,10 @@
    "Izgarada her yüzünü 6-7 dakika pişirin.",
    "Limonla servis edin."
   ],
-  "tip": "Izgarayı önceden ısıtın; balık yapışmasın."
+  "tip": "Izgarayı önceden ısıtın; balık yapışmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Grilled_sea_bass_%287906690230%29.jpg/500px-Grilled_sea_bass_%287906690230%29.jpg",
+  "photoCredit": "pelican from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Grilled_sea_bass_(7906690230).jpg"
  },
  {
   "id": "cipura-firinda",
@@ -254,7 +260,10 @@
    "Çevirip 3-4 dakika daha pişirin.",
    "Limon ve dereotuyla servis edin."
   ],
-  "tip": "Somonu fazla pişirmeyin; kurur."
+  "tip": "Somonu fazla pişirmeyin; kurur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Grilled_salmon.jpg/500px-Grilled_salmon.jpg",
+  "photoCredit": "Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Grilled_salmon.jpg"
  },
  {
   "id": "balik-ekmek",
@@ -380,7 +389,10 @@
    "Güvece alıp kaşar serpin.",
    "220 derecede kaşar kızarana kadar pişirin."
   ],
-  "tip": "Karidesi uzun süre pişirmeyin."
+  "tip": "Karidesi uzun süre pişirmeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/500px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg",
+  "photoCredit": "Wiki leylek · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_Shrimp_Casserole_(Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp).jpg"
  },
  {
   "id": "kalamar-tava",
@@ -418,7 +430,10 @@
    "Kızgın yağda 2-3 dakika kızartın.",
    "Limonla servis edin."
   ],
-  "tip": "Fazla kızartırsanız lastiksi olur."
+  "tip": "Fazla kızartırsanız lastiksi olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kalamar_tava_in_Trilye_Restaurant.jpg/500px-Kalamar_tava_in_Trilye_Restaurant.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kalamar_tava_in_Trilye_Restaurant.jpg"
  },
  {
   "id": "ton-baligi-izgara",
@@ -504,7 +519,10 @@
    "Sebzeleri ezip balığı ekleyin.",
    "Yumurta ve limonlu terbiyeyle bağlayın."
   ],
-  "tip": "Kılçıkları iyice ayıklayın."
+  "tip": "Kılçıkları iyice ayıklayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bal%C4%B1k_%C3%A7orbasi.jpg/500px-Bal%C4%B1k_%C3%A7orbasi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1k_%C3%A7orbasi.jpg"
  },
  {
   "id": "midye-tava",
@@ -541,7 +559,10 @@
    "Midyeleri hamura bulayıp kızgın yağda kızartın.",
    "Tarator sos ile servis edin."
   ],
-  "tip": "Taze midye kullanın."
+  "tip": "Taze midye kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Midye_tava.jpg/500px-Midye_tava.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Midye_tava.jpg"
  },
  {
   "id": "hamsili-ekmek",
