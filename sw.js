@@ -54,6 +54,7 @@ const CORE = [
  "js/israf.js",
  "js/data.js",
  "js/fridge.js",
+ "js/dondurucu.js",
  "js/kitchen-core.js",
  "js/kitchen.js",
  "js/menu.js",
