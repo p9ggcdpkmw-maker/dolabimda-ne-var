@@ -697,5 +697,294 @@
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Levrek_bugulama.jpg/500px-Levrek_bugulama.jpg",
   "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
   "photoPage": "https://commons.wikimedia.org/wiki/File:Levrek_bugulama.jpg"
+ },
+ {
+  "id": "mezgit-tava",
+  "name": "Mezgit Tava",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 320,
+  "price": 120,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "mezgit",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "mısır unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Balıkları temizleyip yıkayın ve tuzlayın.",
+   "Mısır ununa bulayın.",
+   "Kızgın yağda iki yüzünü kızartın.",
+   "Limon ve yeşillikle servis edin."
+  ],
+  "tip": "Mısır unu daha çıtır bir kabuk verir."
+ },
+ {
+  "id": "istavrit-tava",
+  "name": "İstavrit Tava",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 100,
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "istavrit",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "mısır unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "İstavritleri temizleyip yıkayın.",
+   "Tuzlayıp mısır ununa bulayın.",
+   "Kızgın yağda kızartın.",
+   "Soğan salatası ve limonla servis edin."
+  ],
+  "tip": "Yağın yeterince kızgın olması balığın yağ çekmesini önler."
+ },
+ {
+  "id": "firinda-hamsi",
+  "name": "Fırında Hamsi",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 110,
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "hamsi",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Hamsileri temizleyip ayıklayın.",
+   "Tepsiye halka soğan dizin, hamsileri üzerine sıralayın.",
+   "Domates ve biberi üzerine yerleştirip zeytinyağı ve limon gezdirin.",
+   "200 derece fırında 20 dakika pişirin."
+  ],
+  "tip": "Hamsiler pişerken çabuk dağılır, tepsiden tabağa dikkatle alın."
+ },
+ {
+  "id": "balik-koftesi",
+  "name": "Balık Köftesi",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 120,
+  "prepTime": 25,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "balık filetosu",
+    "amount": "500 gram"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "galeta unu",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Balığı haşlayıp kılçıklarını ayıklayın ve ezin.",
+   "Haşlanmış patates, rendelenmiş soğan, yumurta, galeta unu ve dereotuyla yoğurun.",
+   "Köfte şekli verin.",
+   "Az yağda iki yüzünü kızartın."
+  ],
+  "tip": "Hamsiyle de yapılabilir, Karadeniz’de çok sevilir."
+ },
+ {
+  "id": "karides-sote",
+  "name": "Karides Sote",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 200,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "karides",
+    "amount": "400 gram"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "3 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Karidesleri ayıklayıp yıkayın.",
+   "Sarımsak ve biberi tereyağında çevirin.",
+   "Domatesi ekleyip 5 dakika pişirin.",
+   "Karidesleri ekleyip pembeleşince ocaktan alın."
+  ],
+  "tip": "Karidesi fazla pişirmeyin, lastik gibi olur."
+ },
+ {
+  "id": "firinda-sebzeli-somon",
+  "name": "Fırında Sebzeli Somon",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 280,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein",
+   "Fit / Sağlıklı"
+  ],
+  "ingredients": [
+   {
+    "name": "somon fileto",
+    "amount": "2 adet"
+   },
+   {
+    "name": "brokoli",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Sebzeleri doğrayıp zeytinyağıyla harmanlayın, tepsiye yayın.",
+   "200 derece fırında 10 dakika pişirin.",
+   "Somonları sebzelerin arasına yerleştirip limon ve baharat ekleyin.",
+   "15 dakika daha pişirin."
+  ],
+  "tip": "Somon pişince kolayca katmanlara ayrılır."
  }
 ]

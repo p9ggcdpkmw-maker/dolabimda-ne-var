@@ -1,56 +1,56 @@
 {
  "version": 2,
- "total": 345,
+ "total": 450,
  "files": [
   {
    "file": "kahvalti.json",
    "cat": "Kahvaltılık",
-   "count": 18
+   "count": 26
   },
   {
    "file": "corba.json",
    "cat": "Çorba",
-   "count": 20
+   "count": 30
   },
   {
    "file": "ana-yemek.json",
    "cat": "Ana Yemek",
-   "count": 66
+   "count": 88
   },
   {
    "file": "zeytinyagli.json",
    "cat": "Zeytinyağlı",
-   "count": 22
+   "count": 30
   },
   {
    "file": "salata.json",
    "cat": "Salata",
-   "count": 21
+   "count": 29
   },
   {
    "file": "baslangic-meze.json",
    "cat": "Başlangıç",
-   "count": 15
+   "count": 21
   },
   {
    "file": "pilav-makarna.json",
    "cat": "Pilav & Makarna",
-   "count": 25
+   "count": 35
   },
   {
    "file": "hamur-isi.json",
    "cat": "Hamur İşi",
-   "count": 21
+   "count": 31
   },
   {
    "file": "ekmek-unlu.json",
    "cat": "Ekmek / Unlu",
-   "count": 10
+   "count": 13
   },
   {
    "file": "tatli.json",
    "cat": "Tatlı",
-   "count": 29
+   "count": 41
   },
   {
    "file": "icecek.json",
@@ -60,12 +60,12 @@
   {
    "file": "balik-deniz.json",
    "cat": "Balık & Deniz",
-   "count": 16
+   "count": 22
   },
   {
    "file": "ara-sicak.json",
    "cat": "Ara Sıcak",
-   "count": 35
+   "count": 37
   },
   {
    "file": "saglikli-fit.json",

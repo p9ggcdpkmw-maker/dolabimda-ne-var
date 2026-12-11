@@ -1571,5 +1571,98 @@
       "Sarımsaklı yoğurtla servis edin."
     ],
     "tip": "Haşlarken suya bir dilim limon eklerseniz karnabahar beyaz kalır."
+  },
+  {
+    "id": "biber-kizartmasi",
+    "name": "Biber Kızartması",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 180,
+    "price": 40,
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "yeşil biber",
+        "amount": "500 gram"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "1 kase"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      }
+    ],
+    "steps": [
+      "Biberleri yıkayıp iyice kurulayın, uçlarına çatalla delik açın.",
+      "Kızgın yağda kabukları kabarana kadar kızartın.",
+      "Domatesleri rendeleyip sos yapın.",
+      "Sarımsaklı yoğurt ve domates sosuyla servis edin."
+    ],
+    "tip": "Biberleri delmezseniz yağda patlayabilir."
+  },
+  {
+    "id": "patates-koftesi",
+    "name": "Patates Köftesi",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 280,
+    "price": 30,
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "patates",
+        "amount": "4 adet"
+      },
+      {
+        "name": "kaşar peyniri",
+        "amount": "1 su bardağı"
+      },
+      {
+        "name": "yumurta",
+        "amount": "1 adet"
+      },
+      {
+        "name": "dereotu",
+        "amount": "0.5 demet"
+      },
+      {
+        "name": "un",
+        "amount": "3 yemek kaşığı"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
+      }
+    ],
+    "steps": [
+      "Patatesleri haşlayıp ezin.",
+      "Rendelenmiş kaşar, yumurta, dereotu ve unla yoğurun.",
+      "Ceviz büyüklüğünde köfteler yapın.",
+      "Kızgın yağda kızartın ya da fırında pişirin."
+    ],
+    "tip": "Haşlanan patatesin suyunu iyice süzün, harç sulanmasın."
   }
 ]

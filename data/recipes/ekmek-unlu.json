@@ -429,5 +429,147 @@
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%C3%87%C3%B6rek_in_Turkey.jpg/500px-%C3%87%C3%B6rek_in_Turkey.jpg",
   "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
   "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6rek_in_Turkey.jpg"
+ },
+ {
+  "id": "tahinli-corek",
+  "name": "Tahinli Çörek",
+  "cat": "Ekmek / Unlu",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 50,
+  "prepTime": 30,
+  "cookTime": 25,
+  "servings": 10,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tahin",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, maya, ılık süt ve eritilmiş tereyağıyla hamur yoğurup mayalandırın.",
+   "Tahin ve şekeri karıştırın.",
+   "Hamuru açıp tahinli karışımı sürün, rulo yapıp kesin ve burarak şekil verin.",
+   "180 derece fırında 25 dakika pişirin."
+  ],
+  "tip": "Tahine biraz tarçın eklemek çok güzel olur."
+ },
+ {
+  "id": "kepekli-ekmek",
+  "name": "Kepekli Ekmek",
+  "cat": "Ekmek / Unlu",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 25,
+  "prepTime": 20,
+  "cookTime": 40,
+  "servings": 10,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Fit / Sağlıklı"
+  ],
+  "ingredients": [
+   {
+    "name": "tam buğday unu",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Unları, maya ve tuzu karıştırıp ılık suyla yoğurun.",
+   "Zeytinyağını ekleyip 1 saat mayalandırın.",
+   "Şekil verip kalıba alın, 30 dakika daha bekletin.",
+   "200 derece fırında 40 dakika pişirin."
+  ],
+  "tip": "Fırına bir kap su koyarsanız kabuğu daha güzel olur."
+ },
+ {
+  "id": "misir-ekmegi",
+  "name": "Mısır Ekmeği",
+  "cat": "Ekmek / Unlu",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 25,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 8,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "mısır unu",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   }
+  ],
+  "steps": [
+   "Tüm malzemeleri karıştırın.",
+   "Yağlı tepsiye yayın.",
+   "190 derece fırında üzeri kızarana kadar pişirin.",
+   "Ilıyınca dilimleyin."
+  ],
+  "tip": "Hamsi ve lahana yemeklerinin yanında çok yakışır."
  }
 ]

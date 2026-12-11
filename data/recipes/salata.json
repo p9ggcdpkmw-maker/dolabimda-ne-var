@@ -1009,5 +1009,399 @@
    "Soğuk servis edin."
   ],
   "tip": "Kabakları soteleyince yoğurt sulanmaz."
+ },
+ {
+  "id": "makarna-salatasi",
+  "name": "Makarna Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 70,
+  "prepTime": 15,
+  "cookTime": 10,
+  "servings": 5,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "makarna (burgu / penne)",
+    "amount": "300 gram"
+   },
+   {
+    "name": "mısır",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "turşu",
+    "amount": "4 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "mayonez",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Makarnayı haşlayıp soğuk suyla süzün.",
+   "Turşu, rendelenmiş havuç ve mısırı ekleyin.",
+   "Yoğurt, mayonez ve dereotunu karıştırıp sos yapın.",
+   "Sosla harmanlayıp soğuk servis edin."
+  ],
+  "tip": "Gün davetlerinin değişmezidir, bir gün önceden hazırlanabilir."
+ },
+ {
+  "id": "kirmizi-lahana-salatasi",
+  "name": "Kırmızı Lahana Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 90,
+  "price": 30,
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "kırmızı lahana",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Lahanayı ince ince kıyın.",
+   "Tuzla ovarak yumuşatın.",
+   "Limon, zeytinyağı ve nar ekşisini ekleyin.",
+   "10 dakika dinlendirip servis edin."
+  ],
+  "tip": "Tuzla ovmak lahananın sertliğini alır."
+ },
+ {
+  "id": "beyaz-lahana-salatasi",
+  "name": "Beyaz Lahana Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 90,
+  "price": 25,
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "lahana",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sirke",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Lahanayı ince kıyıp tuzla ovun.",
+   "Rendelenmiş havucu ekleyin.",
+   "Limon, sirke ve zeytinyağıyla tatlandırın.",
+   "Soğuk servis edin."
+  ],
+  "tip": "Kuru fasulye ve pilavın yanında çok iyi gider."
+ },
+ {
+  "id": "brokoli-salatasi",
+  "name": "Brokoli Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 5,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Fit / Sağlıklı",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "brokoli",
+    "amount": "1 adet"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   }
+  ],
+  "steps": [
+   "Brokoliyi çiçeklere ayırıp 3 dakika haşlayın ve soğuk suya alın.",
+   "Limon, zeytinyağı ve ezilmiş sarımsakla sos hazırlayın.",
+   "Brokoliyi sosla harmanlayın.",
+   "Üzerine ceviz serpip servis edin."
+  ],
+  "tip": "Kısa haşlamak brokolinin hem rengini hem çıtırlığını korur."
+ },
+ {
+  "id": "tavuklu-salata",
+  "name": "Tavuklu Salata",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 320,
+  "price": 90,
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein",
+   "Fit / Sağlıklı"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "300 gram"
+   },
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salatalık",
+    "amount": "1 adet"
+   },
+   {
+    "name": "mısır",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Tavuğu ızgarada ya da tavada pişirip şerit doğrayın.",
+   "Marul, domates ve salatalığı doğrayın.",
+   "Mısırı ekleyin.",
+   "Tavukları üzerine dizip zeytinyağı ve limonla servis edin."
+  ],
+  "tip": "Tavuğu pişirmeden önce yoğurt ve baharatla marine edebilirsiniz."
+ },
+ {
+  "id": "yumurta-salatasi",
+  "name": "Yumurta Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "5 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "mayonez",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "turşu",
+    "amount": "2 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "2 dal"
+   }
+  ],
+  "steps": [
+   "Yumurtaları katı haşlayıp soğutun.",
+   "Kabuklarını soyup küp doğrayın.",
+   "Turşu, dereotu ve yeşil soğanı ince doğrayıp ekleyin.",
+   "Yoğurt ve mayonezle karıştırıp servis edin."
+  ],
+  "tip": "Sandviç içi olarak da kullanabilirsiniz."
+ },
+ {
+  "id": "kereviz-salatasi",
+  "name": "Kereviz Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 240,
+  "price": 60,
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kereviz",
+    "amount": "1 adet"
+   },
+   {
+    "name": "elma",
+    "amount": "1 adet"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "mayonez",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Kerevizi rendeleyip limon suyuyla karıştırın.",
+   "Elmayı rendeleyip ekleyin.",
+   "Yoğurt ve mayonezi ekleyip karıştırın.",
+   "Cevizle süsleyip soğuk servis edin."
+  ],
+  "tip": "Limon suyu kereviz ve elmanın kararmasını önler."
+ },
+ {
+  "id": "karnabahar-salatasi",
+  "name": "Karnabahar Salatası",
+  "cat": "Salata",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "karnabahar",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "nar ekşisi",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Karnabaharı çiçeklere ayırıp haşlayın.",
+   "Süzüp soğumaya bırakın.",
+   "Limon, zeytinyağı ve nar ekşisiyle sos yapın.",
+   "Maydanozla birlikte harmanlayıp servis edin."
+  ],
+  "tip": "Haşlama suyuna biraz limon eklerseniz beyaz kalır."
  }
 ]
