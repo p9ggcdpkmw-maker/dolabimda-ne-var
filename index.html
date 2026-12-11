@@ -103,6 +103,11 @@
         <button type="button" class="subtab" data-view="menu">Menü Oluştur</button>
         <button type="button" class="subtab" data-view="saved">Menülerim</button>
       </div>
+      <div class="have-tabs" id="rHave" role="group" aria-label="Evdekine göre tarifler" hidden>
+        <button type="button" class="chip on" data-have="all">Tümü</button>
+        <button type="button" class="chip" data-have="now">Hemen yapılır · <b id="rHaveNow">0</b></button>
+        <button type="button" class="chip" data-have="few">1–2 eksik · <b id="rHaveFew">0</b></button>
+      </div>
       <div class="toolbar">
         <input type="search" id="rSearch" placeholder="🔍 Tarif veya malzeme ara...">
         <select id="rCat"><option value="all">Tüm kategoriler</option></select>
@@ -235,6 +240,17 @@
               <button type="button" class="chip" data-pf="low">⚠️ Azalanlar</button>
               <button type="button" class="chip" data-pf="out">🛒 Bitenler</button>
               <button type="button" class="chip" data-pf="exp">⏳ SKT Yaklaşan/Geçen</button>
+            </div>
+            <div class="p-viewbar" id="pViewBar">
+              <div class="seg" role="group" aria-label="Sıralama">
+                <button type="button" class="chip sm on" data-psort="cat">Kategori</button>
+                <button type="button" class="chip sm" data-psort="exp">SKT sırası</button>
+                <button type="button" class="chip sm" data-psort="name">A–Z</button>
+              </div>
+              <div class="seg" role="group" aria-label="Görünüm">
+                <button type="button" class="chip sm on" data-pview="grid">▦ Kutular</button>
+                <button type="button" class="chip sm" data-pview="list">☰ Liste</button>
+              </div>
             </div>
             <div id="pantryList"></div>
             <div class="quick-add" id="quickAdd"></div>

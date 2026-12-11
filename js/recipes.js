@@ -1,5 +1,8 @@
 /* Tarif listesi, arama, filtreler ve ana sayfa */
-const rf = { q:'', cat:'all', cuisine:'all', diff:'all', time:0, sort:'name', tag:'', favOnly:false };
+const rf = { q:'', cat:'all', cuisine:'all', diff:'all', time:0, sort:'name', tag:'', favOnly:false, have:'all' };
+// v25: evdekine göre eşleşme (tarif kimliği → foodMatch sonucu); her liste çiziminde yeniden hesaplanır
+let haveCache = null;
+const haveOf = f => haveCache && haveCache.get(f.id);
 let shown = PAGE_SIZE;
 
 function ingNames(f){ return f.ingredients.map(i => i.name); }
@@ -11,6 +14,11 @@ function matches(f){
   if(rf.time && (totalTime(f) === 0 || totalTime(f) > rf.time)) return false;
   if(rf.tag && !f.tags.includes(rf.tag)) return false;
   if(rf.favOnly && !favs.has(f.id)) return false;
+  if(rf.have !== 'all'){
+    const m = haveOf(f); if(!m || m.noIng) return false;
+    if(rf.have === 'now' && m.missing.length !== 0) return false;
+    if(rf.have === 'few' && (m.missing.length < 1 || m.missing.length > 2)) return false;
+  }
   if(rf.q){
     const hay = fold([f.name, f.cat, f.cuisine, ...ingNames(f), ...f.tags].join(' '));
     if(!fold(rf.q).split(/\s+/).every(w => hay.includes(w))) return false;
@@ -54,12 +62,20 @@ function foodCard(f){
       </div>
       ${f.tags.length ? `<div class="tagline">${f.tags.slice(0, 3).map(x => `<span class="tag">${esc(x)}</span>`).join('')}</div>` : ''}
       <div class="ing-line" title="${esc(ings)}">🧾 ${esc(ings) || 'malzeme yok'}</div>
+      ${haveLine(f)}
       <div class="card-actions">
         <button type="button" class="btn ghost sm" data-open="${esc(f.id)}">📖 Tarif</button>
         <button type="button" class="btn ghost sm" data-addmenu="${esc(f.id)}" title="Menüye ekle">➕ Menü</button>
       </div>
     </div>
   </article>`;
+}
+
+/* v25: kartta evdekine göre durum — hepsi evde ya da eksikler + listeye ekle */
+function haveLine(f){
+  const m = haveOf(f); if(!m || m.noIng) return '';
+  if(!m.missing.length) return '<div class="have-line ok">✓ Malzemelerin hepsi evde</div>';
+  return `<div class="have-line"><span>${m.missing.length} eksik: ${esc(m.missing.slice(0, 3).join(', '))}${m.missing.length > 3 ? '…' : ''}</span><button type="button" class="btn ghost sm" data-addmissing="${esc(f.id)}">Eksikleri listeye ekle</button></div>`;
 }
 
 /* Kartlardaki tüm tıklamalar tek yerden */
@@ -72,6 +88,15 @@ document.addEventListener('click', e => {
     refreshLists();
     return;
   }
+  const miss = e.target.closest('[data-addmissing]');
+  if(miss){
+    const f = allFoods().find(x => x.id === miss.dataset.addmissing), m = f && foodMatch(f, fridge);
+    if(!m || !m.missing.length){ toast('Eksik malzeme yok.'); return; }
+    let n = 0; m.missing.forEach(name => { if(addShop(name)) n++; });
+    if(typeof renderShop === 'function') renderShop();
+    toast(n ? `${n} malzeme alışveriş listesine eklendi ✓` : 'Eksikler zaten listede.');
+    return;
+  }
   const add = e.target.closest('[data-addmenu]');
   if(add){ addToMenu(add.dataset.addmenu); toast('Menüye eklendi ✓'); return; }
   const open = e.target.closest('[data-open]');
@@ -79,6 +104,21 @@ document.addEventListener('click', e => {
 });
 
 function renderRecipes(){
+  haveCache = null;
+  if(typeof foodMatch === 'function' && Array.isArray(fridge) && fridge.length){
+    try{ haveCache = new Map(allFoods().map(f => [f.id, foodMatch(f, fridge)])); }catch(_){ haveCache = null; }
+  }
+  const haveBox = document.getElementById('rHave');
+  if(haveBox){
+    let now = 0, few = 0;
+    if(haveCache) haveCache.forEach(m => { if(m.noIng) return; if(!m.missing.length) now++; else if(m.missing.length <= 2) few++; });
+    if(!haveCache) rf.have = 'all';
+    haveBox.hidden = !haveCache;
+    const nEl = document.getElementById('rHaveNow'), fEl = document.getElementById('rHaveFew');
+    if(nEl) nEl.textContent = now;
+    if(fEl) fEl.textContent = few;
+    haveBox.querySelectorAll('[data-have]').forEach(b => { const on = b.dataset.have === rf.have; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  }
   const list = sortFoods(allFoods().filter(matches));
   const wrap = $('#rList');
   $('#rCount').textContent = `${list.length} / ${allFoods().length} tarif`;
@@ -186,10 +226,18 @@ function initRecipes(){
   });
   $('#rFavOnly').addEventListener('click', () => { rf.favOnly = !rf.favOnly; syncFilterControls(); upd(); });
   $('#rReset').addEventListener('click', () => {
-    Object.assign(rf, { q:'', cat:'all', cuisine:'all', diff:'all', time:0, sort:'name', tag:'', favOnly:false });
+    Object.assign(rf, { q:'', cat:'all', cuisine:'all', diff:'all', time:0, sort:'name', tag:'', favOnly:false, have:'all' });
     syncFilterControls(); renderFilters(); upd();
   });
   $('#rMore').addEventListener('click', () => { shown += PAGE_SIZE; renderRecipes(); });
+  const haveBox = document.getElementById('rHave');
+  if(haveBox) haveBox.addEventListener('click', e => { const b = e.target.closest('[data-have]'); if(!b) return; rf.have = b.dataset.have; shown = PAGE_SIZE; renderRecipes(); });
+  // Stok değiştikten sonra Tarifler'e geçildiğinde "evde var / eksik" bilgisi güncel olsun
+  if(typeof window.switchTab === 'function' && !window.switchTab.__haveWrap){
+    const origSwitch = window.switchTab;
+    window.switchTab = function(name){ const r = origSwitch.apply(this, arguments); if(name === 'recipes'){ try{ renderRecipes(); }catch(_){} } return r; };
+    window.switchTab.__haveWrap = true;
+  }
 
   const heroGo = () => { const q = $('#heroSearch').value.trim(); goRecipes({ q }); };
   $('#heroSearchBtn').addEventListener('click', heroGo);

@@ -14,16 +14,31 @@ function renderShop(){
     box.innerHTML = '<div class="empty"><span class="big">🛒</span>Liste boş. Kilerde bir ürün bitince burada kendiliğinden görünür.</div>';
     return;
   }
-  box.innerHTML = PANTRY_CATS.map(c => {
-    const items = shop.filter(s => s.cat === c); if(!items.length) return '';
-    return `<div class="p-group"><h4>${PANTRY_EMOJI[c]} ${esc(c)} <small>${items.length}</small></h4>` +
-      items.map(s => `<label class="s-row ${s.done ? 'done' : ''}">
+  // v25 düzeni: üstte ilerleme, reyonlara (kategorilere) göre alınacaklar, alınanlar en altta "Sepette"
+  const row = s => `<label class="s-row ${s.done ? 'done' : ''}">
         <input type="checkbox" data-sdone="${s.id}" ${s.done ? 'checked' : ''}>
         <span class="p-tile sm" data-cat="${esc(s.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[s.cat] || '🛒'}</span>
         <span class="s-name">${esc(s.name)}${s.auto ? `<small class="s-tag">${esc(s.reason)}</small>` : ''}</span>
         <button type="button" class="p-more" data-sdel="${s.id}" aria-label="Listeden sil">✕</button>
-      </label>`).join('') + '</div>';
+      </label>`;
+  const todo = shop.filter(s => !s.done), done = shop.filter(s => s.done);
+  const auto = todo.filter(s => s.auto).length;
+  const cats = [...PANTRY_CATS, ...[...new Set(todo.map(s => s.cat))].filter(c => !PANTRY_CATS.includes(c))];
+  const aisles = cats.map(c => {
+    const items = todo.filter(s => (s.cat || 'Diğer') === c || (!s.cat && c === 'Diğer')); if(!items.length) return '';
+    return `<div class="p-group"><h4>${PANTRY_EMOJI[c] || '🛒'} ${esc(c)} <small>${items.length}</small></h4>${items.map(row).join('')}</div>`;
   }).join('');
+  const pct = Math.round(done.length / shop.length * 100);
+  box.innerHTML = `
+    <div class="sl-head">
+      <div><b>${todo.length}</b> alınacak · <b>${done.length}</b> sepette</div>
+      <div class="sl-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Alışveriş ilerlemesi"><i style="width:${pct}%"></i></div>
+    </div>
+    ${auto ? `<div class="sl-auto">Biten ya da azalan ${auto} ürün listeye kendiliğinden eklendi.</div>` : ''}
+    ${aisles || '<div class="empty"><span class="big">✅</span>Hepsi sepette.</div>'}
+    ${done.length ? `<div class="p-group sl-done"><h4>🧺 Sepette <small>${done.length}</small></h4>${done.map(row).join('')}</div>` : ''}`;
+  const buy = $('#shopBuyAll');
+  if(buy) buy.textContent = done.length ? `✅ Alışverişi bitir: ${done.length} ürünü stoğa ekle` : '✅ İşaretlileri stoğa ekle';
 }
 
 function initShop(){
