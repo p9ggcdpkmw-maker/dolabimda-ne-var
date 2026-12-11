@@ -1060,7 +1060,10 @@
    "Yoğurt, mayonez ve dereotunu karıştırıp sos yapın.",
    "Sosla harmanlayıp soğuk servis edin."
   ],
-  "tip": "Gün davetlerinin değişmezidir, bir gün önceden hazırlanabilir."
+  "tip": "Gün davetlerinin değişmezidir, bir gün önceden hazırlanabilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pasta_salad_closeup.JPG/500px-Pasta_salad_closeup.JPG",
+  "photoCredit": "Brynn · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pasta_salad_closeup.JPG"
  },
  {
   "id": "kirmizi-lahana-salatasi",
@@ -1154,7 +1157,10 @@
    "Limon, sirke ve zeytinyağıyla tatlandırın.",
    "Soğuk servis edin."
   ],
-  "tip": "Kuru fasulye ve pilavın yanında çok iyi gider."
+  "tip": "Kuru fasulye ve pilavın yanında çok iyi gider.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bowl%27o%27Coleslaw_modified.jpg/500px-Bowl%27o%27Coleslaw_modified.jpg",
+  "photoCredit": "Bilinmiyor · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg"
  },
  {
   "id": "brokoli-salatasi",
@@ -1256,7 +1262,10 @@
    "Mısırı ekleyin.",
    "Tavukları üzerine dizip zeytinyağı ve limonla servis edin."
   ],
-  "tip": "Tavuğu pişirmeden önce yoğurt ve baharatla marine edebilirsiniz."
+  "tip": "Tavuğu pişirmeden önce yoğurt ve baharatla marine edebilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Flickr_sa_ku_ra_10556400--Chicken_salad.jpg/500px-Flickr_sa_ku_ra_10556400--Chicken_salad.jpg",
+  "photoCredit": "sakura · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Flickr_sa_ku_ra_10556400--Chicken_salad.jpg"
  },
  {
   "id": "yumurta-salatasi",
@@ -1306,7 +1315,10 @@
    "Turşu, dereotu ve yeşil soğanı ince doğrayıp ekleyin.",
    "Yoğurt ve mayonezle karıştırıp servis edin."
   ],
-  "tip": "Sandviç içi olarak da kullanabilirsiniz."
+  "tip": "Sandviç içi olarak da kullanabilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Egg_salad%2C_scallion%2C_mayo%2C_dijon.jpg/500px-Egg_salad%2C_scallion%2C_mayo%2C_dijon.jpg",
+  "photoCredit": "T.Tseng · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Egg_salad,_scallion,_mayo,_dijon.jpg"
  },
  {
   "id": "kereviz-salatasi",
@@ -1355,7 +1367,10 @@
    "Yoğurt ve mayonezi ekleyip karıştırın.",
    "Cevizle süsleyip soğuk servis edin."
   ],
-  "tip": "Limon suyu kereviz ve elmanın kararmasını önler."
+  "tip": "Limon suyu kereviz ve elmanın kararmasını önler.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Waldorf_Salad.jpg/500px-Waldorf_Salad.jpg",
+  "photoCredit": "Hennem08 · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Waldorf_Salad.jpg"
  },
  {
   "id": "karnabahar-salatasi",

@@ -934,7 +934,10 @@
    "Domatesi ekleyip 5 dakika pişirin.",
    "Karidesleri ekleyip pembeleşince ocaktan alın."
   ],
-  "tip": "Karidesi fazla pişirmeyin, lastik gibi olur."
+  "tip": "Karidesi fazla pişirmeyin, lastik gibi olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/500px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg",
+  "photoCredit": "Wiki leylek · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_Shrimp_Casserole_(Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp).jpg"
  },
  {
   "id": "firinda-sebzeli-somon",

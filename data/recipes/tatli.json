@@ -1458,7 +1458,10 @@
    "Yarısını tepsiye yayın, cevizi serpin, kalanını üzerine bastırın.",
    "180 derece fırında kızarana kadar pişirip soğuk şerbeti dökün."
   ],
-  "tip": "Sıcak tatlıya soğuk şerbet dökün."
+  "tip": "Sıcak tatlıya soğuk şerbet dökün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tel_kaday%C4%B1f_in_circles.jpg/500px-Tel_kaday%C4%B1f_in_circles.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tel_kaday%C4%B1f_in_circles.jpg"
  },
  {
   "id": "ekmek-kadayifi",
@@ -1502,7 +1505,10 @@
    "Kısık ateşte şerbeti çekene kadar pişirin.",
    "Soğuyunca kaymakla servis edin."
   ],
-  "tip": "Kaymak yoksa süzme yoğurtla da olur."
+  "tip": "Kaymak yoksa süzme yoğurtla da olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ekmek_kaday%C4%B1f%C4%B1.jpg/500px-Ekmek_kaday%C4%B1f%C4%B1.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ekmek_kaday%C4%B1f%C4%B1.jpg"
  },
  {
   "id": "kemalpasa-tatlisi",
@@ -1584,7 +1590,10 @@
    "Şekeri ekleyip koyulaşana kadar karıştırın.",
    "Ilık servis edin."
   ],
-  "tip": "Tuzsuz lor kullanın."
+  "tip": "Tuzsuz lor kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B6%C5%9Fmerim_from_Bal%C4%B1kesir.jpg/500px-H%C3%B6%C5%9Fmerim_from_Bal%C4%B1kesir.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:H%C3%B6%C5%9Fmerim_from_Bal%C4%B1kesir.jpg"
  },
  {
   "id": "profiterol",
@@ -1641,7 +1650,10 @@
    "Süt, şeker ve nişastayla krema pişirip toplara doldurun.",
    "Çikolatayı biraz sütle eritip üzerine dökün."
   ],
-  "tip": "Pişerken ilk 20 dakika fırının kapağını açmayın, söner."
+  "tip": "Pişerken ilk 20 dakika fırının kapağını açmayın, söner.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Chou_chocolat.JPG/500px-Chou_chocolat.JPG",
+  "photoCredit": "Hugues CREPIN · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Chou_chocolat.JPG"
  },
  {
   "id": "magnolia",
@@ -1739,7 +1751,10 @@
    "Çikolatayı ekleyip eritin.",
    "Kaselere paylaştırıp soğutun."
   ],
-  "tip": "Üzerine streç film koyarsanız kaymak bağlamaz."
+  "tip": "Üzerine streç film koyarsanız kaymak bağlamaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Small_chocolate_pudding.jpg/500px-Small_chocolate_pudding.jpg",
+  "photoCredit": "Charles Haynes from Bangalore, India · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Small_chocolate_pudding.jpg"
  },
  {
   "id": "un-kurabiyesi",
@@ -1779,7 +1794,10 @@
    "Ceviz büyüklüğünde parçalar alıp şekil verin.",
    "170 derece fırında rengi dönmeden pişirin."
   ],
-  "tip": "Kurabiyeler fırından yumuşak çıkar, soğuyunca sertleşir."
+  "tip": "Kurabiyeler fırından yumuşak çıkar, soğuyunca sertleşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Un_kurabiyesi.jpg/500px-Un_kurabiyesi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Un_kurabiyesi.jpg"
  },
  {
   "id": "elmali-kurabiye",
@@ -1887,7 +1905,10 @@
    "Un, tarçın, kabartma tozu ve cevizi ekleyip karıştırın.",
    "170 derece fırında 40 dakika pişirin."
   ],
-  "tip": "Kürdan temiz çıkıyorsa kek pişmiştir."
+  "tip": "Kürdan temiz çıkıyorsa kek pişmiştir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Carrot_cake_5.jpg/500px-Carrot_cake_5.jpg",
+  "photoCredit": "Gannu03 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Carrot_cake_5.jpg"
  },
  {
   "id": "portakalli-kek",

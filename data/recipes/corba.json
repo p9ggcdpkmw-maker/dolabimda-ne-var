@@ -1104,7 +1104,10 @@
    "4 su bardağı sıcak su ekleyip 15 dakika pişirin.",
    "Blenderdan geçirip sütü ekleyin, bir taşım kaynatın."
   ],
-  "tip": "Üzerine yoğurt eklemek çok yakışır."
+  "tip": "Üzerine yoğurt eklemek çok yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Spenatsoppa.jpg/500px-Spenatsoppa.jpg",
+  "photoCredit": "Axel Pettersson · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Spenatsoppa.jpg"
  },
  {
   "id": "pirasa-corbasi",
@@ -1345,7 +1348,10 @@
    "5 su bardağı sıcak su ve kimyonu ekleyip 20 dakika pişirin.",
    "Blenderdan geçirip limonla servis edin."
   ],
-  "tip": "Birkaç nohut ayırıp en son üzerine eklerseniz güzel görünür."
+  "tip": "Birkaç nohut ayırıp en son üzerine eklerseniz güzel görünür.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Minestra_di_ceci_con_palmazio.jpg/500px-Minestra_di_ceci_con_palmazio.jpg",
+  "photoCredit": "Roberto from Milano, Italy · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Minestra_di_ceci_con_palmazio.jpg"
  },
  {
   "id": "karnabahar-corbasi",

@@ -476,7 +476,10 @@
    "Hamuru açıp tahinli karışımı sürün, rulo yapıp kesin ve burarak şekil verin.",
    "180 derece fırında 25 dakika pişirin."
   ],
-  "tip": "Tahine biraz tarçın eklemek çok güzel olur."
+  "tip": "Tahine biraz tarçın eklemek çok güzel olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tahinli_%C3%A7%C3%B6rek_from_Ankara.jpg/500px-Tahinli_%C3%A7%C3%B6rek_from_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tahinli_%C3%A7%C3%B6rek_from_Ankara.jpg"
  },
  {
   "id": "kepekli-ekmek",
@@ -522,7 +525,10 @@
    "Şekil verip kalıba alın, 30 dakika daha bekletin.",
    "200 derece fırında 40 dakika pişirin."
   ],
-  "tip": "Fırına bir kap su koyarsanız kabuğu daha güzel olur."
+  "tip": "Fırına bir kap su koyarsanız kabuğu daha güzel olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vegan_no-knead_whole_wheat_bread_loaf%2C_September_2010.jpg/500px-Vegan_no-knead_whole_wheat_bread_loaf%2C_September_2010.jpg",
+  "photoCredit": "Veganbaking.net · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Vegan_no-knead_whole_wheat_bread_loaf,_September_2010.jpg"
  },
  {
   "id": "misir-ekmegi",
@@ -570,6 +576,9 @@
    "190 derece fırında üzeri kızarana kadar pişirin.",
    "Ilıyınca dilimleyin."
   ],
-  "tip": "Hamsi ve lahana yemeklerinin yanında çok yakışır."
+  "tip": "Hamsi ve lahana yemeklerinin yanında çok yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg/500px-M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg"
  }
 ]
