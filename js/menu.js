@@ -50,12 +50,12 @@ function renderMenuItems(){
     const img = foodVisual(f, false);
     return `<div class="menu-item"><div class="mini">${img}</div>
       <div class="info"><b>${esc(f.name)}</b><small>${esc(f.cat)} · ${Math.round(f.cal * it.qty)} kcal · ${money(f.price * it.qty)}</small></div>
-      <button type="button" class="icon-btn" data-mrecipe="${esc(f.id)}" title="Tarifi gör" aria-label="Tarif">📖</button>
+      <button type="button" class="icon-btn" data-mrecipe="${esc(f.id)}" title="Tarifi gör" aria-label="Tarif">${uiIcon('book-open')}</button>
       <div class="qty"><button type="button" data-dec="${idx}" aria-label="Azalt">−</button>
         <input type="number" min="0.5" step="0.5" value="${it.qty}" data-qty="${idx}" aria-label="Adet">
         <button type="button" data-inc="${idx}" aria-label="Artır">+</button></div>
-      <button type="button" class="icon-btn" data-remove="${idx}" title="Kaldır" aria-label="Kaldır">✕</button></div>`;
-  }).join('') : '<div class="empty"><span class="big">📋</span>Soldaki havuzdan tarif ekleyerek menünü oluştur.</div>';
+      <button type="button" class="icon-btn" data-remove="${idx}" title="Kaldır" aria-label="Kaldır">${uiIcon('x')}</button></div>`;
+  }).join('') : '<div class="empty"><span class="big">' + uiIcon('clipboard-list') + '</span>Soldaki havuzdan tarif ekleyerek menünü oluştur.</div>';
 
   const t = menuTotalsFor(items);
   const people = Math.max(1, parseInt($('#mPeople').value) || 1);
@@ -87,17 +87,17 @@ function saveCurrentMenu(){
 function renderSaved(){
   const wrap = $('#savedList');
   if(!menus.length){
-    wrap.innerHTML = '<div class="empty" style="grid-column:1/-1"><span class="big">🗂️</span>Henüz kayıtlı menü yok. "Menü Oluştur" sekmesinden ilkini hazırla.</div>';
+    wrap.innerHTML = '<div class="empty" style="grid-column:1/-1"><span class="big">' + uiIcon('folder-archive') + '</span>Henüz kayıtlı menü yok. "Menü Oluştur" sekmesinden ilkini hazırla.</div>';
     return;
   }
   wrap.innerHTML = menus.map(m => {
     const t = menuTotalsFor(m.items || []);
     return `<div class="saved-card"><h3>${esc(m.name)}</h3>
       <div class="sub">${esc(fmtDate(m.date))} · ${esc(m.meal)} · ${m.people} kişi</div>
-      <div class="meta"><span>🍽️ <b>${(m.items || []).length}</b> çeşit</span><span>🔥 <b>${Math.round(t.cal)}</b> kcal</span><span>💰 <b>${money(t.price)}</b></span></div>
+      <div class="meta"><span>${uiIcon('utensils')} <b>${(m.items || []).length}</b> çeşit</span><span>${uiIcon('flame')} <b>${Math.round(t.cal)}</b> kcal</span><span>${uiIcon('wallet')} <b>${money(t.price)}</b></span></div>
       <div class="card-actions">
         <button type="button" class="btn ghost sm" data-mopen="${esc(m.id)}">Aç</button>
-        <button type="button" class="btn ghost sm" data-mprint="${esc(m.id)}">🖨️ Yazdır</button>
+        <button type="button" class="btn ghost sm" data-mprint="${esc(m.id)}">${uiIcon('printer')} Yazdır</button>
         <button type="button" class="btn danger sm" data-mdel="${esc(m.id)}">Sil</button></div></div>`;
   }).join('');
 }
@@ -182,16 +182,16 @@ function openShoppingFor(items){
   if(!items.length){ toast('Alışveriş listesi için tarif ekle.'); return; }
   const miss = buildShoppingList(items);
   $('#shopBody').innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">🛒 Alışveriş Listesi</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('shopping-cart')} Alışveriş Listesi</h2>
     <div class="muted" style="margin-bottom:18px">${fridge.length
       ? `Kilerdeki ${fridge.length} ürünle karşılaştırıldı. `
       : 'Kilere ürün eklemediğin için tüm malzemeler listelendi. '}
-      ${miss.length ? `${miss.length} malzeme gerekli.` : 'Hiçbir malzeme eksik değil! 🎉'}</div>
+      ${miss.length ? `${miss.length} malzeme gerekli.` : 'Hiçbir malzeme eksik değil! ' + uiIcon('party-popper')}</div>
     ${miss.length ? `<div class="shop-group"><h4>Alınacaklar</h4><ul>${miss.map(m =>
       `<li><span>${esc(m.display)}</span><small>${esc([...new Set(m.dishes)].join(', '))}</small></li>`).join('')}</ul></div>`
-      : '<div class="empty"><span class="big">✅</span>Her şey hazır.</div>'}
+      : '<div class="empty"><span class="big">' + uiIcon('circle-check') + '</span>Her şey hazır.</div>'}
     <div class="recipe-actions">
-      ${miss.length ? '<button type="button" class="btn sm" id="shopSave">✅ Alışveriş listeme ekle</button><button type="button" class="btn ghost sm" id="shopPrint">🖨️ Yazdır</button><button type="button" class="btn ghost sm" id="shopCopy">📋 Kopyala</button>' : ''}
+      ${miss.length ? '<button type="button" class="btn sm" id="shopSave">' + uiIcon('circle-check') + ' Alışveriş listeme ekle</button><button type="button" class="btn ghost sm" id="shopPrint">' + uiIcon('printer') + ' Yazdır</button><button type="button" class="btn ghost sm" id="shopCopy">' + uiIcon('clipboard-list') + ' Kopyala</button>' : ''}
     </div>`;
   openModal('shopModal');
   if(!miss.length) return;

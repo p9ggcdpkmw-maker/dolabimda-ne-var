@@ -7,11 +7,12 @@
  * - v15 verileri için kayıpsız otomatik geçiş (migration)
  */
 const PANTRY_CATS = ['Et & Tavuk & Balık','Süt & Yumurta','Sebze & Meyve','Bakliyat & Tahıl','Temel Gıda','Baharat & Sos','Fırın & Hamur','İçecek','Diğer'];
-const PANTRY_EMOJI = {'Et & Tavuk & Balık':'🥩','Süt & Yumurta':'🥛','Sebze & Meyve':'🥬','Bakliyat & Tahıl':'🫘','Temel Gıda':'🧂','Baharat & Sos':'🌶️','Fırın & Hamur':'🍞','İçecek':'🥤','Diğer':'📦'};
+const PANTRY_ICON = {'Et & Tavuk & Balık':'beef','Süt & Yumurta':'milk','Sebze & Meyve':'carrot','Bakliyat & Tahıl':'bean','Temel Gıda':'wheat','Baharat & Sos':'flame','Fırın & Hamur':'croissant','İçecek':'cup-soda','Diğer':'package'};
+const pantryIcon = c => uiIcon(PANTRY_ICON[c] || 'shopping-cart');
 const LEVELS = ['Bitti','Az','Yarım','Çok','Dolu'];
 const P_UNITS = ['seviye','adet','kg','g','lt','ml','paket'];
 const DEF_MIN = { seviye:1, adet:2, kg:0.3, g:200, lt:0.3, ml:250, paket:0.5 };
-const STORAGE_LABELS = { fridge:'❄️ Buzdolabı', pantry:'🫙 Kiler' };
+const STORAGE_LABELS = { fridge:'Buzdolabı', pantry:'Kiler' };
 
 let pantry = [];   // [{id, name, cat, storage, unit, qty, full, min, netWeight, netUnit, expiryPolicy, dateType, batches: [{id, qty, pkgCount, netWeight, netUnit, expiryDate, dateType, addedAt}]}]
 let shop = [];     // [{id, name, cat, pantryId, auto, reason, done}]

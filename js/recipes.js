@@ -123,12 +123,12 @@ function renderRecipes(){
   const wrap = $('#rList');
   $('#rCount').textContent = `${list.length} / ${allFoods().length} tarif`;
   if(loadError && !allFoods().length){
-    wrap.innerHTML = `<div class="empty" style="grid-column:1/-1"><span class="big">⚠️</span>Tarifler yüklenemedi.<br><small>Siteyi bir web sunucusu üzerinden açın (GitHub Pages gibi). Dosyaya çift tıklayarak açarsanız tarayıcı veri dosyalarını okumaz.</small></div>`;
+    wrap.innerHTML = `<div class="empty" style="grid-column:1/-1"><span class="big">${uiIcon('triangle-alert')}</span>Tarifler yüklenemedi.<br><small>Siteyi bir web sunucusu üzerinden açın (GitHub Pages gibi). Dosyaya çift tıklayarak açarsanız tarayıcı veri dosyalarını okumaz.</small></div>`;
     $('#rMore').hidden = true;
     return;
   }
   if(!list.length){
-    wrap.innerHTML = `<div class="empty" style="grid-column:1/-1"><span class="big">🔍</span>Aramanla eşleşen tarif yok.<br><small>Aşağıdan internette arayabilir veya kendi tarifini ekleyebilirsin.</small></div>`;
+    wrap.innerHTML = `<div class="empty" style="grid-column:1/-1"><span class="big">${uiIcon('search')}</span>Aramanla eşleşen tarif yok.<br><small>Aşağıdan internette arayabilir veya kendi tarifini ekleyebilirsin.</small></div>`;
     $('#rMore').hidden = true;
     return;
   }

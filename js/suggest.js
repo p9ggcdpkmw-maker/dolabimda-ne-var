@@ -60,16 +60,16 @@ function suggestMenus(){
 function renderSuggestions(out){
   const wrap = $('#sugResults');
   if(out.error === 'few'){
-    wrap.innerHTML = '<div class="empty"><span class="big">❄️</span>Bu seçimler için yeterli tarif yok.<br><small>Öğünü "Herhangi" yapın, çeşit sayısını azaltın veya "sadece yapılabilenler" seçeneğini kapatın.</small></div>';
+    wrap.innerHTML = '<div class="empty"><span class="big">' + uiIcon('snowflake') + '</span>Bu seçimler için yeterli tarif yok.<br><small>Öğünü "Herhangi" yapın, çeşit sayısını azaltın veya "sadece yapılabilenler" seçeneğini kapatın.</small></div>';
     return;
   }
   const res = out.results;
   if(!res.length){
-    wrap.innerHTML = '<div class="empty"><span class="big">😕</span>Uygun menü bulunamadı. Malzeme ekleyip tekrar deneyin.</div>';
+    wrap.innerHTML = '<div class="empty"><span class="big">' + uiIcon('frown') + '</span>Uygun menü bulunamadı. Malzeme ekleyip tekrar deneyin.</div>';
     return;
   }
   const label = res[0].meal === 'Herhangi' ? 'MENÜ' : res[0].meal.toLocaleUpperCase('tr-TR') + ' MENÜSÜ';
-  wrap.innerHTML = `<h3 class="section-title">🔮 Önerilen Menüler</h3><div class="sug-grid">${res.map((r, i) => `
+  wrap.innerHTML = `<h3 class="section-title">${uiIcon('wand-sparkles')} Önerilen Menüler</h3><div class="sug-grid">${res.map((r, i) => `
     <div class="sug-card">
       <div class="sug-top">
         <div><span class="badge">${esc(label)}</span><h3 style="margin-top:7px;font-size:16px">Öneri ${i + 1}</h3></div>
@@ -87,13 +87,13 @@ function renderSuggestions(out){
       }).join('')}</div>
       <div class="sug-foot">
         <div class="sug-nums">
-          <span>🔥 <b>${Math.round(r.calPP)}</b> kcal/kişi${r.overCal ? ' ⚠️' : ''}</span>
-          <span>💰 <b>${money(r.pricePP)}</b>/kişi${r.overPrice ? ' ⚠️' : ''}</span>
-          <span>🧾 Toplam <b>${money(r.pricePP * r.people)}</b></span>
+          <span>${uiIcon('flame')} <b>${Math.round(r.calPP)}</b> kcal/kişi${r.overCal ? ' ' + uiIcon('triangle-alert') : ''}</span>
+          <span>${uiIcon('wallet')} <b>${money(r.pricePP)}</b>/kişi${r.overPrice ? ' ' + uiIcon('triangle-alert') : ''}</span>
+          <span>${uiIcon('receipt')} Toplam <b>${money(r.pricePP * r.people)}</b></span>
         </div>
         <div class="row">
-          <button type="button" class="btn sm" data-load="${i}">📋 Menüye Yükle</button>
-          <button type="button" class="btn ghost sm" data-save="${i}">💾 Kaydet</button>
+          <button type="button" class="btn sm" data-load="${i}">${uiIcon('clipboard-list')} Menüye Yükle</button>
+          <button type="button" class="btn ghost sm" data-save="${i}">${uiIcon('save')} Kaydet</button>
         </div>
       </div>
     </div>`).join('')}</div>`;

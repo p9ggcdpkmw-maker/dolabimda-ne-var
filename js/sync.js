@@ -267,12 +267,12 @@ function renderSyncBadge(){
   const pending = totalPending();
   const busy = Object.values(syncBusy).some(Boolean);
   if(!user || user.isGuest){
-    btn.textContent = '💾 Yerel'; btn.title = 'Veriler yalnızca bu cihazda. Cihazlar arası eşitleme için hesap açın.'; return;
+    btn.innerHTML = uiIcon('save') + ' Yerel'; btn.title = 'Veriler yalnızca bu cihazda. Cihazlar arası eşitleme için hesap açın.'; return;
   }
-  if(!navigator.onLine){ btn.textContent = `📴 Çevrimdışı${pending ? ` (${pending})` : ''}`; btn.title = 'İnternet yok. İşlemler cihazda bekliyor, bağlantı gelince otomatik gönderilecek.'; return; }
-  if(busy){ btn.textContent = '🔄 Eşitleniyor...'; return; }
-  if(pending){ btn.textContent = `☁️ ${pending} bekliyor`; btn.title = syncLastError ? 'Son deneme: ' + syncLastError : 'Gönderilmeyi bekleyen işlemler var.'; return; }
-  btn.textContent = '☁️ Güncel'; btn.title = 'Tüm veriler eşitlendi.';
+  if(!navigator.onLine){ btn.innerHTML = uiIcon('wifi-off') + ` Çevrimdışı${pending ? ` (${pending})` : ''}`; btn.title = 'İnternet yok. İşlemler cihazda bekliyor, bağlantı gelince otomatik gönderilecek.'; return; }
+  if(busy){ btn.innerHTML = uiIcon('refresh-cw') + ' Eşitleniyor...'; return; }
+  if(pending){ btn.innerHTML = uiIcon('cloud') + ` ${pending} bekliyor`; btn.title = syncLastError ? 'Son deneme: ' + syncLastError : 'Gönderilmeyi bekleyen işlemler var.'; return; }
+  btn.innerHTML = uiIcon('cloud') + ' Güncel'; btn.title = 'Tüm veriler eşitlendi.';
 }
 
 function openSyncModal(){
@@ -285,11 +285,11 @@ function openSyncModal(){
     const q = readQueue(k.id), rej = readRejected(k.id);
     return `<div class="p-row"><div class="p-main"><b>${esc(k.name)}</b>
       <div class="p-sub">Bekleyen işlem: <b>${q.length}</b> · Sunucu sürümü: ${readBase(k.id).rev}${rej.length ? ` · <span style="color:var(--danger)">${rej.length} reddedilen</span>` : ''}</div>
-      ${rej.slice(0, 3).map(r => `<div class="p-sub">⚠️ ${esc(r.type)}: ${esc(r.error)}</div>`).join('')}</div>
-      <span class="st ${q.length ? 'st-batch' : 'st-ok'}">${q.length ? '⏳ Kuyrukta' : '✓ Güncel'}</span></div>`;
+      ${rej.slice(0, 3).map(r => `<div class="p-sub">${uiIcon('triangle-alert')} ${esc(r.type)}: ${esc(r.error)}</div>`).join('')}</div>
+      <span class="st ${q.length ? 'st-batch' : 'st-ok'}">${q.length ? uiIcon('hourglass') + ' Kuyrukta' : '✓ Güncel'}</span></div>`;
   }).join('');
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">☁️ Senkronizasyon &amp; Çevrimdışı Kuyruk</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('cloud')} Senkronizasyon &amp; Çevrimdışı Kuyruk</h2>
     <p class="muted" style="margin-bottom:12px">
       İnternet yokken yaptığınız stok ve alışveriş değişiklikleri cihazda saklanır, bağlantı gelince <b>otomatik</b> gönderilir.
       Aynı işlem iki kez gönderilse bile sunucu bir kez uygular; iki kişi aynı ürünü değiştirirse miktarlar toplanır (veri kaybı olmaz).
@@ -297,22 +297,22 @@ function openSyncModal(){
     <div class="card pad" style="background:var(--soft);margin-bottom:14px">
       <div class="row spread">
         <div>
-          <b>Bağlantı:</b> ${navigator.onLine ? '<span class="st st-ok">🟢 Çevrimiçi</span>' : '<span class="st st-warn">🟠 Çevrimdışı</span>'}
+          <b>Bağlantı:</b> ${navigator.onLine ? '<span class="st st-ok">' + uiIcon('circle-check') + ' Çevrimiçi</span>' : '<span class="st st-warn">' + uiIcon('circle-alert') + ' Çevrimdışı</span>'}
           <div class="muted" style="margin-top:4px">Hesap: <b>${logged ? esc(user.email) : 'Giriş yapılmadı (yerel mod)'}</b></div>
           <div class="muted">Son başarılı eşitleme: <b>${st.lastSyncedAt ? new Date(st.lastSyncedAt).toLocaleString('tr-TR') : '—'}</b></div>
           ${syncLastError && syncLastError !== 'offline' ? `<div style="color:var(--danger);font-size:12px">Son hata: ${esc(syncLastError)}</div>` : ''}
         </div>
-        <div class="row"><button type="button" class="btn sm" id="syncNowBtn" ${logged ? '' : 'disabled'}>🔄 Şimdi Eşitle</button></div>
+        <div class="row"><button type="button" class="btn sm" id="syncNowBtn" ${logged ? '' : 'disabled'}>${uiIcon('refresh-cw')} Şimdi Eşitle</button></div>
       </div>
     </div>
-    ${logged ? `<div class="card pad" style="margin-bottom:14px"><b>🏠 Mutfaklar</b><div style="margin-top:8px">${rows || '<p class="muted">Eşitlenecek mutfak yok.</p>'}</div></div>` : `
+    ${logged ? `<div class="card pad" style="margin-bottom:14px"><b>${uiIcon('house')} Mutfaklar</b><div style="margin-top:8px">${rows || '<p class="muted">Eşitlenecek mutfak yok.</p>'}</div></div>` : `
     <div class="card pad" style="margin-bottom:14px">
       <b>Hesap gerekli</b>
       <p class="muted" style="margin:4px 0 8px">Cihazlar arası eşitleme ve ortak mutfaklar için önce giriş yapın veya hesap oluşturun.</p>
-      <button type="button" class="btn sm" id="syncGoAuthBtn">👤 Giriş / Kayıt</button>
+      <button type="button" class="btn sm" id="syncGoAuthBtn">${uiIcon('user')} Giriş / Kayıt</button>
     </div>`}
     <details class="card pad">
-      <summary style="cursor:pointer;font-weight:700">⚙️ Gelişmiş: Bulut sunucu adresi</summary>
+      <summary style="cursor:pointer;font-weight:700">${uiIcon('settings')} Gelişmiş: Bulut sunucu adresi</summary>
       <p class="muted" style="margin:6px 0 8px">Kendi Cloudflare Worker adresinizi girin (örn. https://dolabimda-ne-var-api.kullanici.workers.dev). Gizli anahtarlar istemciye asla girilmez.</p>
       <div class="add-row">
         <input id="syncApiUrlInp" value="${esc(st.apiUrl || '')}" placeholder="${esc(DNV_CONFIG.apiBase || 'https://...workers.dev')}">
@@ -345,8 +345,8 @@ function openSyncModal(){
       const base = ($('#syncApiUrlInp').value.trim() || getApiBase()).replace(/\/+$/, '');
       const r = await fetch(base + '/api/health', { cache:'no-store' });
       const d = await r.json();
-      msg.textContent = d && d.ok ? `✅ Bağlandı (sürüm ${d.version}). ${d.configured && d.configured.mail ? '' : '⚠️ E-posta servisi yapılandırılmamış. '}${d.configured && d.configured.cors ? '' : '⚠️ ALLOWED_ORIGINS boş.'}` : '❌ Beklenmeyen yanıt.';
-    }catch(e){ msg.textContent = '❌ Ulaşılamadı (adres, CORS veya internet).'; }
+      msg.textContent = d && d.ok ? `Bağlandı (sürüm ${d.version}). ${d.configured && d.configured.mail ? '' : 'E-posta servisi yapılandırılmamış. '}${d.configured && d.configured.cors ? '' : 'ALLOWED_ORIGINS boş.'}` : 'Beklenmeyen yanıt.';
+    }catch(e){ msg.textContent = 'Ulaşılamadı (adres, CORS veya internet).'; }
   };
 }
 

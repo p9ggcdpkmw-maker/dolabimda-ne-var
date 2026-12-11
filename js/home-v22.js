@@ -26,7 +26,7 @@
       }catch(_){ cookNow = []; }
     }
     const catName = c => c.startsWith('g:') ? groupInfo(c.slice(2)).name : c;
-    const catIcon = c => c.startsWith('g:') ? groupInfo(c.slice(2)).icon : (PANTRY_EMOJI[c] || '🛒');
+    const catIcon = c => c.startsWith('g:') ? groupIcon(groupInfo(c.slice(2))) : pantryIcon(c);
     const stat = (n, l, go) => `<button type="button" class="hv-stat" data-go="${go}"><b>${n}</b><span>${l}</span></button>`;
     const catTiles = Object.keys(counts).map(c => `
       <button type="button" class="hv-cat" data-cat="${esc(c)}" data-go-cat="${esc(c)}">
@@ -60,7 +60,7 @@
     const row = ({ p, e }) => `
       <div class="tf-row hv-exp ${e.state}">
         <button type="button" class="tf-main" data-open="${esc(p.id)}">
-          <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
+          <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${pantryIcon(p.cat)}</span>
           <span class="tf-txt"><b>${esc(p.name)}</b><small>${esc(fmtStock(p))}</small></span>
           <span class="st st-${e.state === 'expired' ? 'out' : e.state === 'soon' ? 'low' : 'warn'}">${esc(e.label)}</span>
         </button>
@@ -87,7 +87,7 @@
         ${stat(shopOpen, 'Alınacak', 'shop')}
       </div>
       ${cookNow.length ? `<div class="hv-head"><h3>Bunları Önce Tüket</h3></div><div class="hv-cook">${cookNow.map(c => `<button type="button" class="hv-recipe" data-recipe="${esc(c.f.id)}"><span class="hv-thumb">${foodVisual(c.f)}</span><span class="hv-rtxt"><b>${esc(c.f.name)}</b><small>${esc(c.use.slice(0, 3).join(', '))} kullanır${c.m.missing.length ? ' · eksik: ' + esc(c.m.missing.join(', ')) : ' · eksik yok'}</small></span></button>`).join('')}</div>` : ''}
-      ${pantry.length ? `<div class="hv-head"><h3>Dolabımdaki Kategoriler</h3></div><div class="hv-cats">${catTiles}</div>` : '<div class="empty"><span class="big">❄️</span>Mutfağın boş. Envanterden ürün ekleyerek başla.</div>'}`;
+      ${pantry.length ? `<div class="hv-head"><h3>Dolabımdaki Kategoriler</h3></div><div class="hv-cats">${catTiles}</div>` : '<div class="empty"><span class="big">' + uiIcon('snowflake') + '</span>Mutfağın boş. Envanterden ürün ekleyerek başla.</div>'}`;
   }
   function refresh(){ if(typeof renderPantry === 'function') renderPantry(); else build(); if(typeof afterFridgeChange === 'function'){ try{ afterFridgeChange(); }catch(_){} } }
   document.addEventListener('click', e => {

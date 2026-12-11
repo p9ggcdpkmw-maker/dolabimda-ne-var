@@ -87,7 +87,7 @@ async function registerAccount({ displayName, email, password, adoptLocal = true
   if(!displayName || displayName.length < 2) return { error:'Lütfen adınızı girin (en az 2 karakter).' };
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error:'Geçerli bir e-posta adresi girin.' };
   if(!password || password.length < 8) return { error:'Şifre en az 8 karakter olmalıdır.' };
-  if(!apiEnabled()) return { error:'Bulut sunucusu ayarlı değil. "☁️ Senkron" ekranından sunucu adresini girin.' };
+  if(!apiEnabled()) return { error:'Bulut sunucusu ayarlı değil. "Senkron" ekranından sunucu adresini girin.' };
   try{
     const d = await apiFetch('/api/auth/register', { method:'POST', body:{ email, name: displayName, password } });
     applyServerTokens(d);
@@ -100,7 +100,7 @@ async function registerAccount({ displayName, email, password, adoptLocal = true
 /* Kullanıcı Girişi */
 async function loginAccount({ email, password, adoptLocal = true }){
   email = String(email || '').trim().toLowerCase();
-  if(!apiEnabled()) return { error:'Bulut sunucusu ayarlı değil. "☁️ Senkron" ekranından sunucu adresini girin.' };
+  if(!apiEnabled()) return { error:'Bulut sunucusu ayarlı değil. "Senkron" ekranından sunucu adresini girin.' };
   try{
     const d = await apiFetch('/api/auth/login', { method:'POST', body:{ email, password: password || '' } });
     applyServerTokens(d);
@@ -210,14 +210,14 @@ function renderAuthModalContent(mode, extra = {}){
   if(mode === 'profile' && u && !u.isGuest){
     const myKitchens = typeof getUserAccessibleKitchens === 'function' ? getUserAccessibleKitchens(u.id) : [];
     const roleBadge = u.platformRole === 'platform_admin'
-      ? '<span class="badge" style="background:var(--accent);color:#fff">🛡️ Platform Yöneticisi</span>'
-      : '<span class="badge">👤 Standart Kullanıcı</span>';
+      ? '<span class="badge" style="background:var(--accent);color:#fff">' + uiIcon('shield-check') + ' Platform Yöneticisi</span>'
+      : '<span class="badge">' + uiIcon('user') + ' Standart Kullanıcı</span>';
     const verBadge = u.emailVerified
-      ? '<span class="st st-ok">✅ E-posta Doğrulandı</span>'
-      : '<span class="st st-warn">⚠️ Doğrulama Bekliyor</span>';
+      ? '<span class="st st-ok">' + uiIcon('circle-check') + ' E-posta Doğrulandı</span>'
+      : '<span class="st st-warn">' + uiIcon('triangle-alert') + ' Doğrulama Bekliyor</span>';
 
     box.innerHTML = `
-      <h2 style="font-size:20px;margin-bottom:8px">👤 Hesabım</h2>
+      <h2 style="font-size:20px;margin-bottom:8px">${uiIcon('user')} Hesabım</h2>
       <div class="card pad" style="background:var(--soft);margin-bottom:14px">
         <div class="row spread">
           <div>
@@ -238,18 +238,18 @@ function renderAuthModalContent(mode, extra = {}){
       </div>
 
       <div class="card pad" style="margin-bottom:14px">
-        <b>🏠 Üye Olduğum Mutfaklar (${myKitchens.length})</b>
+        <b>${uiIcon('house')} Üye Olduğum Mutfaklar (${myKitchens.length})</b>
         <p class="muted" style="margin:4px 0 10px">Her mutfağın stok, alışveriş listesi ve menü verileri birbirinden tamamen izoledir.</p>
         <div class="row" style="gap:8px;flex-wrap:wrap">
-          <button type="button" class="btn sm" id="authGoKitchensBtn">🏠 Mutfakları &amp; Davetleri Yönet</button>
-          <button type="button" class="btn ghost sm" id="authSwitchAccBtn">🔄 Başka Hesaba Geç</button>
-          <button type="button" class="btn danger sm" id="authLogoutBtn">🚪 Çıkış Yap</button>
+          <button type="button" class="btn sm" id="authGoKitchensBtn">${uiIcon('house')} Mutfakları &amp; Davetleri Yönet</button>
+          <button type="button" class="btn ghost sm" id="authSwitchAccBtn">${uiIcon('refresh-cw')} Başka Hesaba Geç</button>
+          <button type="button" class="btn danger sm" id="authLogoutBtn">${uiIcon('log-out')} Çıkış Yap</button>
         </div>
       </div>
 
       ${u.platformRole === 'platform_admin' ? `
       <div class="card pad" style="background:var(--soft);border-left:4px solid var(--accent)">
-        <b>🛡️ Platform Yöneticisi Notu (Gizlilik Garantisi)</b>
+        <b>${uiIcon('shield-check')} Platform Yöneticisi Notu (Gizlilik Garantisi)</b>
         <p class="muted" style="margin-top:4px">Platform yöneticisi genel katalog ve tarif standartlarını yönetebilir; ancak üyesi olmadığı kişisel veya ortak mutfakların özel stok verilerine erişemez.</p>
       </div>` : ''}`;
 
@@ -279,7 +279,7 @@ function renderAuthModalContent(mode, extra = {}){
 
   if(mode === 'register'){
     box.innerHTML = `
-      <h2 style="font-size:20px;margin-bottom:6px">✨ Yeni Hesap Oluştur</h2>
+      <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('sparkles')} Yeni Hesap Oluştur</h2>
       <p class="muted" style="margin-bottom:14px">Kendi kişisel mutfağını yönetmek veya ailenle ortak mutfak kullanmak için ücretsiz kayıt ol.</p>
       <div class="form-grid">
         <label class="field"><span>Adınız / Takma Adınız *</span>
@@ -319,7 +319,7 @@ function renderAuthModalContent(mode, extra = {}){
 
   if(mode === 'reset'){
     box.innerHTML = `
-      <h2 style="font-size:20px;margin-bottom:6px">🔑 Şifre Sıfırlama</h2>
+      <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('key-round')} Şifre Sıfırlama</h2>
       <p class="muted" style="margin-bottom:14px">Kayıtlı e-posta adresinize tek kullanımlık sıfırlama kodu gönderilir.</p>
       <div class="form-grid">
         <label class="field"><span>E-posta Adresi</span>
@@ -368,7 +368,7 @@ function renderAuthModalContent(mode, extra = {}){
   // Varsayılan: 'login'
   const legacyEmail = store.read('dnv_legacy_email', '') || store.read('dnv_last_email', '');
   box.innerHTML = `
-    <h2 style="font-size:20px;margin-bottom:6px">🔐 Giriş Yap veya Kayıt Ol</h2>
+    <h2 style="font-size:20px;margin-bottom:6px">${uiIcon('lock-keyhole')} Giriş Yap veya Kayıt Ol</h2>
     <p class="muted" style="margin-bottom:14px">Ortak mutfaklara katılmak, davet kodu kullanmak ve cihazlar arası eşitleme için hesabına giriş yap.</p>
     <div class="form-grid">
       <label class="field"><span>E-posta Adresi</span>
@@ -379,11 +379,11 @@ function renderAuthModalContent(mode, extra = {}){
       </label>
       <div class="row" style="margin-top:6px">
         <button type="button" class="btn" id="logSubmitBtn">Giriş Yap</button>
-        <button type="button" class="btn ghost" id="goRegBtn">✨ Yeni Hesap Oluştur</button>
+        <button type="button" class="btn ghost" id="goRegBtn">${uiIcon('sparkles')} Yeni Hesap Oluştur</button>
         <button type="button" class="btn ghost sm" id="goRstBtn">Şifremi Unuttum</button>
       </div>
     </div>
-    ${store.read('dnv_legacy_email', '') ? `<p class="muted" style="margin-top:12px">ℹ️ Bu cihazdaki eski yerel hesap verileriniz korunuyor. Aynı e-postayla sunucuda hesap açtığınızda (veya giriş yaptığınızda) bu veriler hesabınıza aktarılabilir.</p>` : ''}`;
+    ${store.read('dnv_legacy_email', '') ? `<p class="muted" style="margin-top:12px">${uiIcon('info')} Bu cihazdaki eski yerel hesap verileriniz korunuyor. Aynı e-postayla sunucuda hesap açtığınızda (veya giriş yaptığınızda) bu veriler hesabınıza aktarılabilir.</p>` : ''}`;
 
   $('#logSubmitBtn').onclick = async () => {
     const btn = $('#logSubmitBtn'); btn.disabled = true;

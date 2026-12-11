@@ -11,7 +11,7 @@ function ingListHTML(f, k){
     const chk = typeof checkIngredientSufficiency === 'function'
       ? checkIngredientSufficiency(i, k)
       : { status: ingAvailable(i.name, fridge) ? 'ok' : 'miss' };
-    const mark = chk.status === 'ok' ? '✅ ' : chk.status === 'partial' ? '⚠️ ' : '🛒 ';
+    const mark = uiIcon(chk.status === 'ok' ? 'circle-check' : chk.status === 'partial' ? 'triangle-alert' : 'shopping-cart', 'ing-mark ' + chk.status) + ' ';
     const subNote = chk.status === 'partial'
       ? ` <small style="color:var(--amber);font-weight:700">(${esc(chk.haveText)} · ${esc(chk.deficitLabel)})</small>`
       : '';
@@ -57,7 +57,7 @@ function openRecipe(id){
         </div>
       </div>
       ${f.ingredients.length ? `<ul id="ingList">${ingListHTML(f, 1)}</ul>` : '<p class="muted">Malzeme listesi girilmemiş.</p>'}
-      ${fridge.length ? '<p class="muted" style="margin-top:8px">✅ yeterli miktarda var · ⚠️ miktarı yetersiz · 🛒 eksik</p>' : ''}
+      ${fridge.length ? '<p class="muted" style="margin-top:8px">' + uiIcon('circle-check') + ' yeterli miktarda var · ' + uiIcon('triangle-alert') + ' miktarı yetersiz · ' + uiIcon('shopping-cart') + ' eksik</p>' : ''}
     </div>
     <div class="recipe-section">
       <h3>${uiIcon('chef-hat')} Yapılışı</h3>
@@ -69,9 +69,9 @@ function openRecipe(id){
       <button type="button" class="btn sm" id="rmAdd">${uiIcon('plus')} Menüye Ekle</button>
       <button type="button" class="btn ghost sm" id="rmFav">${uiIcon('star')} ${isFav ? 'Favoride' : 'Favori'}</button>
       <button type="button" class="btn ghost sm" id="rmPrint">${uiIcon('printer')} Yazdır</button>
-      <button type="button" class="btn ghost sm" id="rmEdit">${f.user ? '✏️ Düzenle' : '📝 Kopyala ve düzenle'}</button>
-      ${hasMissing ? '<button type="button" class="btn ghost sm" id="rmShop">🛒 Eksikleri listele</button>' : ''}
-      ${f.user ? '<button type="button" class="btn danger sm" id="rmDel">🗑️ Sil</button>' : ''}
+      <button type="button" class="btn ghost sm" id="rmEdit">${f.user ? uiIcon('pencil') + ' Düzenle' : uiIcon('notebook-pen') + ' Kopyala ve düzenle'}</button>
+      ${hasMissing ? '<button type="button" class="btn ghost sm" id="rmShop">' + uiIcon('shopping-cart') + ' Eksikleri listele</button>' : ''}
+      ${f.user ? '<button type="button" class="btn danger sm" id="rmDel">' + uiIcon('trash-2') + ' Sil</button>' : ''}
     </div>`;
   openModal('recipeModal');
   bindRecipeModal(f);

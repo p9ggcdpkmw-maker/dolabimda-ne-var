@@ -257,3 +257,13 @@
 .hv-thumb img{width:100%; height:100%; object-fit:cover}
 .hv-thumb .food-ph .ui-ic{width:26px}
 .hv-rtxt{display:flex; flex-direction:column; gap:3px; min-width:0}
+
+/* Emoji yerine Lucide simgeleri: kutu ve boş durum boyutları */
+.icon-top .ui-ic{width:20px; height:20px; vertical-align:middle}
+.p-tile .ui-ic{width:.95em; height:.95em; stroke-width:1.8; opacity:.85}
+.empty .big .ui-ic{width:44px; height:44px; stroke-width:1.5; opacity:.7}
+.photo-drop .thumb .ui-ic{width:30px; height:30px; opacity:.6}
+.meta-ico .ui-ic{width:20px; height:20px}
+.p-more .ui-ic{width:16px; height:16px}
+.ing-mark.ok{color:var(--sage, #3f7d58)} .ing-mark.partial{color:var(--amber, #b7791f)} .ing-mark.miss{color:var(--danger, #c0392b)}
+.modal-close .ui-ic{width:18px; height:18px}

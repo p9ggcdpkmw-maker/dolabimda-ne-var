@@ -10,12 +10,12 @@ function missingExpiryRows(){
 }
 function openBulkExp(){
   const rows = missingExpiryRows();
-  $('#bulkExpBody').innerHTML = `<h2>📅 Toplu SKT Girişi</h2>` + (rows.length
+  $('#bulkExpBody').innerHTML = `<h2>${uiIcon('calendar')} Toplu SKT Girişi</h2>` + (rows.length
     ? `<p class="muted">Tarihini bildiklerini doldur, bilmediklerini boş bırak. Boş satırlar tarihsiz kalır.</p>
        <div class="bulk-list">${rows.map(({ p, b }) => `<label class="bulk-row"><span>${esc(p.name)} <small class="muted">${esc(String(b.qty))} ${esc(p.unit)}</small></span>
          <input type="date" data-bp="${esc(p.id)}" data-bb="${esc(b.id)}" aria-label="${esc(p.name)} SKT"></label>`).join('')}</div>
        <button type="button" class="btn" id="bulkExpSave">Kaydet</button>`
-    : '<p>Tarihi eksik ürün yok 🎉</p>');
+    : '<p>Tarihi eksik ürün yok ' + uiIcon('party-popper') + '</p>');
   openModal('bulkExpModal');
 }
 function saveBulkExp(){

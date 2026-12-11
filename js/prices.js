@@ -62,10 +62,10 @@ function trendBadge(ch){ return ch === null ? '' : (ch > 0 ? `<span class="pr-up
 /* Ürün detayında geçmiş tablosu */
 function priceSectionHtml(p){
   const t = priceTrend(p.name);
-  if(!t) return `<h3 style="font-size:15px;margin:14px 0 8px">💰 Fiyat Geçmişi</h3><p class="muted">Henüz kayıt yok. Bu ürünü fişle ekleyince fiyatı burada görünür.</p>`;
+  if(!t) return `<h3 style="font-size:15px;margin:14px 0 8px">${uiIcon('wallet')} Fiyat Geçmişi</h3><p class="muted">Henüz kayıt yok. Bu ürünü fişle ekleyince fiyatı burada görünür.</p>`;
   const per = t.last.per;
   const rows = t.list.filter(e => e.per === per).slice(-8).reverse();
-  return `<h3 style="font-size:15px;margin:14px 0 8px">💰 Fiyat Geçmişi <small class="muted">(₺ / ${per})</small></h3>
+  return `<h3 style="font-size:15px;margin:14px 0 8px">${uiIcon('wallet')} Fiyat Geçmişi <small class="muted">(₺ / ${per})</small></h3>
     <div class="pr-box"><div class="pr-top"><b>${fmtTL(t.last.v)}</b> ${trendBadge(t.change)} <small class="muted">en düşük ${fmtTL(t.min)} · en yüksek ${fmtTL(t.max)}</small></div>
     <ul class="pr-list">${rows.map(e => `<li><span>${fmtDay(e.d)}</span><b>${fmtTL(e.v)}</b></li>`).join('')}</ul></div>`;
 }
