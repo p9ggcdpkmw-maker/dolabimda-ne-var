@@ -316,7 +316,10 @@
    "Tavaya birer kepçe döküp yüzeyde baloncuklar çıkınca çevirin.",
    "Bal ile servis edin."
   ],
-  "tip": "Hamuru fazla karıştırmayın; topaklar kalabilir, pankek kabarık olur."
+  "tip": "Hamuru fazla karıştırmayın; topaklar kalabilir, pankek kabarık olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Stack_of_buckwheat_pancakes.jpg/500px-Stack_of_buckwheat_pancakes.jpg",
+  "photoCredit": "Shisma · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Stack_of_buckwheat_pancakes.jpg"
  },
  {
   "id": "peynirli-tost",
@@ -480,7 +483,10 @@
    "Yumurta ve sütü çırpıp börekleri hafifçe bandırın.",
    "Tavada az yağla iki yüzünü altın rengi pişirin."
   ],
-  "tip": "Fazla yağlanmaması için kağıt havlu üzerinde süzdürün."
+  "tip": "Fazla yağlanmaması için kağıt havlu üzerinde süzdürün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Peynirli_b%C3%B6rek.jpg/500px-Peynirli_b%C3%B6rek.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Peynirli_b%C3%B6rek.jpg"
  },
  {
   "id": "yumurtali-ekmek",

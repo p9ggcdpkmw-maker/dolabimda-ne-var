@@ -490,7 +490,10 @@
    "Su ekleyip yumuşayana kadar pişirin.",
    "Süt ekleyip blenderdan geçirin."
   ],
-  "tip": "Kabağın suyunu sıkmayın; çorbanın tadı oradadır."
+  "tip": "Kabağın suyunu sıkmayın; çorbanın tadı oradadır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zucchini_soup.JPG/500px-Zucchini_soup.JPG",
+  "photoCredit": "Sb2s3 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zucchini_soup.JPG"
  },
  {
   "id": "balkabagi-corbasi",
@@ -675,7 +678,10 @@
    "Un ve yumurta terbiyesini ekleyin.",
    "Sarımsaklı sirke ile servis edin."
   ],
-  "tip": "Kısık ateşte uzun pişirme çorbayı lezzetlendirir."
+  "tip": "Kısık ateşte uzun pişirme çorbayı lezzetlendirir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kelle_pa%C3%A7a_%C3%A7orbas%C4%B1_-_head_and_leg_soup.jpg/500px-Kelle_pa%C3%A7a_%C3%A7orbas%C4%B1_-_head_and_leg_soup.jpg",
+  "photoCredit": "Jwslubbock · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kelle_pa%C3%A7a_%C3%A7orbas%C4%B1_-_head_and_leg_soup.jpg"
  },
  {
   "id": "sehriye-corbasi",
@@ -714,7 +720,10 @@
    "Salça ve rendelenmiş domatesi ekleyin.",
    "Sıcak suyla 10 dakika pişirin."
   ],
-  "tip": "Şehriyeyi kızartarak çorbaya tat verebilirsiniz."
+  "tip": "Şehriyeyi kızartarak çorbaya tat verebilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg/500px-Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg"
  },
  {
   "id": "misir-corbasi",

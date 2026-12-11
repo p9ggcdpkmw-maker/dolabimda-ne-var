@@ -295,7 +295,10 @@
    "Zeytinyağında soğan ve havuçla çevirin.",
    "Portakal suyu ve su ekleyip pişirin."
   ],
-  "tip": "Portakal suyu lezzeti dengeler."
+  "tip": "Portakal suyu lezzeti dengeler.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Zeytinya%C4%9Fl%C4%B1_kereviz.jpg/500px-Zeytinya%C4%9Fl%C4%B1_kereviz.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_kereviz.jpg"
  },
  {
   "id": "zeytinyagli-ispanak",
@@ -676,7 +679,10 @@
    "Yapraklara koyup sarın.",
    "Su ile pişirin."
   ],
-  "tip": "Damarları ince kesin."
+  "tip": "Damarları ince kesin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Paz%C4%B1_sarma_and_yogurt.jpg/500px-Paz%C4%B1_sarma_and_yogurt.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Paz%C4%B1_sarma_and_yogurt.jpg"
  },
  {
   "id": "zeytinyagli-kabak-cicegi-dolmasi",
@@ -1022,7 +1028,10 @@
    "Bir su bardağı sıcak su, tuz ve bir tutam şeker ekleyip kısık ateşte pişirin.",
    "Dereotu serpip soğuk servis edin."
   ],
-  "tip": "Bir tutam şeker bezelyenin rengini canlı tutar."
+  "tip": "Bir tutam şeker bezelyenin rengini canlı tutar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sultani_bezelye_%28zeytinya%C4%9Fl%C4%B1%29.jpg/500px-Sultani_bezelye_%28zeytinya%C4%9Fl%C4%B1%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sultani_bezelye_(zeytinya%C4%9Fl%C4%B1).jpg"
  },
  {
   "id": "zeytinyagli-karnabahar",

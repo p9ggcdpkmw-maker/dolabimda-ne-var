@@ -138,7 +138,10 @@
    "Tepsiye dizin.",
    "Yumurta, süt ve yağ karışımıyla üzerini yağlayıp 190 derecede 40 dakika pişirin."
   ],
-  "tip": "Fırına vermeden önce hafif bekletin."
+  "tip": "Fırına vermeden önce hafif bekletin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kol_b%C3%B6re%C4%9Fi.jpg/500px-Kol_b%C3%B6re%C4%9Fi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kol_b%C3%B6re%C4%9Fi.jpg"
  },
  {
   "id": "ispanakli-borek",
@@ -484,7 +487,10 @@
    "Hamuru kayık şeklinde açıp harcı koyun.",
    "220 derecede 15 dakika pişirip tereyağ sürün."
   ],
-  "tip": "Kenarlarına yumurta sürerek parlatın."
+  "tip": "Kenarlarına yumurta sürerek parlatın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nazilli-kiymali-pide-20201023_143731.jpg/500px-Nazilli-kiymali-pide-20201023_143731.jpg",
+  "photoCredit": "Erdalkara · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Nazilli-kiymali-pide-20201023_143731.jpg"
  },
  {
   "id": "kasarli-pide",
@@ -528,7 +534,10 @@
    "Kenarlarını katlayın.",
    "Fırında pişirip tereyağı sürün."
   ],
-  "tip": "Kaşarı iri rendeleyin."
+  "tip": "Kaşarı iri rendeleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ka%C5%9Farl%C4%B1_pide_in_Ankara.jpg/500px-Ka%C5%9Farl%C4%B1_pide_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ka%C5%9Farl%C4%B1_pide_in_Ankara.jpg"
  },
  {
   "id": "pizza-tavada",

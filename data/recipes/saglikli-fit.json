@@ -1010,7 +1010,10 @@
       "Üzerine temizlenmiş çipurayı ve limon dilimlerini koyup kağıdı paket gibi kapatın.",
       "200 derece fırında 25 dakika kendi buharında pişirin."
     ],
-    "tip": "Kağıtta buharda piştiği için ekstra yağ gerektirmez."
+    "tip": "Kağıtta buharda piştiği için ekstra yağ gerektirmez.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Orata_al_Cartoccio.jpg/500px-Orata_al_Cartoccio.jpg",
+    "photoCredit": "Blue Lotus. from Tokio · CC BY 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Orata_al_Cartoccio.jpg"
   },
   {
     "id": "tavuklu-sezar-kase-fit",
@@ -1348,7 +1351,10 @@
       "Küp doğranmış kabak, soğan ve sarımsağı zeytinyağında 3 dakika çevirip sıcak su ekleyin.",
       "Kabaklar yumuşayınca blenderdan geçirin, süt ve ince kıyılmış dereotu ekleyip servis edin."
     ],
-    "tip": "Porsiyonu sadece 115 kcal; akşam öğünleri için son derece hafiftir."
+    "tip": "Porsiyonu sadece 115 kcal; akşam öğünleri için son derece hafiftir.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cucumber_and_zucchini_soup.jpg/500px-Cucumber_and_zucchini_soup.jpg",
+    "photoCredit": "83Gulf · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Cucumber_and_zucchini_soup.jpg"
   },
   {
     "id": "firinda-elmali-yulaf-lapasi",
@@ -1774,7 +1780,10 @@
       "Somon filetoları ve jülyen doğranmış kabakları fırın tepsisine dizin.",
       "Sarımsak, zeytinyağı ve limon dilimleri ekleyip 200 derecede 15 dakika pişirin."
     ],
-    "tip": "Sadece 20 dakikada hazır olan yüksek kaliteli protein öğünü."
+    "tip": "Sadece 20 dakikada hazır olan yüksek kaliteli protein öğünü.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Baked_salmon_with_dill_and_lemon.jpg/500px-Baked_salmon_with_dill_and_lemon.jpg",
+    "photoCredit": "MOs810 · CC BY-SA 3.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Baked_salmon_with_dill_and_lemon.jpg"
   },
   {
     "id": "tavuklu-sebzeli-kisir-kase",
