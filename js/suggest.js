@@ -78,7 +78,7 @@ function renderSuggestions(out){
       <div class="match-bar"><i style="width:${r.score}%"></i></div>
       <div>${r.picked.map(p => {
         const f = p.f, pct = Math.round(p.score * 100);
-        const img = f.photo ? `<img src="${esc(f.photo)}" alt="">` : (CAT_EMOJI[f.cat] || '🍴');
+        const img = foodVisual(f, false);
         return `<div class="sug-dish"><div class="mini">${img}</div><div class="info">
           <b data-open="${esc(f.id)}" style="cursor:pointer;text-decoration:underline dotted">${esc(f.name)}</b>
           <small class="${scoreClass(pct)}" style="font-weight:700">%${pct} uyum · ${esc(f.cat)}</small>

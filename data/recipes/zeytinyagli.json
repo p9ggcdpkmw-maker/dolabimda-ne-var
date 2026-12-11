@@ -934,5 +934,101 @@
    "Kısık ateşte 40 dakika pişirin."
   ],
   "tip": "Sebzeleri karıştırmayın; tencereyi sallayın."
+ },
+ {
+  "id": "zeytinyagli-bezelye",
+  "name": "Zeytinyağlı Bezelye",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vegan",
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "bezelye",
+    "amount": "500 gram"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.25 su bardağı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Küp doğranmış havuç, patates ve bezelyeyi ekleyin.",
+   "Bir su bardağı sıcak su, tuz ve bir tutam şeker ekleyip kısık ateşte pişirin.",
+   "Dereotu serpip soğuk servis edin."
+  ],
+  "tip": "Bir tutam şeker bezelyenin rengini canlı tutar."
+ },
+ {
+  "id": "zeytinyagli-karnabahar",
+  "name": "Zeytinyağlı Karnabahar",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 55,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vegan",
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "karnabahar",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.25 su bardağı"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Karnabahar çiçeklerini ve doğranmış havucu ekleyin.",
+   "Bir su bardağı sıcak su ve limon suyu ekleyip yumuşayana kadar pişirin.",
+   "Soğuyunca servis edin."
+  ],
+  "tip": "Limon suyu karnabaharın beyaz kalmasını sağlar."
  }
 ]

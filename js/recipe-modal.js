@@ -22,8 +22,8 @@ function ingListHTML(f, k){
 function openRecipe(id){
   const f = getFood(id); if(!f) return;
   openId = id; openServings = f.servings;
-  const img = f.photo ? `<div class="recipe-photo"><img src="${esc(f.photo)}" alt=""></div>`
-                      : `<div class="recipe-photo-placeholder">${CAT_EMOJI[f.cat] || '🍴'}</div>`;
+  const img = f.photo ? `<div class="recipe-photo">${foodVisual(f, false)}</div>`
+                      : `<div class="recipe-photo-placeholder">${foodPlaceholder(f.cat)}</div>`;
   const isFav = favs.has(f.id);
   const hasMissing = fridge.length && f.ingredients.some(i => (typeof checkIngredientSufficiency === 'function' ? checkIngredientSufficiency(i, 1).status !== 'ok' : !ingAvailable(i.name, fridge)));
 
@@ -35,6 +35,7 @@ function openRecipe(id){
         <h2>${esc(f.name)}</h2>
         <div class="recipe-tags">${f.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
         ${f.source ? `<div class="muted" style="margin-top:8px">Kaynak: ${esc(f.source)}</div>` : ''}
+        ${f.photo && f.photoCredit ? `<div class="muted photo-credit">Fotoğraf: ${esc(f.photoCredit)}</div>` : ''}
       </div>
     </div>
     <div class="recipe-meta-grid">
@@ -46,7 +47,7 @@ function openRecipe(id){
       <div><span>Fiyat</span><b>${money(f.price)}</b></div>
     </div>
     <div class="recipe-section">
-      <h3>🧾 Malzemeler</h3>
+      <h3>${uiIcon('list')} Malzemeler</h3>
       <div class="servings-ctl">
         <span class="muted">Porsiyon:</span>
         <div class="qty">
@@ -59,15 +60,15 @@ function openRecipe(id){
       ${fridge.length ? '<p class="muted" style="margin-top:8px">✅ yeterli miktarda var · ⚠️ miktarı yetersiz · 🛒 eksik</p>' : ''}
     </div>
     <div class="recipe-section">
-      <h3>👨‍🍳 Yapılışı</h3>
+      <h3>${uiIcon('chef-hat')} Yapılışı</h3>
       ${f.steps.length ? `<ol>${f.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '<p class="muted">Bu tarif için adım eklenmemiş.</p>'}
     </div>
-    ${f.tip ? `<div class="recipe-tip"><b>💡 Püf noktası:</b> ${esc(f.tip)}</div>` : ''}
+    ${f.tip ? `<div class="recipe-tip"><b>${uiIcon('lightbulb')} Püf noktası:</b> ${esc(f.tip)}</div>` : ''}
     <div class="recipe-actions">
-      <button type="button" class="btn sm" id="rmCook">🍳 Yemek yaptım</button>
-      <button type="button" class="btn sm" id="rmAdd">➕ Menüye Ekle</button>
-      <button type="button" class="btn ghost sm" id="rmFav">${isFav ? '⭐ Favoride' : '☆ Favori'}</button>
-      <button type="button" class="btn ghost sm" id="rmPrint">🖨️ Yazdır</button>
+      <button type="button" class="btn sm" id="rmCook">${uiIcon('cooking-pot')} Yemek yaptım</button>
+      <button type="button" class="btn sm" id="rmAdd">${uiIcon('plus')} Menüye Ekle</button>
+      <button type="button" class="btn ghost sm" id="rmFav">${uiIcon('star')} ${isFav ? 'Favoride' : 'Favori'}</button>
+      <button type="button" class="btn ghost sm" id="rmPrint">${uiIcon('printer')} Yazdır</button>
       <button type="button" class="btn ghost sm" id="rmEdit">${f.user ? '✏️ Düzenle' : '📝 Kopyala ve düzenle'}</button>
       ${hasMissing ? '<button type="button" class="btn ghost sm" id="rmShop">🛒 Eksikleri listele</button>' : ''}
       ${f.user ? '<button type="button" class="btn danger sm" id="rmDel">🗑️ Sil</button>' : ''}
@@ -90,7 +91,7 @@ function bindRecipeModal(f){
   $('#rmAdd').onclick = () => { addToMenu(f.id); toast('Menüye eklendi ✓'); };
   $('#rmFav').onclick = () => {
     const on = toggleFav(f.id);
-    $('#rmFav').textContent = on ? '⭐ Favoride' : '☆ Favori';
+    $('#rmFav').innerHTML = uiIcon('star') + (on ? ' Favoride' : ' Favori');
     refreshLists();
   };
   $('#rmPrint').onclick = () => printRecipe(f, openServings);

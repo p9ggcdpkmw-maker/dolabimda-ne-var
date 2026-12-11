@@ -623,5 +623,55 @@
    "Izgarada iki yüzünü 4-5 dakika pişirin."
   ],
   "tip": "Küçük balıklar çabuk pişer."
+ },
+ {
+  "id": "levrek-bugulama",
+  "name": "Levrek Buğulama",
+  "cat": "Balık & Deniz",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 170,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 2,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Hafif",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "levrek",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Levrekleri fileto yapın veya temizleyip parçalayın.",
+   "Tavaya halka soğan, domates ve biber yerleştirin.",
+   "Balıkları üzerine koyup zeytinyağı, limon ve yarım su bardağı su ekleyin.",
+   "Kapağı kapalı kısık ateşte 20-25 dakika pişirin."
+  ],
+  "tip": "Balığı çevirmeyin, buharla kendi suyunda pişsin."
  }
 ]

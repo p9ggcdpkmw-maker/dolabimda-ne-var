@@ -70,6 +70,7 @@ function normalizeFood(f){
     steps: Array.isArray(f.steps) ? f.steps.map(String).filter(Boolean) : [],
     tip: String(f.tip || ''),
     photo: String(f.photo || ''),
+    photoCredit: String(f.photoCredit || ''),
     source: String(f.source || ''),
     user: !!f.user
   };

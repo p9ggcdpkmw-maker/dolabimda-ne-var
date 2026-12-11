@@ -2188,5 +2188,837 @@
    "Limon sıkıp lavaşa sararak servis edin."
   ],
   "tip": "Yüksek ateş çıtır doku verir."
+ },
+ {
+  "id": "etli-taze-fasulye",
+  "name": "Etli Taze Fasulye",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 150,
+  "prepTime": 20,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuşbaşı et",
+    "amount": "250 gram"
+   },
+   {
+    "name": "taze fasulye",
+    "amount": "750 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Eti yağda suyunu salıp çekene kadar kavurun.",
+   "Doğranmış soğanı ekleyip pembeleştirin, salçayı ekleyin.",
+   "Ayıklanıp doğranmış fasulyeyi ve rendelenmiş domatesi ekleyin.",
+   "Yarım su bardağı sıcak su ekleyip kısık ateşte fasulyeler yumuşayana kadar pişirin."
+  ],
+  "tip": "Fasulyeyi kendi suyunda pişirirseniz rengi ve tadı daha iyi olur."
+ },
+ {
+  "id": "patates-oturtma",
+  "name": "Patates Oturtma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 110,
+  "prepTime": 20,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "5 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Patatesleri halka doğrayıp yağda hafifçe kızartın ve tepsiye dizin.",
+   "Kıymayı soğanla kavurun, biber ve domatesi ekleyip pişirin.",
+   "Kıymalı harcı patateslerin üzerine yayın.",
+   "Salçayı bir su bardağı sıcak suyla açıp üzerine dökün, 180 derece fırında 25 dakika pişirin."
+  ],
+  "tip": "Patatesleri kızartmak istemezseniz fırında yağlayarak önceden pişirebilirsiniz."
+ },
+ {
+  "id": "izmir-kofte",
+  "name": "İzmir Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 460,
+  "price": 140,
+  "prepTime": 25,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "ekmek",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "3 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kıyma, ıslatılıp sıkılmış ekmek, rendelenmiş soğan ve yumurtayı yoğurup uzun köfteler yapın.",
+   "Köfteleri ve elma dilimi doğranmış patatesleri hafifçe kızartın.",
+   "Tepsiye köfte, patates ve biberleri sırayla dizip üzerine domates dilimleri koyun.",
+   "Salçayı sıcak suyla açıp dökün, 190 derece fırında 30 dakika pişirin."
+  ],
+  "tip": "Köfte harcını en az 20 dakika dinlendirirseniz pişerken dağılmaz."
+ },
+ {
+  "id": "firinda-patatesli-tavuk",
+  "name": "Fırında Patatesli Tavuk",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 410,
+  "price": 130,
+  "prepTime": 15,
+  "cookTime": 50,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk but",
+    "amount": "6 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Salça, zeytinyağı, ezilmiş sarımsak ve baharatları karıştırıp sos yapın.",
+   "Tavukları ve iri doğranmış patates, soğan, biberi sosla harmanlayın.",
+   "Fırın tepsisine yayıp yarım su bardağı su ekleyin.",
+   "200 derece fırında tavuklar kızarana kadar 45-50 dakika pişirin."
+  ],
+  "tip": "Tavukları sosla bir saat buzdolabında bekletirseniz daha lezzetli olur."
+ },
+ {
+  "id": "etli-biber-dolmasi",
+  "name": "Etli Biber Dolması",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 340,
+  "price": 130,
+  "prepTime": 30,
+  "cookTime": 45,
+  "servings": 5,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "dolmalık biber",
+    "amount": "10 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Biberlerin saplarını çıkarıp içini temizleyin.",
+   "Kıyma, yıkanmış pirinç, rendelenmiş soğan, bir domates, salça ve maydanozu yoğurun.",
+   "Biberleri harçla doldurup ağızlarını domates dilimiyle kapatın.",
+   "Tencereye dizip iki su bardağı sıcak su ve yağ ekleyin, kısık ateşte 45 dakika pişirin."
+  ],
+  "tip": "Biberleri tam doldurmayın, pirinç pişerken şişer."
+ },
+ {
+  "id": "etli-kabak-dolmasi",
+  "name": "Etli Kabak Dolması",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 120,
+  "prepTime": 30,
+  "cookTime": 40,
+  "servings": 5,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "6 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 kase"
+   }
+  ],
+  "steps": [
+   "Kabakları ikiye kesip oyacakla içlerini oyun.",
+   "Kıyma, pirinç, rendelenmiş soğan, domates, salça ve nane ile harcı hazırlayın.",
+   "Kabakları doldurup tencereye dizin.",
+   "İki su bardağı sıcak su ekleyip kısık ateşte 40 dakika pişirin, yoğurtla servis edin."
+  ],
+  "tip": "Oyduğunuz kabak içlerini mücver yapmak için saklayabilirsiniz."
+ },
+ {
+  "id": "etli-yaprak-sarma",
+  "name": "Etli Yaprak Sarma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 150,
+  "prepTime": 45,
+  "cookTime": 50,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "asma yaprağı",
+    "amount": "50 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 kase"
+   }
+  ],
+  "steps": [
+   "Yaprakları haşlayıp saplarını ayıklayın.",
+   "Kıyma, pirinç, rendelenmiş soğan, salça ve naneyi yoğurun.",
+   "Her yaprağa bir parça harç koyup sıkıca sarın ve tencereye dizin.",
+   "Üzerine tereyağı ve sıcak su ekleyip ters bir tabakla bastırarak 50 dakika pişirin, yoğurtla servis edin."
+  ],
+  "tip": "Sarmaların üzerine ters tabak koymak pişerken açılmalarını önler."
+ },
+ {
+  "id": "etli-bezelye",
+  "name": "Etli Bezelye",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 310,
+  "price": 140,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuşbaşı et",
+    "amount": "250 gram"
+   },
+   {
+    "name": "bezelye",
+    "amount": "500 gram"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Eti yağda kavurun, doğranmış soğanı ekleyin.",
+   "Salçayı ekleyip kokusu çıkana kadar çevirin.",
+   "Küp doğranmış havuç, patates ve bezelyeyi ekleyin.",
+   "İki su bardağı sıcak su ekleyip sebzeler yumuşayana kadar pişirin."
+  ],
+  "tip": "Dondurulmuş bezelye kullanırsanız pişirme süresini 10 dakika kısaltın."
+ },
+ {
+  "id": "kuru-fasulye",
+  "name": "Kuru Fasulye",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 320,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 75,
+  "servings": 5,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuru fasulye",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Fasulyeleri bir gece önceden ıslatın, sabah süzüp yarı yumuşayana kadar haşlayın.",
+   "Soğan ve biberi yağda kavurup salçayı ekleyin.",
+   "Fasulyeleri ve üzerini geçecek kadar sıcak su ekleyin.",
+   "Kısık ateşte fasulyeler iyice yumuşayana kadar 45-60 dakika pişirin."
+  ],
+  "tip": "Düdüklü tencerede 25 dakikada pişer; tuzu en son ekleyin."
+ },
+ {
+  "id": "yesil-mercimek-yemegi",
+  "name": "Yeşil Mercimek Yemeği",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 55,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "yeşil mercimek",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı yağda kavurup salçayı ekleyin.",
+   "Yıkanmış mercimeği ve küp doğranmış havucu ekleyin.",
+   "Dört su bardağı sıcak su ekleyip 25 dakika pişirin.",
+   "Pirinci ekleyip 10 dakika daha pişirin."
+  ],
+  "tip": "Yanına yoğurt ve turşu çok yakışır."
+ },
+ {
+  "id": "nohut-yemegi",
+  "name": "Nohut Yemeği",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 65,
+  "prepTime": 10,
+  "cookTime": 60,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "nohut",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "4 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Nohutları bir gece ıslatıp yarı yumuşayana kadar haşlayın.",
+   "Soğan ve biberi yağda kavurun, salça ve domatesi ekleyin.",
+   "Nohutları ve üzerini geçecek kadar sıcak su ekleyin.",
+   "Kısık ateşte nohutlar yumuşayana kadar pişirin."
+  ],
+  "tip": "Pilavla birlikte doyurucu bir öğün olur."
+ },
+ {
+  "id": "hasanpasa-kofte",
+  "name": "Hasanpaşa Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 150,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "ekmek",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kaşar",
+    "amount": "100 gram"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Patatesleri haşlayıp süt ve tereyağıyla püre yapın.",
+   "Kıyma, ekmek ve soğanla köfte harcı yapıp yuvarlayın, ortasını çukurlaştırın.",
+   "Köfteleri tepsiye dizip çukurlarına püre koyun, üzerine kaşar serpin.",
+   "Salçalı suyu tepsiye dökün ve 190 derece fırında 30 dakika pişirin."
+  ],
+  "tip": "Püreyi sıkma torbasıyla koyarsanız daha şık görünür."
+ },
+ {
+  "id": "tavuk-sis",
+  "name": "Tavuk Şiş",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 130,
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "600 gram"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   }
+  ],
+  "steps": [
+   "Tavukları kuşbaşı doğrayın.",
+   "Yoğurt, salça, sarımsak, zeytinyağı ve baharatlarla en az bir saat marine edin.",
+   "Biberlerle birlikte şişlere dizin.",
+   "Izgarada veya döküm tavada her yüzü kızarana kadar pişirin."
+  ],
+  "tip": "Ahşap şişleri önceden suda bekletin, yanmazlar."
+ },
+ {
+  "id": "kabak-musakka",
+  "name": "Kabak Musakka",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 100,
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "4 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kıymayı soğanla kavurun.",
+   "Biber, salça ve rendelenmiş domatesi ekleyin.",
+   "Halka doğranmış kabakları ekleyip karıştırın.",
+   "Yarım su bardağı su ekleyip kabaklar yumuşayana kadar kısık ateşte pişirin."
+  ],
+  "tip": "Kabakları çok ince doğramayın, pişerken dağılmasınlar."
+ },
+ {
+  "id": "firinda-kofte-patates",
+  "name": "Fırında Köfte Patates",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 490,
+  "price": 140,
+  "prepTime": 20,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "ekmek",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kıyma, ekmek ve rendelenmiş soğanla köfte harcı yapın.",
+   "Patatesleri elma dilimi doğrayıp zeytinyağı ve baharatla harmanlayın.",
+   "Köfte, patates, biber ve domatesleri tepsiye yerleştirin.",
+   "200 derece fırında 35-40 dakika pişirin."
+  ],
+  "tip": "Patatesleri köfteden önce 10 dakika fırına verirseniz hepsi aynı anda pişer."
+ },
+ {
+  "id": "tavuk-kavurma",
+  "name": "Tavuk Kavurma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 110,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "3 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tavuğu kuşbaşı doğrayıp yağda suyunu çekene kadar kavurun.",
+   "Soğan ve biberi ekleyip yumuşatın.",
+   "Rendelenmiş domatesi ekleyip 10 dakika pişirin.",
+   "Tereyağını ekleyip ocaktan alın."
+  ],
+  "tip": "Pilav veya bulgur pilavıyla servis edin."
  }
 ]

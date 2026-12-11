@@ -26,7 +26,7 @@ function renderPickers(){
   const wrap = $('#pickList');
   if(!list.length){ wrap.innerHTML = '<div class="empty">Sonuç yok.</div>'; return; }
   wrap.innerHTML = list.slice(0, 80).map(f => {
-    const img = f.photo ? `<img src="${esc(f.photo)}" alt="" loading="lazy">` : (CAT_EMOJI[f.cat] || '🍴');
+    const img = foodVisual(f);
     return `<div class="pick"><div class="mini">${img}</div>
       <div class="info"><b>${esc(f.name)}</b><small>${Math.round(f.cal)} kcal · ${money(f.price)}</small></div>
       <button type="button" class="add-btn" data-pickadd="${esc(f.id)}" title="Menüye ekle" aria-label="Menüye ekle">+</button></div>`;
@@ -47,7 +47,7 @@ function renderMenuItems(){
   const wrap = $('#menuItems');
   wrap.innerHTML = items.length ? items.map((it, idx) => {
     const f = getFood(it.foodId);
-    const img = f.photo ? `<img src="${esc(f.photo)}" alt="">` : (CAT_EMOJI[f.cat] || '🍴');
+    const img = foodVisual(f, false);
     return `<div class="menu-item"><div class="mini">${img}</div>
       <div class="info"><b>${esc(f.name)}</b><small>${esc(f.cat)} · ${Math.round(f.cal * it.qty)} kcal · ${money(f.price * it.qty)}</small></div>
       <button type="button" class="icon-btn" data-mrecipe="${esc(f.id)}" title="Tarifi gör" aria-label="Tarif">📖</button>

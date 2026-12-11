@@ -768,5 +768,144 @@
    "Yeşil soğanla servis edin."
   ],
   "tip": "Misoyu kaynatmayın; probiyotikleri ve aroması kaybolur."
+ },
+ {
+  "id": "patates-corbasi",
+  "name": "Patates Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 190,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı tereyağında kavurun.",
+   "Doğranmış patates ve havucu ekleyip iki dakika çevirin.",
+   "Dört su bardağı sıcak su ekleyip sebzeler yumuşayana kadar pişirin.",
+   "Blenderdan geçirip sütü ekleyin ve bir taşım kaynatın."
+  ],
+  "tip": "Üzerine kızarmış ekmek küpleri koyabilirsiniz."
+ },
+ {
+  "id": "yesil-mercimek-corbasi",
+  "name": "Yeşil Mercimek Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 200,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "yeşil mercimek",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı yağda kavurup salçayı ekleyin.",
+   "Mercimeği ve küp doğranmış havucu ekleyin.",
+   "Beş su bardağı sıcak su ekleyip mercimekler dağılana kadar pişirin.",
+   "Nane ve pul biberle servis edin."
+  ],
+  "tip": "Mercimeği önceden ıslatırsanız daha çabuk pişer."
+ },
+ {
+  "id": "toyga-corbasi",
+  "name": "Toyga Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "nohut",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinci beş su bardağı suda haşlayın, haşlanmış nohudu ekleyin.",
+   "Yoğurt, yumurta ve unu çırpın.",
+   "Çorbadan biraz alıp yoğurtlu karışımı ılıştırın ve tencereye ekleyin.",
+   "Kaynayınca tereyağında kızdırılmış nane ile servis edin."
+  ],
+  "tip": "Yoğurdu ılıştırmazsanız çorba kesilir."
  }
 ]

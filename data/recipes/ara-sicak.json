@@ -1301,5 +1301,218 @@
       "Üzerine ince kıyılmış taze soğan serpip servis edin."
     ],
     "tip": "Mantarları tavaya attıktan sonra ilk 3 dakika hiç karıştırmazsanız suyunu salmadan kızarır."
+  },
+  {
+    "id": "patlican-kizartmasi",
+    "name": "Yoğurtlu Patlıcan Kızartması",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 330,
+    "price": 70,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "patlıcan",
+        "amount": "3 adet"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "1 kase"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "2 diş"
+      },
+      {
+        "name": "domates",
+        "amount": "2 adet"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
+      }
+    ],
+    "steps": [
+      "Patlıcanları alacalı soyup halka doğrayın, tuzlu suda 15 dakika bekletin.",
+      "Kurulayıp kızgın yağda iki yüzünü kızartın, kağıt havluya alın.",
+      "Domatesleri rendeleyip biraz yağda sos haline gelene kadar pişirin.",
+      "Patlıcanların üzerine sarımsaklı yoğurt ve domates sosu dökerek servis edin."
+    ],
+    "tip": "Tuzlu suda bekletmek patlıcanın acısını ve yağ çekmesini azaltır."
+  },
+  {
+    "id": "kabak-kizartmasi",
+    "name": "Kabak Kızartması",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 260,
+    "price": 50,
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "kabak",
+        "amount": "3 adet"
+      },
+      {
+        "name": "un",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "1 kase"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
+      }
+    ],
+    "steps": [
+      "Kabakları uzunlamasına ince dilimleyin ve tuzlayın.",
+      "Una bulayıp kızgın yağda kızartın.",
+      "Kağıt havluya alıp yağını süzdürün.",
+      "Sarımsaklı yoğurtla servis edin."
+    ],
+    "tip": "Unun içine biraz nişasta eklerseniz daha çıtır olur."
+  },
+  {
+    "id": "patates-kizartmasi",
+    "name": "Ev Usulü Patates Kızartması",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 320,
+    "price": 40,
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Vegan",
+      "Glutensiz"
+    ],
+    "ingredients": [
+      {
+        "name": "patates",
+        "amount": "5 adet"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "2 su bardağı"
+      }
+    ],
+    "steps": [
+      "Patatesleri parmak şeklinde doğrayın.",
+      "Soğuk suda 30 dakika bekletip nişastasını alın, iyice kurulayın.",
+      "Orta ısıdaki yağda 5 dakika pişirip çıkarın.",
+      "Yağı kızdırıp patatesleri altın rengi olana kadar ikinci kez kızartın, tuzlayın."
+    ],
+    "tip": "İki kez kızartmak dışı çıtır içi yumuşak patates verir."
+  },
+  {
+    "id": "mantar-sote",
+    "name": "Mantar Sote",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 160,
+    "price": 70,
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen",
+      "Glutensiz",
+      "Hafif"
+    ],
+    "ingredients": [
+      {
+        "name": "mantar",
+        "amount": "500 gram"
+      },
+      {
+        "name": "soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "biber",
+        "amount": "2 adet"
+      },
+      {
+        "name": "tereyağı",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
+      }
+    ],
+    "steps": [
+      "Mantarları silip dilimleyin.",
+      "Soğan ve biberi yağda kavurun.",
+      "Mantarları ekleyip yüksek ateşte suyunu salıp çekene kadar soteleyin.",
+      "Tuz ve karabiber ekleyip sıcak servis edin."
+    ],
+    "tip": "Mantarları yıkamak yerine nemli bezle silin, sulanmaz."
+  },
+  {
+    "id": "karnabahar-kizartmasi",
+    "name": "Karnabahar Kızartması",
+    "cat": "Ara Sıcak",
+    "cuisine": "Türk",
+    "cal": 270,
+    "price": 55,
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Kolay",
+    "tags": [
+      "Vejetaryen"
+    ],
+    "ingredients": [
+      {
+        "name": "karnabahar",
+        "amount": "1 adet"
+      },
+      {
+        "name": "yumurta",
+        "amount": "2 adet"
+      },
+      {
+        "name": "un",
+        "amount": "0.5 su bardağı"
+      },
+      {
+        "name": "yoğurt",
+        "amount": "1 kase"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
+      }
+    ],
+    "steps": [
+      "Karnabaharı çiçeklerine ayırıp tuzlu suda 5 dakika haşlayın.",
+      "Süzüp soğutun.",
+      "Önce una, sonra çırpılmış yumurtaya bulayıp kızgın yağda kızartın.",
+      "Sarımsaklı yoğurtla servis edin."
+    ],
+    "tip": "Haşlarken suya bir dilim limon eklerseniz karnabahar beyaz kalır."
   }
 ]
