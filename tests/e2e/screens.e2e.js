@@ -72,6 +72,16 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     ok('envanter: her satırda ürün kutucuğu', inv.tiles === inv.rows && inv.rows === 5, inv);
     ok('envanter: yatay taşma yok', !inv.ov);
     if (SHOTS) await page.screenshot({ path: `${SHOTS}/${label}-envanter.png`, fullPage: false });
+    // --- v25: envanter kutuları, görünüm ve sıralama ---
+    const g0 = await page.evaluate(() => ({ grid: !!document.querySelector('#pantryList .p-grid'), cards: document.querySelectorAll('#pantryList .p-card').length }));
+    ok('envanter: varsayılan görünüm kutular (5 kart)', g0.grid && g0.cards === 5, g0);
+    await page.click('#pViewBar [data-psort="exp"]'); await sleep(150);
+    ok('envanter: SKT sırası önce süresi geçeni gösterir', (await page.evaluate(() => document.querySelector('#pantryList .p-card b').textContent)) === 'Tavuk göğsü');
+    await page.click('#pViewBar [data-pview="list"]'); await sleep(150);
+    const l0 = await page.evaluate(() => ({ grid: !!document.querySelector('#pantryList .p-grid'), rows: document.querySelectorAll('#pantryList .p-row').length, saved: localStorage.getItem('dnv_ui_pview') }));
+    ok('envanter: Liste düğmesi eski satır görünümüne döner ve tercihi hatırlar', !l0.grid && l0.rows === 5 && l0.saved === 'list', l0);
+    await page.click('#pViewBar [data-pview="grid"]'); await page.click('#pViewBar [data-psort="cat"]'); await sleep(150);
+    ok('envanter: kutularda yatay taşma yok', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     const sum0 = await page.evaluate(() => pantry.reduce((t, p) => t + p.qty, 0));
     await page.click('#pantryList [data-pinc] >> nth=0'); await sleep(150);
     const sum1 = await page.evaluate(() => pantry.reduce((t, p) => t + p.qty, 0));
@@ -95,6 +105,21 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     await page.evaluate(() => switchTab('shop')); await sleep(200);
     ok('alışveriş: satırlarda kategori kutucuğu', await page.evaluate(() => { const r = document.querySelectorAll('#shopList .s-row'); return r.length > 0 && [...r].every(x => x.querySelector('.p-tile')); }));
     ok('alışveriş: silme düğmesi ≥44px', await page.evaluate(() => { const b = document.querySelector('#shopList [data-sdel]'); return b.offsetWidth >= 44 && b.offsetHeight >= 44; }));
+    // --- v25: reyonlu alışveriş, sepette bölümü ---
+    const sl = await page.evaluate(() => { const z = shop.find(s => s.name === 'Zeytinyağı'); toggleShopDone(z.id); renderShop(); return { head: !!document.querySelector('#shopList .sl-head'), done: [...document.querySelectorAll('#shopList .sl-done .s-name')].map(x => x.textContent), btn: document.querySelector('#shopBuyAll').textContent }; });
+    ok('alışveriş: ilerleme başlığı, işaretlenen "Sepette" bölümüne iner, düğme sayıyı yazar', sl.head && sl.done.includes('Zeytinyağı') && /1 ürünü/.test(sl.btn), sl);
+    await page.evaluate(() => { const z = shop.find(s => s.name === 'Zeytinyağı'); toggleShopDone(z.id); renderShop(); });
+    // --- v25: evdekine göre tarifler ---
+    await page.evaluate(() => switchTab('recipes')); await sleep(300);
+    const rh = await page.evaluate(() => ({ shown: !document.querySelector('#rHave').hidden, now: +document.querySelector('#rHaveNow').textContent, few: +document.querySelector('#rHaveFew').textContent }));
+    ok('tarifler: evdekine göre sekmesi görünür, sayılar gerçek eşleşmeden', rh.shown && rh.now + rh.few > 0, rh);
+    await page.click('#rHave [data-have="few"]'); await sleep(300);
+    const rf2 = await page.evaluate(() => ({ cards: document.querySelectorAll('#rList .food-card').length, lines: document.querySelectorAll('#rList .have-line:not(.ok)').length, ov: document.documentElement.scrollWidth > innerWidth }));
+    ok('tarifler: "1–2 eksik" süzgeci yalnız eksikli kartları gösterir', rf2.cards > 0 && rf2.cards === rf2.lines && !rf2.ov, rf2);
+    const before2 = await page.evaluate(() => shop.length);
+    await page.click('#rList [data-addmissing] >> nth=0'); await sleep(200);
+    ok('tarifler: "Eksikleri listeye ekle" alışveriş listesine ekler', (await page.evaluate(() => shop.length)) > before2);
+    await page.click('#rHave [data-have="all"]'); await sleep(200);
     for (const [n, fn] of [['mutfak', 'openKitchenModal()'], ['giriş', 'openAuthModal()'], ['barkod', 'openBarcodeModal()'], ['fiş', 'openReceiptModal()'], ['senkron', 'openSyncModal()']]) {
       await page.evaluate(fn); await sleep(350);
       const m = await page.evaluate(() => { const o = document.querySelector('.modal.open, .modal.show') || [...document.querySelectorAll('.modal')].find(x => getComputedStyle(x).display !== 'none'); if (!o) return null; const c = o.querySelector('.modal-content').getBoundingClientRect(); const x = o.querySelector('.modal-close'); return { w: Math.round(c.width), iw: innerWidth, close: Math.min(x.offsetWidth, x.offsetHeight), ov: document.documentElement.scrollWidth > innerWidth }; });

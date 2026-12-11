@@ -2,6 +2,9 @@
 let fridgeShown = 12;
 let pFilter = 'all';         // 'all' | 'low' | 'out' | 'exp'
 let storageTab = 'all';      // 'all' | 'fridge' | 'pantry'
+// v25 düzeni: envanter görünümü (kutular / liste) ve sıralama; yalnız bu cihazın görünüm tercihi, veri değil
+let pView = (() => { try{ return localStorage.getItem('dnv_ui_pview') === 'list' ? 'list' : 'grid'; }catch(_){ return 'grid'; } })();
+let pSort = 'cat';           // 'cat' | 'exp' | 'name'
 let pendingDuplicate = null; // { existingItem, newOptions }
 let editingItemId = null;    // Düzenlenen/detayı açılan ürün ID'si
 
@@ -99,6 +102,34 @@ function pantryRowHTML(p){
     </div></div>`;
 }
 
+/* v25: envanter kutusu (kart). Satırla aynı düğme kimliklerini kullanır, böylece mevcut tıklama yönetimi aynen çalışır. */
+function pantryCardHTML(p){
+  const st = stockState(p);
+  const exp = itemNearestExpiry(p);
+  let badge = '';
+  if(exp.state === 'expired') badge = `<span class="st st-out">${esc(exp.label)}</span>`;
+  else if(exp.state === 'soon') badge = `<span class="st st-low">${esc(exp.label)}</span>`;
+  else if(exp.state === 'warn') badge = `<span class="st st-warn">${esc(exp.label)}</span>`;
+  else if(st === 'out') badge = '<span class="st st-out">Bitti</span>';
+  else if(st === 'low') badge = '<span class="st st-low">Azalıyor</span>';
+  else if(exp.state === 'ok') badge = `<span class="st st-ok">${esc(exp.label)}</span>`;
+  const qty = p.unit === 'seviye' ? stockLevelLabel(p) : `${num(p.qty)} ${p.unit}`;
+  const loc = (p.locId && p.locId !== p.storage) ? esc(locLabel(p.locId)) : (p.storage === 'fridge' ? '❄️ Dolap' : '🫙 Kiler');
+  return `<div class="p-row p-card ${st} ${exp.state === 'expired' ? 'row-expired' : ''}">
+    <button type="button" class="p-card-main" data-pedit="${esc(p.id)}" aria-label="${esc(p.name)}: detay ve SKT">
+      <span class="p-tile" data-cat="${esc(p.cat || 'Diğer')}" aria-hidden="true">${PANTRY_EMOJI[p.cat] || '🛒'}</span>
+      <b>${esc(p.name)}</b>
+      <small>${esc(qty)}${p.batches && p.batches.length > 1 ? ` · ${p.batches.length} parti` : ''}</small>
+      ${badge}
+    </button>
+    <button type="button" class="st-loc" data-ptogloc="${esc(p.id)}" title="Saklama alanını değiştir (Buzdolabı / Kiler)">${loc}</button>
+    <div class="p-ctl">
+      <button type="button" data-pdec="${esc(p.id)}" aria-label="Azalt" title="Azalt (Önce yakın SKT düşer)">−</button>
+      <button type="button" data-pinc="${esc(p.id)}" aria-label="Artır" title="Artır">+</button>
+      <button type="button" class="p-more" data-pdel="${esc(p.id)}" aria-label="Sil" title="Mutfaktan sil">🗑️</button>
+    </div></div>`;
+}
+
 function renderPantry(){
   if(typeof renderGroupTabs === 'function') renderGroupTabs();
   const byStorage = pantry.filter(p => (groupTab === 'all' || groupOf(p) === groupTab) && (storageTab === 'all' || p.storage === storageTab));
@@ -125,18 +156,26 @@ function renderPantry(){
   }else if(!list.length){
     box.innerHTML = '<div class="empty"><span class="big">👍</span>Bu görünümde veya filtrede ürün yok.</div>';
   }else{
-    // Eğer SKT filtresindeyse önce tarihi geçen/yaklaşanları sırala
-    if(pFilter === 'exp'){
-      const sorted = [...list].sort((a, b) => (itemNearestExpiry(a).days ?? 999) - (itemNearestExpiry(b).days ?? 999));
-      box.innerHTML = `<div class="p-group"><h4>⏳ SKT Yaklaşan &amp; Geçen Ürünler <small>${sorted.length}</small></h4>${sorted.map(pantryRowHTML).join('')}</div>`;
+    const rowFn = pView === 'grid' ? pantryCardHTML : pantryRowHTML;
+    const wrapItems = items => pView === 'grid' ? `<div class="p-grid">${items.map(rowFn).join('')}</div>` : items.map(rowFn).join('');
+    // SKT filtresinde ya da "SKT sırası"nda önce tarihi geçen/yaklaşanlar
+    if(pFilter === 'exp' || pSort === 'exp'){
+      const sorted = [...list].sort((a, b) => (itemNearestExpiry(a).days ?? 999) - (itemNearestExpiry(b).days ?? 999) || a.name.localeCompare(b.name, 'tr'));
+      box.innerHTML = `<div class="p-group"><h4>⏳ ${pFilter === 'exp' ? 'SKT Yaklaşan &amp; Geçen Ürünler' : 'SKT sırasıyla'} <small>${sorted.length}</small></h4>${wrapItems(sorted)}</div>`;
+    }else if(pSort === 'name'){
+      const sorted = [...list].sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+      box.innerHTML = `<div class="p-group"><h4>🔤 Ada göre <small>${sorted.length}</small></h4>${wrapItems(sorted)}</div>`;
     }else{
-      const sec = (icon, title, items) => items.length ? `<div class="p-group"><h4>${icon} ${esc(title)} <small>${items.length}</small></h4>${items.map(pantryRowHTML).join('')}</div>` : '';
+      const sec = (icon, title, items) => items.length ? `<div class="p-group"><h4>${icon} ${esc(title)} <small>${items.length}</small></h4>${wrapItems(items)}</div>` : '';
       const food = list.filter(isFoodItem);
       box.innerHTML = PANTRY_CATS.map(c => sec(PANTRY_EMOJI[c], c, food.filter(p => p.cat === c))).join('')
         + allGroups().filter(g => g.id !== 'mutfak').map(g => sec(g.icon, g.name, list.filter(p => groupOf(p) === g.id))).join('')
         + sec('📦', 'Diğer', list.filter(p => !isFoodItem(p) && !allGroups().some(g => g.id === groupOf(p))));
     }
   }
+  // Görünüm ve sıralama düğmelerinin durumu
+  document.querySelectorAll('#pViewBar [data-pview]').forEach(b => { const on = b.dataset.pview === pView; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  document.querySelectorAll('#pViewBar [data-psort]').forEach(b => { const on = b.dataset.psort === pSort; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
 
   const low = byStorage.filter(p => stockState(p) === 'low').length;
   const out = byStorage.filter(p => stockState(p) === 'out').length;
@@ -608,6 +647,13 @@ function initFridge(){
     pFilter = b.dataset.pf;
     $$('#pFilter .chip').forEach(x => x.classList.toggle('on', x === b));
     renderPantry();
+  });
+
+  // v25: kutular / liste ve sıralama
+  if($('#pViewBar')) $('#pViewBar').addEventListener('click', e => {
+    const v = e.target.closest('[data-pview]'), so = e.target.closest('[data-psort]');
+    if(v){ pView = v.dataset.pview === 'list' ? 'list' : 'grid'; try{ localStorage.setItem('dnv_ui_pview', pView); }catch(_){} renderPantry(); }
+    else if(so){ pSort = so.dataset.psort; renderPantry(); }
   });
 
   // Satır içi aksiyonlar (+, -, Sil, Detay/SKT, Dolap<->Kiler değiştir)

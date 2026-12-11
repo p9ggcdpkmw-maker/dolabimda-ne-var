@@ -200,3 +200,36 @@
 #scanSheet .sheet-btn .si{width:40px; height:40px}
 #scanSheet .sheet-btn b{font-size:15px}
 #scanSheet .sheet-btn small{font-size:12px}
+
+/* ===== v25 düzeni: envanter kutuları, reyonlu alışveriş, evdekine göre tarifler ===== */
+.p-viewbar{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin:6px 0 4px}
+.p-viewbar .seg{display:flex; gap:6px; flex-wrap:wrap}
+.p-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+@media(min-width:700px){ .p-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media(min-width:1100px){ .p-grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.p-grid .p-row.p-card{display:flex; flex-direction:column; align-items:stretch; gap:8px; padding:12px; margin:0; border:1px solid var(--line)}
+.p-card-main{display:flex; flex-direction:column; align-items:flex-start; gap:4px; width:100%; padding:0; border:0; background:none; color:var(--ink); text-align:left; min-height:44px}
+.p-card-main .p-tile{width:44px; height:44px; font-size:22px; border-radius:14px; margin-bottom:4px}
+.p-card-main b{font-size:15px; line-height:1.25; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical}
+.p-card-main small{font-size:13px; color:var(--muted)}
+.p-card-main .st{margin-left:0}
+.p-card .st-loc{align-self:flex-start; font-size:12px}
+.p-card .p-ctl{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0}
+.p-card .p-ctl button{width:100%; height:40px}
+.p-card-main:focus-visible{outline:3px solid var(--forest); outline-offset:2px; border-radius:var(--r-sm)}
+
+.sl-head{display:flex; flex-direction:column; gap:8px; padding:14px 16px; margin-bottom:12px; border-radius:var(--r); background:var(--sage-soft); color:var(--ink)}
+.sl-head b{font-size:18px}
+.sl-bar{height:8px; border-radius:999px; background:var(--surface); overflow:hidden}
+.sl-bar i{display:block; height:100%; background:var(--forest); border-radius:999px}
+.sl-auto{padding:10px 14px; margin-bottom:10px; border-radius:var(--r-sm); background:var(--amber-soft); color:var(--amber-ink); font-weight:600; font-size:14px}
+.sl-done .s-row{opacity:.7}
+#shopBuyAll{min-height:48px}
+@media(max-width:699px){ #view-shop .row:has(#shopBuyAll) #shopBuyAll{flex:1 1 100%} }
+
+.have-tabs{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px}
+.have-tabs .chip{min-height:44px; font-weight:700}
+.have-tabs .chip b{font-weight:800}
+.have-line{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-top:8px; padding:8px 10px; border-radius:var(--r-sm); background:var(--amber-soft); color:var(--amber-ink); font-size:13px; font-weight:600}
+.have-line.ok{background:var(--sage-soft); color:var(--forest)}
+.have-line .btn.sm{min-height:40px}
