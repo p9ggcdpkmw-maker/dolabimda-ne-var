@@ -45,7 +45,10 @@
    "Şekil verip ızgarada veya tavada iki yüzünü pişirin.",
    "Közlenmiş domates ve pilavla servis edin."
   ],
-  "tip": "Harcı fazla yoğurmayın; köfte sertleşir."
+  "tip": "Harcı fazla yoğurmayın; köfte sertleşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Izgara_k%C3%B6fte.jpg/500px-Izgara_k%C3%B6fte.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Izgara_k%C3%B6fte.jpg"
  },
  {
   "id": "kuru-kofte",
@@ -86,7 +89,10 @@
    "Yuvarlayıp hafifçe bastırın.",
    "Kızgın yağda iki yüzü kızarana kadar pişirin."
   ],
-  "tip": "Un bulamadan kızartırsanız daha hafif olur."
+  "tip": "Un bulamadan kızartırsanız daha hafif olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kuru_k%C3%B6fte_ve_pilav.jpg/500px-Kuru_k%C3%B6fte_ve_pilav.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kuru_k%C3%B6fte_ve_pilav.jpg"
  },
  {
   "id": "icli-kofte",
@@ -132,7 +138,10 @@
    "Hamurdan çukurlu parçalar açıp harcı koyarak kapatın.",
    "Kaynar tuzlu suda haşlayın veya kızartın."
   ],
-  "tip": "Dış hamur için ellerinizi ıslak tutun."
+  "tip": "Dış hamur için ellerinizi ıslak tutun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%C4%B0%C3%A7li_k%C3%B6fte_%28Oruk%29.jpg/500px-%C4%B0%C3%A7li_k%C3%B6fte_%28Oruk%29.jpg",
+  "photoCredit": "Garrett Ziegler · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C4%B0%C3%A7li_k%C3%B6fte_(Oruk).jpg"
  },
  {
   "id": "etli-kuru-fasulye",
@@ -174,7 +183,10 @@
    "Fasulyeyi ve sıcak suyu ekleyip 60 dakika pişirin.",
    "Pilav ve turşu ile servis edin."
   ],
-  "tip": "Tuzu en sonda ekleyin; fasulye daha yumuşak olur."
+  "tip": "Tuzu en sonda ekleyin; fasulye daha yumuşak olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Etli_kuru_fasulye.jpg/500px-Etli_kuru_fasulye.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Etli_kuru_fasulye.jpg"
  },
  {
   "id": "karniyarik",
@@ -220,7 +232,10 @@
    "Patlıcanları yarıp harcı doldurun.",
    "180 derece fırında 25 dakika pişirin."
   ],
-  "tip": "Kızartılmış patlıcanları kağıt havluda yağından arındırın."
+  "tip": "Kızartılmış patlıcanları kağıt havluda yağından arındırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_%286421044715%29.jpg/500px-Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_%286421044715%29.jpg",
+  "photoCredit": "William Neuheisel from DC, US · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421044715).jpg"
  },
  {
   "id": "musakka",
@@ -266,7 +281,10 @@
    "Kıymalı harcı patlıcanlarla katlayarak tencereye dizin.",
    "Kısık ateşte 20 dakika pişirin."
   ],
-  "tip": "Patlıcanları tuzlu suda bekletmek acılığını alır."
+  "tip": "Patlıcanları tuzlu suda bekletmek acılığını alır.",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lamb_moussaka_at_the_Vine_Inn%2C_Ower_-_geograph.org.uk_-_184213.jpg",
+  "photoCredit": "Peter Jordan · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lamb_moussaka_at_the_Vine_Inn,_Ower_-_geograph.org.uk_-_184213.jpg"
  },
  {
   "id": "kiymali-patates-yemegi",
@@ -394,7 +412,10 @@
    "Soğan ve salçayı ekleyin.",
    "Küp havuç ve patatesle sıcak su ekleyip yumuşayana kadar pişirin."
   ],
-  "tip": "Eti tencereye az az atın; suyunu salmasın."
+  "tip": "Eti tencereye az az atın; suyunu salmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tas_kebabi.jpg/500px-Tas_kebabi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tas_kebabi.jpg"
  },
  {
   "id": "kuzu-tandir",
@@ -438,7 +459,10 @@
    "160 derece fırında 3 saat pişirin.",
    "Son 15 dakika folyoyu açıp kızartın."
   ],
-  "tip": "Düşük ısıda uzun pişirme etin lif lif ayrılmasını sağlar."
+  "tip": "Düşük ısıda uzun pişirme etin lif lif ayrılmasını sağlar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kuzu_tand%C4%B1r_%282%29.jpg/500px-Kuzu_tand%C4%B1r_%282%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kuzu_tand%C4%B1r_(2).jpg"
  },
  {
   "id": "et-sote",
@@ -524,7 +548,10 @@
    "Salça ve sebzeleri ekleyin.",
    "Su ekleyip sebzeler yumuşayana kadar pişirin."
   ],
-  "tip": "Bezelyeyi en sona yakın ekleyin."
+  "tip": "Bezelyeyi en sona yakın ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Orman_kebab%C4%B1.jpg/500px-Orman_kebab%C4%B1.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Orman_kebab%C4%B1.jpg"
  },
  {
   "id": "hunkar-begendi",
@@ -623,7 +650,10 @@
    "Köfteleri kaynayan suya bırakın.",
    "25 dakika pişirin."
   ],
-  "tip": "Köfteleri suya bırakırken kaynama çok olmasın."
+  "tip": "Köfteleri suya bırakırken kaynama çok olmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sulu_k%C3%B6fte.jpg/500px-Sulu_k%C3%B6fte.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sulu_k%C3%B6fte.jpg"
  },
  {
   "id": "kapuska",
@@ -664,7 +694,10 @@
    "Salça ve doğranmış lahanayı ekleyin.",
    "Su ekleyip lahana yumuşayana kadar pişirin."
   ],
-  "tip": "Biraz pirinç eklerseniz daha doyurucu olur."
+  "tip": "Biraz pirinç eklerseniz daha doyurucu olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kapuska_%28Turkish_stew%29.jpg/500px-Kapuska_%28Turkish_stew%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kapuska_(Turkish_stew).jpg"
  },
  {
   "id": "etli-bamya",
@@ -706,7 +739,10 @@
    "Bamya ve domatesi ekleyin.",
    "Su ekleyip 30 dakika pişirin."
   ],
-  "tip": "Bamyaları karıştırmayın; salyalanmasın."
+  "tip": "Bamyaları karıştırmayın; salyalanmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bamya_yemegi.jpg/500px-Bamya_yemegi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bamya_yemegi.jpg"
  },
  {
   "id": "kiymali-ispanak",
@@ -793,7 +829,10 @@
    "Üzerine et ve su ekleyin.",
    "180 derece fırında 90 dakika pişirin."
   ],
-  "tip": "Güveç kapağı kapalı pişerse et daha yumuşak olur."
+  "tip": "Güveç kapağı kapalı pişerse et daha yumuşak olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/G%C3%BCve%C3%A7_of_veal%2C_potatoes_etc.jpg/500px-G%C3%BCve%C3%A7_of_veal%2C_potatoes_etc.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:G%C3%BCve%C3%A7_of_veal,_potatoes_etc.jpg"
  },
  {
   "id": "adana-kebap",
@@ -839,7 +878,10 @@
    "Kor ateşte çevirerek pişirin.",
    "Lavaş ve közlenmiş biberle servis edin."
   ],
-  "tip": "Yoğurma süresi kebabın dokusunu belirler."
+  "tip": "Yoğurma süresi kebabın dokusunu belirler.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Adana_Kebap.jpg/500px-Adana_Kebap.jpg",
+  "photoCredit": "Garrett Ziegler · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Adana_Kebap.jpg"
  },
  {
   "id": "urfa-kebap",
@@ -881,7 +923,10 @@
    "Biber ve domatesi közleyin.",
    "Lavaşla servis edin."
   ],
-  "tip": "Urfa'da kebap acısızdır; acıyı yanında servis edin."
+  "tip": "Urfa'da kebap acısızdır; acıyı yanında servis edin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Urfa_kebap.jpg/500px-Urfa_kebap.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Urfa_kebap.jpg"
  },
  {
   "id": "iskender-kebap",
@@ -925,7 +970,10 @@
    "Domates sosunu ve yoğurdu ekleyin.",
    "Üzerine kızgın tereyağı dökün."
   ],
-  "tip": "Tereyağını servis anında dökün."
+  "tip": "Tereyağını servis anında dökün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%C4%B0skender_kebap.JPG/500px-%C4%B0skender_kebap.JPG",
+  "photoCredit": "Adriao · CC BY 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C4%B0skender_kebap.JPG"
  },
  {
   "id": "patlican-kebabi",
@@ -1093,7 +1141,10 @@
    "Salçalı su ekleyip folyoyla kapatın.",
    "3 saat fırında pişirin."
   ],
-  "tip": "Üzerine çıkan sosu etin üstüne gezdirin."
+  "tip": "Üzerine çıkan sosu etin üstüne gezdirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Olive%27s_lamb_shank_with_wine_sauce.jpg/500px-Olive%27s_lamb_shank_with_wine_sauce.jpg",
+  "photoCredit": "Peachyeung316 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Olive%27s_lamb_shank_with_wine_sauce.jpg"
  },
  {
   "id": "tavuk-sote",
@@ -1185,7 +1236,10 @@
    "Yağlı kağıt serili tepsiye yayın.",
    "200 derece fırında 40 dakika pişirin."
   ],
-  "tip": "Tavuğun derisi üstte kalırsa daha çıtır olur."
+  "tip": "Tavuğun derisi üstte kalırsa daha çıtır olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Roast_Chicken_Legs_and_Thighs_%2831196736704%29.jpg/500px-Roast_Chicken_Legs_and_Thighs_%2831196736704%29.jpg",
+  "photoCredit": "Willis Lam · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Roast_Chicken_Legs_and_Thighs_(31196736704).jpg"
  },
  {
   "id": "tavuk-doner",
@@ -1227,7 +1281,10 @@
    "Tavada yüksek ateşte pişirin.",
    "Lavaşla servis edin."
   ],
-  "tip": "En az 2 saat marine edin."
+  "tip": "En az 2 saat marine edin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tavuk_d%C3%B6neri.jpg/500px-Tavuk_d%C3%B6neri.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tavuk_d%C3%B6neri.jpg"
  },
  {
   "id": "tavuk-haslama",
@@ -1395,7 +1452,10 @@
    "Sırasıyla un, yumurta ve galeta ununa bulayın.",
    "Kızgın yağda altın rengi olana kadar kızartın."
   ],
-  "tip": "Galeta ununu iyice bastırın."
+  "tip": "Galeta ununu iyice bastırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fried_chicken_and_sriracha.jpg/500px-Fried_chicken_and_sriracha.jpg",
+  "photoCredit": "Corn cheese · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Fried_chicken_and_sriracha.jpg"
  },
  {
   "id": "pilic-izgara",
@@ -1438,7 +1498,10 @@
    "Izgarada iki yüzünü pişirin.",
    "Dinlendirip servis edin."
   ],
-  "tip": "Marinasyon süresi ne kadar uzun olursa o kadar yumuşar."
+  "tip": "Marinasyon süresi ne kadar uzun olursa o kadar yumuşar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Grilled_Chicken_Thigh_at_2026_BIFC_20260905151848.jpg/500px-Grilled_Chicken_Thigh_at_2026_BIFC_20260905151848.jpg",
+  "photoCredit": "TurnOnTheNight · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Thigh_at_2026_BIFC_20260905151848.jpg"
  },
  {
   "id": "tavuk-wrap",
@@ -1479,7 +1542,10 @@
    "Lavaşa marul ve domates serin.",
    "Tavuk ve yoğurdu ekleyip sarın."
   ],
-  "tip": "Lavaşı kuru tavada hafif ısıtın."
+  "tip": "Lavaşı kuru tavada hafif ısıtın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Crunchy_Korean_Chicken_Wrap_-_Leon_2025-10-27.jpg/500px-Crunchy_Korean_Chicken_Wrap_-_Leon_2025-10-27.jpg",
+  "photoCredit": "Andy Li · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Crunchy_Korean_Chicken_Wrap_-_Leon_2025-10-27.jpg"
  },
  {
   "id": "tavuk-pirzola",
@@ -1644,7 +1710,10 @@
    "Kızgın ızgarada her yüzünü 4-5 dakika pişirin.",
    "Közlenmiş biber ve domatesle servis edin."
   ],
-  "tip": "Eti şişe sıkıştırmayın; eşit pişsin."
+  "tip": "Eti şişe sıkıştırmayın; eşit pişsin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%C5%9Ei%C5%9F_kebap_%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%AB%E3%83%90%E3%83%96.jpg/500px-%C5%9Ei%C5%9F_kebap_%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%AB%E3%83%90%E3%83%96.jpg",
+  "photoCredit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_kebap_%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%AB%E3%83%90%E3%83%96.jpg"
  },
  {
   "id": "kuzu-pirzola",
@@ -1684,7 +1753,10 @@
    "Her yüzünü 4-5 dakika pişirin.",
    "Pişince 5 dakika dinlendirip servis edin."
   ],
-  "tip": "Tuzu pişirmeden hemen önce ekleyin."
+  "tip": "Tuzu pişirmeden hemen önce ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lamb_Chops_With_Guajillo_Chili_Sauce_and_Charro_Beans_%28cropped%29.jpg/500px-Lamb_Chops_With_Guajillo_Chili_Sauce_and_Charro_Beans_%28cropped%29.jpg",
+  "photoCredit": "yancy9 · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lamb_Chops_With_Guajillo_Chili_Sauce_and_Charro_Beans_(cropped).jpg"
  },
  {
   "id": "terbiyeli-kofte",
@@ -1780,7 +1852,10 @@
    "Köfteleri ekleyip 25 dakika pişirin.",
    "Limon suyu ve nane ekleyip son bir taşım kaynatın."
   ],
-  "tip": "Limonu pişirmenin sonunda ekleyin."
+  "tip": "Limonu pişirmenin sonunda ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eksili_kofte.jpg/500px-Eksili_kofte.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Eksili_kofte.jpg"
  },
  {
   "id": "yuvalama",
@@ -1830,7 +1905,10 @@
    "Nohutla birlikte suda haşlayın.",
    "Yoğurt ve yumurta terbiyesini ekleyin, nanelü tereyağı gezdirin."
   ],
-  "tip": "Köfteleri un içinde sallayarak büyütün."
+  "tip": "Köfteleri un içinde sallayarak büyütün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Yuvalama_soup_%28details%29.jpg/500px-Yuvalama_soup_%28details%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Yuvalama_soup_(details).jpg"
  },
  {
   "id": "keskek",
@@ -1916,7 +1994,10 @@
    "Tepsiye dizin, domates sosu ve tereyağı gezdirin.",
    "Yoğurt ve sarımsakla servis edin."
   ],
-  "tip": "Lavaşı çok ıslatmayın."
+  "tip": "Lavaşı çok ıslatmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Beyti_Kebap.jpg/500px-Beyti_Kebap.jpg",
+  "photoCredit": "Derya from Istanbul, Türkiye · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Beyti_Kebap.jpg"
  },
  {
   "id": "cokertme-kebabi",
@@ -1962,7 +2043,10 @@
    "Tabağa patatesi, üstüne etleri dizin.",
    "Sarımsaklı yoğurtla servis edin."
   ],
-  "tip": "Patatesleri sıcakken servis edin."
+  "tip": "Patatesleri sıcakken servis edin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg/500px-%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg",
+  "photoCredit": "Jwslubbock · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6kertme_kebab%C4%B1_(cropped).jpg"
  },
  {
   "id": "kokorec",
@@ -2004,7 +2088,10 @@
    "Bağırsağa sararak şişe geçirin.",
    "Kor ateşte çevirerek 40 dakika pişirip doğrayın ve ekmekle servis edin."
   ],
-  "tip": "Bağırsakların temizliği çok önemlidir."
+  "tip": "Bağırsakların temizliği çok önemlidir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kokore%C3%A7.jpg/500px-Kokore%C3%A7.jpg",
+  "photoCredit": "William Neuheisel · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kokore%C3%A7.jpg"
  },
  {
   "id": "ciger-tava",
@@ -2091,7 +2178,10 @@
    "Uzun köfteler şekillendirip una bulayın.",
    "Çırpılmış yumurtaya batırıp kızgın yağda kızartın."
   ],
-  "tip": "Köfteleri kızartmadan önce dinlendirin."
+  "tip": "Köfteleri kızartmadan önce dinlendirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kad%C4%B1nbudu_k%C3%B6fte.jpg/500px-Kad%C4%B1nbudu_k%C3%B6fte.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kad%C4%B1nbudu_k%C3%B6fte.jpg"
  },
  {
   "id": "hindistan-cevizli-tavuk-korisi",
@@ -2187,7 +2277,10 @@
    "Yüksek ateşte tavuğu, ardından sebzeleri pişirin.",
    "Limon sıkıp lavaşa sararak servis edin."
   ],
-  "tip": "Yüksek ateş çıtır doku verir."
+  "tip": "Yüksek ateş çıtır doku verir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flickr_elisart_324248450--Beef_and_chicken_fajitas.jpg/500px-Flickr_elisart_324248450--Beef_and_chicken_fajitas.jpg",
+  "photoCredit": "Elisa Arteaga from Caracas, Venezuela · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Flickr_elisart_324248450--Beef_and_chicken_fajitas.jpg"
  },
  {
   "id": "etli-taze-fasulye",
@@ -2235,7 +2328,10 @@
    "Ayıklanıp doğranmış fasulyeyi ve rendelenmiş domatesi ekleyin.",
    "Yarım su bardağı sıcak su ekleyip kısık ateşte fasulyeler yumuşayana kadar pişirin."
   ],
-  "tip": "Fasulyeyi kendi suyunda pişirirseniz rengi ve tadı daha iyi olur."
+  "tip": "Fasulyeyi kendi suyunda pişirirseniz rengi ve tadı daha iyi olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Etli_taze_fasulye_in_Ankara.jpg/500px-Etli_taze_fasulye_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Etli_taze_fasulye_in_Ankara.jpg"
  },
  {
   "id": "patates-oturtma",
@@ -2343,7 +2439,10 @@
    "Tepsiye köfte, patates ve biberleri sırayla dizip üzerine domates dilimleri koyun.",
    "Salçayı sıcak suyla açıp dökün, 190 derece fırında 30 dakika pişirin."
   ],
-  "tip": "Köfte harcını en az 20 dakika dinlendirirseniz pişerken dağılmaz."
+  "tip": "Köfte harcını en az 20 dakika dinlendirirseniz pişerken dağılmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Izmir_k%C3%B6fte.jpg/500px-Izmir_k%C3%B6fte.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Izmir_k%C3%B6fte.jpg"
  },
  {
   "id": "firinda-patatesli-tavuk",
@@ -2508,7 +2607,10 @@
    "Kabakları doldurup tencereye dizin.",
    "İki su bardağı sıcak su ekleyip kısık ateşte 40 dakika pişirin, yoğurtla servis edin."
   ],
-  "tip": "Oyduğunuz kabak içlerini mücver yapmak için saklayabilirsiniz."
+  "tip": "Oyduğunuz kabak içlerini mücver yapmak için saklayabilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kabak_dolma.jpg/500px-Kabak_dolma.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kabak_dolma.jpg"
  },
  {
   "id": "etli-yaprak-sarma",
@@ -2564,7 +2666,10 @@
    "Her yaprağa bir parça harç koyup sıkıca sarın ve tencereye dizin.",
    "Üzerine tereyağı ve sıcak su ekleyip ters bir tabakla bastırarak 50 dakika pişirin, yoğurtla servis edin."
   ],
-  "tip": "Sarmaların üzerine ters tabak koymak pişerken açılmalarını önler."
+  "tip": "Sarmaların üzerine ters tabak koymak pişerken açılmalarını önler.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Yaprak_sarma_%28etli%29.jpg/500px-Yaprak_sarma_%28etli%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Yaprak_sarma_(etli).jpg"
  },
  {
   "id": "etli-bezelye",
@@ -2616,7 +2721,10 @@
    "Küp doğranmış havuç, patates ve bezelyeyi ekleyin.",
    "İki su bardağı sıcak su ekleyip sebzeler yumuşayana kadar pişirin."
   ],
-  "tip": "Dondurulmuş bezelye kullanırsanız pişirme süresini 10 dakika kısaltın."
+  "tip": "Dondurulmuş bezelye kullanırsanız pişirme süresini 10 dakika kısaltın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Bezelye_yeme%C4%9Fi.jpg/500px-Bezelye_yeme%C4%9Fi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bezelye_yeme%C4%9Fi.jpg"
  },
  {
   "id": "kuru-fasulye",
@@ -2663,7 +2771,10 @@
    "Fasulyeleri ve üzerini geçecek kadar sıcak su ekleyin.",
    "Kısık ateşte fasulyeler iyice yumuşayana kadar 45-60 dakika pişirin."
   ],
-  "tip": "Düdüklü tencerede 25 dakikada pişer; tuzu en son ekleyin."
+  "tip": "Düdüklü tencerede 25 dakikada pişer; tuzu en son ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kuru_Fasulye..JPG/500px-Kuru_Fasulye..JPG",
+  "photoCredit": "Miansari66 · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kuru_Fasulye..JPG"
  },
  {
   "id": "yesil-mercimek-yemegi",
@@ -2819,7 +2930,10 @@
    "Köfteleri tepsiye dizip çukurlarına püre koyun, üzerine kaşar serpin.",
    "Salçalı suyu tepsiye dökün ve 190 derece fırında 30 dakika pişirin."
   ],
-  "tip": "Püreyi sıkma torbasıyla koyarsanız daha şık görünür."
+  "tip": "Püreyi sıkma torbasıyla koyarsanız daha şık görünür.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Hasanpa%C5%9Fa_k%C3%B6fte_and_Turkish_pilav.jpg/500px-Hasanpa%C5%9Fa_k%C3%B6fte_and_Turkish_pilav.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hasanpa%C5%9Fa_k%C3%B6fte_and_Turkish_pilav.jpg"
  },
  {
   "id": "tavuk-sis",
@@ -2868,7 +2982,10 @@
    "Biberlerle birlikte şişlere dizin.",
    "Izgarada veya döküm tavada her yüzü kızarana kadar pişirin."
   ],
-  "tip": "Ahşap şişleri önceden suda bekletin, yanmazlar."
+  "tip": "Ahşap şişleri önceden suda bekletin, yanmazlar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tavuk_%C5%9Fi%C5%9F.jpg/500px-Tavuk_%C5%9Fi%C5%9F.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tavuk_%C5%9Fi%C5%9F.jpg"
  },
  {
   "id": "kabak-musakka",

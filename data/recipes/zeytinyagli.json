@@ -44,7 +44,10 @@
    "Az su ile kısık ateşte 35 dakika pişirin.",
    "Oda sıcaklığında servis edin."
   ],
-  "tip": "Kapağı çok açmayın; rengi solar."
+  "tip": "Kapağı çok açmayın; rengi solar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Zeytinya%C4%9Fl%C4%B1_taze_fasulye_from_Turkey.jpg/500px-Zeytinya%C4%9Fl%C4%B1_taze_fasulye_from_Turkey.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_taze_fasulye_from_Turkey.jpg"
  },
  {
   "id": "zeytinyagli-enginar",
@@ -95,7 +98,10 @@
    "Limonlu su ekleyip 30 dakika pişirin.",
    "Dereotuyla servis edin."
   ],
-  "tip": "Enginarları limonlu suda tutun; kararmasın."
+  "tip": "Enginarları limonlu suda tutun; kararmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Zeytinya%C4%9Fl%C4%B1_enginar.jpg/500px-Zeytinya%C4%9Fl%C4%B1_enginar.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_enginar.jpg"
  },
  {
   "id": "zeytinyagli-barbunya",
@@ -140,7 +146,10 @@
    "Domates ve barbunyayı ekleyin.",
    "Su ekleyip 40 dakika pişirin."
   ],
-  "tip": "Barbunyayı önceden ıslatmak süreyi kısaltır."
+  "tip": "Barbunyayı önceden ıslatmak süreyi kısaltır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg/500px-Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Barbunya_pilaki_(amuse-bouche_on_the_house).jpg"
  },
  {
   "id": "zeytinyagli-yaprak-sarma",
@@ -190,7 +199,10 @@
    "Tencereye dizip su ve limon ekleyin.",
    "Üzerine tabak koyup 45 dakika pişirin."
   ],
-  "tip": "Sarmaları sıkı sarın; açılmasın."
+  "tip": "Sarmaları sıkı sarın; açılmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Zeytinya%C4%9Fl%C4%B1_yaprak_sarma_ve_limon.jpg/500px-Zeytinya%C4%9Fl%C4%B1_yaprak_sarma_ve_limon.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_yaprak_sarma_ve_limon.jpg"
  },
  {
   "id": "zeytinyagli-pirasa",
@@ -235,7 +247,10 @@
    "Zeytinyağında havuçla çevirin.",
    "Pirinç ve su ekleyip 25 dakika pişirin."
   ],
-  "tip": "Pırasanın kumunu iyi yıkayın."
+  "tip": "Pırasanın kumunu iyi yıkayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Zeytinya%C4%9Fl%C4%B1_p%C4%B1rasa.jpg/500px-Zeytinya%C4%9Fl%C4%B1_p%C4%B1rasa.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_p%C4%B1rasa.jpg"
  },
  {
   "id": "zeytinyagli-kereviz",
@@ -421,7 +436,10 @@
    "Kabakları doldurup dizin.",
    "Su ile 40 dakika pişirin."
   ],
-  "tip": "Kabak kabuğunu çok kalın bırakmayın."
+  "tip": "Kabak kabuğunu çok kalın bırakmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kabak_dolma.jpg/500px-Kabak_dolma.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kabak_dolma.jpg"
  },
  {
   "id": "zeytinyagli-domates-dolmasi",
@@ -516,7 +534,10 @@
    "Patlıcanları yarıp harcı doldurun.",
    "Tepsiye dizip su ekleyerek fırında pişirin."
   ],
-  "tip": "Soğuk servis daha lezzetlidir."
+  "tip": "Soğuk servis daha lezzetlidir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG/500px-%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG",
+  "photoCredit": "AlexanderVanLoon · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG"
  },
  {
   "id": "zeytinyagli-borulce",
@@ -562,7 +583,10 @@
    "Börülce ve su ekleyip pişirin.",
    "Limon ve dereotu ekleyin."
   ],
-  "tip": "Dereotunu en sona ekleyin."
+  "tip": "Dereotunu en sona ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/B%C3%B6r%C3%BClce.jpg/500px-B%C3%B6r%C3%BClce.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:B%C3%B6r%C3%BClce.jpg"
  },
  {
   "id": "zeytinyagli-bamya",
@@ -737,7 +761,10 @@
    "Dizip su ekleyin.",
    "40 dakika pişirin."
   ],
-  "tip": "Kalın damarları inceltin."
+  "tip": "Kalın damarları inceltin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lahana_sarma.JPG/500px-Lahana_sarma.JPG",
+  "photoCredit": "Vitaan26 · Public domain · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lahana_sarma.JPG"
  },
  {
   "id": "ayse-kadin-fasulye",
@@ -783,7 +810,10 @@
    "Fasulye ve domatesi ekleyin.",
    "Kısık ateşte pişirin."
   ],
-  "tip": "Pişerken suyunu çektirin."
+  "tip": "Pişerken suyunu çektirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Zeytinya%C4%9Fl%C4%B1_taze_fasulye_in_Ankara.jpg/500px-Zeytinya%C4%9Fl%C4%B1_taze_fasulye_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_taze_fasulye_in_Ankara.jpg"
  },
  {
   "id": "pilaki",
@@ -833,7 +863,10 @@
    "Su ekleyip 30 dakika pişirin.",
    "Soğuk servis edin."
   ],
-  "tip": "Üzerine limon dilimleri ve maydanoz koyun."
+  "tip": "Üzerine limon dilimleri ve maydanoz koyun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg/500px-Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Barbunya_pilaki_(amuse-bouche_on_the_house).jpg"
  },
  {
   "id": "saksuka",
@@ -879,7 +912,10 @@
    "Sosu 10 dakika pişirin.",
    "Kızartmaları sosla birleştirin, soğuk veya ılık servis edin."
   ],
-  "tip": "Patlıcanları kâğıt havluda yağından arındırın."
+  "tip": "Patlıcanları kâğıt havluda yağından arındırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Macaroni_and_%C5%9Fak%C5%9Fuka.jpg/500px-Macaroni_and_%C5%9Fak%C5%9Fuka.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Macaroni_and_%C5%9Fak%C5%9Fuka.jpg"
  },
  {
   "id": "turlu",
@@ -933,7 +969,10 @@
    "Domatesi ekleyip az su koyun.",
    "Kısık ateşte 40 dakika pişirin."
   ],
-  "tip": "Sebzeleri karıştırmayın; tencereyi sallayın."
+  "tip": "Sebzeleri karıştırmayın; tencereyi sallayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/T%C3%BCrl%C3%BC_at_an_esnaf_lokantas%C4%B1.jpg/500px-T%C3%BCrl%C3%BC_at_an_esnaf_lokantas%C4%B1.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:T%C3%BCrl%C3%BC_at_an_esnaf_lokantas%C4%B1.jpg"
  },
  {
   "id": "zeytinyagli-bezelye",

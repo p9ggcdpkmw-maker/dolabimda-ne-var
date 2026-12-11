@@ -194,7 +194,10 @@
    "İnce doğranmış yeşillikleri ekleyin.",
    "Limon ve nar ekşisi ile tatlandırın."
   ],
-  "tip": "Marul yaprağı üzerinde servis edin."
+  "tip": "Marul yaprağı üzerinde servis edin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/K%C4%B1s%C4%B1r_in_Ankara.jpg/500px-K%C4%B1s%C4%B1r_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:K%C4%B1s%C4%B1r_in_Ankara.jpg"
  },
  {
   "id": "piyaz",
@@ -287,7 +290,10 @@
    "Yeşil soğan ve maydanoz ekleyin.",
    "Zeytinyağı ve limonla karıştırın."
   ],
-  "tip": "Patatesleri sıcakken sosla buluşturun."
+  "tip": "Patatesleri sıcakken sosla buluşturun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Warm_kipfler_potato_salad.jpg/500px-Warm_kipfler_potato_salad.jpg",
+  "photoCredit": "jules · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Warm_kipfler_potato_salad.jpg"
  },
  {
   "id": "havuc-salatasi",
@@ -328,7 +334,10 @@
    "Yoğurt ve sarımsağı karıştırın.",
    "Havuçlarla birleştirip cevizle servis edin."
   ],
-  "tip": "Havucu zeytinyağında hafif sotelemek tadını artırır."
+  "tip": "Havucu zeytinyağında hafif sotelemek tadını artırır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nest_of_Carrot_Salad%2C_by_LadyofProcrastination.jpg/500px-Nest_of_Carrot_Salad%2C_by_LadyofProcrastination.jpg",
+  "photoCredit": "Melinda · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Nest_of_Carrot_Salad,_by_LadyofProcrastination.jpg"
  },
  {
   "id": "rus-salatasi",
@@ -375,7 +384,10 @@
    "Turşuyu ince doğrayıp ekleyin.",
    "Mayonez ve yoğurtla karıştırın."
   ],
-  "tip": "Soğuk servis edin."
+  "tip": "Soğuk servis edin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Russian_salad.jpg/500px-Russian_salad.jpg",
+  "photoCredit": "Cmkeating2 · Public domain · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Russian_salad.jpg"
  },
  {
   "id": "sezar-salata",
@@ -421,7 +433,10 @@
    "Marulu sos ile karıştırın.",
    "Tavuk, kruton ve parmesanla servis edin."
   ],
-  "tip": "Sosu servis anında ekleyin."
+  "tip": "Sosu servis anında ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Caesar_Salad_%28140491857%29.jpeg/500px-Caesar_Salad_%28140491857%29.jpeg",
+  "photoCredit": "J Doll · CC BY 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Caesar_Salad_(140491857).jpeg"
  },
  {
   "id": "ton-balikli-salata",
@@ -469,7 +484,10 @@
    "Ton balığını süzüp ekleyin.",
    "Zeytinyağı ve limonla servis edin."
   ],
-  "tip": "Ton balığının suyunu iyi süzün."
+  "tip": "Ton balığının suyunu iyi süzün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Veggie%2BTuna_salad.jpg/500px-Veggie%2BTuna_salad.jpg",
+  "photoCredit": "Ansh014 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Veggie%2BTuna_salad.jpg"
  },
  {
   "id": "akdeniz-salatasi",
@@ -517,7 +535,10 @@
    "Peynir ve zeytinleri ekleyin.",
    "Zeytinyağı ve kekikle servis edin."
   ],
-  "tip": "Peyniri en son ekleyin."
+  "tip": "Peyniri en son ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Greek_Salad_Choriatiki.jpg/500px-Greek_Salad_Choriatiki.jpg",
+  "photoCredit": "https://www.flickr.com/photos/zone41/ · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Greek_Salad_Choriatiki.jpg"
  },
  {
   "id": "yesil-salata",
@@ -648,7 +669,10 @@
    "Soğan ve maydanozu ekleyin.",
    "Zeytinyağı, limon ve baharatla karıştırın."
   ],
-  "tip": "Mercimeği fazla pişirmeyin; dağılır."
+  "tip": "Mercimeği fazla pişirmeyin; dağılır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mediterranean_Lentil_Salad_%2828876840122%29.jpg/500px-Mediterranean_Lentil_Salad_%2828876840122%29.jpg",
+  "photoCredit": "Sharon Chen from Austin, United States · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mediterranean_Lentil_Salad_(28876840122).jpg"
  },
  {
   "id": "nohutlu-salata",
@@ -692,7 +716,10 @@
    "Sebzeleri doğrayıp karıştırın.",
    "Zeytinyağı ve limonla servis edin."
   ],
-  "tip": "Konserve nohudu yıkayarak kullanın."
+  "tip": "Konserve nohudu yıkayarak kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Colorful_healthy_Chickpea_Salad_-_49859083608.jpg/500px-Colorful_healthy_Chickpea_Salad_-_49859083608.jpg",
+  "photoCredit": "FitTasteTic · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Colorful_healthy_Chickpea_Salad_-_49859083608.jpg"
  },
  {
   "id": "kozlenmis-patlican-salatasi",

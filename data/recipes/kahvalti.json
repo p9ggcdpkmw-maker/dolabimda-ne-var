@@ -42,7 +42,10 @@
    "Yumurtaları kırıp hafifçe karıştırın, kapağı kapatın.",
    "Yumurtalar tam katılaşmadan ocaktan alıp tuz ve karabiber ekleyin."
   ],
-  "tip": "Yumurtaları fazla karıştırmayın; beyazı ve sarısı ayrı görünsün."
+  "tip": "Yumurtaları fazla karıştırmayın; beyazı ve sarısı ayrı görünsün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Menemen_in_pan.jpg/500px-Menemen_in_pan.jpg",
+  "photoCredit": "FakirNL · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Menemen_in_pan.jpg"
  },
  {
   "id": "sucuklu-yumurta",
@@ -76,7 +79,10 @@
    "Yumurtaları sucukların üzerine kırın.",
    "Kapağı kapatıp beyazı tutana kadar kısık ateşte pişirin."
   ],
-  "tip": "Sucuk kendi yağını bıraktığı için ekstra yağa gerek kalmaz."
+  "tip": "Sucuk kendi yağını bıraktığı için ekstra yağa gerek kalmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sucuklu_yumurta.jpg/500px-Sucuklu_yumurta.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sucuklu_yumurta.jpg"
  },
  {
   "id": "omlet",
@@ -116,7 +122,10 @@
    "Altı tutunca üzerine rendelenmiş kaşarı serpin.",
    "İkiye katlayıp 1 dakika daha pişirin."
   ],
-  "tip": "Tava çok sıcak olmasın; omlet kuru ve sert kalmasın."
+  "tip": "Tava çok sıcak olmasın; omlet kuru ve sert kalmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Omelette_aux_cepes%2C_Auberge_de_La_Mole.jpg/500px-Omelette_aux_cepes%2C_Auberge_de_La_Mole.jpg",
+  "photoCredit": "Monica Arellano-Ongpin · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Omelette_aux_cepes,_Auberge_de_La_Mole.jpg"
  },
  {
   "id": "kasarli-mantarli-omlet",
@@ -205,7 +214,10 @@
    "Poşe yumurtaları yoğurdun üzerine alın.",
    "Tereyağını pul biberle köpürtüp üzerine gezdirin."
   ],
-  "tip": "Suyun kaynaması çok güçlü olmasın; yumurta dağılmasın."
+  "tip": "Suyun kaynaması çok güçlü olmasın; yumurta dağılmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%C3%87%C4%B1lb%C4%B1r_with_duck-fat_saut%C3%A9ed_Ramps_%2814826584557%29.jpg/500px-%C3%87%C4%B1lb%C4%B1r_with_duck-fat_saut%C3%A9ed_Ramps_%2814826584557%29.jpg",
+  "photoCredit": "Premshree Pillai from Brooklyn, NY, US · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87%C4%B1lb%C4%B1r_with_duck-fat_saut%C3%A9ed_Ramps_(14826584557).jpg"
  },
  {
   "id": "krep",
@@ -249,7 +261,10 @@
    "Unu azar azar katıp topaksız akışkan bir hamur yapın.",
    "Yağlanmış tavaya ince döküp iki yüzünü pişirin."
   ],
-  "tip": "Hamuru 15 dakika dinlendirmek krepi daha yumuşak yapar."
+  "tip": "Hamuru 15 dakika dinlendirmek krepi daha yumuşak yapar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/500px-Crepes_dsc07085.jpg",
+  "photoCredit": "David Monniaux · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
  },
  {
   "id": "pankek",
@@ -336,7 +351,10 @@
    "Kaşar dilimlerini ekmeğin arasına yerleştirin.",
    "Tost makinesinde kaşar eriyene kadar 3-4 dakika pişirin."
   ],
-  "tip": "Kaşarı çok kalın kesmeyin; eşit erisin."
+  "tip": "Kaşarı çok kalın kesmeyin; eşit erisin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grilled_cheese_sandwich.jpg/500px-Grilled_cheese_sandwich.jpg",
+  "photoCredit": "Maggie Hoffman · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich.jpg"
  },
  {
   "id": "karisik-tost",
@@ -501,7 +519,10 @@
    "Ekmek dilimlerini karışıma bandırın.",
    "Tereyağında iki yüzü altın rengi olana kadar kızartın."
   ],
-  "tip": "Bayat ekmek kullanırsanız daha iyi sonuç alırsınız."
+  "tip": "Bayat ekmek kullanırsanız daha iyi sonuç alırsınız.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Turkish_Eggy_Bread.jpg/500px-Turkish_Eggy_Bread.jpg",
+  "photoCredit": "Noumenon · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_Eggy_Bread.jpg"
  },
  {
   "id": "yulaf-lapasi",
@@ -541,7 +562,10 @@
    "Kıvam alana kadar 5-6 dakika pişirin.",
    "Dilimlenmiş muz ve bal ile servis edin."
   ],
-  "tip": "Sütün yarısı yerine su kullanarak daha hafif yapabilirsiniz."
+  "tip": "Sütün yarısı yerine su kullanarak daha hafif yapabilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Oatmeal_porridge_with_fruits_5.jpg/500px-Oatmeal_porridge_with_fruits_5.jpg",
+  "photoCredit": "Shisma · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Oatmeal_porridge_with_fruits_5.jpg"
  },
  {
   "id": "peynirli-pogaca",
@@ -589,7 +613,10 @@
    "İçine peynir koyup kapatın.",
    "Üzerine yumurta sarısı sürüp 180 derece fırında 25 dakika pişirin."
   ],
-  "tip": "Hamuru fazla yoğurmayın; poğaça sertleşir."
+  "tip": "Hamuru fazla yoğurmayın; poğaça sertleşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Peynirli_po%C4%9Fa%C3%A7a_in_Ankara.jpg/500px-Peynirli_po%C4%9Fa%C3%A7a_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Peynirli_po%C4%9Fa%C3%A7a_in_Ankara.jpg"
  },
  {
   "id": "patatesli-yumurta",
@@ -672,7 +699,10 @@
    "Ispanakta çukurlar açıp yumurtaları kırın.",
    "Kapağını kapatıp yumurtalar istediğiniz kıvama gelene kadar pişirin."
   ],
-  "tip": "Üzerine sarımsaklı yoğurt da çok yakışır."
+  "tip": "Üzerine sarımsaklı yoğurt da çok yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/20240812_Ispanakl%C4%B1_Yumurta_Restaurant_LaFemme_Berlin_anagoria.jpg/500px-20240812_Ispanakl%C4%B1_Yumurta_Restaurant_LaFemme_Berlin_anagoria.jpg",
+  "photoCredit": "Anagoria · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:20240812_Ispanakl%C4%B1_Yumurta_Restaurant_LaFemme_Berlin_anagoria.jpg"
  },
  {
   "id": "pisi",
@@ -716,7 +746,10 @@
    "Ceviz büyüklüğünde parçalar alıp elinizle açın.",
    "Kızgın yağda iki yüzü kabarıp kızarana kadar kızartın."
   ],
-  "tip": "Hamuru açarken elinizi yağlarsanız yapışmaz."
+  "tip": "Hamuru açarken elinizi yağlarsanız yapışmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bi%C5%9Fi-Ankara.jpg/500px-Bi%C5%9Fi-Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bi%C5%9Fi-Ankara.jpg"
  },
  {
   "id": "mihlama",

@@ -82,7 +82,10 @@
    "Yassı açıp parmakla çukur yapın.",
    "220 derecede 15-20 dakika pişirin."
   ],
-  "tip": "Üzerine çörek otu serpebilirsiniz."
+  "tip": "Üzerine çörek otu serpebilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Traditional_Turkish_Ramadan_pide_25.03.2025_07.jpg/500px-Traditional_Turkish_Ramadan_pide_25.03.2025_07.jpg",
+  "photoCredit": "Wiki leylek · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Traditional_Turkish_Ramadan_pide_25.03.2025_07.jpg"
  },
  {
   "id": "lavas",
@@ -118,7 +121,10 @@
    "İnce açın.",
    "Sıcak tavada iki yüzünü pişirin."
   ],
-  "tip": "Pişerken kuruması için nemli bezle örtün."
+  "tip": "Pişerken kuruması için nemli bezle örtün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lavash%2C_Temple_Fortune%2C_London_%284444266714%29.jpg/500px-Lavash%2C_Temple_Fortune%2C_London_%284444266714%29.jpg",
+  "photoCredit": "Ewan Munro from London, UK · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Lavash,_Temple_Fortune,_London_(4444266714).jpg"
  },
  {
   "id": "pita-ekmegi",
@@ -237,7 +243,10 @@
    "Üzerine yumurta sürün.",
    "180 derecede 25 dakika pişirin."
   ],
-  "tip": "Tereyağını oda sıcaklığında kullanın."
+  "tip": "Tereyağını oda sıcaklığında kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Expresso_et_po%C4%9Fa%C3%A7a_au_fromage_%28boradja%29_en_France_%28f%C3%A9vrier_2020%29.jpg/500px-Expresso_et_po%C4%9Fa%C3%A7a_au_fromage_%28boradja%29_en_France_%28f%C3%A9vrier_2020%29.jpg",
+  "photoCredit": "Benoît Prieur · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Expresso_et_po%C4%9Fa%C3%A7a_au_fromage_(boradja)_en_France_(f%C3%A9vrier_2020).jpg"
  },
  {
   "id": "eksi-mayali-ekmek",
@@ -277,7 +286,10 @@
    "Bir gece buzdolabında mayalandırın.",
    "Şekil verip tencerede pişirin."
   ],
-  "tip": "Kapalı kapta pişirmek buhar yaratır."
+  "tip": "Kapalı kapta pişirmek buhar yaratır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/6312_sourdough_bread.jpg/500px-6312_sourdough_bread.jpg",
+  "photoCredit": "Virtual-Pano · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:6312_sourdough_bread.jpg"
  },
  {
   "id": "grissini",
@@ -317,7 +329,10 @@
    "İnce çubuklar yapın.",
    "200 derecede 15 dakika pişirin."
   ],
-  "tip": "Üzerine susam serpin."
+  "tip": "Üzerine susam serpin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bread_Sticks.jpg/500px-Bread_Sticks.jpg",
+  "photoCredit": "Charles Haynes · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bread_Sticks.jpg"
  },
  {
   "id": "bazlama",
@@ -356,7 +371,10 @@
    "Yuvarlak açın.",
    "Kızgın tavada pişirin."
   ],
-  "tip": "Kapak kapatarak pişirin."
+  "tip": "Kapak kapatarak pişirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bazlama_tostu.jpg/500px-Bazlama_tostu.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bazlama_tostu.jpg"
  },
  {
   "id": "corek",
@@ -404,6 +422,9 @@
    "Üzerine yumurta ve susam serpin.",
    "180 derecede pişirin."
   ],
-  "tip": "Süt ılık olsun."
+  "tip": "Süt ılık olsun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%C3%87%C3%B6rek_in_Turkey.jpg/500px-%C3%87%C3%B6rek_in_Turkey.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6rek_in_Turkey.jpg"
  }
 ]

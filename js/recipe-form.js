@@ -67,7 +67,7 @@ function fillForm(f){
 /* Yeni tarif formu; prefill verilirse (internetten gelen tarif gibi) alanlar doldurulur */
 function openForm(prefill = null, editId = null){
   editingId = editId;
-  formMeta = prefill && prefill.source ? { source:prefill.source } : {};
+  formMeta = prefill ? { source:prefill.source || '', photo:prefill.photo || '', photoCredit:prefill.photoCredit || '', photoPage:prefill.photoPage || '' } : {};
   $('#foodForm').reset();
   fillForm(prefill || {});
   $('#formTitle').textContent = editId ? '✏️ Tarifi Düzenle' : (prefill ? '📥 Tarifi Kontrol Et ve Ekle' : '➕ Yeni Tarif Ekle');
@@ -104,7 +104,9 @@ function collectForm(){
     name, cat:$('#fCat').value, cuisine:$('#fCuisine').value, difficulty:$('#fDiff').value,
     prepTime:n('#fPrep'), cookTime:n('#fCook'), servings:Math.round(n('#fServ', 1)),
     cal:n('#fCal'), price:n('#fPrice'), ingredients, steps,
-    tip:$('#fTip').value.trim(), tags:[...formTags], photo:photoData, source:formMeta.source || ''
+    tip:$('#fTip').value.trim(), tags:[...formTags], photo:photoData, source:formMeta.source || '',
+    // hazır tariften gelen fotoğraf değişmediyse lisans gereği kaynağı da korunur
+    ...(photoData && photoData === formMeta.photo ? { photoCredit:formMeta.photoCredit, photoPage:formMeta.photoPage } : {})
   } };
 }
 

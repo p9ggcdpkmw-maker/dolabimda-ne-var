@@ -45,7 +45,10 @@
    "Tepsiye yağlayarak yufka, peynir ve maydanoz katlayın.",
    "Süt, yumurta karışımı döküp 190 derecede 45 dakika pişirin."
   ],
-  "tip": "Haşladığınız yufkaları soğuk suya alıp iyice süzün."
+  "tip": "Haşladığınız yufkaları soğuk suya alıp iyice süzün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Su_B%C3%B6re%C4%9Fi.JPG/500px-Su_B%C3%B6re%C4%9Fi.JPG",
+  "photoCredit": "Maderibeyza · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Su_B%C3%B6re%C4%9Fi.JPG"
  },
  {
   "id": "sigara-boregi",
@@ -84,7 +87,10 @@
    "Yufkayı üçgen kesip sarın.",
    "Kızgın yağda altın rengi olana kadar kızartın."
   ],
-  "tip": "Uçlarını un-su macunuyla yapıştırın."
+  "tip": "Uçlarını un-su macunuyla yapıştırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sigara_B%C3%B6rek.jpg/500px-Sigara_B%C3%B6rek.jpg",
+  "photoCredit": "Garrett Ziegler · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sigara_B%C3%B6rek.jpg"
  },
  {
   "id": "kol-boregi",
@@ -268,7 +274,10 @@
    "Sacda veya tavada iki yüzünü pişirin.",
    "Tereyağı sürün."
   ],
-  "tip": "Hamuru ince açın."
+  "tip": "Hamuru ince açın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Malkaya_K%C3%B6y%C3%BC_g%C3%B6zleme.jpg/500px-Malkaya_K%C3%B6y%C3%BC_g%C3%B6zleme.jpg",
+  "photoCredit": "CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Malkaya_K%C3%B6y%C3%BC_g%C3%B6zleme.jpg"
  },
  {
   "id": "mantarli-pizza",
@@ -316,7 +325,10 @@
    "Mantar ve kaşarı serpin.",
    "220 derecede 15-20 dakika pişirin."
   ],
-  "tip": "Fırını önceden iyice ısıtın."
+  "tip": "Fırını önceden iyice ısıtın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2019-05-11_16_55_53_A_slice_of_mushroom_pizza_at_the_Sbarro_in_the_Fair_Oaks_Mall_in_Fair_Oaks%2C_Fairfax_County%2C_Virginia.jpg/500px-2019-05-11_16_55_53_A_slice_of_mushroom_pizza_at_the_Sbarro_in_the_Fair_Oaks_Mall_in_Fair_Oaks%2C_Fairfax_County%2C_Virginia.jpg",
+  "photoCredit": "Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:2019-05-11_16_55_53_A_slice_of_mushroom_pizza_at_the_Sbarro_in_the_Fair_Oaks_Mall_in_Fair_Oaks,_Fairfax_County,_Virginia.jpg"
  },
  {
   "id": "margarita-pizza",
@@ -364,7 +376,10 @@
    "Mozzarellayı ekleyip pişirin.",
    "Fesleğenle servis edin."
   ],
-  "tip": "Fesleğeni pişirdikten sonra ekleyin."
+  "tip": "Fesleğeni pişirdikten sonra ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Pizza_margherita_at_Portland_Craft_%289536186941%29.jpg/500px-Pizza_margherita_at_Portland_Craft_%289536186941%29.jpg",
+  "photoCredit": "Ruth Hartnup from Vancouver, Canada · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pizza_margherita_at_Portland_Craft_(9536186941).jpg"
  },
  {
   "id": "lahmacun",
@@ -420,7 +435,10 @@
    "Hamuru incecik açıp harcı yayın.",
    "Çok sıcak fırında 5-8 dakika pişirin."
   ],
-  "tip": "Harcı ince sürün; kuru kalmasın."
+  "tip": "Harcı ince sürün; kuru kalmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%D0%9B%D0%B0%D1%85%D0%BC%D0%B0%D0%B4%D0%B6%D1%83%CC%81%D0%BD.jpg/500px-%D0%9B%D0%B0%D1%85%D0%BC%D0%B0%D0%B4%D0%B6%D1%83%CC%81%D0%BD.jpg",
+  "photoCredit": "Xisler · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D1%85%D0%BC%D0%B0%D0%B4%D0%B6%D1%83%CC%81%D0%BD.jpg"
  },
  {
   "id": "pide-kiymali",
@@ -553,7 +571,10 @@
    "Tavaya yayıp salça sürün.",
    "Kaşar serpip kapağı kapatarak pişirin."
   ],
-  "tip": "Kısık ateşte pişirin."
+  "tip": "Kısık ateşte pişirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pizza_pan.jpg/500px-Pizza_pan.jpg",
+  "photoCredit": "Mohd Fahmi Mohd Azmi from kemaman, malaysia · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pizza_pan.jpg"
  },
  {
   "id": "ispanakli-kek",
@@ -649,7 +670,10 @@
    "Rulo yapıp halka şekli verin.",
    "180 derecede 20 dakika pişirin."
   ],
-  "tip": "Üzerine yumurta sarısı sürün."
+  "tip": "Üzerine yumurta sarısı sürün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Peynirli_a%C3%A7ma_in_Ankara.jpg/500px-Peynirli_a%C3%A7ma_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Peynirli_a%C3%A7ma_in_Ankara.jpg"
  },
  {
   "id": "pogaca",
@@ -697,7 +721,10 @@
    "Kapatıp üzerine yumurta sürün.",
    "180 derecede 25 dakika pişirin."
   ],
-  "tip": "Hamuru fazla yoğurmayın."
+  "tip": "Hamuru fazla yoğurmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Po%C4%9Fa%C3%A7a_%28boradja%29_en_France_en_f%C3%A9vrier_2020_%282%29.jpg/500px-Po%C4%9Fa%C3%A7a_%28boradja%29_en_France_en_f%C3%A9vrier_2020_%282%29.jpg",
+  "photoCredit": "Benoît Prieur · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Po%C4%9Fa%C3%A7a_(boradja)_en_France_en_f%C3%A9vrier_2020_(2).jpg"
  },
  {
   "id": "simit",
@@ -742,7 +769,10 @@
    "Pekmezli suya batırıp susama bulayın.",
    "220 derecede 20 dakika pişirin."
   ],
-  "tip": "Pekmezli suyu fazla sulandırmayın."
+  "tip": "Pekmezli suyu fazla sulandırmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%C4%B0zmir_gevre%C4%9Fi.jpg/500px-%C4%B0zmir_gevre%C4%9Fi.jpg",
+  "photoCredit": "Samizambak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_gevre%C4%9Fi.jpg"
  },
  {
   "id": "katmer",
@@ -785,7 +815,10 @@
    "Kaymak, fıstık ve şekeri serpin.",
    "Katlayıp tereyağında kızartın."
   ],
-  "tip": "Fıstığı iri kırın."
+  "tip": "Fıstığı iri kırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Turkish_katmer.jpg/500px-Turkish_katmer.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_katmer.jpg"
  },
  {
   "id": "pirasali-borek",
@@ -829,7 +862,10 @@
    "Yufkalarla katlayarak dizin.",
    "Süt-yumurta döküp pişirin."
   ],
-  "tip": "Pırasanın suyunu iyice çektirin."
+  "tip": "Pırasanın suyunu iyice çektirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pirasali_b%C3%B6rek.jpg/500px-Pirasali_b%C3%B6rek.jpg",
+  "photoCredit": "Samizambak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pirasali_b%C3%B6rek.jpg"
  },
  {
   "id": "etli-ekmek",

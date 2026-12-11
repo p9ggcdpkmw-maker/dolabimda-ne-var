@@ -46,7 +46,10 @@
    "Dilimleyip 180 derecede 40 dakika altın rengi pişirin.",
    "Fırından çıkar çıkmaz soğuk şerbeti gezdirin ve dinlendirin."
   ],
-  "tip": "Sıcak baklavaya soğuk şerbet, soğuk baklavaya sıcak şerbet dökün."
+  "tip": "Sıcak baklavaya soğuk şerbet, soğuk baklavaya sıcak şerbet dökün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Baklava.jpg/500px-Baklava.jpg",
+  "photoCredit": "CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Baklava.jpg"
  },
  {
   "id": "kunefe",
@@ -95,7 +98,10 @@
    "İki yüzünü altın rengi olana kadar pişirin.",
    "Sıcak şerbeti dökün, fıstıkla servis edin."
   ],
-  "tip": "Peynir tuzsuz ve lastiksi olmalı; tuzlu peynirin tuzunu çekin."
+  "tip": "Peynir tuzsuz ve lastiksi olmalı; tuzlu peynirin tuzunu çekin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/K%C3%BCnefe.jpg/500px-K%C3%BCnefe.jpg",
+  "photoCredit": "elif ayse · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg"
  },
  {
   "id": "sutlac",
@@ -140,7 +146,10 @@
    "Şekeri ve suda açılmış nişastayı ekleyip 15 dakika karıştırarak pişirin.",
    "Kaselere paylaştırın, fırında üzerini kızartın veya soğutun."
   ],
-  "tip": "Dibi tutmaması için sürekli karıştırın."
+  "tip": "Dibi tutmaması için sürekli karıştırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Turkish_rice_pudding_%28s%C3%BCtla%C3%A7%29.jpg/500px-Turkish_rice_pudding_%28s%C3%BCtla%C3%A7%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_rice_pudding_(s%C3%BCtla%C3%A7).jpg"
  },
  {
   "id": "firin-sutlac",
@@ -230,7 +239,10 @@
    "Karamelin üzerine dökün, dibi hafif yanana kadar pişirip soğutun.",
    "Rulo yaparak servis edin."
   ],
-  "tip": "Karameli koyu kızartın; kazandibi böyle kazandibi olur."
+  "tip": "Karameli koyu kızartın; kazandibi böyle kazandibi olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kazandibi_%28with_chicken_meat%29.jpg/500px-Kazandibi_%28with_chicken_meat%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kazandibi_(with_chicken_meat).jpg"
  },
  {
   "id": "revani",
@@ -278,7 +290,10 @@
    "Yağlanmış tepsiye dökün, 180 derecede 35 dakika pişirin.",
    "Şeker, su ve limonla şerbet kaynatıp soğuyunca sıcak kekin üzerine dökün."
   ],
-  "tip": "Şerbeti sıcak kek ile ılık arasında buluşturun."
+  "tip": "Şerbeti sıcak kek ile ılık arasında buluşturun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Corn_revani.jpg/500px-Corn_revani.jpg",
+  "photoCredit": "さえぼー · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Corn_revani.jpg"
  },
  {
   "id": "asure",
@@ -331,7 +346,10 @@
    "Şekeri ekleyip erimesini sağlayın ve 10 dakika daha kaynatın.",
    "Kaselere paylaştırıp ceviz ve nar ile süsleyin."
   ],
-  "tip": "Üzerine tarçın serpmek tadını güzelleştirir."
+  "tip": "Üzerine tarçın serpmek tadını güzelleştirir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ashura_on_the_plate.JPG/500px-Ashura_on_the_plate.JPG",
+  "photoCredit": "Cano58 · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ashura_on_the_plate.JPG"
  },
  {
   "id": "lokma",
@@ -376,7 +394,10 @@
    "Kızgın yağa kaşıkla hamur bırakıp çevirerek kızartın.",
    "Sıcak lokmaları soğuk şerbete atıp 1 dakika bekletin."
   ],
-  "tip": "Yağ kızgın ama dumansız olsun."
+  "tip": "Yağ kızgın ama dumansız olsun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%D8%B9%D9%88%D8%A7%D9%85%D8%A9_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9.jpg/500px-%D8%B9%D9%88%D8%A7%D9%85%D8%A9_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9.jpg",
+  "photoCredit": "Osps7 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%88%D8%A7%D9%85%D8%A9_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9.jpg"
  },
  {
   "id": "tulumba",
@@ -420,7 +441,10 @@
    "Hamuru yıldız ağızlı torbaya doldurup kızgın yağa sıkın ve kesin.",
    "Altın renginde kızartıp soğuk şerbete atın."
   ],
-  "tip": "Tulumbaları şerbette fazla bekletmeyin."
+  "tip": "Tulumbaları şerbette fazla bekletmeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tulumba%2C_incir_and_irmik.jpg/500px-Tulumba%2C_incir_and_irmik.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tulumba,_incir_and_irmik.jpg"
  },
  {
   "id": "sekerpare",
@@ -469,7 +493,10 @@
    "175 derecede 25 dakika pişirin.",
    "Soğuk şerbeti sıcak şekerpareye dökün."
   ],
-  "tip": "Hamur kolay şekil alsın diye buzdolabında dinlendirmeyin."
+  "tip": "Hamur kolay şekil alsın diye buzdolabında dinlendirmeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%D0%A8%D0%B5%D1%9C%D0%B5%D1%80%D0%BF%D0%B0%D1%80%D0%B5.jpg/500px-%D0%A8%D0%B5%D1%9C%D0%B5%D1%80%D0%BF%D0%B0%D1%80%D0%B5.jpg",
+  "photoCredit": "Lili Arsova · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D1%9C%D0%B5%D1%80%D0%BF%D0%B0%D1%80%D0%B5.jpg"
  },
  {
   "id": "irmik-helvasi",
@@ -513,7 +540,10 @@
    "Sıcak karışımı irmiğe ekleyip karıştırın.",
    "Kapağı kapatıp 10 dakika demlendirin."
   ],
-  "tip": "Süt ve irmik ısıları farklı olursa helva topaklanmaz."
+  "tip": "Süt ve irmik ısıları farklı olursa helva topaklanmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dondurmal%C4%B1_irmik.jpg/500px-Dondurmal%C4%B1_irmik.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Dondurmal%C4%B1_irmik.jpg"
  },
  {
   "id": "kabak-tatlisi",
@@ -554,7 +584,10 @@
    "Kısık ateşte kapağı kapalı 30 dakika pişirin.",
    "Ceviz ve tahinle servis edin."
   ],
-  "tip": "Su eklemeyin; kabak kendi suyunu salar."
+  "tip": "Su eklemeyin; kabak kendi suyunu salar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kabak_postre.jpg/500px-Kabak_postre.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kabak_postre.jpg"
  },
  {
   "id": "ayva-tatlisi",
@@ -600,7 +633,10 @@
    "Kapağı kapalı kısık ateşte 45 dakika pişirin.",
    "Soğuyunca kaymakla servis edin."
   ],
-  "tip": "Çekirdekleri de tencereye koyarsanız renk güzelleşir."
+  "tip": "Çekirdekleri de tencereye koyarsanız renk güzelleşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ayva_tatl%C4%B1s%C4%B1.jpg/500px-Ayva_tatl%C4%B1s%C4%B1.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ayva_tatl%C4%B1s%C4%B1.jpg"
  },
  {
   "id": "gullac",
@@ -644,7 +680,10 @@
    "Ceviz serip aynı işlemi tekrarlayın.",
    "Kalan sütle ıslatıp soğutarak 4 saat dinlendirin."
   ],
-  "tip": "Sütü kaynatmayın; ılık olsun."
+  "tip": "Sütü kaynatmayın; ılık olsun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/G%C3%BClla%C3%A7_with_whipped_cream.jpg/500px-G%C3%BClla%C3%A7_with_whipped_cream.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:G%C3%BClla%C3%A7_with_whipped_cream.jpg"
  },
  {
   "id": "supangle",
@@ -692,7 +731,10 @@
    "Çikolatayı ekleyip eritin.",
    "Kaselere dökün ve soğutun."
   ],
-  "tip": "Karıştırmayı bırakmayın; topaklanır."
+  "tip": "Karıştırmayı bırakmayın; topaklanır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Supangle_%28cake_inside%29.jpg/500px-Supangle_%28cake_inside%29.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Supangle_(cake_inside).jpg"
  },
  {
   "id": "tavuk-gogsu",
@@ -780,7 +822,10 @@
    "Karışımı ocakta koyulaşana kadar pişirin.",
    "Kaselere paylaştırın ve soğutun."
   ],
-  "tip": "Kaynama noktasına gelince ocaktan alın."
+  "tip": "Kaynama noktasına gelince ocaktan alın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ke%C5%9Fk%C3%BCl%C3%BC_fukara.jpg/500px-Ke%C5%9Fk%C3%BCl%C3%BC_fukara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ke%C5%9Fk%C3%BCl%C3%BC_fukara.jpg"
  },
  {
   "id": "elmali-turta",
@@ -828,7 +873,10 @@
    "Hamurun yarısını kalıba yayıp harcı koyun.",
    "Kalan hamuru üstüne serip 180 derecede 40 dakika pişirin."
   ],
-  "tip": "Elma suyunu iyice çektirin."
+  "tip": "Elma suyunu iyice çektirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Slice_of_apple_pie_2.jpg/500px-Slice_of_apple_pie_2.jpg",
+  "photoCredit": "Shisma · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Slice_of_apple_pie_2.jpg"
  },
  {
   "id": "kek",
@@ -876,7 +924,10 @@
    "Un ve kabartma tozunu yavaşça katın.",
    "Yağlı kalıpta 175 derecede 40 dakika pişirin."
   ],
-  "tip": "Pişmeden fırın kapağını açmayın."
+  "tip": "Pişmeden fırın kapağını açmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Almond_pound_cake%2C_angled_profile.jpg/500px-Almond_pound_cake%2C_angled_profile.jpg",
+  "photoCredit": "Kimberly Vardeman · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Almond_pound_cake,_angled_profile.jpg"
  },
  {
   "id": "browni",
@@ -924,7 +975,10 @@
    "Un ve cevizi katın.",
    "175 derecede 25 dakika pişirin."
   ],
-  "tip": "İçi hafif nemli çıksın diye fazla pişirmeyin."
+  "tip": "İçi hafif nemli çıksın diye fazla pişirmeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brownies_with_Chocolate_Chip.jpg/500px-Brownies_with_Chocolate_Chip.jpg",
+  "photoCredit": "Bajinra · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Brownies_with_Chocolate_Chip.jpg"
  },
  {
   "id": "meyveli-salata",
@@ -970,7 +1024,10 @@
    "Karıştırıp bal gezdirin.",
    "Soğuk servis edin."
   ],
-  "tip": "Elma ve muzu servis anında doğrayın."
+  "tip": "Elma ve muzu servis anında doğrayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Fruit_salads.jpg/500px-Fruit_salads.jpg",
+  "photoCredit": "Bukky658 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Fruit_salads.jpg"
  },
  {
   "id": "sutlu-nuriye",
@@ -1014,7 +1071,10 @@
    "Süt ve şekerle şerbet yapıp soğutun.",
    "Pişen tatlının üzerine dökün."
   ],
-  "tip": "Şerbeti ılık dökün."
+  "tip": "Şerbeti ılık dökün.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/S%C3%BCtl%C3%BC_nuriye.jpg/500px-S%C3%BCtl%C3%BC_nuriye.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:S%C3%BCtl%C3%BC_nuriye.jpg"
  },
  {
   "id": "muhallebi",
@@ -1058,7 +1118,10 @@
    "Tereyağını ekleyip ocaktan alın.",
    "Kaselere paylaştırıp soğutun, tarçınla servis edin."
   ],
-  "tip": "Topaklanmaması için ocak açılmadan önce iyice çırpın."
+  "tip": "Topaklanmaması için ocak açılmadan önce iyice çırpın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%D9%85%D8%AD%D9%84%D8%A8%D9%8A_%D8%A7%D9%84%D8%AA%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D8%AC%D9%81%D9%81.jpg/500px-%D9%85%D8%AD%D9%84%D8%A8%D9%8A_%D8%A7%D9%84%D8%AA%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D8%AC%D9%81%D9%81.jpg",
+  "photoCredit": "Mohammed Qays Kazem · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%84%D8%A8%D9%8A_%D8%A7%D9%84%D8%AA%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D8%AC%D9%81%D9%81.jpg"
  },
  {
   "id": "islak-kek",
@@ -1114,7 +1177,10 @@
    "Kalan karışımı 170 derece fırında 30 dakika pişirin.",
    "Ayırdığınız karışımı çikolata ve biraz sütle koyulaştırıp sıcak kekin üzerine dökün."
   ],
-  "tip": "Sosu kek sıcakken dökerseniz iyice çeker."
+  "tip": "Sosu kek sıcakken dökerseniz iyice çeker.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Quinoa_Chocolate_Cake_CCBYSA2_Karen_Neo.jpg/500px-Quinoa_Chocolate_Cake_CCBYSA2_Karen_Neo.jpg",
+  "photoCredit": "Karen Neoh · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Quinoa_Chocolate_Cake_CCBYSA2_Karen_Neo.jpg"
  },
  {
   "id": "sutlu-irmik-tatlisi",
@@ -1194,7 +1260,10 @@
    "Sıcak şerbeti yavaşça ekleyip karıştırın.",
    "Kapağını kapatıp 10 dakika demlendirin."
   ],
-  "tip": "Unu sabırla kavurmak helvanın asıl lezzetini verir."
+  "tip": "Unu sabırla kavurmak helvanın asıl lezzetini verir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ak%C3%A7aabat_un_helvas%C4%B1_1.jpg/500px-Ak%C3%A7aabat_un_helvas%C4%B1_1.jpg",
+  "photoCredit": "Basak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ak%C3%A7aabat_un_helvas%C4%B1_1.jpg"
  },
  {
   "id": "mozaik-pasta",
@@ -1242,7 +1311,10 @@
    "Kırılmış bisküvileri sosla karıştırın.",
    "Streç filme sarıp rulo yapın ve buzdolabında en az 3 saat bekletin."
   ],
-  "tip": "Yumurtasız yapmak isterseniz bir kaşık nişasta ekleyin."
+  "tip": "Yumurtasız yapmak isterseniz bir kaşık nişasta ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Mozaik_pasta_2022.jpg/500px-Mozaik_pasta_2022.jpg",
+  "photoCredit": "Basak · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mozaik_pasta_2022.jpg"
  },
  {
   "id": "kalburabasti",
