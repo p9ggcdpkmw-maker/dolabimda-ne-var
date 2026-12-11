@@ -50,6 +50,7 @@ const CORE = [
  "js/catalog.js",
  "js/config.js",
  "js/cook.js",
+ "js/israf.js",
  "js/data.js",
  "js/fridge.js",
  "js/kitchen-core.js",
