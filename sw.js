@@ -58,6 +58,7 @@ const CORE = [
  "js/kitchen-core.js",
  "js/kitchen.js",
  "js/menu.js",
+ "js/haftalik-plan.js",
  "js/online.js",
  "js/pantry.js",
  "js/yeniden-alma.js",
