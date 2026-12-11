@@ -119,3 +119,15 @@ CREATE TABLE IF NOT EXISTS rate_limits (
   count INTEGER NOT NULL,
   reset_at INTEGER NOT NULL
 );
+
+-- 9. TARİFLERE EKLENEN KENDİ FOTOĞRAFLARI (migrations/0004_tarif_fotograflari.sql ile aynı)
+CREATE TABLE IF NOT EXISTS recipe_photos (
+  kitchen_id TEXT NOT NULL,
+  recipe_id TEXT NOT NULL,
+  data TEXT NOT NULL,                             -- data:image/jpeg;base64,... (küçültülmüş)
+  size INTEGER NOT NULL,                          -- çözülmüş bayt
+  user_id TEXT NOT NULL,                          -- son ekleyen/değiştiren üye
+  updated_at TEXT NOT NULL,
+  PRIMARY KEY (kitchen_id, recipe_id),
+  FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
+);

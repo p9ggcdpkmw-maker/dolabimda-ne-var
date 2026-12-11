@@ -36,7 +36,7 @@ function openRecipe(id){
         <h2>${esc(f.name)}</h2>
         <div class="recipe-tags">${f.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
         ${f.source ? `<div class="muted" style="margin-top:8px">Kaynak: ${esc(f.source)}</div>` : ''}
-        ${mine ? '<div class="muted photo-credit">Fotoğraf: senin fotoğrafın</div>' : f.photo && f.photoCredit ? `<div class="muted photo-credit">Fotoğraf: ${f.photoPage ? `<a href="${esc(f.photoPage)}" target="_blank" rel="noopener noreferrer">${esc(f.photoCredit)}</a>` : esc(f.photoCredit)}</div>` : ''}
+        ${mine ? `<div class="muted photo-credit">Fotoğraf: ${myPhotoIsMine(f.id) ? 'senin fotoğrafın' : 'mutfaktaki bir üyenin fotoğrafı'}</div>` : f.photo && f.photoCredit ? `<div class="muted photo-credit">Fotoğraf: ${f.photoPage ? `<a href="${esc(f.photoPage)}" target="_blank" rel="noopener noreferrer">${esc(f.photoCredit)}</a>` : esc(f.photoCredit)}</div>` : ''}
         ${typeof myPhotoControlsHTML === 'function' ? myPhotoControlsHTML(f) : ''}
       </div>
     </div>

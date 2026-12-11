@@ -42,7 +42,7 @@ function corsHeaders(request, env) {
   const origin = request.headers.get('Origin') || '';
   const allowed = String(env.ALLOWED_ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean);
   const h = {
-    'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
+    'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type, Authorization',
     'Access-Control-Max-Age': '86400',
     'Vary': 'Origin'
@@ -721,6 +721,89 @@ async function kitchenActivity(request, env, user, kitchenId) {
   }
 }
 
+/* ============================================================ TARİF FOTOĞRAFLARI
+ * Üyenin bir tarife eklediği kendi fotoğrafı mutfağa bağlı saklanır (migrations/0004_tarif_fotograflari.sql).
+ * Yalnızca JPEG/PNG/WebP kabul edilir; içerik baştaki imza baytlarıyla da denetlenir. Tablo yoksa needsMigration döner. */
+const PHOTO_MAX_BYTES = 450 * 1024;
+const PHOTO_MAX_PER_KITCHEN = 300;
+const PHOTO_ID_RE = /^[A-Za-z0-9_-]{1,80}$/;
+const isMissingTable = e => /no such table/i.test(String(e && e.message));
+function photoNeedsMigration(e) {
+  if (isMissingTable(e)) throw new HttpError(503, 'Fotoğraf saklama henüz açılmadı.', 'needs_migration');
+  throw e;
+}
+function checkImageData(data) {
+  const m = /^data:image\/(jpeg|png|webp);base64,([A-Za-z0-9+/]+={0,2})$/.exec(typeof data === 'string' ? data : '');
+  if (!m) throw new HttpError(400, 'Yalnızca JPEG, PNG ya da WebP fotoğraf yüklenebilir.', 'bad_image');
+  const b64s = m[2];
+  const size = Math.floor(b64s.length * 3 / 4) - (b64s.endsWith('==') ? 2 : b64s.endsWith('=') ? 1 : 0);
+  if (size > PHOTO_MAX_BYTES) throw new HttpError(413, 'Fotoğraf çok büyük.', 'too_large');
+  let head;
+  try { head = unb64(b64s.slice(0, 16)); } catch (e) { throw new HttpError(400, 'Fotoğraf okunamadı.', 'bad_image'); }
+  const ok = m[1] === 'jpeg' ? (head[0] === 0xFF && head[1] === 0xD8 && head[2] === 0xFF)
+    : m[1] === 'png' ? (head[0] === 0x89 && head[1] === 0x50 && head[2] === 0x4E && head[3] === 0x47)
+    : (String.fromCharCode(...head.slice(0, 4)) === 'RIFF' && String.fromCharCode(...head.slice(8, 12)) === 'WEBP');
+  if (!ok) throw new HttpError(400, 'Dosya bir fotoğraf değil.', 'bad_image');
+  return size;
+}
+async function listRecipePhotos(env, user, kitchenId) {
+  await requireMember(env, kitchenId, user.id);
+  await rateLimit(env, 'photos:' + user.id, 120, 60000);
+  try {
+    const rows = await env.DB.prepare(
+      'SELECT recipe_id, updated_at, user_id FROM recipe_photos WHERE kitchen_id = ? ORDER BY updated_at DESC'
+    ).bind(kitchenId).all();
+    const photos = (rows.results || []).map(r => ({ recipeId: r.recipe_id, updatedAt: r.updated_at, mine: r.user_id === user.id }));
+    return { status: 200, body: { ok: true, photos } };
+  } catch (e) {
+    if (isMissingTable(e)) return { status: 200, body: { ok: true, photos: [], needsMigration: true } };
+    throw e;
+  }
+}
+async function getRecipePhoto(env, user, kitchenId, recipeId) {
+  if (!PHOTO_ID_RE.test(recipeId)) throw new HttpError(400, 'Geçersiz tarif.');
+  await requireMember(env, kitchenId, user.id);
+  await rateLimit(env, 'photos:' + user.id, 120, 60000);
+  let row;
+  try {
+    row = await env.DB.prepare('SELECT data, updated_at FROM recipe_photos WHERE kitchen_id = ? AND recipe_id = ?').bind(kitchenId, recipeId).first();
+  } catch (e) { photoNeedsMigration(e); }
+  if (!row) throw new HttpError(404, 'Fotoğraf bulunamadı.', 'not_found');
+  return { status: 200, body: { ok: true, recipeId, data: row.data, updatedAt: row.updated_at } };
+}
+async function putRecipePhoto(request, env, user, kitchenId, recipeId) {
+  if (!PHOTO_ID_RE.test(recipeId)) throw new HttpError(400, 'Geçersiz tarif.');
+  await requireMember(env, kitchenId, user.id);
+  await rateLimit(env, 'photo-put:' + user.id, 30, 60000);
+  const body = await readJson(request);
+  const size = checkImageData(body.data);
+  const at = nowIso();
+  try {
+    const exists = await env.DB.prepare('SELECT 1 AS x FROM recipe_photos WHERE kitchen_id = ? AND recipe_id = ?').bind(kitchenId, recipeId).first();
+    if (!exists) {
+      const c = await env.DB.prepare('SELECT COUNT(*) AS c FROM recipe_photos WHERE kitchen_id = ?').bind(kitchenId).first();
+      if (c && c.c >= PHOTO_MAX_PER_KITCHEN) throw new HttpError(409, `Bir mutfakta en çok ${PHOTO_MAX_PER_KITCHEN} tarif fotoğrafı saklanabilir.`, 'photo_limit');
+    }
+    await env.DB.prepare(
+      `INSERT INTO recipe_photos (kitchen_id, recipe_id, data, size, user_id, updated_at) VALUES (?, ?, ?, ?, ?, ?)
+       ON CONFLICT(kitchen_id, recipe_id) DO UPDATE SET data = excluded.data, size = excluded.size, user_id = excluded.user_id, updated_at = excluded.updated_at`
+    ).bind(kitchenId, recipeId, body.data, size, user.id, at).run();
+  } catch (e) {
+    if (e instanceof HttpError) throw e;
+    photoNeedsMigration(e);
+  }
+  return { status: 200, body: { ok: true, recipeId, updatedAt: at } };
+}
+async function deleteRecipePhoto(env, user, kitchenId, recipeId) {
+  if (!PHOTO_ID_RE.test(recipeId)) throw new HttpError(400, 'Geçersiz tarif.');
+  await requireMember(env, kitchenId, user.id);
+  await rateLimit(env, 'photo-put:' + user.id, 30, 60000);
+  try {
+    await env.DB.prepare('DELETE FROM recipe_photos WHERE kitchen_id = ? AND recipe_id = ?').bind(kitchenId, recipeId).run();
+  } catch (e) { photoNeedsMigration(e); }
+  return { status: 200, body: { ok: true, recipeId } };
+}
+
 function finishSync(request, env, clientRev, rev, state, acked, rejected, changed) {
   const body = { ok: true, rev, acked, rejected, serverTime: nowIso() };
   // İstemci zaten güncelse (aynı sürüm ve yeni değişiklik yok) tüm durumu tekrar göndermeye gerek yok
@@ -776,6 +859,12 @@ async function route(request, env, ctx) {
 
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/sync$/)) && method === 'POST') return syncKitchen(request, env, user, m[1]);
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/activity$/)) && method === 'GET') return kitchenActivity(request, env, user, m[1]);
+  if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/photos$/)) && method === 'GET') return listRecipePhotos(env, user, m[1]);
+  if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/photos\/([A-Za-z0-9_-]{1,80})$/))) {
+    if (method === 'GET') return getRecipePhoto(env, user, m[1], m[2]);
+    if (method === 'PUT') return putRecipePhoto(request, env, user, m[1], m[2]);
+    if (method === 'DELETE') return deleteRecipePhoto(env, user, m[1], m[2]);
+  }
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/invites$/)) && method === 'POST') return createInvite(request, env, user, m[1]);
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/invites\/([A-Za-z0-9-]{4,20})$/)) && method === 'DELETE') return revokeInvite(env, user, m[1], m[2]);
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/members\/([A-Za-z0-9_-]{4,64})$/)) && method === 'POST') return memberAction(request, env, user, m[1], m[2]);

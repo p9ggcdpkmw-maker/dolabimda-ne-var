@@ -54,6 +54,8 @@ npx wrangler login
   
   Göç; eski SHA-256 parolaları **ilk girişte sessizce PBKDF2'ye yükseltir** (kullanıcı parolasını değiştirmek zorunda kalmaz), eski düz metin oturum jetonlarını ve düz metin doğrulama/sıfırlama kodlarını **siler** (herkes bir kez yeniden giriş yapar), kullanılmayan v20 tablolarını kaldırır, eski stok/alışveriş verisini **korur** (okunurken yeni biçime çevrilir). Tüm kullanıcıların rolü `member` olur; yönetici için `PLATFORM_ADMIN_EMAILS` kullanın.
 
+- **Tariflere eklenen fotoğraflar (mevcut kurulum):** `npx wrangler d1 execute dnv_db --remote --file=./migrations/0004_tarif_fotograflari.sql` ardından `npx wrangler deploy`. Çalıştırılmazsa fotoğraflar yalnızca çekildikleri cihazda kalır.
+
 ### 3) Ayarlar ve gizli anahtarlar (**depoya yazılmaz**)
 ```bash
 # rastgele, en az 32 karakter (kod özetleri için):

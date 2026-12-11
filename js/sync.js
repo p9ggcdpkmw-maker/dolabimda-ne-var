@@ -248,6 +248,7 @@ async function syncAllKitchens(){
   const list = remoteKitchensForUser().sort((a, b) => (a.id === act ? -1 : 0) - (b.id === act ? -1 : 0));
   for(const k of list) await syncKitchenNow(k.id);
   renderSyncBadge();
+  if(typeof syncMyPhotos === 'function') syncMyPhotos().catch(() => {});   // tariflere eklenen fotoğraflar
 }
 
 function scheduleSync(ms = 800){

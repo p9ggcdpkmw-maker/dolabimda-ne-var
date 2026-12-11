@@ -290,6 +290,28 @@ test('geçersiz / kötü niyetli işlemler reddedilir, geçerliler uygulanır', 
   assert.equal(tooMany.status, 413);
 });
 
+test('tarif fotoğrafları: üye ekler/değiştirir/kaldırır, ortak mutfak üyesi görür, üye olmayan göremez, yalnızca resim', async () => {
+  const jpeg = 'data:image/jpeg;base64,' + Buffer.concat([Buffer.from([0xFF, 0xD8, 0xFF, 0xE0]), Buffer.alloc(2000, 7)]).toString('base64');
+  const url = id => `/api/kitchens/${S.shared}/photos/${id}`;
+  const put = await api(url('menemen'), { method: 'PUT', token: S.a.accessToken, body: { data: jpeg } });
+  assert.equal(put.status, 200); assert.ok(put.data.updatedAt);
+  const list = await api(`/api/kitchens/${S.shared}/photos`, { token: S.b.accessToken });
+  assert.equal(list.status, 200); assert.deepEqual(list.data.photos.map(p => [p.recipeId, p.mine]), [['menemen', false]]);
+  assert.equal((await api(url('menemen'), { token: S.b.accessToken })).data.data, jpeg, 'ortak mutfak üyesi fotoğrafı alır');
+  // Resim olmayan içerik ve büyük dosya reddedilir
+  const fake = 'data:image/jpeg;base64,' + Buffer.from('<script>alert(1)</script>').toString('base64');
+  assert.equal((await api(url('menemen'), { method: 'PUT', token: S.a.accessToken, body: { data: fake } })).status, 400);
+  assert.equal((await api(url('menemen'), { method: 'PUT', token: S.a.accessToken, body: { data: 'data:image/svg+xml;base64,PHN2Zz4=' } })).status, 400);
+  const big = 'data:image/jpeg;base64,' + Buffer.concat([Buffer.from([0xFF, 0xD8, 0xFF]), Buffer.alloc(470 * 1024)]).toString('base64');
+  assert.equal((await api(url('menemen'), { method: 'PUT', token: S.a.accessToken, body: { data: big } })).status, 413);
+  // Üye olmayan erişemez: B, A'nın kişisel mutfağına
+  assert.equal((await api(`/api/kitchens/${S.aKitchen}/photos`, { token: S.b.accessToken })).status, 403);
+  assert.equal((await api(`/api/kitchens/${S.aKitchen}/photos/menemen`, { method: 'PUT', token: S.b.accessToken, body: { data: jpeg } })).status, 403);
+  // Kaldırma
+  assert.equal((await api(url('menemen'), { method: 'DELETE', token: S.b.accessToken })).status, 200);
+  assert.equal((await api(url('menemen'), { token: S.a.accessToken })).status, 404);
+});
+
 test('çıkarılan üye artık eşitleyemez / mutfağı göremez', async () => {
   const rm = await api(`/api/kitchens/${S.shared}/members/${S.b.user.id}`, { method: 'POST', token: S.a.accessToken, body: { action: 'remove' } });
   assert.equal(rm.status, 200);
