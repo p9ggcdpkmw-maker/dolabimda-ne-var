@@ -974,7 +974,10 @@
    "Mercimek, havuç ve 5 su bardağı sıcak suyu ekleyip mercimekler dağılana kadar 35 dakika pişirin ve tuzlayın.",
    "Nane ve pul biber serpip servis edin."
   ],
-  "tip": "Mercimeği önceden ıslatırsanız daha çabuk pişer."
+  "tip": "Mercimeği önceden ıslatırsanız daha çabuk pişer.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fakes_-_Kouzina%2C_Brighton_2023-11-24.jpg/500px-Fakes_-_Kouzina%2C_Brighton_2023-11-24.jpg",
+  "photoCredit": "Andy Li · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Fakes_-_Kouzina,_Brighton_2023-11-24.jpg"
  },
  {
   "id": "toyga-corbasi",
@@ -1022,7 +1025,10 @@
    "Çorbadan biraz alıp yoğurtlu karışımı ılıştırın ve tencereye ekleyin.",
    "Kaynayınca tereyağında kızdırılmış nane ile servis edin."
   ],
-  "tip": "Yoğurdu ılıştırmazsanız çorba kesilir."
+  "tip": "Yoğurdu ılıştırmazsanız çorba kesilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Yo%C4%9Furt_soup.jpg/500px-Yo%C4%9Furt_soup.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Yo%C4%9Furt_soup.jpg"
  },
  {
   "id": "tutmac-corbasi",

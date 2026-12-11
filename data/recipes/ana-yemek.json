@@ -1156,7 +1156,10 @@
    "Şişlere sırayla bir patlıcan, bir köfte dizin; şişleri yağlanmış tepsiye yatırın, aralarına domates ve biberleri koyun.",
    "Üzerine yağ gezdirip 200 derece fırında 35-40 dakika, patlıcanlar yumuşayıp köfteler kızarana kadar pişirin."
   ],
-  "tip": "Patlıcanları önceden hafifçe kızartın."
+  "tip": "Patlıcanları önceden hafifçe kızartın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Patl%C4%B1can_kebap.jpg/500px-Patl%C4%B1can_kebap.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Patl%C4%B1can_kebap.jpg"
  },
  {
   "id": "tepsi-kebabi",
@@ -1263,7 +1266,10 @@
    "Güvece et ve sebzeleri karıştırarak yerleştirin; salça ve domatesi iki su bardağı sıcak su, tuz ve karabiberle karıştırıp üzerine dökün.",
    "Güveci soğuk fırına koyup 200 derecede kapağı kapalı 75-90 dakika, et ve sebzeler yumuşayana kadar pişirin."
   ],
-  "tip": "Sebzeleri iri doğrayın."
+  "tip": "Sebzeleri iri doğrayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Guvec.jpg/500px-Guvec.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Guvec.jpg"
  },
  {
   "id": "firinda-kuzu-incik",
@@ -2070,7 +2076,10 @@
    "Yumurta, un ve limonla terbiye hazırlayın.",
    "Terbiyeyi ılıtarak çorbaya ekleyip karıştırın ve kaynatın."
   ],
-  "tip": "Terbiyeyi doğrudan sıcak yemeğe dökmeyin; kesilir."
+  "tip": "Terbiyeyi doğrudan sıcak yemeğe dökmeyin; kesilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eksili_kofte.jpg/500px-Eksili_kofte.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Eksili_kofte.jpg"
  },
  {
   "id": "eksili-kofte",
@@ -2226,7 +2235,10 @@
    "Eti kemiklerinden ayırıp buğdayla birlikte dövün veya ezin.",
    "Tereyağında pul biber yakıp üzerine gezdirin."
   ],
-  "tip": "Çok kıvamlıysa az sıcak su ekleyin."
+  "tip": "Çok kıvamlıysa az sıcak su ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokat_keshkek.jpg/500px-Tokat_keshkek.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tokat_keshkek.jpg"
  },
  {
   "id": "beyti",
@@ -2421,7 +2433,10 @@
    "Ciğerleri una bulayıp fazla ununu elekte silkeleyin.",
    "Kızgın yağda ciğerleri 2-3 dakika, dışı kızarıp içi pembe kalmayana kadar kızartın; tuz ve pul biber serpip soğan salatasıyla servis edin."
   ],
-  "tip": "Fazla pişirirseniz sertleşir."
+  "tip": "Fazla pişirirseniz sertleşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ciger_tava.jpg/500px-Ciger_tava.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ciger_tava.jpg"
  },
  {
   "id": "kadinbudu-kofte",
@@ -3717,7 +3732,10 @@
    "Kıymayı soğan, biber ve domatesle kavurup patlıcanların üzerine paylaştırın.",
    "Salçalı sıcak suyu tepsiye döküp 180 derece fırında 25 dakika pişirin."
   ],
-  "tip": "Patlıcanları kızartmak yerine fırında yağlayarak pişirirseniz daha hafif olur."
+  "tip": "Patlıcanları kızartmak yerine fırında yağlayarak pişirirseniz daha hafif olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Patatesli_patl%C4%B1can_oturtma.jpg/500px-Patatesli_patl%C4%B1can_oturtma.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Patatesli_patl%C4%B1can_oturtma.jpg"
  },
  {
   "id": "tavuklu-bezelye",
@@ -4131,7 +4149,10 @@
    "Küp patates, rendelenmiş domates ve salçayı ekleyin.",
    "İki su bardağı sıcak su ekleyip patatesler yumuşayana kadar pişirin."
   ],
-  "tip": "Pilav ya da makarna yanında çok iyi gider."
+  "tip": "Pilav ya da makarna yanında çok iyi gider.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sulu_kofte_in_Ankara.jpg/500px-Sulu_kofte_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sulu_kofte_in_Ankara.jpg"
  },
  {
   "id": "kiymali-kabak-yemegi",

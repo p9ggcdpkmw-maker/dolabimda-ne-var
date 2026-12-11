@@ -1304,7 +1304,10 @@
       "Yapışmaz tavayı orta ateşte ısıtıp kaşıkla küçük daireler dökün.",
       "Yüzeyde kabarcıklar oluşunca çevirip diğer yüzünü 1-2 dakika pişirin."
     ],
-    "tip": "Un ve şeker kullanmadan muzun doğal tatlılığıyla hazırlanır."
+    "tip": "Un ve şeker kullanmadan muzun doğal tatlılığıyla hazırlanır.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Banana_on_pancake.jpg/500px-Banana_on_pancake.jpg",
+    "photoCredit": "Brandon Martin-Anderson · CC BY-SA 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Banana_on_pancake.jpg"
   },
   {
     "id": "firinda-baharatli-tavuk-baget-fit",
@@ -1454,7 +1457,10 @@
       "Yumurta, rendelenmiş kaşar ve yulafla karıştırıp tepsiye yayın.",
       "190 derece fırında 25 dakika pişirip dilimleyin."
     ],
-    "tip": "Un yerine yulaf kullanıldığı için glisemik indeksi düşüktür."
+    "tip": "Un yerine yulaf kullanıldığı için glisemik indeksi düşüktür.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/M%C3%BCcver.jpg/500px-M%C3%BCcver.jpg",
+    "photoCredit": "Satirdan kahraman · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:M%C3%BCcver.jpg"
   },
   {
     "id": "zeytinyagli-enginar-kasesi",
@@ -1654,7 +1660,10 @@
       "İnce bulguru sıcak suyla ıslatıp doğranmış yeşillik, domates, salatalık ve nar ekşisiyle kısır gibi harmanlayın.",
       "Üzerine ızgara tavuk göğsü dilimleri dizerek tam bir ana öğün kasesine dönüştürün."
     ],
-    "tip": "Klasik kısıra tavuk göğsü ekleyerek protein değerini 35 grama çıkarabilirsiniz."
+    "tip": "Klasik kısıra tavuk göğsü ekleyerek protein değerini 35 grama çıkarabilirsiniz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Bulgur_salad.jpg/500px-Bulgur_salad.jpg",
+    "photoCredit": "HakanIST · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Bulgur_salad.jpg"
   },
   {
     "id": "firinda-yogurtlu-karnabahar-graten-fit",
@@ -1813,7 +1822,10 @@
       "6 su bardağı sıcak su, zencefil ve köriyi ekleyip mercimekler dağılana kadar 20 dakika pişirin.",
       "Tuzlayıp blenderdan pürüzsüz olana kadar geçirin."
     ],
-    "tip": "Bağışıklık güçlendirici ve metabolizma hızlandırıcı bir çorbadır."
+    "tip": "Bağışıklık güçlendirici ve metabolizma hızlandırıcı bir çorbadır.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kapellenstra%C3%9Fe_M%C3%BCnchen_%E2%80%94_mercimek_%C3%A7orbas%C4%B1_%E2%80%94_afiyet_olsun_20201210_215041.jpg/500px-Kapellenstra%C3%9Fe_M%C3%BCnchen_%E2%80%94_mercimek_%C3%A7orbas%C4%B1_%E2%80%94_afiyet_olsun_20201210_215041.jpg",
+    "photoCredit": "no bias — קיין אומוויסנדיקע פּרעפֿערענצן — keyn umvisndike · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Kapellenstra%C3%9Fe_M%C3%BCnchen_%E2%80%94_mercimek_%C3%A7orbas%C4%B1_%E2%80%94_afiyet_olsun_20201210_215041.jpg"
   },
   {
     "id": "kakaolu-chia-yulaf-puding",

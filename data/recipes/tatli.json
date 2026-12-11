@@ -194,7 +194,10 @@
    "Yumurta sarısını az sıcak sütle açıp karışıma ekleyin.",
    "Kaselere bölüp 220 derece fırında üstü kızarana kadar pişirin."
   ],
-  "tip": "Fırın tepsisine su koymak üstünü yanmaktan korur."
+  "tip": "Fırın tepsisine su koymak üstünü yanmaktan korur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Firinda_s%C3%BCtla%C3%A7.jpg/500px-Firinda_s%C3%BCtla%C3%A7.jpg",
+  "photoCredit": "Sandstein · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Firinda_s%C3%BCtla%C3%A7.jpg"
  },
  {
   "id": "kazandibi",
@@ -1373,7 +1376,10 @@
    "Ceviz büyüklüğünde parçalar alıp içine ceviz koyun, rende üzerinde bastırarak şekil verin.",
    "180 derece fırında kızarana kadar pişirip sıcakken soğuk şerbeti dökün."
   ],
-  "tip": "Şerbetle tatlıdan biri sıcak diğeri soğuk olmalı."
+  "tip": "Şerbetle tatlıdan biri sıcak diğeri soğuk olmalı.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tutinske_hurma%C5%A1ice_02.jpg/500px-Tutinske_hurma%C5%A1ice_02.jpg",
+  "photoCredit": "Miomir Magdevski · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tutinske_hurma%C5%A1ice_02.jpg"
  },
  {
   "id": "trilece",

@@ -467,7 +467,10 @@
       "Hamuru küçük daireler halinde açıp harcı koyarak pileli kapatın.",
       "Tavada altını kızartıp yarım çay bardağı sıcak su ekleyerek kapağı kapalı şekilde buharda pişirin."
     ],
-    "tip": "Önce kızartıp sonra suyla buharlaştırmak dışını çıtır, içini sulu yapar."
+    "tip": "Önce kızartıp sonra suyla buharlaştırmak dışını çıtır, içini sulu yapar.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jiaozi_GS_CN.jpg/500px-Jiaozi_GS_CN.jpg",
+    "photoCredit": "Emcc83 · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Jiaozi_GS_CN.jpg"
   },
   {
     "id": "samosa",
@@ -653,7 +656,10 @@
       "Karnabaharları sosa bulayıp yağlı kağıt serili tepsiye aralıklı dizin.",
       "Yarısında çevirerek 25 dakika, üzeri kızarana kadar pişirin."
     ],
-    "tip": "Kızartma yapmadan çıtır sebze atıştırmalığı elde edersiniz."
+    "tip": "Kızartma yapmadan çıtır sebze atıştırmalığı elde edersiniz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fried_cauliflower.jpg/500px-Fried_cauliflower.jpg",
+    "photoCredit": "gran · CC BY 3.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Fried_cauliflower.jpg"
   },
   {
     "id": "peynirli-kabak-sarma",
