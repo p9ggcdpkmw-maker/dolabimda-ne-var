@@ -1191,7 +1191,10 @@
    "Hamurun büyük parçasını açıp yağlı kaba serin, içine pilav ve tavuğu doldurun.",
    "Kalan hamurla üstünü kapatıp 180 derece fırında 40 dakika pişirin, ters çevirip servis edin."
   ],
-  "tip": "Kalıbın içini bol tereyağıyla yağlayıp badem dizerseniz ters çevirince süslü görünür."
+  "tip": "Kalıbın içini bol tereyağıyla yağlayıp badem dizerseniz ters çevirince süslü görünür.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Perde_pilav.jpg/500px-Perde_pilav.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Perde_pilav.jpg"
  },
  {
   "id": "patlicanli-pilav",
@@ -1326,7 +1329,10 @@
    "Sıcak suyu ekleyin.",
    "Su çekilince demlendirin."
   ],
-  "tip": "Pilavı ocaktan alınca kapağın altına kağıt havlu koyarak demlendirin."
+  "tip": "Pilavı ocaktan alınca kapağın altına kağıt havlu koyarak demlendirin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mushroom_pilaf_%282058676726%29.jpg/500px-Mushroom_pilaf_%282058676726%29.jpg",
+  "photoCredit": "pelican from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mushroom_pilaf_(2058676726).jpg"
  },
  {
   "id": "firik-pilavi",
@@ -1374,7 +1380,10 @@
    "Firiği ekleyip kavurun, sıcak suyu koyun.",
    "Kısık ateşte pişirip 15 dakika demlendirin."
   ],
-  "tip": "Firiğin isli tadı etli yemeklerle çok yakışır."
+  "tip": "Firiğin isli tadı etli yemeklerle çok yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Freekeh_with_roasted_vegetables.jpg/500px-Freekeh_with_roasted_vegetables.jpg",
+  "photoCredit": "Kristen Taylor · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Freekeh_with_roasted_vegetables.jpg"
  },
  {
   "id": "kremali-mantarli-makarna",
@@ -1471,7 +1480,10 @@
    "Süzülmüş ton balığını ekleyip 5 dakika pişirin.",
    "Makarnayla karıştırıp maydanoz serpin."
   ],
-  "tip": "Biraz kapari ya da zeytin eklemek çok yakışır."
+  "tip": "Biraz kapari ya da zeytin eklemek çok yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Cheese_sauce_with_tuna_pasta_for_lunch.jpg/500px-Cheese_sauce_with_tuna_pasta_for_lunch.jpg",
+  "photoCredit": "Apeach316 · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Cheese_sauce_with_tuna_pasta_for_lunch.jpg"
  },
  {
   "id": "pesto-soslu-makarna",
@@ -1519,7 +1531,10 @@
    "Zeytinyağını ekleyip sos kıvamına getirin.",
    "Sıcak makarnayla karıştırıp servis edin."
   ],
-  "tip": "Çam fıstığı yerine ceviz kullanmak hem ucuz hem lezzetli."
+  "tip": "Çam fıstığı yerine ceviz kullanmak hem ucuz hem lezzetli.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pasta_pesto_%26_shrimps_%2818842211823%29.jpg/500px-Pasta_pesto_%26_shrimps_%2818842211823%29.jpg",
+  "photoCredit": "Luca Nebuloni from Milan, Italy · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pasta_pesto_%26_shrimps_(18842211823).jpg"
  },
  {
   "id": "tavuklu-makarna",
@@ -1616,6 +1631,9 @@
    "Zeytinyağında sebzeleri diri kalacak şekilde soteleyin.",
    "Makarnayla karıştırıp baharatlayın."
   ],
-  "tip": "Elinizde hangi sebze varsa ekleyebilirsiniz."
+  "tip": "Elinizde hangi sebze varsa ekleyebilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Pasta_primavera.jpg/500px-Pasta_primavera.jpg",
+  "photoCredit": "Jeremy Keith · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pasta_primavera.jpg"
  }
 ]

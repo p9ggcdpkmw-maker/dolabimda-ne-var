@@ -796,7 +796,10 @@
    "Semizotunu yoğurtla karıştırın.",
    "Üzerine zeytinyağı gezdirin."
   ],
-  "tip": "Semizotunun sadece yaprak ve ince saplarını kullanın."
+  "tip": "Semizotunun sadece yaprak ve ince saplarını kullanın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Semizotu_with_yogurt.jpg/500px-Semizotu_with_yogurt.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Semizotu_with_yogurt.jpg"
  },
  {
   "id": "yogurtlu-ispanak",
@@ -971,6 +974,9 @@
    "Zeytinyağı ve pul biberi ekleyip karıştırın.",
    "Kahvaltıda ekmekle servis edin."
   ],
-  "tip": "Kuru siyah zeytinle de yeşil zeytinle de yapılabilir."
+  "tip": "Kuru siyah zeytinle de yeşil zeytinle de yapılabilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tapenade_01.jpg/500px-Tapenade_01.jpg",
+  "photoCredit": "Arnaud 25 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tapenade_01.jpg"
  }
 ]
