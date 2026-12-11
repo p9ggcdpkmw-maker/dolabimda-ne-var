@@ -71,6 +71,7 @@ const CORE = [
  "js/shoplist.js",
  "js/suggest.js",
  "js/sync.js",
+ "js/ortak-hareketler.js",
  "js/tips.js",
  "js/ui.js",
  "js/utils.js"

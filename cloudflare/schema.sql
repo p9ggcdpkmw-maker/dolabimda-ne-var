@@ -105,10 +105,13 @@ CREATE TABLE IF NOT EXISTS kitchen_ops (
   ok INTEGER NOT NULL DEFAULT 1,
   error TEXT,
   applied_at TEXT NOT NULL,
+  item_key TEXT,                                  -- hareket geçmişi için ürün anahtarı
+  detail TEXT,                                    -- kısa özet (JSON: ad, miktar, değişen alanlar)
   PRIMARY KEY (kitchen_id, op_id),
   FOREIGN KEY (kitchen_id) REFERENCES kitchens(id) ON DELETE CASCADE
 );
 CREATE INDEX IF NOT EXISTS idx_ops_applied ON kitchen_ops(applied_at);
+CREATE INDEX IF NOT EXISTS idx_ops_kitchen_time ON kitchen_ops(kitchen_id, applied_at);
 
 -- 8. HIZ SINIRI SAYAÇLARI (kaba kuvvet ve kötüye kullanım önleme)
 CREATE TABLE IF NOT EXISTS rate_limits (

@@ -569,6 +569,34 @@ async function leaveKitchen(env, user, kitchenId) {
 
 /* ============================================================ SENKRONİZASYON */
 const isConflict = e => /malformed JSON/i.test(String(e && e.message));
+const isMissingCol = e => /no column named|has no column|no such column/i.test(String(e && e.message));
+/* Hareket geçmişi: kitchen_ops'a ürün anahtarı ve kısa özet yazılır (migrations/0003_hareket_gecmisi.sql).
+ * Migrasyon çalıştırılmamış veritabanında eski INSERT'e düşülür, eşitleme bozulmaz. */
+let opsDetailCols = true;
+
+/* İşlemin "kim ne yaptı" özeti: yalnızca ürün adı, miktar ve değişen alan adları (en fazla 300 karakter) */
+function opActivity(op, state) {
+  const key = op.key || (op.item && op.item.key) || (op.entry && op.entry.key) || '';
+  const d = {};
+  // Silme gibi adı taşımayan işlemlerde ad, işlem uygulanmadan önceki durumdan alınır
+  try {
+    if (state && key) {
+      const it = Array.isArray(state.items) && state.items.find(i => i.key === key);
+      const sh = !it && Array.isArray(state.shop) && state.shop.find(e => e.key === key);
+      if (it && it.name) { d.n = it.name; if (it.unit) d.u = it.unit; }
+      else if (sh && sh.name) d.n = sh.name;
+    }
+  } catch (e) { /* ad bulunamazsa anahtar kullanılır */ }
+  if (op.item && op.item.name) { d.n = op.item.name; d.u = op.item.unit; }
+  if (op.entry && op.entry.name) d.n = op.entry.name;
+  if (op.type === 'batch.add' && op.batch) d.q = op.batch.qty;
+  if (op.type === 'batch.delta') d.d = op.delta;
+  if (op.fields) d.f = Object.keys(op.fields).slice(0, 8);
+  if (op.type === 'shop.set' && op.fields && 'done' in op.fields) d.done = !!op.fields.done;
+  let x = JSON.stringify(d);
+  if (x.length > 300) x = JSON.stringify({ n: String(d.n || '').slice(0, 80) });
+  return { k: String(key).slice(0, 120), x };
+}
 
 async function syncKitchen(request, env, user, kitchenId) {
   await requireMember(env, kitchenId, user.id);
@@ -620,8 +648,9 @@ async function syncKitchen(request, env, user, kitchenId) {
         if (prior.ok) attemptAcked.push(op.opId); else attemptRejected.push({ opId: op.opId, error: prior.error || 'Reddedildi.' });
         continue;
       }
+      const act = opActivity(op, state);
       const ok = Core.applyOp(state, op);
-      records.push({ i: op.opId, t: op.type, ok: ok ? 1 : 0, e: ok ? null : 'Sınır aşıldı.' });
+      records.push({ i: op.opId, t: op.type, ok: ok ? 1 : 0, e: ok ? null : 'Sınır aşıldı.', k: act.k, x: act.x });
       if (ok) attemptAcked.push(op.opId); else attemptRejected.push({ opId: op.opId, error: 'Mutfak boyut/adet sınırı aşıldı.' });
     }
 
@@ -639,14 +668,22 @@ async function syncKitchen(request, env, user, kitchenId) {
         // Sürüm değiştiyse (başka cihaz yazdıysa) bu ifade hata verir ve TÜM toplu işlem geri alınır
         env.DB.prepare(`SELECT CASE WHEN (SELECT version FROM kitchens WHERE id = ?1) = ?2 THEN 1 ELSE json('version-conflict') END AS ok`).bind(kitchenId, row.version),
         env.DB.prepare('UPDATE kitchens SET state_json = ?, version = version + 1, updated_at = ? WHERE id = ?').bind(stateJson, now, kitchenId),
-        env.DB.prepare(
-          `INSERT OR IGNORE INTO kitchen_ops (kitchen_id, op_id, user_id, type, ok, error, applied_at)
-           SELECT ?1, json_extract(value, '$.i'), ?2, json_extract(value, '$.t'), json_extract(value, '$.ok'), json_extract(value, '$.e'), ?3
-           FROM json_each(?4)`
-        ).bind(kitchenId, user.id, now, JSON.stringify(records))
+        opsDetailCols
+          ? env.DB.prepare(
+            `INSERT OR IGNORE INTO kitchen_ops (kitchen_id, op_id, user_id, type, ok, error, applied_at, item_key, detail)
+             SELECT ?1, json_extract(value, '$.i'), ?2, json_extract(value, '$.t'), json_extract(value, '$.ok'), json_extract(value, '$.e'), ?3,
+                    json_extract(value, '$.k'), json_extract(value, '$.x')
+             FROM json_each(?4)`
+          ).bind(kitchenId, user.id, now, JSON.stringify(records))
+          : env.DB.prepare(
+            `INSERT OR IGNORE INTO kitchen_ops (kitchen_id, op_id, user_id, type, ok, error, applied_at)
+             SELECT ?1, json_extract(value, '$.i'), ?2, json_extract(value, '$.t'), json_extract(value, '$.ok'), json_extract(value, '$.e'), ?3
+             FROM json_each(?4)`
+          ).bind(kitchenId, user.id, now, JSON.stringify(records))
       ]);
     } catch (e) {
-      if (isConflict(e)) { console.warn('sync: sürüm çakışması, yeniden deneniyor', kitchenId, attempt); continue; }   // başka yazar araya girdi: güncel durumu oku, yeniden uygula
+      if (isConflict(e)) { console.warn('sync: sürüm çakışması, yeniden deneniyor', kitchenId, attempt); continue; }
+      if (opsDetailCols && isMissingCol(e)) { console.warn('sync: hareket kolonları yok (0003 migrasyonu çalıştırılmamış), eski kayda dönülüyor'); opsDetailCols = false; attempt--; continue; }   // başka yazar araya girdi: güncel durumu oku, yeniden uygula
       throw e;
     }
     acked = attemptAcked;
@@ -657,6 +694,31 @@ async function syncKitchen(request, env, user, kitchenId) {
     return finishSync(request, env, clientRev, row.version + 1, state, acked, rejected, true);
   }
   throw new HttpError(409, 'Mutfak şu anda yoğun, lütfen tekrar deneyin.', 'conflict');
+}
+
+/* Ortak mutfak hareket geçmişi: son 90 günün başarılı stok ve alışveriş işlemleri, kimin yaptığıyla */
+async function kitchenActivity(request, env, user, kitchenId) {
+  await requireMember(env, kitchenId, user.id);
+  await rateLimit(env, 'activity:' + user.id, 60, 60000);
+  const url = new URL(request.url);
+  const limit = Math.min(200, Math.max(1, parseInt(url.searchParams.get('limit'), 10) || 80));
+  try {
+    const rows = await env.DB.prepare(
+      `SELECT o.type, o.item_key, o.detail, o.applied_at, o.user_id, u.name AS user_name
+       FROM kitchen_ops o LEFT JOIN users u ON u.id = o.user_id
+       WHERE o.kitchen_id = ? AND o.ok = 1 AND o.detail IS NOT NULL
+         AND (o.type LIKE 'batch.%' OR o.type LIKE 'item.%' OR o.type LIKE 'shop.%')
+       ORDER BY o.applied_at DESC LIMIT ?`
+    ).bind(kitchenId, limit).all();
+    const activity = (rows.results || []).map(r => {
+      let d = {}; try { d = JSON.parse(r.detail || '{}') || {}; } catch (e) {}
+      return { type: r.type, key: r.item_key || '', d, at: r.applied_at, userId: r.user_id, userName: r.user_name || 'Eski üye', me: r.user_id === user.id };
+    });
+    return { status: 200, body: { ok: true, activity } };
+  } catch (e) {
+    if (isMissingCol(e)) return { status: 200, body: { ok: true, activity: [], needsMigration: true } };
+    throw e;
+  }
 }
 
 function finishSync(request, env, clientRev, rev, state, acked, rejected, changed) {
@@ -713,6 +775,7 @@ async function route(request, env, ctx) {
   if (path === '/api/kitchens' && method === 'POST') return createKitchen(request, env, user);
 
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/sync$/)) && method === 'POST') return syncKitchen(request, env, user, m[1]);
+  if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/activity$/)) && method === 'GET') return kitchenActivity(request, env, user, m[1]);
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/invites$/)) && method === 'POST') return createInvite(request, env, user, m[1]);
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/invites\/([A-Za-z0-9-]{4,20})$/)) && method === 'DELETE') return revokeInvite(env, user, m[1], m[2]);
   if ((m = path.match(/^\/api\/kitchens\/([A-Za-z0-9_-]{6,64})\/members\/([A-Za-z0-9_-]{4,64})$/)) && method === 'POST') return memberAction(request, env, user, m[1], m[2]);
