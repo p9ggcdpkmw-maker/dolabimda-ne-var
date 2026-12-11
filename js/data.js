@@ -71,7 +71,7 @@ function normalizeFood(f){
     tip: String(f.tip || ''),
     photo: String(f.photo || ''),
     photoCredit: String(f.photoCredit || ''),
-    photoPage: /^https:\/\/commons\.wikimedia\.org\//.test(String(f.photoPage || '')) ? String(f.photoPage) : '',
+    photoPage: /^https:\/\/(commons\.wikimedia\.org|www\.flickr\.com)\//.test(String(f.photoPage || '')) ? String(f.photoPage) : '',
     source: String(f.source || ''),
     user: !!f.user
   };

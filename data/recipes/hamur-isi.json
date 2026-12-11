@@ -1126,7 +1126,10 @@
    "Yufkaları dörde bölüp harcı koyun ve zarf gibi kapatın.",
    "Yağlanmış tavada iki yüzü kızarana kadar pişirin."
   ],
-  "tip": "Pişerken üzerine tereyağı sürerseniz yumuşak kalır."
+  "tip": "Pişerken üzerine tereyağı sürerseniz yumuşak kalır.",
+  "photo": "https://live.staticflickr.com/7005/6513806583_b1bfd094cf_b.jpg",
+  "photoCredit": "Allerina & Glen MacLarty · CC BY 2.0 · Flickr",
+  "photoPage": "https://www.flickr.com/photos/97451431@N00/6513806583"
  },
  {
   "id": "kiymali-gozleme",
@@ -1172,7 +1175,10 @@
    "Hamuru bezelere ayırıp ince açın, yarısına kıyma koyup kapatın.",
    "Tavada iki yüzünü pişirip tereyağı sürün."
   ],
-  "tip": "Hamuru ne kadar ince açarsanız gözleme o kadar lezzetli olur."
+  "tip": "Hamuru ne kadar ince açarsanız gözleme o kadar lezzetli olur.",
+  "photo": "https://live.staticflickr.com/4151/5194196123_a7cc561891_b.jpg",
+  "photoCredit": "Newtown grafitti · CC BY 2.0 · Flickr",
+  "photoPage": "https://www.flickr.com/photos/28713775@N02/5194196123"
  },
  {
   "id": "peynirli-gozleme",
@@ -1216,7 +1222,10 @@
    "Hamuru 4 bezeye ayırıp oklavayla çok ince açın, yarısına peynirli harcı yayıp diğer yarıyı üzerine kapatın ve kenarlarını bastırın.",
    "Kızgın tavada iki yüzünü 3-4 dakika pişirin, sıcakken tereyağı sürüp dilimleyin."
   ],
-  "tip": "Hazır yufkayla da pratik gözleme yapabilirsiniz."
+  "tip": "Hazır yufkayla da pratik gözleme yapabilirsiniz.",
+  "photo": "https://live.staticflickr.com/3142/2986596248_1796abb15f_b.jpg",
+  "photoCredit": "avlxyz · CC BY-SA 2.0 · Flickr",
+  "photoPage": "https://www.flickr.com/photos/10559879@N00/2986596248"
  },
  {
   "id": "talas-boregi",
