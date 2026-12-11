@@ -60,6 +60,7 @@ const CORE = [
  "js/menu.js",
  "js/online.js",
  "js/pantry.js",
+ "js/yeniden-alma.js",
  "js/print.js",
  "js/recipe-form.js",
  "js/recipe-modal.js",
