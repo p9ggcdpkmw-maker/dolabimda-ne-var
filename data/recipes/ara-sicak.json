@@ -45,7 +45,10 @@
       "Yufkaların geniş kısmına harçtan koyup sigara böreğiten biraz daha kalın sarın.",
       "Kızgın yağda veya fırında altın rengi olana kadar pişirip sıcak servis edin."
     ],
-    "tip": "Domatesin çekirdekli sulu kısmını çıkarırsanız börek dağılmaz."
+    "tip": "Domatesin çekirdekli sulu kısmını çıkarırsanız börek dağılmaz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Pa%C3%A7anga_-_2.jpg/500px-Pa%C3%A7anga_-_2.jpg",
+    "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Pa%C3%A7anga_-_2.jpg"
   },
   {
     "id": "icli-kofte-haslama-kizartma",
@@ -188,7 +191,10 @@
       "Fırın kabına dizip içlerine az tuz, sarımsak ve fındık kadar tereyağı koyun.",
       "190 derece fırında 12 dakika pişirip üzerlerine kaşar peyniri ekleyin ve eriyene kadar 5 dakika daha tutun."
     ],
-    "tip": "Mantarları yıkamak yerine silerseniz su salmaz."
+    "tip": "Mantarları yıkamak yerine silerseniz su salmaz.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Baby_bella_mushrooms%2C_baked_with_cheeses%2C_garlic_olive_oil%2C_and_black_pepper_-_Massachusetts.jpg/500px-Baby_bella_mushrooms%2C_baked_with_cheeses%2C_garlic_olive_oil%2C_and_black_pepper_-_Massachusetts.jpg",
+    "photoCredit": "Daderot · CC0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Baby_bella_mushrooms,_baked_with_cheeses,_garlic_olive_oil,_and_black_pepper_-_Massachusetts.jpg"
   },
   {
     "id": "firinda-kabak-mucveri",
@@ -1239,7 +1245,10 @@
       "Domatesleri rendeleyip biraz yağda sos haline gelene kadar pişirin.",
       "Patlıcanların üzerine sarımsaklı yoğurt ve domates sosu dökerek servis edin."
     ],
-    "tip": "Tuzlu suda bekletmek patlıcanın acısını ve yağ çekmesini azaltır."
+    "tip": "Tuzlu suda bekletmek patlıcanın acısını ve yağ çekmesini azaltır.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Fried_eggplants.jpg/500px-Fried_eggplants.jpg",
+    "photoCredit": "Roderick Suñaz Sumalinog · CC BY-SA 4.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Fried_eggplants.jpg"
   },
   {
     "id": "kabak-kizartmasi",

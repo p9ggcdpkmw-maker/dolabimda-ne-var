@@ -526,7 +526,10 @@
    "Patlıcan, biber ve domatesi doğrayıp ezilmiş sarımsağı ekleyin.",
    "Zeytinyağı, limon suyu, tuz ve kıyılmış maydanozla karıştırıp servis edin."
   ],
-  "tip": "Közleme dumanlı tat verir."
+  "tip": "Közleme dumanlı tat verir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ensalada_de_berenjenas_%28cropped%29.jpg/500px-Ensalada_de_berenjenas_%28cropped%29.jpg",
+  "photoCredit": "E4024 (original file) ; reprocessed by Off-shell (color corr · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ensalada_de_berenjenas_(cropped).jpg"
  },
  {
   "id": "kuskus-salatasi",
@@ -785,7 +788,10 @@
    "Brokoliyi sosla harmanlayın.",
    "Üzerine ceviz serpip servis edin."
   ],
-  "tip": "Kısa haşlamak brokolinin hem rengini hem çıtırlığını korur."
+  "tip": "Kısa haşlamak brokolinin hem rengini hem çıtırlığını korur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Broccoli_salad.jpg/500px-Broccoli_salad.jpg",
+  "photoCredit": "NorskPower · CC BY 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Broccoli_salad.jpg"
  },
  {
   "id": "tavuklu-salata",

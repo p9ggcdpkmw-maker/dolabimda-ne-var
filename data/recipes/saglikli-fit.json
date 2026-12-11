@@ -778,7 +778,10 @@
       "Köfte şekli verip yağlı kağıt serili tepsiye dizin.",
       "190 derece fırında 20 dakika pişirin."
     ],
-    "tip": "Sarımsaklı yoğurtla servis edildiğinde tam bir protein öğünü olur."
+    "tip": "Sarımsaklı yoğurtla servis edildiğinde tam bir protein öğünü olur.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Veggie_patties_nicely_grilled.jpg/500px-Veggie_patties_nicely_grilled.jpg",
+    "photoCredit": "Leon Brooks · Public domain · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Veggie_patties_nicely_grilled.jpg"
   },
   {
     "id": "izgara-levrek-roka-salatasi",
@@ -939,7 +942,10 @@
       "Mayonez yerine süzme yoğurt, sarımsak, limon ve az zeytinyağını çırparak hafif Sezar sos hazırlayın.",
       "Doğranmış marul, tavuk ve parmesanla birleştirip servis edin."
     ],
-    "tip": "Klasik mayonezli Sezar salataya göre %50 daha az kalorilidir."
+    "tip": "Klasik mayonezli Sezar salataya göre %50 daha az kalorilidir.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Chicken_Ceaser_Salad.jpg/500px-Chicken_Ceaser_Salad.jpg",
+    "photoCredit": "MaxMahem · CC BY-SA 2.0 · Wikimedia Commons",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Chicken_Ceaser_Salad.jpg"
   },
   {
     "id": "karabugdayli-tavuk-kasesi",

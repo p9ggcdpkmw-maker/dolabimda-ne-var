@@ -1414,7 +1414,10 @@
    "Bezeler yapıp içlerine kıyma koyarak kapatın.",
    "Üzerine yumurta sarısı sürüp 180 derece fırında 25 dakika pişirin."
   ],
-  "tip": "Hamur ele yapışmayacak kıvamda olmalı."
+  "tip": "Hamur ele yapışmayacak kıvamda olmalı.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Turkish_pogachas.jpg/500px-Turkish_pogachas.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Turkish_pogachas.jpg"
  },
  {
   "id": "zeytinli-pogaca",
@@ -1780,7 +1783,10 @@
    "Hamuru açıp kavrulmuş unu yayın, rulo yapıp salyangoz gibi sarın ve hafifçe bastırın.",
    "Üzerine yumurta sarısı sürüp 180 derece fırında kızarana kadar 30 dakika pişirin."
   ],
-  "tip": "Kavrulmuş un soğumadan hamura sürülürse hamur erir, mutlaka soğutun."
+  "tip": "Kavrulmuş un soğumadan hamura sürülürse hamur erir, mutlaka soğutun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Armenian_Gata_in_slices_%282%29.jpg/500px-Armenian_Gata_in_slices_%282%29.jpg",
+  "photoCredit": "Armineaghayan · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Armenian_Gata_in_slices_(2).jpg"
  },
  {
   "id": "kiymali-bohca-boregi",

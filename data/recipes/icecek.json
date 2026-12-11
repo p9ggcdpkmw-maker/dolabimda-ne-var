@@ -38,7 +38,10 @@
    "Koyulaşana kadar karıştırarak pişirin.",
    "Tarçın serpip sıcak servis edin."
   ],
-  "tip": "Sürekli karıştırın; topaklanmasın."
+  "tip": "Sürekli karıştırın; topaklanmasın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%D8%B3%D8%AD%D9%84%D8%A8.jpg/500px-%D8%B3%D8%AD%D9%84%D8%A8.jpg",
+  "photoCredit": "Emna Mizouni · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AD%D9%84%D8%A8.jpg"
  },
  {
   "id": "komposto",
@@ -134,7 +137,10 @@
    "Ilınan karışıma şeker ve az suda açılmış mayayı ekleyip üzerini örtün.",
    "Oda sıcaklığında bir gün mayalandırıp buzdolabında soğutun; tarçın ve leblebiyle servis edin."
   ],
-  "tip": "Mayalandıktan sonra buzdolabında saklayın; dışarıda bekledikçe ekşir."
+  "tip": "Mayalandıktan sonra buzdolabında saklayın; dışarıda bekledikçe ekşir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Boza_and_leblebi.jpg/500px-Boza_and_leblebi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Boza_and_leblebi.jpg"
  },
  {
   "id": "lohusa-serbeti",

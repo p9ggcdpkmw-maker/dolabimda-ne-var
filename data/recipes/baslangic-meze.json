@@ -727,7 +727,10 @@
    "Tamamen soğumaya bırakın.",
    "Yoğurdu ezilmiş sarımsakla çırpıp ıspanakla karıştırın ve soğuk servis edin."
   ],
-  "tip": "Üzerine kırmızı biberli tereyağı da gezdirebilirsiniz."
+  "tip": "Üzerine kırmızı biberli tereyağı da gezdirebilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ispanakl%C4%B1_boran%C4%B1.JPG/500px-Ispanakl%C4%B1_boran%C4%B1.JPG",
+  "photoCredit": "Maderibeyza · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ispanakl%C4%B1_boran%C4%B1.JPG"
  },
  {
   "id": "yogurtlu-pancar",
@@ -814,7 +817,10 @@
    "Şerit doğrayıp ezilmiş sarımsak, sirke ve zeytinyağıyla karıştırın.",
    "Maydanoz serpip servis edin."
   ],
-  "tip": "Buzdolabında kapalı kapta birkaç gün saklanır."
+  "tip": "Buzdolabında kapalı kapta birkaç gün saklanır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Pimientos_rojos%2C_asados_al_horno_%28Espa%C3%B1a%29.jpg/500px-Pimientos_rojos%2C_asados_al_horno_%28Espa%C3%B1a%29.jpg",
+  "photoCredit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pimientos_rojos,_asados_al_horno_(Espa%C3%B1a).jpg"
  },
  {
   "id": "cerkez-tavugu",
@@ -916,7 +922,10 @@
    "İnce doğranmış soğan ve maydanozu ekleyin.",
    "Zeytinyağı, nar ekşisi ve tuzla harmanlayıp ılık servis edin."
   ],
-  "tip": "Közlenmiş sebzeleri kapalı kapta 5 dakika terletirseniz kabuklar kolay soyulur."
+  "tip": "Közlenmiş sebzeleri kapalı kapta 5 dakika terletirseniz kabuklar kolay soyulur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baba_Ghanoush_2017.jpg/500px-Baba_Ghanoush_2017.jpg",
+  "photoCredit": "Roozitaa · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Baba_Ghanoush_2017.jpg"
  },
  {
   "id": "topik",

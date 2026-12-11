@@ -1527,7 +1527,10 @@
    "İri doğranmış havuç ve patatesi ve tuzu ekleyip sebzeler yumuşayana kadar 20 dakika daha pişirin.",
    "Limon suyu sıkıp kıyılmış maydanozla, suyuyla birlikte sıcak servis edin."
   ],
-  "tip": "Haşlama suyunu çorba yapmak için saklayın."
+  "tip": "Haşlama suyunu çorba yapmak için saklayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Boiled_chicken_7.jpg/500px-Boiled_chicken_7.jpg",
+  "photoCredit": "Bilinmiyor · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Boiled_chicken_7.jpg"
  },
  {
   "id": "kremali-tavuk",
@@ -3577,7 +3580,10 @@
    "Yapraklara birer kaşık harç koyup sıkıca sarın ve tencereye dizin.",
    "Üzerine iki su bardağı sıcak su, yağ ve limon suyu ekleyip kısık ateşte 50 dakika pişirin."
   ],
-  "tip": "Tencerenin dibine birkaç lahana yaprağı serin, sarmalar dibe tutmaz."
+  "tip": "Tencerenin dibine birkaç lahana yaprağı serin, sarmalar dibe tutmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cabbage_roll.jpg/500px-Cabbage_roll.jpg",
+  "photoCredit": "YKanchan07 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Cabbage_roll.jpg"
  },
  {
   "id": "kuzu-kapama",
@@ -5223,7 +5229,10 @@
    "Ceplere harcı doldurup kürdanla kapatın ve fırın kabına dizin.",
    "Üzerine kaşar serpip 190 derece fırında 30-35 dakika pişirin."
   ],
-  "tip": "Tavuğu fırından alınca 5 dakika bekletirseniz kesince harç dağılmaz."
+  "tip": "Tavuğu fırından alınca 5 dakika bekletirseniz kesince harç dağılmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pesto_and_spinich_stuffed_chicken_breasts_with_mushroom_sauce.jpg/500px-Pesto_and_spinich_stuffed_chicken_breasts_with_mushroom_sauce.jpg",
+  "photoCredit": "Jon Sullivan · Public domain · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pesto_and_spinich_stuffed_chicken_breasts_with_mushroom_sauce.jpg"
  },
  {
   "id": "firinda-kuzu-kol",

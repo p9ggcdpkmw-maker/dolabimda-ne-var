@@ -1427,7 +1427,10 @@
    "Süt, krema ve kalan şekeri karıştırıp ılık kekin üzerine dökün.",
    "Buzdolabında bir gece bekletip karamel sosla servis edin."
   ],
-  "tip": "Sütlü karışımı ılık keke dökün, sıcak kek dağılabilir."
+  "tip": "Sütlü karışımı ılık keke dökün, sıcak kek dağılabilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Trileche.jpg/500px-Trileche.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Trileche.jpg"
  },
  {
   "id": "tel-kadayif",
@@ -1734,7 +1737,10 @@
    "Bisküviyi kırıntı haline getirin, çilekleri doğrayın; kaselere sırayla bisküvi, muhallebi ve çilek koyup bir kat daha tekrarlayın.",
    "Buzdolabında en az 2 saat soğutup servis edin."
   ],
-  "tip": "Çilek yerine muz da kullanabilirsiniz."
+  "tip": "Çilek yerine muz da kullanabilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Classic_Banana_Pudding.jpg/500px-Classic_Banana_Pudding.jpg",
+  "photoCredit": "Alabama Extension · CC0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Classic_Banana_Pudding.jpg"
  },
  {
   "id": "cikolatali-puding",
@@ -2195,7 +2201,10 @@
    "Avuç içi kadar kadayıf alıp üzerine ceviz koyun ve rulo şeklinde sarıp tepsiye dizin.",
    "180 derece fırında altın rengi olana kadar 30-35 dakika pişirin; sıcak tatlıya soğuk şerbeti dökün."
   ],
-  "tip": "Sararken kadayıfı sıkı bastırın, pişerken açılmaz."
+  "tip": "Sararken kadayıfı sıkı bastırın, pişerken açılmaz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kadayif-Erzurum.jpg/500px-Kadayif-Erzurum.jpg",
+  "photoCredit": "kcakduman · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Kadayif-Erzurum.jpg"
  },
  {
   "id": "lor-tatlisi",

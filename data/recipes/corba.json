@@ -366,7 +366,10 @@
    "Yumurta sarısı, yoğurt ve limon suyunu çırpıp bir kepçe sıcak çorbayla ılıştırarak tencereye ekleyin; kaynatmadan 2 dakika ısıtın.",
    "Didik eti ekleyip tuzlayın; kalan tereyağında pul biberi kızdırıp üzerine gezdirin."
   ],
-  "tip": "Terbiyeyi yavaş yavaş ekleyip sürekli karıştırın."
+  "tip": "Terbiyeyi yavaş yavaş ekleyip sürekli karıştırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wedding_soup_from_Turkey.jpg/500px-Wedding_soup_from_Turkey.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Wedding_soup_from_Turkey.jpg"
  },
  {
   "id": "sebze-corbasi",
@@ -1281,7 +1284,10 @@
    "5 su bardağı sıcak su ve zencefili ekleyip havuçlar yumuşayana kadar 25 dakika pişirin, tuzlayın.",
    "Portakalın suyunu sıkıp çorbaya ekleyin ve blenderdan geçirin."
   ],
-  "tip": "Portakal suyu havucun tatlılığını dengeler."
+  "tip": "Portakal suyu havucun tatlılığını dengeler.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Curried_Carrot_Soup.jpg/500px-Curried_Carrot_Soup.jpg",
+  "photoCredit": "Joy · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Curried_Carrot_Soup.jpg"
  },
  {
   "id": "un-corbasi",
