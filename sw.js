@@ -65,6 +65,7 @@ const CORE = [
  "js/recipe-form.js",
  "js/recipe-modal.js",
  "js/recipes.js",
+ "js/sesli-ekleme.js",
  "js/scanner.js",
  "js/shoplist.js",
  "js/suggest.js",
