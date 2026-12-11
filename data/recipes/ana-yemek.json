@@ -3161,5 +3161,1129 @@
    "Tereyağını ekleyip ocaktan alın."
   ],
   "tip": "Pilav veya bulgur pilavıyla servis edin."
+ },
+ {
+  "id": "ali-nazik-kebabi",
+  "name": "Ali Nazik Kebabı",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 180,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "4 adet"
+   },
+   {
+    "name": "kuşbaşı et",
+    "amount": "400 gram"
+   },
+   {
+    "name": "süzme yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Patlıcanları közleyip kabuklarını soyun ve bıçakla ince kıyın.",
+   "Kıyılmış patlıcanı ezilmiş sarımsaklı yoğurtla karıştırın.",
+   "Eti tereyağında suyunu çekene kadar kavurun, doğranmış domates ve biberi ekleyip pişirin.",
+   "Yoğurtlu patlıcanı tabağa yayın, üzerine eti koyun ve pul biberli tereyağı gezdirin."
+  ],
+  "tip": "Patlıcanı közledikten sonra bir süre kapalı kapta bekletirseniz kabuğu kolay soyulur."
+ },
+ {
+  "id": "etli-lahana-sarma",
+  "name": "Etli Lahana Sarma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 120,
+  "prepTime": 40,
+  "cookTime": 50,
+  "servings": 5,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "lahana",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "pirinç",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Lahana yapraklarını ayırıp kaynar suda yumuşayana kadar haşlayın, kalın damarlarını çıkarın.",
+   "Kıyma, yıkanmış pirinç, rendelenmiş soğan, salça ve baharatları yoğurun.",
+   "Yapraklara birer kaşık harç koyup sıkıca sarın ve tencereye dizin.",
+   "Üzerine iki su bardağı sıcak su, yağ ve limon suyu ekleyip kısık ateşte 50 dakika pişirin."
+  ],
+  "tip": "Tencerenin dibine birkaç lahana yaprağı serin, sarmalar dibe tutmaz."
+ },
+ {
+  "id": "kuzu-kapama",
+  "name": "Kuzu Kapama",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 610,
+  "price": 320,
+  "prepTime": 20,
+  "cookTime": 90,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu eti",
+    "amount": "800 gram"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "1 demet"
+   },
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "2 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kuzu etini tencereye alıp tereyağında hafifçe mühürleyin.",
+   "Doğranmış yeşil soğanı ekleyip birlikte çevirin.",
+   "Sıcak suyu ekleyip kapağı kapalı, kısık ateşte et yumuşayana kadar 70 dakika pişirin.",
+   "Doğranmış marul ve dereotunu ekleyip 15 dakika daha pişirin."
+  ],
+  "tip": "Kapama ağır ateşte, kapak açılmadan pişerse et lokum gibi olur."
+ },
+ {
+  "id": "elbasan-tava",
+  "name": "Elbasan Tava",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 560,
+  "price": 220,
+  "prepTime": 20,
+  "cookTime": 60,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu eti",
+    "amount": "500 gram"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Eti tereyağında kavurup biraz suyla yumuşayana kadar pişirin, fırın kabına alın.",
+   "Ayrı bir tavada tereyağında unu kavurun, sütü ekleyip koyulaşana kadar karıştırın.",
+   "Soğuyan sosa yoğurt ve yumurtayı çırparak ekleyin.",
+   "Sosu etin üzerine döküp 190 derece fırında üzeri kızarana kadar 25 dakika pişirin."
+  ],
+  "tip": "Yoğurdu sıcak sosa doğrudan eklemeyin, kesilir; önce sosu biraz soğutun."
+ },
+ {
+  "id": "patlican-oturtma",
+  "name": "Patlıcan Oturtma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 130,
+  "prepTime": 25,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "4 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Patlıcanları alacalı soyup kalın halkalar halinde kesin ve tuzlu suda bekletin.",
+   "Kuruladığınız patlıcanları az yağda iki yüzünü kızartıp tepsiye dizin.",
+   "Kıymayı soğan, biber ve domatesle kavurup patlıcanların üzerine paylaştırın.",
+   "Salçalı sıcak suyu tepsiye döküp 180 derece fırında 25 dakika pişirin."
+  ],
+  "tip": "Patlıcanları kızartmak yerine fırında yağlayarak pişirirseniz daha hafif olur."
+ },
+ {
+  "id": "tavuklu-bezelye",
+  "name": "Tavuklu Bezelye",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 110,
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "300 gram"
+   },
+   {
+    "name": "bezelye",
+    "amount": "500 gram"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kuşbaşı doğranmış tavuğu yağda suyunu çekene kadar soteleyin.",
+   "Doğranmış soğanı ekleyip pembeleştirin, salçayı ekleyin.",
+   "Bezelye, küp havuç ve patatesi ekleyip karıştırın.",
+   "Bir buçuk su bardağı sıcak su ekleyip sebzeler yumuşayana kadar 25 dakika pişirin."
+  ],
+  "tip": "Dondurulmuş bezelye kullanacaksanız son 10 dakikada ekleyin."
+ },
+ {
+  "id": "etli-pirasa",
+  "name": "Etli Pırasa",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 140,
+  "prepTime": 20,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pırasa",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "kuşbaşı et",
+    "amount": "250 gram"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Eti yağda kavurup biraz su ile yarı yarıya pişirin.",
+   "Halka doğranmış pırasa ve havucu ekleyip çevirin.",
+   "Salça, pirinç ve bir su bardağı sıcak su ekleyin.",
+   "Kısık ateşte pırasalar yumuşayana kadar pişirip limon suyuyla servis edin."
+  ],
+  "tip": "Pırasayı halkalar halinde doğradıktan sonra bol suda yıkayın, araya kum kaçmış olabilir."
+ },
+ {
+  "id": "etli-kereviz",
+  "name": "Etli Kereviz",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 140,
+  "prepTime": 20,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kereviz",
+    "amount": "2 adet"
+   },
+   {
+    "name": "kuşbaşı et",
+    "amount": "250 gram"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Kerevizleri soyup iri küp doğrayın, kararmaması için limonlu suda bekletin.",
+   "Eti soğanla birlikte kavurup biraz suyla pişmeye bırakın.",
+   "Kereviz ve havucu ekleyin, üzerini geçecek kadar sıcak su koyun.",
+   "Limon suyu ve şekeri ekleyip kereviz yumuşayana kadar 30 dakika pişirin."
+  ],
+  "tip": "Biraz portakal suyu eklemek kerevize güzel bir tat verir."
+ },
+ {
+  "id": "tavuklu-patates-yemegi",
+  "name": "Tavuklu Patates Yemeği",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 90,
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk but",
+    "amount": "500 gram"
+   },
+   {
+    "name": "patates",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tavuğu kemiğinden ayırıp küp doğrayın ve yağda soteleyin.",
+   "Soğan ve biberi ekleyip kavurun, salça ve domatesi ilave edin.",
+   "Küp doğranmış patatesleri ekleyip karıştırın.",
+   "İki su bardağı sıcak su ekleyip patatesler yumuşayana kadar pişirin."
+  ],
+  "tip": "Patatesleri çok küçük doğramayın, pişerken dağılmasın."
+ },
+ {
+  "id": "tavuk-kapama",
+  "name": "Tavuk Kapama",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 120,
+  "prepTime": 15,
+  "cookTime": 50,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk but",
+    "amount": "4 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tavuk suyu",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "karabiber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Tavuk butlarını haşlayıp suyunu ayırın.",
+   "Pirinci yıkayıp tereyağında şeffaflaşana kadar kavurun.",
+   "Sıcak tavuk suyunu ve tuzu ekleyip pirinci demlenmeye bırakın.",
+   "Tavukları tepsiye dizin, fırında kızartıp pilavın üzerinde servis edin."
+  ],
+  "tip": "Pilavı tavuğun kendi suyuyla pişirmek lezzetin sırrı."
+ },
+ {
+  "id": "arnavut-koftesi",
+  "name": "Arnavut Köftesi",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 470,
+  "price": 130,
+  "prepTime": 20,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "ekmek",
+    "amount": "1 dilim"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kıymaya rendelenmiş soğan, ıslatılıp sıkılmış ekmek, yumurta ve baharatları ekleyip yoğurun.",
+   "Harçtan ceviz büyüklüğünde parçalar alıp yuvarlayın.",
+   "Köfteleri una bulayın.",
+   "Kızgın yağda her yanı kızarana kadar kızartın."
+  ],
+  "tip": "Una bulamak köftenin dışını çıtır, içini sulu tutar."
+ },
+ {
+  "id": "dalyan-kofte",
+  "name": "Dalyan Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 540,
+  "price": 160,
+  "prepTime": 30,
+  "cookTime": 45,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "600 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "bezelye",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "ekmek",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   }
+  ],
+  "steps": [
+   "İki yumurtayı katı haşlayın, havuç ve bezelyeyi hafifçe haşlayın.",
+   "Kıyma, rendelenmiş soğan, ıslatılmış ekmek, bir yumurta ve baharatları yoğurun.",
+   "Harcı yağlı kağıda dikdörtgen yayın, ortasına yumurta, havuç ve bezelyeyi dizip rulo yapın.",
+   "Kenarına patates dizip 190 derece fırında 45 dakika pişirin, dilimleyerek servis edin."
+  ],
+  "tip": "Pişen ruloyu 10 dakika dinlendirmeden kesmeyin, dağılır."
+ },
+ {
+  "id": "soslu-misket-kofte",
+  "name": "Soslu Misket Köfte",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 430,
+  "price": 130,
+  "prepTime": 25,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "kıyma",
+    "amount": "400 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "galeta unu",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kıyma, rendelenmiş soğan, galeta unu ve baharatları yoğurup misket büyüklüğünde köfteler yapın.",
+   "Köfteleri az yağda hafifçe çevirin.",
+   "Küp patates, rendelenmiş domates ve salçayı ekleyin.",
+   "İki su bardağı sıcak su ekleyip patatesler yumuşayana kadar pişirin."
+  ],
+  "tip": "Pilav ya da makarna yanında çok iyi gider."
+ },
+ {
+  "id": "kiymali-kabak-yemegi",
+  "name": "Kıymalı Kabak Yemeği",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 90,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "5 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "200 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Kıymayı soğanla kavurun.",
+   "Biber ve rendelenmiş domatesi ekleyip pişirin.",
+   "Yarım ay doğranmış kabakları ekleyin, az su ekleyip kapağını kapatın.",
+   "Kabaklar yumuşayınca dereotunu serpip ocaktan alın."
+  ],
+  "tip": "Kabak kendi suyunu salar, fazla su eklemeyin."
+ },
+ {
+  "id": "kiymali-karnabahar",
+  "name": "Kıymalı Karnabahar",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 100,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "karnabahar",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kıyma",
+    "amount": "200 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Karnabaharı küçük çiçeklere ayırıp yıkayın.",
+   "Kıymayı soğanla kavurup salçayı ekleyin.",
+   "Karnabaharı ekleyip karıştırın, bir su bardağı sıcak su koyun.",
+   "Karnabahar yumuşayana kadar kısık ateşte pişirin."
+  ],
+  "tip": "Karnabaharın kokusunu azaltmak için haşlarken suya biraz süt ekleyebilirsiniz."
+ },
+ {
+  "id": "nohutlu-tavuk",
+  "name": "Nohutlu Tavuk",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 410,
+  "price": 100,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "400 gram"
+   },
+   {
+    "name": "haşlanmış nohut",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kuşbaşı tavuğu yağda soteleyin.",
+   "Soğanı ekleyip kavurun, salça ve rendelenmiş domatesi ilave edin.",
+   "Haşlanmış nohutu ekleyin.",
+   "Bir su bardağı sıcak su ekleyip 25 dakika pişirin."
+  ],
+  "tip": "Konserve nohut kullanırsanız iyice süzüp yıkayın."
+ },
+ {
+  "id": "firinda-tavuk-kanat",
+  "name": "Fırında Tavuk Kanat",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 120,
+  "prepTime": 10,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk kanat",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Salça, yoğurt, ezilmiş sarımsak, zeytinyağı ve baharatları karıştırın.",
+   "Kanatları sosla harmanlayıp en az 30 dakika bekletin.",
+   "Yağlı kağıt serili tepsiye aralıklı dizin.",
+   "210 derece fırında ara ara çevirerek 35-40 dakika pişirin."
+  ],
+  "tip": "Kanatları üst üste dizmeyin, çıtır olmaz."
+ },
+ {
+  "id": "tavuk-yahni",
+  "name": "Tavuk Yahni",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 110,
+  "prepTime": 15,
+  "cookTime": 45,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk but",
+    "amount": "4 adet"
+   },
+   {
+    "name": "arpacık soğan",
+    "amount": "300 gram"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "3 diş"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "defne yaprağı",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Tavuk butlarını yağda iki yanını kızartın.",
+   "Soyulmuş arpacık soğanları ve sarımsakları ekleyip çevirin.",
+   "Salçayı ve defne yaprağını ekleyin.",
+   "İki su bardağı sıcak su ekleyip kısık ateşte 40 dakika pişirin."
+  ],
+  "tip": "Arpacık soğan yoksa iri doğranmış kuru soğan da olur."
+ },
+ {
+  "id": "et-haslama",
+  "name": "Et Haşlama",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 260,
+  "prepTime": 15,
+  "cookTime": 120,
+  "servings": 5,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuzu incik",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kereviz",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Etleri tencereye alıp üzerini geçecek kadar su koyun ve köpüğünü alarak kaynatın.",
+   "Bütün soğanı ekleyip kısık ateşte 1,5 saat haşlayın.",
+   "İri doğranmış patates, havuç ve kerevizi ekleyin.",
+   "Sebzeler yumuşayınca limon suyuyla servis edin."
+  ],
+  "tip": "Düdüklü tencerede süre yarıya iner."
+ },
+ {
+  "id": "tavuk-sinitzel",
+  "name": "Tavuk Şinitzel",
+  "cat": "Ana Yemek",
+  "cuisine": "Diğer",
+  "cal": 480,
+  "price": 110,
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "4 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "galeta unu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Tavuk göğüslerini streç filmin arasında dövüp inceltin.",
+   "Önce una, sonra çırpılmış yumurtaya, en son galeta ununa bulayın.",
+   "Kızgın yağda iki yüzünü altın rengi olana kadar kızartın.",
+   "Kağıt havluya alıp limon dilimiyle servis edin."
+  ],
+  "tip": "Galeta ununa biraz rendelenmiş peynir eklerseniz daha lezzetli olur."
+ },
+ {
+  "id": "coban-kavurma",
+  "name": "Çoban Kavurma",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 220,
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuşbaşı et",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "3 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Eti tereyağında yüksek ateşte suyunu çekene kadar kavurun.",
+   "Piyazlık doğranmış soğanı ekleyip çevirin.",
+   "Biber ve küp domatesi ekleyip 10 dakika daha pişirin.",
+   "Kekik ve karabiberle tatlandırıp sıcak servis edin."
+  ],
+  "tip": "Domatesler çok dağılmadan ocaktan alın."
+ },
+ {
+  "id": "kagit-kebabi",
+  "name": "Kağıt Kebabı",
+  "cat": "Ana Yemek",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 200,
+  "prepTime": 20,
+  "cookTime": 50,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "kuşbaşı et",
+    "amount": "500 gram"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "bezelye",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Eti tereyağında hafifçe kavurun.",
+   "Sebzeleri küp doğrayıp etle karıştırın, baharatlayın.",
+   "Karışımı dört parça pişirme kağıdına paylaştırıp ağızlarını sıkıca kapatın.",
+   "190 derece fırında 50 dakika pişirin, kağıtları masada açın."
+  ],
+  "tip": "Kağıdın içine bir kaşık su eklerseniz et daha yumuşak olur."
  }
 ]

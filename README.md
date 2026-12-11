@@ -25,7 +25,7 @@
 
 3. **SKT Stok Partileri (FEFO) ve Buzdolabı / Kiler (`js/pantry.js`, `js/fridge.js`)** — aynı ürünün farklı SKT'leri ayrı parti; tüketimde önce SKT'si yakın parti düşülür; alışveriş listesi stoğu izler (biten/azalan ürün otomatik girer).
 
-4. **345 Tarif (`data/recipes/*.json`)** — Türk, ara sıcak, İtalyan, Meksika, Uzak Doğu, Fransız, Hint mutfakları + **43 Fit/Sağlıklı tarif** (toplam Fit/Sağlıklı etiketli 48); *Fit / Sağlıklı* filtresi çalışır. "Yemek yaptım" ekranı tarif miktarını (su bardağı, kaşık, gram, adet…) stok birimine çevirip FEFO ile düşer; **belirsiz ölçüler (demet, tutam…) otomatik çevrilmez**, miktarı siz girersiniz. Su bardağı gramajı yaklaşık değerdir ve ekranda düzeltilebilir.
+4. **450 Tarif (`data/recipes/*.json`)** — Türk, ara sıcak, İtalyan, Meksika, Uzak Doğu, Fransız, Hint mutfakları + **43 Fit/Sağlıklı tarif** (toplam Fit/Sağlıklı etiketli 53); *Fit / Sağlıklı* filtresi çalışır. "Yemek yaptım" ekranı tarif miktarını (su bardağı, kaşık, gram, adet…) stok birimine çevirip FEFO ile düşer; **belirsiz ölçüler (demet, tutam…) otomatik çevrilmez**, miktarı siz girersiniz. Su bardağı gramajı yaklaşık değerdir ve ekranda düzeltilebilir.
 
 5. **Çevrimdışı çalışma ve eşitleme (`js/sync.js`, `js/kitchen-core.js`, `sw.js`)**
    - Stok ve alışveriş işlemleri internet yokken de çalışır; değişiklikler **işlem (op) kuyruğunda** bekler, bağlantı gelince **otomatik** gönderilir.

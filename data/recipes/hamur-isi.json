@@ -1017,5 +1017,493 @@
    "Yağlanmış tavada iki yüzü kızarana kadar pişirin."
   ],
   "tip": "Pişerken üzerine tereyağı sürerseniz yumuşak kalır."
+ },
+ {
+  "id": "kiymali-gozleme",
+  "name": "Kıymalı Gözleme",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 70,
+  "prepTime": 30,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kıyma",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, su ve tuzla yumuşak bir hamur yoğurup dinlendirin.",
+   "Kıymayı soğanla kavurun.",
+   "Hamuru bezelere ayırıp ince açın, yarısına kıyma koyup kapatın.",
+   "Tavada iki yüzünü pişirip tereyağı sürün."
+  ],
+  "tip": "Hamuru ne kadar ince açarsanız gözleme o kadar lezzetli olur."
+ },
+ {
+  "id": "peynirli-gozleme",
+  "name": "Peynirli Gözleme",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 450,
+  "price": 60,
+  "prepTime": 30,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "250 gram"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, su ve tuzla yumuşak bir hamur yoğurun.",
+   "Peyniri ezip maydanozla karıştırın.",
+   "Hamuru ince açıp yarısına peynir koyun ve kapatın.",
+   "Tavada pişirip tereyağı sürün."
+  ],
+  "tip": "Hazır yufkayla da pratik gözleme yapabilirsiniz."
+ },
+ {
+  "id": "talas-boregi",
+  "name": "Talaş Böreği",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 120,
+  "prepTime": 25,
+  "cookTime": 30,
+  "servings": 6,
+  "difficulty": "Orta",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "milföy hamuru",
+    "amount": "6 adet"
+   },
+   {
+    "name": "kuşbaşı et",
+    "amount": "300 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "bezelye",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Eti soğanla kavurup küp havuç ve bezelyeyle pişirin.",
+   "Milföyleri hafifçe açın.",
+   "Ortalarına harç koyup bohça gibi kapatın.",
+   "Üzerine yumurta sarısı sürüp 200 derece fırında kabarana kadar pişirin."
+  ],
+  "tip": "Milföyü soğuk kullanın, daha iyi kabarır."
+ },
+ {
+  "id": "kusbasili-pide",
+  "name": "Kuşbaşılı Pide",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 620,
+  "price": 160,
+  "prepTime": 30,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Orta",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kuşbaşı et",
+    "amount": "300 gram"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, maya, su ve tuzla hamur yoğurup mayalandırın.",
+   "Eti küçük doğrayıp domates ve biberle hafifçe kavurun.",
+   "Hamuru bezelere bölüp uzun açın, ortasına harcı koyup kenarlarını kıvırın.",
+   "250 derece fırında 12-15 dakika pişirip tereyağı sürün."
+  ],
+  "tip": "Evde fırının en üst ısısında pişirmek pideyi taş fırına yaklaştırır."
+ },
+ {
+  "id": "yumurtali-pide",
+  "name": "Yumurtalı Pide",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 520,
+  "price": 60,
+  "prepTime": 30,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "maya",
+    "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "kaşar peyniri",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "4 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Hamuru yoğurup mayalandırın.",
+   "Bezelere ayırıp uzun açın, ortasına kaşar serpin.",
+   "Kenarlarını kıvırıp fırında 8 dakika pişirin.",
+   "Ortasına yumurta kırıp 4-5 dakika daha pişirin."
+  ],
+  "tip": "Yumurtanın sarısı akışkan kalsın isterseniz fırında az tutun."
+ },
+ {
+  "id": "kiymali-pogaca",
+  "name": "Kıymalı Poğaça",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 60,
+  "prepTime": 30,
+  "cookTime": 25,
+  "servings": 12,
+  "difficulty": "Orta",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   },
+   {
+    "name": "kıyma",
+    "amount": "200 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Kıymayı soğanla kavurup soğutun.",
+   "Un, yoğurt, yağ ve kabartma tozuyla yumuşak hamur yoğurun.",
+   "Bezeler yapıp içlerine kıyma koyarak kapatın.",
+   "Üzerine yumurta sarısı sürüp 180 derece fırında 25 dakika pişirin."
+  ],
+  "tip": "Hamur ele yapışmayacak kıvamda olmalı."
+ },
+ {
+  "id": "zeytinli-pogaca",
+  "name": "Zeytinli Poğaça",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 340,
+  "price": 50,
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 12,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   },
+   {
+    "name": "zeytin",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Zeytinlerin çekirdeklerini çıkarıp doğrayın.",
+   "Un, yoğurt, yağ, kabartma tozu ve zeytini yoğurun.",
+   "Bezeler yapıp tepsiye dizin.",
+   "Yumurta sarısı sürüp 180 derece fırında 25 dakika pişirin."
+  ],
+  "tip": "Zeytin tuzlu olduğu için hamura az tuz koyun."
+ },
+ {
+  "id": "ispanakli-gul-boregi",
+  "name": "Ispanaklı Gül Böreği",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 360,
+  "price": 70,
+  "prepTime": 25,
+  "cookTime": 35,
+  "servings": 8,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yufka",
+    "amount": "3 adet"
+   },
+   {
+    "name": "ıspanak",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "150 gram"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Ispanağı soğanla kavurup peynirle karıştırın.",
+   "Süt, yumurta ve yağı çırpın.",
+   "Yufkaları sosla ıslatıp iç harcı koyarak rulo yapın, gül şeklinde sarın.",
+   "180 derece fırında üzeri kızarana kadar pişirin."
+  ],
+  "tip": "Pişmeden önce yarım saat bekletirseniz yufka sosu iyi çeker."
+ },
+ {
+  "id": "kabakli-borek",
+  "name": "Kabaklı Börek",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 330,
+  "price": 60,
+  "prepTime": 20,
+  "cookTime": 35,
+  "servings": 8,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yufka",
+    "amount": "3 adet"
+   },
+   {
+    "name": "kabak",
+    "amount": "3 adet"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "150 gram"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Kabakları rendeleyip suyunu sıkın.",
+   "Peynir ve dereotuyla karıştırın.",
+   "Yufkaları sosla ıslatıp araya harç koyarak tepsiye serin.",
+   "180 derece fırında 35 dakika pişirin."
+  ],
+  "tip": "Kabağın suyunu iyice sıkmazsanız börek sulanır."
+ },
+ {
+  "id": "peynirli-puf-boregi",
+  "name": "Peynirli Puf Böreği",
+  "cat": "Hamur İşi",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 40,
+  "prepTime": 30,
+  "cookTime": 20,
+  "servings": 15,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "süt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "200 gram"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Un, yoğurt, süt ve yağla yumuşak hamur yoğurun.",
+   "Hamuru açıp bardakla yuvarlaklar kesin.",
+   "Ortasına peynirli harç koyup yarım ay şeklinde kapatın.",
+   "Kızgın yağda kabarana kadar kızartın."
+  ],
+  "tip": "Kenarlarını çatalla bastırırsanız kızarırken açılmaz."
  }
 ]

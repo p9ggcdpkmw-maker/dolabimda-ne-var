@@ -710,5 +710,267 @@
    "Zeytinyağı ve dereotuyla karıştırın."
   ],
   "tip": "Patatesleri soğumadan ezin."
+ },
+ {
+  "id": "havuc-tarator",
+  "name": "Havuç Tarator",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 40,
+  "prepTime": 15,
+  "cookTime": 5,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "havuç",
+    "amount": "4 adet"
+   },
+   {
+    "name": "süzme yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Havuçları rendeleyip zeytinyağında yumuşayana kadar soteleyin.",
+   "Soğumaya bırakın.",
+   "Süzme yoğurt, ezilmiş sarımsak ve cevizle karıştırın.",
+   "Üzerine zeytinyağı gezdirip servis edin."
+  ],
+  "tip": "Havuçları soteleyince tadı tatlılaşır."
+ },
+ {
+  "id": "yogurtlu-semizotu",
+  "name": "Yoğurtlu Semizotu",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 110,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "semizotu",
+    "amount": "1 demet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Semizotunu ayıklayıp yıkayın ve iri doğrayın.",
+   "Yoğurdu ezilmiş sarımsakla çırpın.",
+   "Semizotunu yoğurtla karıştırın.",
+   "Üzerine zeytinyağı gezdirin."
+  ],
+  "tip": "Semizotunun sadece yaprak ve ince saplarını kullanın."
+ },
+ {
+  "id": "yogurtlu-ispanak",
+  "name": "Yoğurtlu Ispanak",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 130,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "ıspanak",
+    "amount": "500 gram"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Ispanağı doğrayıp zeytinyağında suyunu çekene kadar soteleyin.",
+   "Soğumaya bırakın.",
+   "Sarımsaklı yoğurtla karıştırın.",
+   "Soğuk servis edin."
+  ],
+  "tip": "Üzerine kırmızı biberli tereyağı da gezdirebilirsiniz."
+ },
+ {
+  "id": "yogurtlu-pancar",
+  "name": "Yoğurtlu Pancar",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 35,
+  "prepTime": 10,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pancar",
+    "amount": "2 adet"
+   },
+   {
+    "name": "süzme yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Pancarları haşlayıp soyun.",
+   "Rendeleyip suyunu hafifçe sıkın.",
+   "Süzme yoğurt ve ezilmiş sarımsakla karıştırın.",
+   "Cevizle süsleyip servis edin."
+  ],
+  "tip": "Hazır haşlanmış pancar kullanarak süreyi kısaltabilirsiniz."
+ },
+ {
+  "id": "sarimsakli-koz-biber",
+  "name": "Sarımsaklı Köz Biber",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 120,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kapya biber",
+    "amount": "6 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sirke",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Biberleri ocakta ya da fırında közleyin.",
+   "Kapalı kapta bekletip kabuklarını soyun.",
+   "Şerit doğrayıp ezilmiş sarımsak, sirke ve zeytinyağıyla karıştırın.",
+   "Maydanoz serpip servis edin."
+  ],
+  "tip": "Buzdolabında kapalı kapta birkaç gün saklanır."
+ },
+ {
+  "id": "zeytin-ezmesi",
+  "name": "Zeytin Ezmesi",
+  "cat": "Başlangıç",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "zeytin",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Zeytinlerin çekirdeklerini çıkarın.",
+   "Ceviz ve sarımsakla rondodan geçirin.",
+   "Zeytinyağı ve pul biberi ekleyip karıştırın.",
+   "Kahvaltıda ekmekle servis edin."
+  ],
+  "tip": "Kuru siyah zeytinle de yeşil zeytinle de yapılabilir."
  }
 ]

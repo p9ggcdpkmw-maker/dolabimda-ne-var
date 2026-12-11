@@ -1411,5 +1411,576 @@
    "Buzdolabında bir gece bekletip karamel sosla servis edin."
   ],
   "tip": "Sütlü karışımı ılık keke dökün, sıcak kek dağılabilir."
+ },
+ {
+  "id": "tel-kadayif",
+  "name": "Tel Kadayıf",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 480,
+  "price": 150,
+  "prepTime": 25,
+  "cookTime": 40,
+  "servings": 8,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "tel kadayıf",
+    "amount": "500 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "200 gram"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Şeker ve suyu kaynatıp limon ekleyerek şerbet yapın ve soğutun.",
+   "Kadayıfı ayıklayıp eritilmiş tereyağıyla harmanlayın.",
+   "Yarısını tepsiye yayın, cevizi serpin, kalanını üzerine bastırın.",
+   "180 derece fırında kızarana kadar pişirip soğuk şerbeti dökün."
+  ],
+  "tip": "Sıcak tatlıya soğuk şerbet dökün."
+ },
+ {
+  "id": "ekmek-kadayifi",
+  "name": "Ekmek Kadayıfı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 430,
+  "price": 90,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 8,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "ekmek kadayıfı",
+    "amount": "1 paket"
+   },
+   {
+    "name": "şeker",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "kaymak",
+    "amount": "200 gram"
+   }
+  ],
+  "steps": [
+   "Şeker ve suyu kaynatıp şerbet yapın.",
+   "Kadayıfı tepsiye koyup sıcak şerbeti dökün.",
+   "Kısık ateşte şerbeti çekene kadar pişirin.",
+   "Soğuyunca kaymakla servis edin."
+  ],
+  "tip": "Kaymak yoksa süzme yoğurtla da olur."
+ },
+ {
+  "id": "kemalpasa-tatlisi",
+  "name": "Kemalpaşa Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 40,
+  "prepTime": 5,
+  "cookTime": 20,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kemalpaşa tatlısı",
+    "amount": "1 paket"
+   },
+   {
+    "name": "şeker",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "2.5 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Şeker ve suyu kaynatın.",
+   "Tatlıları şerbete ekleyin.",
+   "Kısık ateşte şerbeti çekene kadar 15 dakika pişirin.",
+   "Soğuyunca servis edin."
+  ],
+  "tip": "Kaymak ya da ceviz ile çok yakışır."
+ },
+ {
+  "id": "hosmerim",
+  "name": "Hoşmerim",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 60,
+  "prepTime": 5,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "lor peyniri",
+    "amount": "250 gram"
+   },
+   {
+    "name": "irmik",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Loru tereyağında eritin.",
+   "İrmiği ekleyip karıştırarak pişirin.",
+   "Şekeri ekleyip koyulaşana kadar karıştırın.",
+   "Ilık servis edin."
+  ],
+  "tip": "Tuzsuz lor kullanın."
+ },
+ {
+  "id": "profiterol",
+  "name": "Profiterol",
+  "cat": "Tatlı",
+  "cuisine": "Fransız",
+  "cal": 420,
+  "price": 80,
+  "prepTime": 30,
+  "cookTime": 35,
+  "servings": 8,
+  "difficulty": "Zor",
+  "tags": [
+   "Vejetaryen",
+   "Şefin Seçimi"
+  ],
+  "ingredients": [
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "100 gram"
+   },
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "4 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "çikolata",
+    "amount": "100 gram"
+   }
+  ],
+  "steps": [
+   "Su ve tereyağını kaynatın, unu ekleyip hamur tencereden ayrılana kadar karıştırın.",
+   "Ilıyınca yumurtaları tek tek ekleyip çırpın, tepsiye küçük toplar sıkın ve 200 derecede 25 dakika pişirin.",
+   "Süt, şeker ve nişastayla krema pişirip toplara doldurun.",
+   "Çikolatayı biraz sütle eritip üzerine dökün."
+  ],
+  "tip": "Pişerken ilk 20 dakika fırının kapağını açmayın, söner."
+ },
+ {
+  "id": "magnolia",
+  "name": "Magnolia",
+  "cat": "Tatlı",
+  "cuisine": "Amerikan",
+  "cal": 360,
+  "price": 70,
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "4 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "bisküvi",
+    "amount": "1 paket"
+   },
+   {
+    "name": "çilek",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Süt, şeker, nişasta, un ve yumurtayla muhallebi pişirin.",
+   "Soğutup mikserle çırpın.",
+   "Kaselere bisküvi kırıntısı, muhallebi ve çilek koyun.",
+   "Buzdolabında soğutup servis edin."
+  ],
+  "tip": "Çilek yerine muz da kullanabilirsiniz."
+ },
+ {
+  "id": "cikolatali-puding",
+  "name": "Çikolatalı Puding",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 35,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "süt",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "kakao",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "çikolata",
+    "amount": "50 gram"
+   }
+  ],
+  "steps": [
+   "Süt, kakao, şeker ve nişastayı karıştırın.",
+   "Sürekli karıştırarak koyulaşana kadar pişirin.",
+   "Çikolatayı ekleyip eritin.",
+   "Kaselere paylaştırıp soğutun."
+  ],
+  "tip": "Üzerine streç film koyarsanız kaymak bağlamaz."
+ },
+ {
+  "id": "un-kurabiyesi",
+  "name": "Un Kurabiyesi",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 30,
+  "prepTime": 20,
+  "cookTime": 20,
+  "servings": 20,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "250 gram"
+   },
+   {
+    "name": "pudra şekeri",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "nişasta",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Oda ısısındaki tereyağı ile pudra şekerini çırpın.",
+   "Un ve nişastayı ekleyip yoğurun.",
+   "Ceviz büyüklüğünde parçalar alıp şekil verin.",
+   "170 derece fırında rengi dönmeden pişirin."
+  ],
+  "tip": "Kurabiyeler fırından yumuşak çıkar, soğuyunca sertleşir."
+ },
+ {
+  "id": "elmali-kurabiye",
+  "name": "Elmalı Kurabiye",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 200,
+  "price": 40,
+  "prepTime": 30,
+  "cookTime": 25,
+  "servings": 20,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "125 gram"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "elma",
+    "amount": "3 adet"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Elmaları rendeleyip şekerle suyunu çekene kadar pişirin, ceviz ve tarçını ekleyin.",
+   "Un, tereyağı ve yoğurtla hamur yoğurun.",
+   "Hamuru açıp üçgenler kesin, iç harcı koyup sarın.",
+   "180 derece fırında 25 dakika pişirip pudra şekeri serpin."
+  ],
+  "tip": "İç harcı tamamen soğuduktan sonra kullanın."
+ },
+ {
+  "id": "havuclu-tarcinli-kek",
+  "name": "Havuçlu Tarçınlı Kek",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 40,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 10,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "havuç",
+    "amount": "2 adet"
+   },
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Yumurta ve şekeri köpürene kadar çırpın.",
+   "Yağ ve rendelenmiş havucu ekleyin.",
+   "Un, tarçın, kabartma tozu ve cevizi ekleyip karıştırın.",
+   "170 derece fırında 40 dakika pişirin."
+  ],
+  "tip": "Kürdan temiz çıkıyorsa kek pişmiştir."
+ },
+ {
+  "id": "portakalli-kek",
+  "name": "Portakallı Kek",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 280,
+  "price": 35,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 10,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "portakal",
+    "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 paket"
+   }
+  ],
+  "steps": [
+   "Yumurta ve şekeri çırpın.",
+   "Yağ, portakal suyu ve rendelenmiş kabuğunu ekleyin.",
+   "Un ve kabartma tozunu ekleyip karıştırın.",
+   "170 derece fırında 40 dakika pişirin."
+  ],
+  "tip": "Portakalın sadece turuncu kabuğunu rendeleyin, beyaz kısmı acıdır."
+ },
+ {
+  "id": "kayisi-tatlisi",
+  "name": "Kayısı Tatlısı",
+  "cat": "Tatlı",
+  "cuisine": "Türk",
+  "cal": 250,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 6,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "kuru kayısı",
+    "amount": "300 gram"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kaymak",
+    "amount": "100 gram"
+   }
+  ],
+  "steps": [
+   "Kayısıları bir gece suda bekletin.",
+   "Şeker ve suyla kayısıları 20 dakika pişirin.",
+   "Soğuyunca ortalarına ceviz ve kaymak koyun.",
+   "Şerbetiyle soğuk servis edin."
+  ],
+  "tip": "Kaymak yerine süzme yoğurt da kullanabilirsiniz."
  }
 ]

@@ -1078,5 +1078,409 @@
    "Soğuyunca servis edin."
   ],
   "tip": "Limon suyu karnabaharın beyaz kalmasını sağlar."
+ },
+ {
+  "id": "zeytinyagli-patlican",
+  "name": "Zeytinyağlı Patlıcan",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 70,
+  "prepTime": 20,
+  "cookTime": 35,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patlıcan",
+    "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "4 diş"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Patlıcanları alacalı soyup iri küp doğrayın, tuzlu suda bekletip süzün.",
+   "Soğan ve sarımsağı zeytinyağında kavurun.",
+   "Patlıcan, biber ve domatesi ekleyin.",
+   "Kapağı kapalı kısık ateşte 30 dakika pişirin, soğuk servis edin."
+  ],
+  "tip": "Bir gün bekleyince daha da lezzetli olur."
+ },
+ {
+  "id": "zeytinyagli-taze-bakla",
+  "name": "Zeytinyağlı Taze Bakla",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 190,
+  "price": 80,
+  "prepTime": 20,
+  "cookTime": 40,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "taze bakla",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "1 demet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "1 demet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 kase"
+   }
+  ],
+  "steps": [
+   "Baklaların uçlarını ayıklayıp ikiye kesin, limonlu suda bekletin.",
+   "Yeşil soğanı zeytinyağında çevirin.",
+   "Baklaları, şekeri ve bir su bardağı sıcak suyu ekleyin.",
+   "Yumuşayınca dereotu serpin, soğuyunca yoğurtla servis edin."
+  ],
+  "tip": "Baklaları limonlu suda bekletmek rengini korur."
+ },
+ {
+  "id": "zeytinyagli-patates",
+  "name": "Zeytinyağlı Patates",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "5 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Küp patates ve havucu ekleyip çevirin.",
+   "Bir buçuk su bardağı sıcak su ekleyip patatesler yumuşayana kadar pişirin.",
+   "Limon ve dereotu ekleyip ılık servis edin."
+  ],
+  "tip": "Yanına yoğurt çok yakışır."
+ },
+ {
+  "id": "zeytinyagli-mantar",
+  "name": "Zeytinyağlı Mantar",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 150,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "mantar",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Soğan ve sarımsağı zeytinyağında kavurun.",
+   "Dilimlenmiş mantarları ekleyip suyunu salıp çekene kadar pişirin.",
+   "Rendelenmiş domatesi ekleyip 5 dakika daha pişirin.",
+   "Maydanoz serpip servis edin."
+  ],
+  "tip": "Mantarları yıkamak yerine nemli bezle silin, sulanmaz."
+ },
+ {
+  "id": "zeytinyagli-brokoli",
+  "name": "Zeytinyağlı Brokoli",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 140,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori",
+   "Fit / Sağlıklı"
+  ],
+  "ingredients": [
+   {
+    "name": "brokoli",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında çevirin.",
+   "Brokoli çiçeklerini ve halka havucu ekleyin.",
+   "Yarım su bardağı sıcak su ekleyip kapağı kapalı 10 dakika pişirin.",
+   "Limon sıkıp ılık servis edin."
+  ],
+  "tip": "Brokoliyi fazla pişirmeyin, rengi sararır."
+ },
+ {
+  "id": "zeytinyagli-kabak",
+  "name": "Zeytinyağlı Kabak",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 150,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "5 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "5 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Yarım ay doğranmış kabak ve rendelenmiş domatesi ekleyin.",
+   "Pirinci ve yarım su bardağı sıcak suyu ekleyip kısık ateşte pişirin.",
+   "Dereotu serpip soğuk servis edin."
+  ],
+  "tip": "Kabak kendi suyunda pişer, fazla su eklemeyin."
+ },
+ {
+  "id": "zeytinyagli-havuc",
+  "name": "Zeytinyağlı Havuç",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 160,
+  "price": 30,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "havuç",
+    "amount": "6 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "5 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Halka doğranmış havuçları ekleyip çevirin.",
+   "Pirinç, şeker ve bir su bardağı sıcak su ekleyip yumuşayana kadar pişirin.",
+   "Limon sıkıp soğuk servis edin."
+  ],
+  "tip": "Sarımsaklı yoğurtla birlikte meze gibi sunabilirsiniz."
+ },
+ {
+  "id": "zeytinyagli-yer-elmasi",
+  "name": "Zeytinyağlı Yer Elması",
+  "cat": "Zeytinyağlı",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 70,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "yer elması",
+    "amount": "1 kilo"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Yer elmalarını soyup limonlu suda bekletin.",
+   "Soğanı zeytinyağında kavurun, yer elması ve havucu ekleyin.",
+   "Bir su bardağı sıcak su ekleyip yumuşayana kadar pişirin.",
+   "Dereotu ve limonla soğuk servis edin."
+  ],
+  "tip": "Yer elması çabuk kararır, soyduktan hemen sonra limonlu suya atın."
  }
 ]

@@ -1136,5 +1136,486 @@
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%C5%9Eehriyeli_pilav.jpg/500px-%C5%9Eehriyeli_pilav.jpg",
   "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
   "photoPage": "https://commons.wikimedia.org/wiki/File:%C5%9Eehriyeli_pilav.jpg"
+ },
+ {
+  "id": "perde-pilavi",
+  "name": "Perde Pilavı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 640,
+  "price": 200,
+  "prepTime": 40,
+  "cookTime": 50,
+  "servings": 6,
+  "difficulty": "Zor",
+  "tags": [
+   "Şefin Seçimi"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "150 gram"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "pirinç",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "tavuk göğsü",
+    "amount": "300 gram"
+   },
+   {
+    "name": "badem",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "kuş üzümü",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, eritilmiş tereyağı, yoğurt ve yumurtayla yumuşak bir hamur yoğurup dinlendirin.",
+   "Tavuğu haşlayıp didikleyin; pirinci tavuk suyuyla, üzüm ve bademle pilav yapın.",
+   "Hamurun büyük parçasını açıp yağlı kaba serin, içine pilav ve tavuğu doldurun.",
+   "Kalan hamurla üstünü kapatıp 180 derece fırında 40 dakika pişirin, ters çevirip servis edin."
+  ],
+  "tip": "Kalıbın içini bol tereyağıyla yağlayıp badem dizerseniz ters çevirince süslü görünür."
+ },
+ {
+  "id": "patlicanli-pilav",
+  "name": "Patlıcanlı Pilav",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 60,
+  "prepTime": 15,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "patlıcan",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Patlıcanları küp doğrayıp tuzlu suda bekletin, kurulayıp kızartın.",
+   "Soğanı tereyağında kavurup rendelenmiş domatesi ekleyin.",
+   "Yıkanmış pirinci ekleyip 3 su bardağı sıcak su koyun.",
+   "Su çekilince patlıcanları ekleyip demlendirin."
+  ],
+  "tip": "Patlıcanları sona eklemek dağılmalarını önler."
+ },
+ {
+  "id": "bezelyeli-pilav",
+  "name": "Bezelyeli Pilav",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 390,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "bezelye",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "3 su bardağı"
+   }
+  ],
+  "steps": [
+   "Pirinci yıkayıp süzün.",
+   "Tereyağında pirinci kavurun, bezelyeyi ekleyin.",
+   "Sıcak suyu ve tuzu ekleyin.",
+   "Kısık ateşte suyunu çekene kadar pişirip demlendirin."
+  ],
+  "tip": "Pirinci ılık tuzlu suda yarım saat bekletirseniz tane tane olur."
+ },
+ {
+  "id": "mantarli-pilav",
+  "name": "Mantarlı Pilav",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 400,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "mantar",
+    "amount": "250 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "3 su bardağı"
+   }
+  ],
+  "steps": [
+   "Soğanı tereyağında kavurun, dilimlenmiş mantarı ekleyip suyunu çekene kadar pişirin.",
+   "Yıkanmış pirinci ekleyip kavurun.",
+   "Sıcak suyu ekleyin.",
+   "Su çekilince demlendirin."
+  ],
+  "tip": "Pilavı ocaktan alınca kapağın altına kağıt havlu koyarak demlendirin."
+ },
+ {
+  "id": "firik-pilavi",
+  "name": "Firik Pilavı",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 380,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "firik",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber salçası",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "3.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Firiği yıkayıp süzün.",
+   "Soğanı tereyağında kavurup salça ve domatesi ekleyin.",
+   "Firiği ekleyip kavurun, sıcak suyu koyun.",
+   "Kısık ateşte pişirip 15 dakika demlendirin."
+  ],
+  "tip": "Firiğin isli tadı etli yemeklerle çok yakışır."
+ },
+ {
+  "id": "kremali-mantarli-makarna",
+  "name": "Kremalı Mantarlı Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "İtalyan",
+  "cal": 560,
+  "price": 80,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "makarna (burgu / penne)",
+    "amount": "400 gram"
+   },
+   {
+    "name": "mantar",
+    "amount": "300 gram"
+   },
+   {
+    "name": "krema",
+    "amount": "1 kutu"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "parmesan",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Makarnayı haşlayıp süzün.",
+   "Mantarları tereyağında sarımsakla soteleyin.",
+   "Kremayı ekleyip birkaç dakika kaynatın.",
+   "Makarnayı sosla karıştırıp peynirle servis edin."
+  ],
+  "tip": "Makarna suyundan bir kepçe ayırıp sosa eklerseniz kıvamı güzel olur."
+ },
+ {
+  "id": "ton-balikli-makarna",
+  "name": "Ton Balıklı Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "İtalyan",
+  "cal": 520,
+  "price": 110,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "spagetti",
+    "amount": "400 gram"
+   },
+   {
+    "name": "ton balığı (konserve)",
+    "amount": "2 kutu"
+   },
+   {
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   }
+  ],
+  "steps": [
+   "Makarnayı haşlayın.",
+   "Sarımsağı zeytinyağında çevirip rendelenmiş domatesi ekleyin.",
+   "Süzülmüş ton balığını ekleyip 5 dakika pişirin.",
+   "Makarnayla karıştırıp maydanoz serpin."
+  ],
+  "tip": "Biraz kapari ya da zeytin eklemek çok yakışır."
+ },
+ {
+  "id": "pesto-soslu-makarna",
+  "name": "Pesto Soslu Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "İtalyan",
+  "cal": 540,
+  "price": 120,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "makarna (burgu / penne)",
+    "amount": "400 gram"
+   },
+   {
+    "name": "fesleğen",
+    "amount": "2 demet"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "parmesan",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   }
+  ],
+  "steps": [
+   "Makarnayı haşlayın.",
+   "Fesleğen, ceviz, peynir ve sarımsağı rondodan geçirin.",
+   "Zeytinyağını ekleyip sos kıvamına getirin.",
+   "Sıcak makarnayla karıştırıp servis edin."
+  ],
+  "tip": "Çam fıstığı yerine ceviz kullanmak hem ucuz hem lezzetli."
+ },
+ {
+  "id": "tavuklu-makarna",
+  "name": "Tavuklu Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 540,
+  "price": 100,
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "makarna (burgu / penne)",
+    "amount": "400 gram"
+   },
+   {
+    "name": "tavuk göğsü",
+    "amount": "300 gram"
+   },
+   {
+    "name": "biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates sosu",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Makarnayı haşlayın.",
+   "Şerit tavuğu zeytinyağında soteleyin.",
+   "Biber ve sarımsağı ekleyip domates sosunu ilave edin.",
+   "Makarnayı ekleyip karıştırın."
+  ],
+  "tip": "Üzerine rendelenmiş kaşar serpebilirsiniz."
+ },
+ {
+  "id": "sebzeli-makarna",
+  "name": "Sebzeli Makarna",
+  "cat": "Pilav & Makarna",
+  "cuisine": "Türk",
+  "cal": 430,
+  "price": 60,
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan"
+  ],
+  "ingredients": [
+   {
+    "name": "makarna (burgu / penne)",
+    "amount": "400 gram"
+   },
+   {
+    "name": "kabak",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "mantar",
+    "amount": "150 gram"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "3 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Makarnayı haşlayın.",
+   "Sebzeleri jülyen doğrayın.",
+   "Zeytinyağında sebzeleri diri kalacak şekilde soteleyin.",
+   "Makarnayla karıştırıp baharatlayın."
+  ],
+  "tip": "Elinizde hangi sebze varsa ekleyebilirsiniz."
  }
 ]

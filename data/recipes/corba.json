@@ -952,5 +952,490 @@
    "Kaynayınca tereyağında kızdırılmış nane ile servis edin."
   ],
   "tip": "Yoğurdu ılıştırmazsanız çorba kesilir."
+ },
+ {
+  "id": "tutmac-corbasi",
+  "name": "Tutmaç Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 290,
+  "price": 60,
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 5,
+  "difficulty": "Orta",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yeşil mercimek",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "erişte",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Mercimeği haşlayın.",
+   "Soğanı tereyağında kavurup mercimek ve 6 su bardağı suyu ekleyin, eriştelerle pişirin.",
+   "Yoğurt ve unu çırpıp ılık çorbayla ılıştırın ve tencereye ekleyin.",
+   "Naneli tereyağı gezdirerek servis edin."
+  ],
+  "tip": "Yoğurdu ekledikten sonra çorbayı sürekli karıştırın, kesilmez."
+ },
+ {
+  "id": "lebeniye-corbasi",
+  "name": "Lebeniye Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 5,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yoğurt",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "nohut",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "pirinç",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   }
+  ],
+  "steps": [
+   "Pirinci 5 su bardağı suda haşlayın, haşlanmış nohutu ekleyin.",
+   "Yoğurt, yumurta ve unu çırpın.",
+   "Karışımı çorbanın sıcak suyuyla ılıştırıp tencereye ekleyin ve kaynayana kadar karıştırın.",
+   "Naneli tereyağı ile servis edin."
+  ],
+  "tip": "Köfteli yapmak isterseniz minik kıyma köfteleri de ekleyebilirsiniz."
+ },
+ {
+  "id": "ispanak-corbasi",
+  "name": "Ispanak Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "ıspanak",
+    "amount": "500 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı tereyağında kavurun, unu ekleyip kokusu çıkana kadar çevirin.",
+   "Doğranmış ıspanak ve küp patatesi ekleyin.",
+   "4 su bardağı sıcak su ekleyip 15 dakika pişirin.",
+   "Blenderdan geçirip sütü ekleyin, bir taşım kaynatın."
+  ],
+  "tip": "Üzerine yoğurt eklemek çok yakışır."
+ },
+ {
+  "id": "pirasa-corbasi",
+  "name": "Pırasa Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 170,
+  "price": 45,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "pırasa",
+    "amount": "2 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   }
+  ],
+  "steps": [
+   "Pırasayı ince halka doğrayıp tereyağında soteleyin.",
+   "Küp patates ve havucu ekleyin.",
+   "5 su bardağı sıcak su ekleyip sebzeler yumuşayana kadar pişirin.",
+   "Blenderdan geçirip sütü ekleyin ve ısıtın."
+  ],
+  "tip": "Sütsüz yaparsanız vegan bir çorba olur."
+ },
+ {
+  "id": "havuc-corbasi",
+  "name": "Havuç Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 160,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "havuç",
+    "amount": "6 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "zencefil",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "portakal",
+    "amount": "1 adet"
+   }
+  ],
+  "steps": [
+   "Soğanı zeytinyağında kavurun.",
+   "Doğranmış havuç ve patatesi ekleyin.",
+   "5 su bardağı sıcak su ve zencefili ekleyip 25 dakika pişirin.",
+   "Portakal suyunu ekleyip blenderdan geçirin."
+  ],
+  "tip": "Portakal suyu havucun tatlılığını dengeler."
+ },
+ {
+  "id": "un-corbasi",
+  "name": "Un Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 200,
+  "price": 25,
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   }
+  ],
+  "steps": [
+   "Tereyağını eritip unu kokusu çıkana kadar kavurun.",
+   "Salçayı ekleyip çevirin.",
+   "5 su bardağı sıcak suyu çırparak yavaş yavaş ekleyin.",
+   "10 dakika kaynatın, limon ve pul biberle servis edin."
+  ],
+  "tip": "Suyu azar azar ekleyip çırparsanız topaklanmaz."
+ },
+ {
+  "id": "kremali-tavuk-corbasi",
+  "name": "Kremalı Tavuk Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 70,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 5,
+  "difficulty": "Kolay",
+  "tags": [],
+  "ingredients": [
+   {
+    "name": "tavuk göğsü",
+    "amount": "200 gram"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "krema",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "tavuk suyu",
+    "amount": "4 su bardağı"
+   }
+  ],
+  "steps": [
+   "Tavuğu haşlayıp didikleyin, suyunu ayırın.",
+   "Tereyağında unu kavurup sütü ve tavuk suyunu çırparak ekleyin.",
+   "Rendelenmiş havucu ve tavuğu ekleyip 15 dakika pişirin.",
+   "Kremayı ekleyip bir taşım kaynatın."
+  ],
+  "tip": "Krema yerine yoğurt ile terbiye de yapabilirsiniz."
+ },
+ {
+  "id": "nohut-corbasi",
+  "name": "Nohut Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 40,
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "haşlanmış nohut",
+    "amount": "2 su bardağı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "havuç",
+    "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğan ve havucu zeytinyağında kavurun.",
+   "Salça ve nohutu ekleyin.",
+   "5 su bardağı sıcak su ve kimyonu ekleyip 20 dakika pişirin.",
+   "Blenderdan geçirip limonla servis edin."
+  ],
+  "tip": "Birkaç nohut ayırıp en son üzerine eklerseniz güzel görünür."
+ },
+ {
+  "id": "karnabahar-corbasi",
+  "name": "Karnabahar Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 50,
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "karnabahar",
+    "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "süt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Soğanı tereyağında kavurun.",
+   "Karnabahar çiçeklerini ve patatesi ekleyin.",
+   "5 su bardağı sıcak su ekleyip yumuşayana kadar pişirin.",
+   "Blenderdan geçirip sütü ekleyin, bir taşım kaynatın."
+  ],
+  "tip": "Üzerine kızarmış ekmek küpleri ekleyebilirsiniz."
+ },
+ {
+  "id": "pirinc-corbasi",
+  "name": "Domatesli Pirinç Çorbası",
+  "cat": "Çorba",
+  "cuisine": "Türk",
+  "cal": 190,
+  "price": 30,
+  "prepTime": 5,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "pirinç",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Tereyağında salçayı ve rendelenmiş domatesi kavurun.",
+   "Yıkanmış pirinci ekleyin.",
+   "5 su bardağı sıcak su ekleyip pirinç yumuşayana kadar pişirin.",
+   "Nane serpip servis edin."
+  ],
+  "tip": "Hasta olunca mideyi yormayan pratik bir çorbadır."
  }
 ]

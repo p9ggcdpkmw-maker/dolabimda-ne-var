@@ -796,5 +796,348 @@
    "Tavada sıcak servis edin."
   ],
   "tip": "Kaşarın yanına biraz tulum peyniri eklerseniz daha iyi uzar."
+ },
+ {
+  "id": "sebzeli-omlet",
+  "name": "Sebzeli Omlet",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 230,
+  "price": 30,
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "mantar",
+    "amount": "3 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Sebzeleri küçük doğrayın.",
+   "Tereyağında sebzeleri çevirin.",
+   "Çırpılmış yumurtaları ekleyin.",
+   "Kapağı kapalı kısık ateşte pişirin."
+  ],
+  "tip": "Üzerine kaşar rendeleyebilirsiniz."
+ },
+ {
+  "id": "kaygana",
+  "name": "Kaygana",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 260,
+  "price": 20,
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "un",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "süt",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Yumurta, un, süt ve doğranmış maydanozu çırpın.",
+   "Tereyağını tavada eritin.",
+   "Karışımı ince bir tabaka halinde dökün.",
+   "İki yüzünü pişirip servis edin."
+  ],
+  "tip": "Karadeniz usulü hamsili de yapılır."
+ },
+ {
+  "id": "pastirmali-yumurta",
+  "name": "Pastırmalı Yumurta",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 300,
+  "price": 80,
+  "prepTime": 5,
+  "cookTime": 8,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz",
+   "Glutensiz",
+   "Yüksek Protein"
+  ],
+  "ingredients": [
+   {
+    "name": "pastırma",
+    "amount": "6 dilim"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Tereyağını sahanda eritin.",
+   "Pastırmaları dizip hafifçe çevirin.",
+   "Yumurtaları üzerine kırın.",
+   "Beyazları pişince servis edin."
+  ],
+  "tip": "Pastırmayı çok pişirmeyin, sertleşir."
+ },
+ {
+  "id": "sucuklu-tost",
+  "name": "Sucuklu Tost",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 420,
+  "price": 50,
+  "prepTime": 5,
+  "cookTime": 5,
+  "servings": 1,
+  "difficulty": "Kolay",
+  "tags": [
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "tost ekmeği",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "sucuk",
+    "amount": "6 dilim"
+   },
+   {
+    "name": "kaşar peyniri",
+    "amount": "2 dilim"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Ekmeğin arasına kaşar ve sucuk dizin.",
+   "Dış yüzlerine tereyağı sürün.",
+   "Tost makinesinde kızarana kadar pişirin.",
+   "Sıcak servis edin."
+  ],
+  "tip": "Sucuğu önce tavada hafifçe çevirirseniz yağını bırakır."
+ },
+ {
+  "id": "peynirli-krep",
+  "name": "Peynirli Krep",
+  "cat": "Kahvaltılık",
+  "cuisine": "Fransız",
+  "cal": 280,
+  "price": 30,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen"
+  ],
+  "ingredients": [
+   {
+    "name": "un",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "süt",
+    "amount": "1.5 su bardağı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "2 adet"
+   },
+   {
+    "name": "kaşar peyniri",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Un, süt ve yumurtayı pürüzsüz olana kadar çırpın.",
+   "Yağlanmış tavaya ince krepler dökün.",
+   "Bir yüzü pişince üzerine kaşar serpip katlayın.",
+   "Peynir eriyince servis edin."
+  ],
+  "tip": "Hamuru 15 dakika dinlendirirseniz krep yırtılmaz."
+ },
+ {
+  "id": "yumurtali-kabak",
+  "name": "Yumurtalı Kabak",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 180,
+  "price": 25,
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Glutensiz",
+   "Düşük Kalori"
+  ],
+  "ingredients": [
+   {
+    "name": "kabak",
+    "amount": "2 adet"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   }
+  ],
+  "steps": [
+   "Kabakları rendeleyip suyunu sıkın.",
+   "Soğanı zeytinyağında çevirip kabağı ekleyin.",
+   "Kabak yumuşayınca yumurtaları kırıp karıştırın.",
+   "Yumurta pişince servis edin."
+  ],
+  "tip": "Biraz beyaz peynir eklemek çok yakışır."
+ },
+ {
+  "id": "patates-kavurmasi",
+  "name": "Patates Kavurması",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 250,
+  "price": 20,
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 3,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Vegan",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "patates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "biber",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Patatesleri küçük küp doğrayın.",
+   "Yağda kapağı kapalı yumuşayana kadar pişirin.",
+   "Soğan ve biberi ekleyip kızarana kadar çevirin.",
+   "Pul biberle servis edin."
+  ],
+  "tip": "Üzerine yumurta kırarak doyurucu bir kahvaltı yapabilirsiniz."
+ },
+ {
+  "id": "mantarli-yumurta",
+  "name": "Mantarlı Yumurta",
+  "cat": "Kahvaltılık",
+  "cuisine": "Türk",
+  "cal": 210,
+  "price": 35,
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 2,
+  "difficulty": "Kolay",
+  "tags": [
+   "Vejetaryen",
+   "Glutensiz",
+   "Glutensiz"
+  ],
+  "ingredients": [
+   {
+    "name": "mantar",
+    "amount": "200 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "3 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
+   }
+  ],
+  "steps": [
+   "Mantarları dilimleyin.",
+   "Tereyağında suyunu çekene kadar soteleyin.",
+   "Yumurtaları kırıp karıştırın.",
+   "Kekik serpip servis edin."
+  ],
+  "tip": "Mantarı tuzu en sona ekleyin, suyunu erken salmaz."
  }
 ]
