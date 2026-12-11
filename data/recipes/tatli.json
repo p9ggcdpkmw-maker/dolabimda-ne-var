@@ -252,7 +252,7 @@
   "cal": 420,
   "price": 80,
   "prepTime": 15,
-  "cookTime": 35,
+  "cookTime": 45,
   "servings": 12,
   "difficulty": "Kolay",
   "tags": [
@@ -273,22 +273,38 @@
    },
    {
     "name": "şeker",
-    "amount": "1 su bardağı"
+    "amount": "3 su bardağı"
    },
    {
     "name": "yoğurt",
     "amount": "1 su bardağı"
    },
    {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
     "name": "kabartma tozu",
     "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "3 su bardağı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "hindistan cevizi",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Yumurta ve şekeri köpürene kadar çırpın.",
-   "Yoğurt, irmik, un ve kabartma tozunu ekleyin.",
-   "Yağlanmış tepsiye dökün, 180 derecede 35 dakika pişirin.",
-   "Şeker, su ve limonla şerbet kaynatıp soğuyunca sıcak kekin üzerine dökün."
+   "Şerbet için 2 su bardağı şekeri 3 su bardağı suyla 10 dakika kaynatın, limon suyunu ekleyip 2 dakika daha kaynatın ve tamamen soğumaya bırakın.",
+   "Fırını 180 dereceye ısıtın; yumurta ve kalan 1 su bardağı şekeri köpürene kadar çırpın, yoğurt ve yağı ekleyin.",
+   "İrmik, un ve kabartma tozunu ekleyip karıştırın; yağlanmış 25x35 cm tepsiye döküp kızarana kadar 30-35 dakika pişirin.",
+   "Sıcak kekin üzerine soğuk şerbeti döküp şerbetini çekene kadar en az 1 saat bekletin; dilimleyip hindistan cevizi serperek servis edin."
   ],
   "tip": "Şerbeti sıcak kek ile ılık arasında buluşturun.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Corn_revani.jpg/500px-Corn_revani.jpg",
@@ -553,7 +569,7 @@
   "cal": 280,
   "price": 50,
   "prepTime": 20,
-  "cookTime": 35,
+  "cookTime": 40,
   "servings": 6,
   "difficulty": "Kolay",
   "tags": [
@@ -570,19 +586,23 @@
     "amount": "1 su bardağı"
    },
    {
-    "name": "ceviz",
+    "name": "ceviz içi",
     "amount": "0.5 su bardağı"
    },
    {
     "name": "tahin",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "karanfil",
+    "amount": "3 adet"
    }
   ],
   "steps": [
-   "Kabağı dilimleyip tencereye dizin.",
-   "Üzerine şekeri serip bir gece bekletin.",
-   "Kısık ateşte kapağı kapalı 30 dakika pişirin.",
-   "Ceviz ve tahinle servis edin."
+   "Balkabağını soyup çekirdeklerini ayıklayın ve 3 cm kalınlığında dilimleyin.",
+   "Dilimleri geniş bir tencereye dizip aralarına ve üzerine şekeri serpin; kabak suyunu salana kadar en az 6 saat ya da bir gece bekletin.",
+   "Karanfil ekleyip kapağı kapalı kısık ateşte, kabak yumuşayıp şerbet koyulaşana kadar 35-40 dakika pişirin; ara ara şerbeti üzerine gezdirin.",
+   "Oda ısısında soğutup üzerine tahin gezdirin ve iri dövülmüş cevizle servis edin."
   ],
   "tip": "Su eklemeyin; kabak kendi suyunu salar.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kabak_postre.jpg/500px-Kabak_postre.jpg",
@@ -645,8 +665,8 @@
   "cuisine": "Türk",
   "cal": 250,
   "price": 75,
-  "prepTime": 20,
-  "cookTime": 10,
+  "prepTime": 25,
+  "cookTime": 5,
   "servings": 6,
   "difficulty": "Kolay",
   "tags": [
@@ -666,19 +686,23 @@
     "amount": "1 su bardağı"
    },
    {
-    "name": "ceviz",
+    "name": "ceviz içi",
     "amount": "1 su bardağı"
    },
    {
     "name": "gül suyu",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "nar",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Süt, şeker ve gül suyunu ılıtın.",
-   "Tepsiye iki yaprağı ılık sütle ıslatarak yerleştirin.",
-   "Ceviz serip aynı işlemi tekrarlayın.",
-   "Kalan sütle ıslatıp soğutarak 4 saat dinlendirin."
+   "Süt ve şekeri şeker eriyene kadar ılıtıp ocaktan alın, gül suyunu ekleyin.",
+   "Tepsiye bir güllaç yaprağı koyup kepçeyle ılık sütü gezdirerek ıslatın; üstüne ikinci yaprağı koyup onu da ıslatın.",
+   "Yarısına gelince iri dövülmüş cevizi yayın ve kalan yaprakları aynı şekilde sütle ıslatarak dizin.",
+   "Kalan sütü üzerine döküp buzdolabında en az 4 saat dinlendirin; dilimleyip nar taneleriyle servis edin."
   ],
   "tip": "Sütü kaynatmayın; ılık olsun.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/G%C3%BClla%C3%A7_with_whipped_cream.jpg/500px-G%C3%BClla%C3%A7_with_whipped_cream.jpg",
@@ -693,7 +717,7 @@
   "cal": 360,
   "price": 70,
   "prepTime": 10,
-  "cookTime": 15,
+  "cookTime": 12,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -721,15 +745,23 @@
     "amount": "2 yemek kaşığı"
    },
    {
-    "name": "çikolata",
+    "name": "bitter çikolata",
     "amount": "50 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pandispanya",
+    "amount": "2 dilim"
    }
   ],
   "steps": [
-   "Süt, şeker, un, nişasta ve kakaoyu çırparak ocağa alın.",
-   "Koyulaşana kadar karıştırarak pişirin.",
-   "Çikolatayı ekleyip eritin.",
-   "Kaselere dökün ve soğutun."
+   "Tencerede süt, şeker, un, nişasta ve kakaoyu ocağı açmadan topaksız çırpın.",
+   "Orta ateşte sürekli karıştırarak koyulaşıp kaynayana kadar 8-10 dakika pişirin.",
+   "Ocaktan alıp doğranmış çikolata ve tereyağını ekleyin, eriyene kadar karıştırın.",
+   "Kaselerin dibine pandispanya parçaları koyup sıcak pudingi dökün; buzdolabında 2 saat soğutun."
   ],
   "tip": "Karıştırmayı bırakmayın; topaklanır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Supangle_%28cake_inside%29.jpg/500px-Supangle_%28cake_inside%29.jpg",
@@ -788,7 +820,7 @@
   "cal": 330,
   "price": 80,
   "prepTime": 15,
-  "cookTime": 20,
+  "cookTime": 15,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [
@@ -814,13 +846,17 @@
    {
     "name": "nişasta",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "antep fıstığı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Bademi çekip süt ve şekerle ısıtın.",
-   "Nişasta ve yumurta sarısını karıştırıp ılık sütle açın.",
-   "Karışımı ocakta koyulaşana kadar pişirin.",
-   "Kaselere paylaştırın ve soğutun."
+   "Bademi kaynar suda 5 dakika bekletip kabuklarını soyun ve robotta un gibi çekin.",
+   "Sütün yarım bardağını ayırıp kalanını şeker ve çekilmiş bademle orta ateşte ısıtın.",
+   "Ayırdığınız soğuk sütte nişasta ve yumurta sarısını çırpın, ılınmış sütten bir kepçe ekleyerek ılıştırıp tencereye dökün.",
+   "Sürekli karıştırarak koyulaşana kadar 8-10 dakika pişirin, kaselere paylaştırıp soğutun ve çekilmiş fıstıkla süsleyin."
   ],
   "tip": "Kaynama noktasına gelince ocaktan alın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ke%C5%9Fk%C3%BCl%C3%BC_fukara.jpg/500px-Ke%C5%9Fk%C3%BCl%C3%BC_fukara.jpg",
@@ -916,13 +952,17 @@
    {
     "name": "kabartma tozu",
     "amount": "1 paket"
+   },
+   {
+    "name": "vanilin",
+    "amount": "1 paket"
    }
   ],
   "steps": [
-   "Yumurta ve şekeri köpürene kadar çırpın.",
-   "Süt ve yağı ekleyin.",
-   "Un ve kabartma tozunu yavaşça katın.",
-   "Yağlı kalıpta 175 derecede 40 dakika pişirin."
+   "Fırını 175 dereceye ısıtın, kek kalıbını yağlayıp unlayın.",
+   "Oda ısısındaki yumurtalarla şekeri açık renk ve köpüklü olana kadar 5 dakika çırpın; süt ve yağı ekleyip karıştırın.",
+   "Un, kabartma tozu ve vanilini eleyerek ekleyin ve spatulayla topak kalmayana kadar karıştırın.",
+   "Kalıba döküp fırında kürdan temiz çıkana kadar 40 dakika pişirin; ilk 30 dakika fırın kapağını açmayın."
   ],
   "tip": "Pişmeden fırın kapağını açmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Almond_pound_cake%2C_angled_profile.jpg/500px-Almond_pound_cake%2C_angled_profile.jpg",
@@ -945,7 +985,7 @@
   ],
   "ingredients": [
    {
-    "name": "çikolata",
+    "name": "bitter çikolata",
     "amount": "150 gram"
    },
    {
@@ -965,15 +1005,19 @@
     "amount": "0.5 su bardağı"
    },
    {
-    "name": "ceviz",
+    "name": "kakao",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "ceviz içi",
     "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Çikolata ve tereyağını benmaride eritin.",
-   "Şeker ve yumurtaları ekleyin.",
-   "Un ve cevizi katın.",
-   "175 derecede 25 dakika pişirin."
+   "Fırını 175 dereceye ısıtın, 20x20 cm kalıbı yağlı kağıtla kaplayın.",
+   "Çikolata ve tereyağını benmaride eritip 5 dakika ılımaya bırakın.",
+   "Şekeri ve yumurtaları teker teker ekleyerek çırpın; un, kakao ve bir tutam tuzu eleyerek katın, ardından iri kırılmış cevizi ekleyin.",
+   "Kalıba yayıp 22-25 dakika pişirin; ortası hafif nemli kalmalı. Kalıpta soğutup dilimleyin."
   ],
   "tip": "İçi hafif nemli çıksın diye fazla pişirmeyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brownies_with_Chocolate_Chip.jpg/500px-Brownies_with_Chocolate_Chip.jpg",
@@ -988,7 +1032,7 @@
   "cal": 380,
   "price": 120,
   "prepTime": 30,
-  "cookTime": 15,
+  "cookTime": 45,
   "servings": 6,
   "difficulty": "Zor",
   "tags": [
@@ -1004,23 +1048,27 @@
     "amount": "2 su bardağı"
    },
    {
-    "name": "şeker",
+    "name": "su",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "2 su bardağı"
    },
    {
     "name": "tereyağı",
     "amount": "150 gram"
    },
    {
-    "name": "ceviz",
+    "name": "fındık içi",
     "amount": "1 su bardağı"
    }
   ],
   "steps": [
-   "Yufkaları yağlayarak tepsiye dizin ve ceviz serpin.",
-   "Dilimleyip fırında kızarana kadar pişirin.",
-   "Süt ve şekerle şerbet yapıp soğutun.",
-   "Pişen tatlının üzerine dökün."
+   "Şerbet için süt, su ve şekeri şeker eriyene kadar kaynatıp tamamen soğumaya bırakın.",
+   "Yufkaları eritilmiş tereyağıyla yağlayarak tepsiye 15 kat dizin, iri çekilmiş fındığı yayıp kalan yufkaları aynı şekilde dizin.",
+   "Baklava dilimi kesip kalan yağı üzerine gezdirin ve 180 derece fırında altın rengi olana kadar 40-45 dakika pişirin.",
+   "Fırından çıkan sıcak tatlının üzerine soğuk sütlü şerbeti döküp en az 2 saat dinlendirin."
   ],
   "tip": "Şerbeti ılık dökün.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/S%C3%BCtl%C3%BC_nuriye.jpg/500px-S%C3%BCtl%C3%BC_nuriye.jpg",
@@ -1061,6 +1109,10 @@
    {
     "name": "tereyağı",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tutam"
    }
   ],
   "steps": [
@@ -1163,13 +1215,21 @@
    {
     "name": "tereyağı",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "vanilin",
+    "amount": "1 paket"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Sütü şekerle ısıtın.",
-   "İrmiği yavaşça ekleyip sürekli karıştırarak koyulaşana kadar pişirin.",
-   "Tereyağını ekleyip karıştırın.",
-   "Islatılmış kalıba döküp soğutun, ters çevirerek servis edin."
+   "Sütü şekerle orta ateşte şeker eriyene kadar ısıtın.",
+   "İrmiği yağmur gibi serpiştirip sürekli karıştırarak koyulaşana kadar 10-12 dakika pişirin.",
+   "Ocaktan alıp tereyağı ve vanilini ekleyin, iyice karıştırın.",
+   "Suyla ıslatılmış kalıba döküp 2 saat buzdolabında soğutun; ters çevirip tarçınla servis edin."
   ],
   "tip": "Üzerine çikolata sosu veya hindistan cevizi yakışır."
  },
@@ -1422,7 +1482,7 @@
   "cal": 430,
   "price": 90,
   "prepTime": 10,
-  "cookTime": 30,
+  "cookTime": 32,
   "servings": 8,
   "difficulty": "Kolay",
   "tags": [
@@ -1448,13 +1508,17 @@
    {
     "name": "kaymak",
     "amount": "200 gram"
+   },
+   {
+    "name": "antep fıstığı",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Şeker ve suyu kaynatıp şerbet yapın.",
-   "Kadayıfı tepsiye koyup sıcak şerbeti dökün.",
-   "Kısık ateşte şerbeti çekene kadar pişirin.",
-   "Soğuyunca kaymakla servis edin."
+   "Şeker ve suyu 10 dakika kaynatın, limon suyunu ekleyip 2 dakika daha kaynatın.",
+   "Kadayıfı tepsiye ya da geniş tencereye yerleştirip sıcak şerbeti üzerine dökün.",
+   "Kapağı kapalı kısık ateşte, ara ara şerbeti üstüne gezdirerek şerbeti çekene kadar 20 dakika pişirin.",
+   "Soğuyunca dilimleyip üzerine kaymak ve çekilmiş fıstık koyarak servis edin."
   ],
   "tip": "Kaymak yoksa süzme yoğurtla da olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ekmek_kaday%C4%B1f%C4%B1.jpg/500px-Ekmek_kaday%C4%B1f%C4%B1.jpg",
@@ -1493,13 +1557,17 @@
    {
     "name": "limon",
     "amount": "0.5 adet"
+   },
+   {
+    "name": "kaymak",
+    "amount": "100 gram"
    }
   ],
   "steps": [
-   "Şeker ve suyu kaynatın.",
-   "Tatlıları şerbete ekleyin.",
-   "Kısık ateşte şerbeti çekene kadar 15 dakika pişirin.",
-   "Soğuyunca servis edin."
+   "Şeker ve suyu geniş bir tencerede kaynatın, limon suyunu ekleyin.",
+   "Tatlıları kaynayan şerbete yan yana dizin.",
+   "Kapağı kapalı kısık ateşte, tatlılar şişip şerbeti çekene kadar 15 dakika pişirin; yarısında çevirin.",
+   "Oda ısısına gelince kaymakla servis edin."
   ],
   "tip": "Kaymak ya da ceviz ile çok yakışır."
  },
@@ -1533,13 +1601,17 @@
    {
     "name": "tereyağı",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Loru tereyağında eritin.",
-   "İrmiği ekleyip karıştırarak pişirin.",
-   "Şekeri ekleyip koyulaşana kadar karıştırın.",
-   "Ilık servis edin."
+   "Lor peynirini çatalla ezip tereyağıyla birlikte kısık ateşte peynir eriyip suyunu salana kadar 5 dakika karıştırın.",
+   "İrmiği ekleyip sürekli karıştırarak hafif renk alana kadar 8-10 dakika pişirin.",
+   "Şekeri ekleyin; şeker eriyip karışım koyulaşana ve tavanın kenarlarından ayrılana kadar 5 dakika daha karıştırın.",
+   "Ilık olarak, üzerine dövülmüş ceviz serpip servis edin."
   ],
   "tip": "Tuzsuz lor kullanın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B6%C5%9Fmerim_from_Bal%C4%B1kesir.jpg/500px-H%C3%B6%C5%9Fmerim_from_Bal%C4%B1kesir.jpg",
@@ -1614,7 +1686,7 @@
   "cal": 360,
   "price": 70,
   "prepTime": 20,
-  "cookTime": 15,
+  "cookTime": 10,
   "servings": 6,
   "difficulty": "Kolay",
   "tags": [
@@ -1651,10 +1723,10 @@
    }
   ],
   "steps": [
-   "Süt, şeker, nişasta, un ve yumurtayla muhallebi pişirin.",
-   "Soğutup mikserle çırpın.",
-   "Kaselere bisküvi kırıntısı, muhallebi ve çilek koyun.",
-   "Buzdolabında soğutup servis edin."
+   "Süt, şeker, nişasta, un ve yumurtayı ocağı açmadan çırpın; orta ateşte sürekli karıştırarak koyulaşana kadar 10 dakika pişirin.",
+   "Muhallebinin üzerine streç film koyup tamamen soğutun, ardından mikserle 2-3 dakika pürüzsüz olana kadar çırpın.",
+   "Bisküviyi kırıntı haline getirin, çilekleri doğrayın; kaselere sırayla bisküvi, muhallebi ve çilek koyup bir kat daha tekrarlayın.",
+   "Buzdolabında en az 2 saat soğutup servis edin."
   ],
   "tip": "Çilek yerine muz da kullanabilirsiniz."
  },
@@ -1666,7 +1738,7 @@
   "cal": 260,
   "price": 35,
   "prepTime": 5,
-  "cookTime": 15,
+  "cookTime": 12,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -1692,15 +1764,19 @@
     "amount": "3 yemek kaşığı"
    },
    {
-    "name": "çikolata",
+    "name": "bitter çikolata",
     "amount": "50 gram"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Süt, kakao, şeker ve nişastayı karıştırın.",
-   "Sürekli karıştırarak koyulaşana kadar pişirin.",
-   "Çikolatayı ekleyip eritin.",
-   "Kaselere paylaştırıp soğutun."
+   "Tencerede süt, kakao, şeker ve nişastayı ocağı açmadan topaksız çırpın.",
+   "Orta ateşte sürekli karıştırarak koyulaşıp kaynayana kadar 8-10 dakika pişirin.",
+   "Ocaktan alıp doğranmış çikolata ve tereyağını ekleyip parlak bir kıvam alana kadar karıştırın.",
+   "Kaselere paylaştırıp üzerine streç film değdirerek buzdolabında 2 saat soğutun."
   ],
   "tip": "Üzerine streç film koyarsanız kaymak bağlamaz.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Small_chocolate_pudding.jpg/500px-Small_chocolate_pudding.jpg",
@@ -1715,7 +1791,7 @@
   "cal": 180,
   "price": 30,
   "prepTime": 20,
-  "cookTime": 20,
+  "cookTime": 18,
   "servings": 20,
   "difficulty": "Kolay",
   "tags": [
@@ -1740,10 +1816,10 @@
    }
   ],
   "steps": [
-   "Oda ısısındaki tereyağı ile pudra şekerini çırpın.",
-   "Un ve nişastayı ekleyip yoğurun.",
-   "Ceviz büyüklüğünde parçalar alıp şekil verin.",
-   "170 derece fırında rengi dönmeden pişirin."
+   "Fırını 170 dereceye ısıtın; oda ısısındaki tereyağını pudra şekeriyle krema kıvamına gelene kadar çırpın.",
+   "Un ve nişastayı eleyerek azar azar ekleyin ve ele yapışmayan yumuşak bir hamur olana kadar yoğurun.",
+   "Ceviz büyüklüğünde parçalar alıp yuvarlayın, yağlı kağıt serili tepsiye dizip parmakla hafifçe bastırın.",
+   "Rengi dönmeden, altı hafif kızarana kadar 15-18 dakika pişirin; tepside soğuttuktan sonra kaldırın."
   ],
   "tip": "Kurabiyeler fırından yumuşak çıkar, soğuyunca sertleşir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Un_kurabiyesi.jpg/500px-Un_kurabiyesi.jpg",
@@ -1792,6 +1868,10 @@
    {
     "name": "şeker",
     "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "pudra şekeri",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
@@ -1851,10 +1931,10 @@
    }
   ],
   "steps": [
-   "Yumurta ve şekeri köpürene kadar çırpın.",
-   "Yağ ve rendelenmiş havucu ekleyin.",
-   "Un, tarçın, kabartma tozu ve cevizi ekleyip karıştırın.",
-   "170 derece fırında 40 dakika pişirin."
+   "Fırını 170 dereceye ısıtın; havuçları ince rendeleyin.",
+   "Yumurta ve şekeri köpürene kadar 5 dakika çırpın, yağ ve havucu ekleyin.",
+   "Un, tarçın ve kabartma tozunu eleyerek ekleyip karıştırın, iri kırılmış cevizi katın.",
+   "Yağlanmış kalıba döküp fırında kürdan temiz çıkana kadar 40 dakika pişirin."
   ],
   "tip": "Kürdan temiz çıkıyorsa kek pişmiştir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Carrot_cake_5.jpg/500px-Carrot_cake_5.jpg",
@@ -1902,10 +1982,10 @@
    }
   ],
   "steps": [
-   "Yumurta ve şekeri çırpın.",
-   "Yağ, portakal suyu ve rendelenmiş kabuğunu ekleyin.",
-   "Un ve kabartma tozunu ekleyip karıştırın.",
-   "170 derece fırında 40 dakika pişirin."
+   "Fırını 170 dereceye ısıtın; portakalın kabuğunu rendeleyip suyunu sıkın (yaklaşık yarım su bardağı).",
+   "Yumurta ve şekeri köpürene kadar 5 dakika çırpın; yağ, portakal suyu ve rendelenmiş kabuğu ekleyin.",
+   "Un ve kabartma tozunu eleyerek ekleyip topak kalmayana kadar karıştırın.",
+   "Yağlanmış kalıba döküp fırında kürdan temiz çıkana kadar 40 dakika pişirin."
   ],
   "tip": "Portakalın sadece turuncu kabuğunu rendeleyin, beyaz kısmı acıdır."
  },
@@ -1948,10 +2028,10 @@
    }
   ],
   "steps": [
-   "Kayısıları bir gece suda bekletin.",
-   "Şeker ve suyla kayısıları 20 dakika pişirin.",
-   "Soğuyunca ortalarına ceviz ve kaymak koyun.",
-   "Şerbetiyle soğuk servis edin."
+   "Kuru kayısıları yıkayıp bir gece ılık suda bekletin.",
+   "Bekleme suyundan 2 su bardağı ölçüp şekerle kaynatın, kayısıları ekleyip kısık ateşte 20 dakika pişirin.",
+   "Kayısıları şerbetinde soğutun, ardından yan taraflarından açıp içlerine kaymak doldurun.",
+   "Ceviz içiyle süsleyip şerbetini üzerine gezdirerek soğuk servis edin."
   ],
   "tip": "Kaymak yerine süzme yoğurt da kullanabilirsiniz."
  },

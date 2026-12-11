@@ -6,7 +6,7 @@
   "cuisine": "Türk",
   "cal": 290,
   "price": 45,
-  "prepTime": 5,
+  "prepTime": 25,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Orta",
@@ -32,10 +32,10 @@
    }
   ],
   "steps": [
-   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın.",
-   "Tereyağında 2-3 dakika kavurun.",
-   "Sıcak suyu ekleyip kaynayınca kısık ateşe alın.",
-   "Su çekilince 10 dakika demlendirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletin, sonra berrak su akana kadar yıkayıp iyice süzün.",
+   "Tencerede tereyağını eritip pirinci orta ateşte taneler şeffaflaşana kadar 3-4 dakika kavurun.",
+   "Kaynar suyu ve tuzu ekleyin; kaynayınca kapağı kapatıp en kısık ateşte suyunu çekene kadar 12-15 dakika pişirin.",
+   "Ocaktan alıp kapakla tencere arasına kağıt havlu koyun, 10 dakika demlendirip yavaşça karıştırarak servis edin."
   ],
   "tip": "Pilavı pişerken karıştırmayın; taneler dağılmasın."
  },
@@ -46,7 +46,7 @@
   "cuisine": "Türk",
   "cal": 250,
   "price": 35,
-  "prepTime": 5,
+  "prepTime": 10,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Kolay",
@@ -56,7 +56,7 @@
   ],
   "ingredients": [
    {
-    "name": "bulgur",
+    "name": "pilavlık bulgur",
     "amount": "1.5 su bardağı"
    },
    {
@@ -64,8 +64,16 @@
     "amount": "1 adet"
    },
    {
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
     "name": "domates",
     "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
    },
    {
     "name": "zeytinyağı",
@@ -73,9 +81,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Rendelenmiş domatesi ve bulguru ekleyin.",
-   "Sıcak suyla pişirip demlendirin."
+   "Soğanı ve biberi ince doğrayın, domatesi rendeleyin; bulguru yıkayıp süzün.",
+   "Zeytinyağında soğanı pembeleştirin, biberi ekleyip 2 dakika, salça ve domatesi ekleyip 3 dakika kavurun.",
+   "Bulguru ekleyip 2 dakika çevirin; 2,5 su bardağı sıcak su, tuz ve karabiberi ekleyin.",
+   "Kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirin, ocaktan alıp 10 dakika demlendirin."
   ],
   "tip": "1 ölçü bulgura 2 ölçü su koyun.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bulgur_pilav%C4%B1_from_Turkey.jpg/500px-Bulgur_pilav%C4%B1_from_Turkey.jpg",
@@ -89,7 +98,7 @@
   "cuisine": "Türk",
   "cal": 300,
   "price": 45,
-  "prepTime": 5,
+  "prepTime": 25,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Kolay",
@@ -102,7 +111,7 @@
     "amount": "1 su bardağı"
    },
    {
-    "name": "şehriye",
+    "name": "tel şehriye",
     "amount": "0.5 su bardağı"
    },
    {
@@ -111,9 +120,10 @@
    }
   ],
   "steps": [
-   "Şehriyeyi tereyağında kızarana kadar kavurun.",
-   "Pirinç ve sıcak suyu ekleyin.",
-   "Kısık ateşte pişirip demlendirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın ve süzün.",
+   "Tereyağını eritip şehriyeyi sürekli karıştırarak kızıl renk alana kadar kavurun.",
+   "Pirinci ekleyip 2 dakika daha kavurun; 2 su bardağı kaynar su ve tuzu ekleyin.",
+   "Kaynayınca kısık ateşte suyunu çekene kadar 12-15 dakika pişirin, 10 dakika demlendirin."
   ],
   "tip": "Şehriyeyi koyu kızartmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%C5%9Eehriyeli_pilav.jpg/500px-%C5%9Eehriyeli_pilav.jpg",
@@ -127,8 +137,8 @@
   "cuisine": "Türk",
   "cal": 330,
   "price": 55,
-  "prepTime": 10,
-  "cookTime": 25,
+  "prepTime": 25,
+  "cookTime": 20,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -140,18 +150,23 @@
     "amount": "1.5 su bardağı"
    },
    {
-    "name": "nohut",
+    "name": "haşlanmış nohut",
     "amount": "1 su bardağı"
    },
    {
     "name": "tereyağı",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tavuk suyu",
+    "amount": "2.5 su bardağı"
    }
   ],
   "steps": [
-   "Pirinci tereyağında kavurun.",
-   "Haşlanmış nohudu ekleyin.",
-   "Sıcak su ile pişirip demlendirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın ve süzün.",
+   "Tereyağını eritip pirinci şeffaflaşana kadar 3-4 dakika kavurun.",
+   "Haşlanmış nohudu ekleyip 1 dakika çevirin; kaynar tavuk suyunu ve tuzu ekleyin.",
+   "Kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirin ve 10 dakika demlendirin."
   ],
   "tip": "Nohudu önceden haşlayın."
  },
@@ -162,7 +177,7 @@
   "cuisine": "Türk",
   "cal": 290,
   "price": 40,
-  "prepTime": 5,
+  "prepTime": 25,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Kolay",
@@ -185,12 +200,17 @@
    {
     "name": "tereyağı",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Pirinci tereyağında kavurun.",
-   "Salça ve domatesi ekleyin.",
-   "Sıcak su ekleyip pişirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın ve süzün; domatesleri rendeleyin.",
+   "Yağları tencerede ısıtıp salçayı 1 dakika, domatesi ekleyip suyunu biraz çekene kadar 3 dakika pişirin.",
+   "Pirinci ekleyip 2 dakika çevirin; 2,5 su bardağı kaynar su, tuz ve karabiberi ekleyin.",
+   "Kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirip 10 dakika demlendirin."
   ],
   "tip": "Salçayı kavurarak ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Domatesli_pilav.jpg/500px-Domatesli_pilav.jpg",
@@ -204,7 +224,7 @@
   "cuisine": "Türk",
   "cal": 380,
   "price": 90,
-  "prepTime": 15,
+  "prepTime": 30,
   "cookTime": 30,
   "servings": 6,
   "difficulty": "Zor",
@@ -217,7 +237,7 @@
     "amount": "2 su bardağı"
    },
    {
-    "name": "ciğer",
+    "name": "kuzu ciğeri",
     "amount": "150 gram"
    },
    {
@@ -229,19 +249,31 @@
     "amount": "2 yemek kaşığı"
    },
    {
-    "name": "çam fıstığı",
+    "name": "dolmalık fıstık",
     "amount": "2 yemek kaşığı"
    },
    {
     "name": "tereyağı",
     "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "yenibahar",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "0.5 çay kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Fıstıkları ve soğanı kavurun.",
-   "Pirinç ve baharatı ekleyin.",
-   "Kuş üzümü ve ciğer ekleyip sıcak suyla pişirin.",
-   "Demlendirip servis edin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın; kuş üzümünü ılık suda ıslatın, ciğeri küçük küp doğrayın.",
+   "Tereyağında fıstıkları pembeleştirin, ince doğranmış soğanı ekleyip yumuşayana kadar kavurun; ciğeri ekleyip rengi dönene kadar 2 dakika çevirin.",
+   "Pirinci ekleyip 3 dakika kavurun; kuş üzümü, yenibahar, tarçın, tuz, karabiber ve 3 su bardağı kaynar suyu ekleyin.",
+   "Kısık ateşte suyunu çekene kadar 15 dakika pişirin, kıyılmış dereotunu serpip 15 dakika demlendirin."
   ],
   "tip": "Baharatları az az ekleyin."
  },
@@ -252,7 +284,7 @@
   "cuisine": "Türk",
   "cal": 300,
   "price": 50,
-  "prepTime": 5,
+  "prepTime": 25,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Kolay",
@@ -266,18 +298,26 @@
    },
    {
     "name": "kabak",
-    "amount": "1 adet"
+    "amount": "2 adet"
+   },
+   {
+    "name": "yeşil soğan",
+    "amount": "3 dal"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
    },
    {
     "name": "tereyağı",
-    "amount": "1 yemek kaşığı"
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Kabağı rendeleyip suyunu sıkın.",
-   "Tereyağında pirinçle birlikte 3 dakika kavurun.",
-   "Sıcak su ekleyip kısık ateşte pişirin.",
-   "10 dakika demlendirip servis edin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın; kabakları rendeleyip tuzlayın, 10 dakika sonra suyunu sıkın.",
+   "Tereyağında doğranmış yeşil soğanı 1 dakika, kabağı ekleyip 3 dakika soteleyin.",
+   "Pirinci ekleyip 2 dakika kavurun; 2,5 su bardağı kaynar su ve tuzu ekleyin.",
+   "Kısık ateşte suyunu çekene kadar 15 dakika pişirin, dereotunu serpip 10 dakika demlendirin."
   ],
   "tip": "Kabağın suyunu iyice sıkın."
  },
@@ -347,15 +387,15 @@
     "amount": "200 gram"
    },
    {
-    "name": "yumurta",
-    "amount": "2 adet"
+    "name": "yumurta sarısı",
+    "amount": "3 adet"
    },
    {
     "name": "parmesan",
     "amount": "50 gram"
    },
    {
-    "name": "pastırma",
+    "name": "dana pastırma",
     "amount": "100 gram"
    },
    {
@@ -364,10 +404,10 @@
    }
   ],
   "steps": [
-   "Spagettiyi haşlayın.",
-   "Pastırmaları kızartın.",
-   "Yumurta ve parmesanı çırpın.",
-   "Ocak dışında makarnayı karışımla birleştirin."
+   "Spagettiyi bol tuzlu kaynar suda paketteki süreden 1 dakika kısa haşlayın; bir su bardağı haşlama suyunu ayırın.",
+   "Pastırmayı şerit doğrayıp yağsız tavada çıtırlaşana kadar kavurun ve ocağı kapatın.",
+   "Yumurta sarılarını rendelenmiş parmesan ve bol karabiberle çırpın.",
+   "Makarnayı tavaya alın, ocak kapalıyken yumurta karışımını ve azar azar haşlama suyunu ekleyerek kremamsı olana kadar hızlıca karıştırın."
   ],
   "tip": "Ocaktan alıp karıştırın; yumurta kesilmesin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Rigattoni_amb_guanciale_a_la_carbonara.jpg/500px-Rigattoni_amb_guanciale_a_la_carbonara.jpg",
@@ -413,10 +453,10 @@
    }
   ],
   "steps": [
-   "Spagettiyi haşlayın.",
-   "Sarımsağı zeytinyağında altın rengi olana kadar çevirin.",
-   "Pul biber ve makarna suyunu ekleyin.",
-   "Makarnayı ekleyip karıştırın."
+   "Spagettiyi bol tuzlu suda haşlayın; yarım su bardağı haşlama suyunu ayırın.",
+   "Sarımsakları ince dilimleyip soğuk zeytinyağına koyun ve kısık ateşte altın rengi olana kadar yavaşça ısıtın.",
+   "Pul biberi ekleyip 30 saniye çevirin, ayırdığınız haşlama suyunu dökün.",
+   "Süzülmüş spagettiyi ekleyip sos makarnaya tutunana kadar 1 dakika karıştırın; kıyılmış maydanozla servis edin."
   ],
   "tip": "Sarımsağı yakmayın; acılaşır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Aglio_e_olio_and_Chicken_Food_in_Malang.jpg/500px-Aglio_e_olio_and_Chicken_Food_in_Malang.jpg",
@@ -430,7 +470,7 @@
   "cuisine": "İtalyan",
   "cal": 430,
   "price": 65,
-  "prepTime": 5,
+  "prepTime": 10,
   "cookTime": 20,
   "servings": 2,
   "difficulty": "Kolay",
@@ -450,7 +490,7 @@
    },
    {
     "name": "sarımsak",
-    "amount": "2 diş"
+    "amount": "3 diş"
    },
    {
     "name": "pul biber",
@@ -458,14 +498,18 @@
    },
    {
     "name": "zeytinyağı",
-    "amount": "2 yemek kaşığı"
+    "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "fesleğen",
+    "amount": "4 yaprak"
    }
   ],
   "steps": [
-   "Penne'yi haşlayın.",
-   "Sarımsak ve pul biberi yağda çevirin.",
-   "Domates ekleyip 15 dakika pişirin.",
-   "Makarnayı ekleyin."
+   "Domateslerin kabuklarını soyup rendeleyin.",
+   "Zeytinyağında ince doğranmış sarımsak ve pul biberi kısık ateşte 1 dakika çevirin.",
+   "Domatesi ve tuzu ekleyip sos koyulaşana kadar 15 dakika pişirin; bu sırada penneyi tuzlu suda haşlayın.",
+   "Süzülmüş penneyi sosa ekleyip 1 dakika karıştırın, fesleğen yapraklarıyla servis edin."
   ],
   "tip": "Acı oranını kendinize göre ayarlayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Vegan_gnocchi_arrabbiata.jpg/500px-Vegan_gnocchi_arrabbiata.jpg",
@@ -509,10 +553,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Tereyağında sarımsağı çevirip krema ekleyin.",
-   "Parmesanı eritin.",
-   "Makarnayı sosla karıştırın."
+   "Fettuccineyi bol tuzlu suda haşlayın; yarım su bardağı haşlama suyunu ayırın.",
+   "Tereyağını eritip ezilmiş sarımsağı 30 saniye çevirin, kremayı ekleyip kısık ateşte 3 dakika kaynatın.",
+   "Rendelenmiş parmesanı azar azar ekleyip eriyene kadar karıştırın; tuz ve karabiber ekleyin.",
+   "Makarnayı sosa ekleyin, gerekirse haşlama suyuyla kıvamını açarak 1 dakika karıştırıp hemen servis edin."
   ],
   "tip": "Sosu kaynatmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Chicken_fettuccine_alfredo.JPG/500px-Chicken_fettuccine_alfredo.JPG",
@@ -526,7 +570,7 @@
   "cuisine": "İtalyan",
   "cal": 560,
   "price": 140,
-  "prepTime": 30,
+  "prepTime": 40,
   "cookTime": 40,
   "servings": 6,
   "difficulty": "Zor",
@@ -541,12 +585,24 @@
     "amount": "300 gram"
    },
    {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
     "name": "domates",
     "amount": "4 adet"
    },
    {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "süt",
-    "amount": "2 su bardağı"
+    "amount": "3 su bardağı"
    },
    {
     "name": "un",
@@ -558,14 +614,14 @@
    },
    {
     "name": "kaşar",
-    "amount": "100 gram"
+    "amount": "150 gram"
    }
   ],
   "steps": [
-   "Kıymalı domates sosu hazırlayın.",
-   "Beşamel sosu yapın.",
-   "Yaprak, kıymalı sos, beşamel ve kaşarı katlayın.",
-   "180 derece fırında 40 dakika pişirin."
+   "Soğan ve sarımsağı kavurup kıymayı ekleyin; suyunu çekince salça ve rendelenmiş domatesi ekleyip 20 dakika koyulaşana kadar pişirin.",
+   "Tereyağında unu 2 dakika kavurun, soğuk sütü çırparak ekleyip koyulaşana kadar pişirin; tuz ve karabiberle beşamel sosu hazırlayın.",
+   "Fırın kabının tabanına biraz beşamel yayın; yaprak, kıymalı sos, beşamel ve kaşar olacak şekilde üç kat dizin, en üstü beşamel ve kaşar olsun.",
+   "180 derece fırında 40 dakika pişirin, kesmeden önce 15 dakika dinlendirin."
   ],
   "tip": "Servisten önce 10 dakika dinlendirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9B%D0%B0%D0%B7%D0%B0%D1%9A%D0%B0.jpg/500px-%D0%9B%D0%B0%D0%B7%D0%B0%D1%9A%D0%B0.jpg",
@@ -639,7 +695,7 @@
   "cal": 450,
   "price": 90,
   "prepTime": 10,
-  "cookTime": 30,
+  "cookTime": 35,
   "servings": 5,
   "difficulty": "Kolay",
   "tags": [
@@ -652,7 +708,7 @@
    },
    {
     "name": "süt",
-    "amount": "1.5 su bardağı"
+    "amount": "2 su bardağı"
    },
    {
     "name": "yumurta",
@@ -660,7 +716,7 @@
    },
    {
     "name": "kaşar",
-    "amount": "100 gram"
+    "amount": "120 gram"
    },
    {
     "name": "un",
@@ -672,10 +728,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Tereyağı, un ve sütle beşamel yapın.",
-   "Makarna, sos ve yumurtayı karıştırıp tepsiye alın.",
-   "Kaşar serpip 200 derece fırında 25 dakika pişirin."
+   "Makarnayı tuzlu suda paketteki süreden 2 dakika kısa haşlayıp süzün.",
+   "Tereyağında unu 1 dakika kavurun, sütü çırparak ekleyip koyulaşana kadar pişirin; ocaktan alıp ılıtın.",
+   "Sosa yumurtaları, kaşarın yarısını, tuz ve karabiberi ekleyip makarnayla karıştırın ve yağlanmış tepsiye yayın.",
+   "Kalan kaşarı serpip 200 derece fırında üzeri kızarana kadar 25 dakika pişirin."
   ],
   "tip": "Beşamel akışkan olmalı; fırında kuruyacaktır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/A_Baked_Pasta_with_Double_Cheese_and_Ham.jpg/500px-A_Baked_Pasta_with_Double_Cheese_and_Ham.jpg",
@@ -710,15 +766,19 @@
     "amount": "1 yemek kaşığı"
    },
    {
+    "name": "sıvı yağ",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "kaşar",
     "amount": "40 gram"
    }
   ],
   "steps": [
-   "Makarnayı haşlayıp süzün.",
-   "Salçayı tereyağında kavurun.",
-   "Makarnayı ekleyip karıştırın.",
-   "Kaşar serpin."
+   "Makarnayı bol tuzlu suda haşlayın; yarım su bardağı haşlama suyunu ayırıp süzün.",
+   "Tavada yağları ısıtıp salçayı kokusu çıkana kadar 1-2 dakika kavurun.",
+   "Ayırdığınız haşlama suyunu ekleyip karıştırın, makarnayı ilave edip sos tutunana kadar 1 dakika çevirin.",
+   "Tabağa alıp üzerine rendelenmiş kaşar serperek servis edin."
   ],
   "tip": "Makarna suyunu bir kaşık sosa ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sal%C3%A7al%C4%B1_makarna.JPG/500px-Sal%C3%A7al%C4%B1_makarna.JPG",
@@ -750,7 +810,7 @@
    },
    {
     "name": "süt",
-    "amount": "1 su bardağı"
+    "amount": "2 su bardağı"
    },
    {
     "name": "tereyağı",
@@ -758,13 +818,14 @@
    },
    {
     "name": "un",
-    "amount": "1 yemek kaşığı"
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Tereyağı, un ve süt ile sos yapın.",
-   "Peyniri eritip makarnaya karıştırın."
+   "Dirsek makarnayı tuzlu suda paketteki süre kadar haşlayıp süzün.",
+   "Tereyağını eritip unu 1 dakika kavurun, sütü çırparak ekleyin ve koyulaşana kadar 4-5 dakika pişirin.",
+   "Ocağı kısıp rendelenmiş kaşarı azar azar ekleyerek eritin; tuz ve karabiberle tatlandırın.",
+   "Makarnayı sosa ekleyip karıştırın ve sıcak servis edin."
   ],
   "tip": "Peyniri iri rendeleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mac%26cheese.jpg/500px-Mac%26cheese.jpg",
@@ -795,18 +856,19 @@
     "amount": "2 yemek kaşığı"
    },
    {
-    "name": "ceviz",
+    "name": "ceviz içi",
     "amount": "0.25 su bardağı"
    },
    {
-    "name": "peynir",
+    "name": "beyaz peynir",
     "amount": "100 gram"
    }
   ],
   "steps": [
-   "Erişteyi haşlayın.",
-   "Tereyağında çevirin.",
-   "Ceviz ve peynirle servis edin."
+   "Erişteyi kaynayan tuzlu suda yumuşayana kadar 8-10 dakika haşlayıp süzün.",
+   "Tavada tereyağını eritip iri kırılmış cevizi 1 dakika kavurun.",
+   "Erişteyi ekleyip tereyağına bulanana kadar 2 dakika çevirin.",
+   "Tabağa alıp üzerine ufalanmış beyaz peyniri serperek sıcak servis edin."
   ],
   "tip": "Haşlama süresini paket üzerinden takip edin."
  },
@@ -817,8 +879,8 @@
   "cuisine": "Orta Doğu",
   "cal": 280,
   "price": 40,
-  "prepTime": 5,
-  "cookTime": 10,
+  "prepTime": 2,
+  "cookTime": 8,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -835,6 +897,10 @@
     "amount": "1 yemek kaşığı"
    },
    {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "su",
     "amount": "1 su bardağı"
    },
@@ -844,9 +910,10 @@
    }
   ],
   "steps": [
-   "Suyu kaynatıp tuz ve zeytinyağı ekleyin.",
-   "Kuskusu ekleyip kapağı kapatın.",
-   "5 dakika bekleyip çatalla ayırın."
+   "Suyu tuz ve zeytinyağıyla kaynatın.",
+   "Ocağı kapatıp kuskusu ekleyin, karıştırıp kapağı kapatın.",
+   "Kuskus suyu çekene kadar 5 dakika bekletin.",
+   "Tereyağını ekleyip çatalla tanelerini ayırarak kabartın ve servis edin."
   ],
   "tip": "Kaynar suyu eşit oranda kullanın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Un_plat_de_couscous.jpg/500px-Un_plat_de_couscous.jpg",
@@ -860,8 +927,8 @@
   "cuisine": "Uzak Doğu",
   "cal": 520,
   "price": 150,
-  "prepTime": 20,
-  "cookTime": 15,
+  "prepTime": 25,
+  "cookTime": 10,
   "servings": 2,
   "difficulty": "Orta",
   "tags": [
@@ -881,7 +948,7 @@
     "amount": "2 adet"
    },
    {
-    "name": "fıstık",
+    "name": "yer fıstığı",
     "amount": "3 yemek kaşığı"
    },
    {
@@ -889,15 +956,31 @@
     "amount": "2 yemek kaşığı"
    },
    {
+    "name": "esmer şeker",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
     "name": "yeşil soğan",
     "amount": "3 dal"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Erişteyi ılık suda yumuşatın.",
-   "Karidesi yüksek ateşte pişirin, yumurtayı ekleyip karıştırın.",
-   "Erişte ve soya sosunu ekleyin.",
-   "Fıstık ve yeşil soğanla servis edin."
+   "Erişteyi ılık suda 20 dakika yumuşatıp süzün; soya sosu, şeker ve yarım limonun suyunu karıştırarak sos hazırlayın.",
+   "Wok ya da geniş tavada yağı kızdırıp ezilmiş sarımsağı 30 saniye, ayıklanmış karidesleri pembeleşene kadar 2 dakika soteleyin.",
+   "Karidesleri kenara itip yumurtaları kırın ve karıştırarak pişirin; erişteyi ve sosu ekleyip yüksek ateşte 2-3 dakika çevirin.",
+   "Doğranmış yeşil soğanı ekleyin; iri kırılmış fıstık ve kalan limonla servis edin."
   ],
   "tip": "Erişteyi fazla haşlamayın; tavada pişmeye devam eder.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pad_Thai_Noodles_-_Little_Thai%2C_Brighton_2024-03-21.jpg/500px-Pad_Thai_Noodles_-_Little_Thai%2C_Brighton_2024-03-21.jpg",
@@ -1012,7 +1095,7 @@
   "cal": 480,
   "price": 80,
   "prepTime": 10,
-  "cookTime": 20,
+  "cookTime": 25,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [],
@@ -1043,10 +1126,10 @@
    }
   ],
   "steps": [
-   "Makarnayı tuzlu suda haşlayıp süzün.",
-   "Kıymayı soğanla kavurun, salça ve rendelenmiş domatesi ekleyin.",
-   "Sosu 10 dakika pişirin.",
-   "Makarnayla karıştırıp servis edin."
+   "Makarnayı bol tuzlu suda paketteki süre kadar haşlayıp süzün.",
+   "Yağda doğranmış soğanı pembeleştirin, kıymayı ekleyip suyunu çekene kadar kavurun.",
+   "Salça ve rendelenmiş domatesi, tuz ve karabiberi ekleyip kısık ateşte sos koyulaşana kadar 10 dakika pişirin.",
+   "Makarnayı sosa ekleyip karıştırın ve sıcak servis edin."
   ],
   "tip": "Üzerine rendelenmiş kaşar serpebilirsiniz."
  },
@@ -1087,10 +1170,10 @@
    }
   ],
   "steps": [
-   "Makarnayı tuzlu suda haşlayıp süzün.",
-   "Yoğurdu ezilmiş sarımsakla çırpın.",
-   "Makarnayı tabağa alıp üzerine yoğurdu dökün.",
-   "Tereyağında pul biberi kızdırıp üzerine gezdirin."
+   "Makarnayı bol tuzlu suda haşlayıp süzün.",
+   "Oda sıcaklığındaki yoğurdu ezilmiş sarımsak ve tuzla çırpın.",
+   "Sıcak makarnayı servis tabağına alıp üzerine yoğurdu dökün.",
+   "Tereyağını eritip pul biberi ekleyin, köpürünce hemen makarnanın üzerine gezdirin."
   ],
   "tip": "Mantı tadı isteyenler için üzerine biraz nane serpin."
  },
@@ -1127,10 +1210,10 @@
    }
   ],
   "steps": [
-   "Arpa şehriyeyi yağda kızarana kadar kavurun.",
-   "Rendelenmiş domatesi ekleyin.",
-   "Üç su bardağı sıcak su ekleyip suyunu çekene kadar pişirin.",
-   "Ocaktan alıp 10 dakika demlendirin."
+   "Arpa şehriyeyi yağlarla birlikte sürekli karıştırarak kızıl renk alana kadar 4-5 dakika kavurun.",
+   "Rendelenmiş domatesi ekleyip 2 dakika çevirin.",
+   "Üç su bardağı kaynar su, tuz ve karabiberi ekleyip kısık ateşte suyunu çekene kadar 12-15 dakika pişirin.",
+   "Ocaktan alıp 10 dakika demlendirin, karıştırıp servis edin."
   ],
   "tip": "Tavuk suyuyla pişirirseniz daha lezzetli olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%C5%9Eehriyeli_pilav.jpg/500px-%C5%9Eehriyeli_pilav.jpg",
@@ -1252,8 +1335,8 @@
   "cuisine": "Türk",
   "cal": 390,
   "price": 50,
-  "prepTime": 10,
-  "cookTime": 25,
+  "prepTime": 25,
+  "cookTime": 20,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -1279,10 +1362,10 @@
    }
   ],
   "steps": [
-   "Pirinci yıkayıp süzün.",
-   "Tereyağında pirinci kavurun, bezelyeyi ekleyin.",
-   "Sıcak suyu ve tuzu ekleyin.",
-   "Kısık ateşte suyunu çekene kadar pişirip demlendirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın ve süzün.",
+   "Tereyağında pirinci şeffaflaşana kadar 3 dakika kavurun, bezelyeyi ekleyip 1 dakika çevirin.",
+   "Kaynar suyu ve tuzu ekleyin.",
+   "Kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirip 10 dakika demlendirin."
   ],
   "tip": "Pirinci ılık tuzlu suda yarım saat bekletirseniz tane tane olur."
  },
@@ -1293,7 +1376,7 @@
   "cuisine": "Türk",
   "cal": 400,
   "price": 60,
-  "prepTime": 10,
+  "prepTime": 25,
   "cookTime": 25,
   "servings": 4,
   "difficulty": "Kolay",
@@ -1324,10 +1407,10 @@
    }
   ],
   "steps": [
-   "Soğanı tereyağında kavurun, dilimlenmiş mantarı ekleyip suyunu çekene kadar pişirin.",
-   "Yıkanmış pirinci ekleyip kavurun.",
-   "Sıcak suyu ekleyin.",
-   "Su çekilince demlendirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip yıkayın; mantarları dilimleyin.",
+   "Tereyağında doğranmış soğanı kavurun, mantarı ekleyip suyunu salıp çekene kadar pişirin.",
+   "Pirinci ekleyip 2 dakika kavurun; kaynar su, tuz ve karabiberi ekleyin.",
+   "Kısık ateşte suyunu çekene kadar 15 dakika pişirin ve 10 dakika demlendirin."
   ],
   "tip": "Pilavı ocaktan alınca kapağın altına kağıt havlu koyarak demlendirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mushroom_pilaf_%282058676726%29.jpg/500px-Mushroom_pilaf_%282058676726%29.jpg",
@@ -1375,10 +1458,10 @@
    }
   ],
   "steps": [
-   "Firiği yıkayıp süzün.",
-   "Soğanı tereyağında kavurup salça ve domatesi ekleyin.",
-   "Firiği ekleyip kavurun, sıcak suyu koyun.",
-   "Kısık ateşte pişirip 15 dakika demlendirin."
+   "Firiği bol suda yıkayıp süzün; soğanı ince doğrayın, domatesi rendeleyin.",
+   "Tereyağında soğanı pembeleştirin, salça ve domatesi ekleyip 3 dakika kavurun.",
+   "Firiği ekleyip 2 dakika kavurun; kaynar su, tuz ve karabiberi ekleyin.",
+   "Kısık ateşte suyunu çekene kadar 25 dakika pişirin, ocaktan alıp 15 dakika demlendirin."
   ],
   "tip": "Firiğin isli tadı etli yemeklerle çok yakışır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Freekeh_with_roasted_vegetables.jpg/500px-Freekeh_with_roasted_vegetables.jpg",
@@ -1426,10 +1509,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayıp süzün.",
-   "Mantarları tereyağında sarımsakla soteleyin.",
-   "Kremayı ekleyip birkaç dakika kaynatın.",
-   "Makarnayı sosla karıştırıp peynirle servis edin."
+   "Makarnayı bol tuzlu suda haşlayıp süzün; yarım su bardağı haşlama suyunu ayırın.",
+   "Tereyağında dilimlenmiş mantarları yüksek ateşte suyunu salıp çekene kadar 6-7 dakika, ezilmiş sarımsağı ekleyip 1 dakika soteleyin.",
+   "Kremayı ekleyip kısık ateşte 3-4 dakika kaynatın; tuz ve karabiber ekleyin.",
+   "Makarnayı ve gerekirse haşlama suyunu ekleyip karıştırın, rendelenmiş parmesanla servis edin."
   ],
   "tip": "Makarna suyundan bir kepçe ayırıp sosa eklerseniz kıvamı güzel olur."
  },
@@ -1475,10 +1558,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Sarımsağı zeytinyağında çevirip rendelenmiş domatesi ekleyin.",
-   "Süzülmüş ton balığını ekleyip 5 dakika pişirin.",
-   "Makarnayla karıştırıp maydanoz serpin."
+   "Spagettiyi bol tuzlu suda haşlayıp süzün.",
+   "Zeytinyağında ince doğranmış sarımsağı 30 saniye çevirin, rendelenmiş domatesi ekleyip 8 dakika pişirin.",
+   "Ton balığının yağını süzüp sosa ekleyin, tuz ve karabiberle 3 dakika daha pişirin.",
+   "Makarnayı sosa ekleyip karıştırın, kıyılmış maydanoz serperek servis edin."
   ],
   "tip": "Biraz kapari ya da zeytin eklemek çok yakışır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Cheese_sauce_with_tuna_pasta_for_lunch.jpg/500px-Cheese_sauce_with_tuna_pasta_for_lunch.jpg",
@@ -1526,10 +1609,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Fesleğen, ceviz, peynir ve sarımsağı rondodan geçirin.",
-   "Zeytinyağını ekleyip sos kıvamına getirin.",
-   "Sıcak makarnayla karıştırıp servis edin."
+   "Makarnayı bol tuzlu suda haşlayın; yarım su bardağı haşlama suyunu ayırıp süzün.",
+   "Fesleğen yaprakları, ceviz, rendelenmiş parmesan, sarımsak ve tuzu rondoda çekin.",
+   "Rondo çalışırken zeytinyağını ince bir akışla ekleyip koyu bir sos elde edin.",
+   "Sıcak makarnayı pesto ve biraz haşlama suyuyla karıştırıp hemen servis edin."
   ],
   "tip": "Çam fıstığı yerine ceviz kullanmak hem ucuz hem lezzetli.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pasta_pesto_%26_shrimps_%2818842211823%29.jpg/500px-Pasta_pesto_%26_shrimps_%2818842211823%29.jpg",
@@ -1560,12 +1643,16 @@
     "amount": "300 gram"
    },
    {
-    "name": "biber",
+    "name": "kapya biber",
     "amount": "2 adet"
    },
    {
-    "name": "domates sosu",
-    "amount": "1 su bardağı"
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
    },
    {
     "name": "sarımsak",
@@ -1577,10 +1664,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Şerit tavuğu zeytinyağında soteleyin.",
-   "Biber ve sarımsağı ekleyip domates sosunu ilave edin.",
-   "Makarnayı ekleyip karıştırın."
+   "Makarnayı bol tuzlu suda haşlayıp süzün.",
+   "Tavuğu şerit doğrayıp zeytinyağında yüksek ateşte kızarana kadar 6-7 dakika soteleyin.",
+   "Doğranmış biber ve sarımsağı ekleyip 3 dakika çevirin; salça ve rendelenmiş domatesi, tuz ve karabiberi ekleyip 8 dakika pişirin.",
+   "Makarnayı sosa ekleyip karıştırın ve sıcak servis edin."
   ],
   "tip": "Üzerine rendelenmiş kaşar serpebilirsiniz."
  },
@@ -1626,10 +1713,10 @@
    }
   ],
   "steps": [
-   "Makarnayı haşlayın.",
-   "Sebzeleri jülyen doğrayın.",
-   "Zeytinyağında sebzeleri diri kalacak şekilde soteleyin.",
-   "Makarnayla karıştırıp baharatlayın."
+   "Makarnayı bol tuzlu suda haşlayıp süzün.",
+   "Kabak, havuç ve biberi ince jülyen doğrayın, mantarları dilimleyin.",
+   "Zeytinyağında önce havucu 3 dakika, ardından mantar, biber ve kabağı ekleyip diri kalacak şekilde 4-5 dakika soteleyin.",
+   "Makarnayı ekleyip tuz, karabiber ve kekikle karıştırarak servis edin."
   ],
   "tip": "Elinizde hangi sebze varsa ekleyebilirsiniz.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Pasta_primavera.jpg/500px-Pasta_primavera.jpg",

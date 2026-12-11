@@ -183,7 +183,7 @@
       },
       {
         "name": "dereotu / roka / taze nane",
-        "amount": "1 adet"
+        "amount": "1 demet"
       },
       {
         "name": "ceviz içi",
@@ -199,9 +199,10 @@
       }
     ],
     "steps": [
-      "Haşlanıp soğutulmuş yeşil mercimeği ince kıyılmış yeşilliklerle harmanlayın.",
-      "Üzerine bol lor peyniri ve kırılmış ceviz içi serpin.",
-      "Zeytinyağı ve nar ekşisi gezdirip servis edin."
+      "Yeşil mercimeği yıkayıp bol suda dağılmadan, diri kalacak şekilde 20 dakika haşlayın; süzüp soğutun.",
+      "Yeşillikleri ince kıyıp mercimekle harmanlayın, tuzlayın.",
+      "Zeytinyağı ve nar ekşisini çırpıp salataya karıştırın.",
+      "Kaselere alıp üzerine ufalanmış lor peyniri ve kırılmış ceviz serperek servis edin."
     ],
     "tip": "Bitkisel ve süt proteini bir arada; uzun süre tok tutar (tahmini 22g protein)."
   },
@@ -212,7 +213,7 @@
     "cuisine": "Akdeniz",
     "cal": 310,
     "price": 105,
-    "prepTime": 15,
+    "prepTime": 20,
     "cookTime": 30,
     "servings": 3,
     "difficulty": "Kolay",
@@ -246,12 +247,21 @@
       {
         "name": "sarımsak",
         "amount": "2 diş"
+      },
+      {
+        "name": "kekik",
+        "amount": "1 tatlı kaşığı"
+      },
+      {
+        "name": "pul biber",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Sebzeleri iri doğrayıp fırın tepsisine yayın.",
-      "Dilimlenmiş tavuk göğsünü kekik, sarımsak ve zeytinyağıyla marine edip sebzelerin üzerine dizin.",
-      "200 derece fırında 30 dakika pişirin."
+      "Fırını 200 dereceye ısıtın; tavuk göğsünü 2 cm kalınlığında dilimleyin.",
+      "Tavuğu ezilmiş sarımsak, kekik, pul biber, tuz ve bir kaşık zeytinyağıyla karıştırıp 10 dakika bekletin.",
+      "Kabak, biber ve brokoliyi iri doğrayıp kalan zeytinyağı ve tuzla tepsiye yayın; tavukları üzerine dizin.",
+      "Fırında tavuk tamamen pişip sebzeler kenarlarından kızarana kadar 30 dakika pişirin."
     ],
     "tip": "Tahmini besin değeri: Porsiyon başı ~39g protein, sadece 310 kcal."
   },
@@ -308,7 +318,7 @@
     "cuisine": "Türk",
     "cal": 315,
     "price": 45,
-    "prepTime": 5,
+    "prepTime": 8,
     "cookTime": 7,
     "servings": 1,
     "difficulty": "Kolay",
@@ -341,8 +351,10 @@
       }
     ],
     "steps": [
-      "Yumurta, yulaf ezmesi, lor peyniri ve kıyılmış maydanozu kasede çırpın.",
-      "Az tereyağı sürülmüş tavada kısık ateşte kapağı kapalı olarak iki yüzünü pişirin."
+      "Yumurtaları kasede çırpın; yulaf ezmesi, ezilmiş lor, kıyılmış maydanoz ve bir tutam tuz ekleyin.",
+      "Yulafın yumuşaması için karışımı 3 dakika bekletin.",
+      "Tereyağı sürülmüş tavaya döküp kapağı kapalı kısık ateşte alt yüzü pişene kadar 4 dakika pişirin.",
+      "Omleti çevirip 2-3 dakika daha pişirin ve sıcak servis edin."
     ],
     "tip": "Tahmini besin değeri: ~26g protein, 315 kcal."
   },
@@ -791,11 +803,11 @@
         "amount": "2 adet"
       },
       {
-        "name": "dereotu / roka / taze nane",
-        "amount": "1 adet"
+        "name": "roka",
+        "amount": "1 demet"
       },
       {
-        "name": "kuru soğan",
+        "name": "kırmızı soğan",
         "amount": "1 adet"
       },
       {
@@ -808,8 +820,10 @@
       }
     ],
     "steps": [
-      "Levrekleri zeytinyağı ve limonla yağlayıp 200 derece fırında veya ızgarada 18 dakika pişirin.",
-      "Yanında bol roka, kırmızı soğan halkaları ve limonla servis edin."
+      "Fırını 200 dereceye ısıtın; levrekleri temizleyip içini ve dışını tuzlayın.",
+      "Zeytinyağı ve yarım limonun suyunu balıklara sürüp yağlı kağıt serili tepsiye dizin.",
+      "Fırında ya da ızgarada eti kılçıktan kolayca ayrılana kadar 18 dakika pişirin.",
+      "Bol roka, ince halka kırmızı soğan ve kalan limon dilimleriyle servis edin."
     ],
     "tip": "Porsiyon başı ~36g saf protein ve sadece 320 kcal.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/GOC_Wheathampstead_Xmas_2013_061_Grilled_sea_bass_%2811476849023%29.jpg/500px-GOC_Wheathampstead_Xmas_2013_061_Grilled_sea_bass_%2811476849023%29.jpg",
@@ -914,6 +928,10 @@
       {
         "name": "limon",
         "amount": "0.5 adet"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
       }
     ],
     "steps": [
@@ -930,8 +948,8 @@
     "cuisine": "Türk",
     "cal": 360,
     "price": 95,
-    "prepTime": 10,
-    "cookTime": 15,
+    "prepTime": 15,
+    "cookTime": 25,
     "servings": 2,
     "difficulty": "Kolay",
     "tags": [
@@ -959,11 +977,21 @@
       {
         "name": "zeytinyağı",
         "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "limon",
+        "amount": "0.5 adet"
+      },
+      {
+        "name": "kimyon",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Haşlanmış buğday, doğranmış köz kapya biber ve maydanozu karıştırın.",
-      "Üzerine baharatlı ızgara tavuk dilimlerini yerleştirin."
+      "Buğdayı (ya da kinoayı) paketindeki süreye göre haşlayıp süzün ve ılımaya bırakın.",
+      "Kapya biberleri ocakta ya da fırında közleyip kabuklarını soyun ve doğrayın.",
+      "Tavuğu kimyon, tuz ve karabiberle baharatlayıp kızgın tavada her yüzünü 5-6 dakika pişirin, dilimleyin.",
+      "Buğday, biber, kıyılmış maydanoz, zeytinyağı ve limon suyunu karıştırıp kaselere alın, üzerine tavuk dilimlerini dizin."
     ],
     "tip": "Kompleks karbonhidrat ve yüksek protein dengesiyle antrenman sonrası için idealdir."
   },
@@ -975,7 +1003,7 @@
     "cal": 410,
     "price": 125,
     "prepTime": 15,
-    "cookTime": 18,
+    "cookTime": 20,
     "servings": 3,
     "difficulty": "Kolay",
     "tags": [
@@ -1003,11 +1031,25 @@
       {
         "name": "yeşil biber (sivri / çarliston)",
         "amount": "2 adet"
+      },
+      {
+        "name": "soğan",
+        "amount": "1 adet"
+      },
+      {
+        "name": "kimyon",
+        "amount": "1 çay kaşığı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
       }
     ],
     "steps": [
-      "Yağsız dana kıymadan ceviz büyüklüğünde misket köfteler yapıp fırında 18 dakika pişirin.",
-      "Kaseye haşlanmış bulgur, süzme yoğurt, közlenmiş domates-biber ve fırın köfteleri dizin."
+      "Fırını 200 dereceye ısıtın; kıymayı rendelenmiş soğan, kimyon, tuz ve karabiberle yoğurup ceviz büyüklüğünde misket köfteler yapın.",
+      "Köfteleri, domates ve biberleri yağlı kağıt serili tepsiye dizip fırında 18 dakika pişirin.",
+      "Bu arada bulguru 2 su bardağı sıcak su ve tuzla suyunu çekene kadar 12 dakika pişirip demlendirin.",
+      "Yoğurdu ezilmiş sarımsakla karıştırın; kaselere bulgur, yoğurt, közlenmiş sebzeler ve köfteleri dizin."
     ],
     "tip": "Geleneksel köfte-pilav ikilisinin fırınlanmış fit kase uyarlamasıdır."
   },
@@ -1065,7 +1107,7 @@
     "cal": 135,
     "price": 45,
     "prepTime": 10,
-    "cookTime": 20,
+    "cookTime": 22,
     "servings": 4,
     "difficulty": "Kolay",
     "tags": [
@@ -1100,8 +1142,10 @@
       }
     ],
     "steps": [
-      "Doğranmış brokoli, patates, havuç ve soğanı üzerini geçecek sıcak suyla 18 dakika haşlayın.",
-      "Blenderdan geçirip 1 bardak süt ve zeytinyağı ekleyerek 2 dakika daha kaynatın."
+      "Brokoliyi çiçeklerine ayırın; patates, havuç ve soğanı küp doğrayın.",
+      "Sebzeleri tencereye alıp üzerini 2 parmak geçecek kadar sıcak su ekleyin ve yumuşayana kadar 18 dakika haşlayın.",
+      "Blenderdan geçirip sütü ve zeytinyağını ekleyin.",
+      "Tuz ve karabiberle tatlandırıp 2 dakika kaynatarak servis edin."
     ],
     "tip": "Ağır krema yerine süt ve 1 küçük patates kullanarak ipeksi kıvam elde edilir.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Broccoli_cheddar_soup_and_grilled_cheese_sandwich.jpg/500px-Broccoli_cheddar_soup_and_grilled_cheese_sandwich.jpg",
@@ -1140,7 +1184,7 @@
       },
       {
         "name": "dereotu / roka / taze nane",
-        "amount": "0.5 adet"
+        "amount": "0.5 demet"
       },
       {
         "name": "süt",
@@ -1152,8 +1196,10 @@
       }
     ],
     "steps": [
-      "Küp doğranmış kabak, soğan ve sarımsağı zeytinyağında 3 dakika çevirip sıcak su ekleyin.",
-      "Kabaklar yumuşayınca blenderdan geçirin, süt ve ince kıyılmış dereotu ekleyip servis edin."
+      "Kabak ve soğanı küp doğrayın, sarımsağı ezin.",
+      "Hepsini zeytinyağında 3 dakika çevirip 4 su bardağı sıcak su ekleyin.",
+      "Kabaklar yumuşayana kadar 15 dakika pişirip blenderdan geçirin.",
+      "Sütü ve ince kıyılmış dereotu ile naneyi ekleyip tuzlayın, bir taşım kaynatıp servis edin."
     ],
     "tip": "Porsiyonu sadece 115 kcal; akşam öğünleri için son derece hafiftir.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cucumber_and_zucchini_soup.jpg/500px-Cucumber_and_zucchini_soup.jpg",
@@ -1200,11 +1246,17 @@
       {
         "name": "bal",
         "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "tarçın",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Yulaf ezmesi, süt, yumurta, bal ve tarçını karıştırıp fırın kabına dökün.",
-      "Üzerine küp doğranmış elma ve ceviz serpip 185 derece fırında 22 dakika pişirin."
+      "Fırını 185 dereceye ısıtın, küçük bir fırın kabını yağlayın.",
+      "Yulaf ezmesi, süt, yumurta, bal ve tarçını karıştırıp kaba dökün.",
+      "Elmayı küp doğrayıp kırılmış cevizle birlikte üzerine serpin.",
+      "Fırında üzeri hafif kızarıp ortası sertleşene kadar 22 dakika pişirin; ılık servis edin."
     ],
     "tip": "Rafine şeker içermez; hem kahvaltıda hem sağlıklı tatlı olarak tüketilebilir."
   },
@@ -1215,7 +1267,7 @@
     "cuisine": "Amerikan",
     "cal": 275,
     "price": 40,
-    "prepTime": 5,
+    "prepTime": 10,
     "cookTime": 10,
     "servings": 2,
     "difficulty": "Kolay",
@@ -1247,8 +1299,10 @@
       }
     ],
     "steps": [
-      "Olgun muzu çatalla ezip yumurta, yulaf ve sütle pürüzsüz olana dek karıştırın.",
-      "Yapışmaz tavada küçük daireler halinde iki yüzünü pişirin."
+      "Olgun muzu çatalla iyice ezin.",
+      "Yumurta, yulaf ezmesi, süt ve kabartma tozunu ekleyip pürüzsüz olana kadar karıştırın; 5 dakika bekletin.",
+      "Yapışmaz tavayı orta ateşte ısıtıp kaşıkla küçük daireler dökün.",
+      "Yüzeyde kabarcıklar oluşunca çevirip diğer yüzünü 1-2 dakika pişirin."
     ],
     "tip": "Un ve şeker kullanmadan muzun doğal tatlılığıyla hazırlanır."
   },
@@ -1259,8 +1313,8 @@
     "cuisine": "Türk",
     "cal": 310,
     "price": 105,
-    "prepTime": 10,
-    "cookTime": 35,
+    "prepTime": 40,
+    "cookTime": 40,
     "servings": 4,
     "difficulty": "Kolay",
     "tags": [
@@ -1288,11 +1342,21 @@
       {
         "name": "zeytinyağı",
         "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "kimyon",
+        "amount": "1 çay kaşığı"
+      },
+      {
+        "name": "pul biber",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Bagetlerin derisini çıkarıp üzerine bıçakla çizikler atın.",
-      "Yoğurt, salça, sarımsak ve baharatlarla marine edip 200 derece fırında 35 dakika pişirin."
+      "Bagetlerin derisini çıkarıp her birine bıçakla 2-3 çizik atın.",
+      "Yoğurt, salça, ezilmiş sarımsak, zeytinyağı, kimyon, pul biber ve tuzu karıştırıp bagetleri bu sosla en az 30 dakika marine edin.",
+      "Fırını 200 dereceye ısıtıp bagetleri yağlı kağıt serili tepsiye aralıklı dizin.",
+      "Yarısında çevirerek toplam 35-40 dakika, suyu berrak akana kadar pişirin."
     ],
     "tip": "Tavuğun derisini çıkarmak doymuş yağ oranını %60 azaltır."
   },
@@ -1333,11 +1397,17 @@
       {
         "name": "zeytinyağı",
         "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "kekik",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Tavukları yüksek ateşte soteleyip doğranmış mantar ve biberleri ekleyin.",
-      "Küp domates ve kekik ekleyip suyunu çekene kadar pişirin."
+      "Tavuğu kuşbaşı, mantarı dilim, biberleri halka, domatesleri küp doğrayın.",
+      "Geniş tavada zeytinyağını kızdırıp tavukları yüksek ateşte suyunu salıp çekene kadar 6-7 dakika soteleyin.",
+      "Mantar ve biberleri ekleyip 5 dakika daha çevirin.",
+      "Domates, kekik, tuz ve karabiberi ekleyip domatesler suyunu çekene kadar 5 dakika pişirin."
     ],
     "tip": "Porsiyon başı 38 gram protein ve düşük karbonhidrat içerir."
   },
@@ -1495,7 +1565,7 @@
     "cuisine": "İtalyan",
     "cal": 365,
     "price": 190,
-    "prepTime": 5,
+    "prepTime": 10,
     "cookTime": 15,
     "servings": 2,
     "difficulty": "Kolay",
@@ -1528,8 +1598,10 @@
       }
     ],
     "steps": [
-      "Somon filetoları ve jülyen doğranmış kabakları fırın tepsisine dizin.",
-      "Sarımsak, zeytinyağı ve limon dilimleri ekleyip 200 derecede 15 dakika pişirin."
+      "Fırını 200 dereceye ısıtın; kabakları jülyen doğrayın.",
+      "Kabakları tepsiye yayıp üzerine somon filetoları derili yüzü altta gelecek şekilde dizin.",
+      "Ezilmiş sarımsak, zeytinyağı, tuz ve karabiberi karıştırıp somonlara sürün, üzerine limon dilimleri yerleştirin.",
+      "Fırında somon kolayca dağılana kadar 15 dakika pişirin."
     ],
     "tip": "Sadece 20 dakikada hazır olan yüksek kaliteli protein öğünü.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Baked_salmon_with_dill_and_lemon.jpg/500px-Baked_salmon_with_dill_and_lemon.jpg",
@@ -1638,7 +1710,7 @@
     "cal": 415,
     "price": 130,
     "prepTime": 10,
-    "cookTime": 15,
+    "cookTime": 12,
     "servings": 3,
     "difficulty": "Kolay",
     "tags": [
@@ -1652,11 +1724,11 @@
         "amount": "300 gram"
       },
       {
-        "name": "nohut",
+        "name": "haşlanmış nohut",
         "amount": "2 su bardağı"
       },
       {
-        "name": "tahin & pekmez",
+        "name": "tahin",
         "amount": "2 yemek kaşığı"
       },
       {
@@ -1670,11 +1742,25 @@
       {
         "name": "limon",
         "amount": "1 adet"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
+      },
+      {
+        "name": "kimyon",
+        "amount": "1 çay kaşığı"
+      },
+      {
+        "name": "zeytinyağı",
+        "amount": "1 yemek kaşığı"
       }
     ],
     "steps": [
-      "Nohutun yarısını tahin, yoğurt ve limonla ezip kase tabanına yayın.",
-      "Üzerine kalan tane nohutları ve baharatlarla kavrulmuş dana kıymayı ekleyin."
+      "Nohutun yarısını tahin, yoğurt, sarımsak, limon suyu ve tuzla blenderda pürüzsüz olana kadar çekin; kaselerin tabanına yayın.",
+      "Tavada zeytinyağını ısıtıp kıymayı kimyon, tuz ve karabiberle suyunu çekene kadar 8 dakika kavurun.",
+      "Kalan tane nohutları kıymaya ekleyip 2 dakika ısıtın.",
+      "Kıymalı nohutu humusun üzerine yayıp kıyılmış maydanozla servis edin."
     ],
     "tip": "Ekmeksiz tüketildiğinde 36 gram protein içeren doyurucu bir kasedir."
   },
@@ -1686,7 +1772,7 @@
     "cal": 195,
     "price": 40,
     "prepTime": 10,
-    "cookTime": 22,
+    "cookTime": 25,
     "servings": 4,
     "difficulty": "Kolay",
     "tags": [
@@ -1722,13 +1808,15 @@
       }
     ],
     "steps": [
-      "Soğan, sarımsak, doğranmış havuç ve kırmızı mercimeği zeytinyağında 2 dakika çevirin.",
-      "Sıcak su ve zencefil/köri ekleyip 20 dakika kaynatın ve pürüzsüz olana dek çekin."
+      "Mercimeği yıkayın; soğan, sarımsak ve havucu doğrayın.",
+      "Soğan, sarımsak ve havucu zeytinyağında 3 dakika çevirin, mercimeği ekleyip 1 dakika daha karıştırın.",
+      "6 su bardağı sıcak su, zencefil ve köriyi ekleyip mercimekler dağılana kadar 20 dakika pişirin.",
+      "Tuzlayıp blenderdan pürüzsüz olana kadar geçirin."
     ],
     "tip": "Bağışıklık güçlendirici ve metabolizma hızlandırıcı bir çorbadır."
   },
   {
-    "id": "kاكaolu-chia-yulaf-puding",
+    "id": "kakaolu-chia-yulaf-puding",
     "name": "Şekersiz Kakaolu ve Muzlu Fit Yulaf Puding",
     "cat": "Tatlı",
     "cuisine": "Akdeniz",
@@ -1766,8 +1854,10 @@
       }
     ],
     "steps": [
-      "Süt, yulaf ezmesi ve kakaoyu kısık ateşte 5 dakika kıvam alana dek pişirin.",
-      "Ocaktan alıp ezilmiş muz ve 1 tatlı kaşığı bal ekleyerek kaselere paylaştırın."
+      "Süt, yulaf ezmesi ve kakaoyu tencerede karıştırın.",
+      "Kısık ateşte sürekli karıştırarak kıvam alana kadar 5 dakika pişirin.",
+      "Ocaktan alıp ezilmiş muzun yarısını ve balı ekleyin.",
+      "Kaselere paylaştırıp kalan muz dilimleriyle süsleyerek ılık ya da soğuk servis edin."
     ],
     "tip": "Porsiyonu sadece 210 kcal olan sağlıklı çikolatalı tatlı alternatifidir."
   }

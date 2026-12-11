@@ -57,7 +57,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 60,
-  "prepTime": 15,
+  "prepTime": 25,
   "cookTime": 15,
   "servings": 6,
   "difficulty": "Orta",
@@ -78,14 +78,19 @@
     "amount": "1 demet"
    },
    {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "1 su bardağı"
    }
   ],
   "steps": [
-   "Peynir ve maydanozu karıştırın.",
-   "Yufkayı üçgen kesip sarın.",
-   "Kızgın yağda altın rengi olana kadar kızartın."
+   "Beyaz peyniri ezip ince kıyılmış maydanoz ve yumurta beyazıyla karıştırın.",
+   "Her yufkayı 8 üçgen dilime kesin; geniş kenara bir tatlı kaşığı harç koyup kenarları içe katlayarak sıkıca sarın.",
+   "Ucuna yumurta sarısı sürerek yapıştırın.",
+   "Kızgın yağda böreklerin her yüzünü altın rengi olana kadar 1-2 dakika kızartıp kağıt havluya alın."
   ],
   "tip": "Uçlarını un-su macunuyla yapıştırın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sigara_B%C3%B6rek.jpg/500px-Sigara_B%C3%B6rek.jpg",
@@ -150,8 +155,8 @@
   "cuisine": "Türk",
   "cal": 320,
   "price": 85,
-  "prepTime": 20,
-  "cookTime": 35,
+  "prepTime": 25,
+  "cookTime": 40,
   "servings": 6,
   "difficulty": "Orta",
   "tags": [
@@ -181,13 +186,17 @@
    {
     "name": "süt",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Soğan ve ıspanağı soteleyin.",
-   "Peynirle karıştırın.",
-   "Yufkaları tepsiye yağlayarak dizin, harcı yayın.",
-   "Süt, yumurta karışımı döküp 190 derecede pişirin."
+   "Ispanağı yıkayıp ince doğrayın; doğranmış soğanı 2 kaşık yağda kavurup ıspanağı ekleyin ve suyunu çekene kadar soteleyin.",
+   "Soğuyan ıspanağı ufalanmış peynirle karıştırın; süt, yumurta ve kalan yağı ayrı bir kapta çırpın.",
+   "Yağlanmış tepsiye bir yufka serin, sosla ıslatılmış ikinci yufkayı buruşturarak katlayın; harcın yarısını yayın ve aynı şekilde devam edin.",
+   "En üste kalan sosu sürün ve 190 derece fırında üzeri kızarana kadar 35-40 dakika pişirin."
   ],
   "tip": "Ispanağın suyunu iyice çektirin."
  },
@@ -198,7 +207,7 @@
   "cuisine": "Türk",
   "cal": 340,
   "price": 75,
-  "prepTime": 20,
+  "prepTime": 30,
   "cookTime": 35,
   "servings": 6,
   "difficulty": "Orta",
@@ -225,13 +234,21 @@
    {
     "name": "süt",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Patates ve soğanı haşlayıp ezin, baharatlayın.",
-   "Yufkalara katlayarak harcı yayın.",
-   "Süt, yumurta ile üzerini yağlayın.",
-   "190 derecede 35 dakika pişirin."
+   "Patatesleri haşlayıp ezin; doğranmış soğanı 2 kaşık yağda kavurup patatese ekleyin, tuz, karabiber ve pul biberle karıştırın.",
+   "Süt, yumurta ve kalan yağı çırpıp sos hazırlayın.",
+   "Yağlanmış tepsiye yufkaları sosla ıslatarak serin, aralarına patatesli harcı eşit yayın.",
+   "Kalan sosu üzerine sürüp 190 derece fırında 35 dakika, üzeri kızarana kadar pişirin."
   ],
   "tip": "Patatesi sıcakken ezin."
  },
@@ -242,7 +259,7 @@
   "cuisine": "Türk",
   "cal": 350,
   "price": 60,
-  "prepTime": 20,
+  "prepTime": 35,
   "cookTime": 15,
   "servings": 4,
   "difficulty": "Kolay",
@@ -272,10 +289,10 @@
    }
   ],
   "steps": [
-   "Un, su ve tuzla hamuru yoğurun.",
-   "Bezeleri ince açıp içine peynir ve maydanoz koyun.",
-   "Sacda veya tavada iki yüzünü pişirin.",
-   "Tereyağı sürün."
+   "Un, su ve tuzla ele yapışmayan yumuşak bir hamur yoğurup üzerini örterek 20 dakika dinlendirin.",
+   "Hamuru 4 bezeye ayırıp oklavayla çok ince açın; ufalanmış peynir ve kıyılmış maydanozu yarısına yayın ve hamuru kapatıp kenarlarını bastırın.",
+   "Sacı ya da geniş tavayı orta ateşte ısıtıp gözlemenin iki yüzünü kahverengi benekler oluşana kadar 3-4 dakika pişirin.",
+   "Sıcakken üzerine tereyağı sürüp dilimleyerek servis edin."
   ],
   "tip": "Hamuru ince açın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Malkaya_K%C3%B6y%C3%BC_g%C3%B6zleme.jpg/500px-Malkaya_K%C3%B6y%C3%BC_g%C3%B6zleme.jpg",
@@ -289,8 +306,8 @@
   "cuisine": "İtalyan",
   "cal": 480,
   "price": 130,
-  "prepTime": 30,
-  "cookTime": 20,
+  "prepTime": 75,
+  "cookTime": 15,
   "servings": 3,
   "difficulty": "Orta",
   "tags": [
@@ -304,6 +321,14 @@
    {
     "name": "maya",
     "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
    },
    {
     "name": "mantar",
@@ -320,13 +345,17 @@
    {
     "name": "zeytinyağı",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Un, maya, su ve zeytinyağıyla hamuru yoğurup mayalandırın.",
-   "Açıp domates sosu sürün.",
-   "Mantar ve kaşarı serpin.",
-   "220 derecede 15-20 dakika pişirin."
+   "Una mayayı, şekeri ve tuzu ekleyip ılık su ve zeytinyağıyla yumuşak bir hamur yoğurun; üzerini örtüp ılık yerde 1 saat, iki katına çıkana kadar mayalandırın.",
+   "Mantarları dilimleyip yüksek ateşte suyunu çekene kadar soteleyin.",
+   "Hamuru iki parçaya ayırıp yağlı kağıt serili tepside ince açın; domates sosunu sürüp kekik serpin.",
+   "Mantar ve rendelenmiş kaşarı yayın ve önceden ısıtılmış 230 derece fırında kenarları kızarana kadar 12-15 dakika pişirin."
   ],
   "tip": "Fırını önceden iyice ısıtın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2019-05-11_16_55_53_A_slice_of_mushroom_pizza_at_the_Sbarro_in_the_Fair_Oaks_Mall_in_Fair_Oaks%2C_Fairfax_County%2C_Virginia.jpg/500px-2019-05-11_16_55_53_A_slice_of_mushroom_pizza_at_the_Sbarro_in_the_Fair_Oaks_Mall_in_Fair_Oaks%2C_Fairfax_County%2C_Virginia.jpg",
@@ -340,8 +369,8 @@
   "cuisine": "İtalyan",
   "cal": 450,
   "price": 110,
-  "prepTime": 30,
-  "cookTime": 18,
+  "prepTime": 75,
+  "cookTime": 12,
   "servings": 3,
   "difficulty": "Orta",
   "tags": [
@@ -355,6 +384,14 @@
    {
     "name": "maya",
     "amount": "1 paket"
+   },
+   {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
    },
    {
     "name": "domates sosu",
@@ -374,10 +411,10 @@
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Açıp domates sosu sürün.",
-   "Mozzarellayı ekleyip pişirin.",
-   "Fesleğenle servis edin."
+   "Una mayayı, şekeri ve tuzu ekleyip ılık su ve zeytinyağıyla yumuşak bir hamur yoğurun; üzerini örtüp ılık yerde 1 saat, iki katına çıkana kadar mayalandırın.",
+   "Hamuru iki parçaya bölüp yağlı kağıt serili tepside elinizle ince açın.",
+   "Domates sosunu kenarları boş kalacak şekilde sürüp dilimlenmiş mozzarellayı dizin.",
+   "Önceden ısıtılmış 240 derece fırında 10-12 dakika pişirin; taze fesleğen ve bir tutam zeytinyağıyla servis edin."
   ],
   "tip": "Fesleğeni pişirdikten sonra ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Pizza_margherita_at_Portland_Craft_%289536186941%29.jpg/500px-Pizza_margherita_at_Portland_Craft_%289536186941%29.jpg",
@@ -391,7 +428,7 @@
   "cuisine": "Türk",
   "cal": 320,
   "price": 90,
-  "prepTime": 40,
+  "prepTime": 75,
   "cookTime": 10,
   "servings": 4,
   "difficulty": "Orta",
@@ -408,6 +445,10 @@
     "amount": "1 paket"
    },
    {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
     "name": "kıyma",
     "amount": "250 gram"
    },
@@ -420,7 +461,7 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
@@ -430,13 +471,21 @@
    {
     "name": "salça",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Kıyma, soğan, domates, biber ve maydanozu robotta çekip salçayla karıştırın.",
-   "Hamuru incecik açıp harcı yayın.",
-   "Çok sıcak fırında 5-8 dakika pişirin."
+   "Un, maya, tuz ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Soğan, domates, biber ve maydanozu robotta çekip suyunu süzün; kıyma, salça, pul biber ve tuzla iyice yoğurun.",
+   "Hamuru 8 bezeye ayırıp unlu tezgahta incecik açın ve harcı kenarlara kadar ince bir tabaka halinde yayın.",
+   "Fırını en yüksek ısıya (250 derece) ayarlayın, lahmacunları tepside 6-8 dakika pişirin; maydanoz ve limonla servis edin."
   ],
   "tip": "Harcı ince sürün; kuru kalmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%D0%9B%D0%B0%D1%85%D0%BC%D0%B0%D0%B4%D0%B6%D1%83%CC%81%D0%BD.jpg/500px-%D0%9B%D0%B0%D1%85%D0%BC%D0%B0%D0%B4%D0%B6%D1%83%CC%81%D0%BD.jpg",
@@ -450,8 +499,8 @@
   "cuisine": "Türk",
   "cal": 520,
   "price": 130,
-  "prepTime": 40,
-  "cookTime": 20,
+  "prepTime": 75,
+  "cookTime": 15,
   "servings": 2,
   "difficulty": "Orta",
   "tags": [],
@@ -465,6 +514,10 @@
     "amount": "1 paket"
    },
    {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
     "name": "kıyma",
     "amount": "250 gram"
    },
@@ -473,8 +526,12 @@
     "amount": "1 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
    },
    {
     "name": "tereyağı",
@@ -482,10 +539,10 @@
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Kıymayı soğan ve biberle harç yapın.",
-   "Hamuru kayık şeklinde açıp harcı koyun.",
-   "220 derecede 15 dakika pişirip tereyağ sürün."
+   "Un, maya, tuz ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Kıymayı ince doğranmış soğan, biber, domates, tuz ve karabiberle çiğ olarak yoğurun.",
+   "Hamuru ikiye bölüp uzun oval açın, harcı ortasına yayın ve kenarlarını içe kıvırıp uçlarını sıkıştırarak kayık şekli verin.",
+   "230 derece fırında kenarları kızarana kadar 15 dakika pişirin; sıcakken kenarlarına tereyağı sürün."
   ],
   "tip": "Kenarlarına yumurta sürerek parlatın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nazilli-kiymali-pide-20201023_143731.jpg/500px-Nazilli-kiymali-pide-20201023_143731.jpg",
@@ -499,8 +556,8 @@
   "cuisine": "Türk",
   "cal": 480,
   "price": 110,
-  "prepTime": 40,
-  "cookTime": 18,
+  "prepTime": 75,
+  "cookTime": 15,
   "servings": 2,
   "difficulty": "Orta",
   "tags": [
@@ -516,6 +573,10 @@
     "amount": "1 paket"
    },
    {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
     "name": "kaşar",
     "amount": "200 gram"
    },
@@ -529,10 +590,10 @@
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Kayık şeklinde açıp kaşarı koyun.",
-   "Kenarlarını katlayın.",
-   "Fırında pişirip tereyağı sürün."
+   "Un, maya, tuz ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Hamuru ikiye bölüp uzun oval açın, ortasına rendelenmiş kaşarı yayın.",
+   "Kenarlarını içe kıvırıp uçlarını sıkıştırarak kayık şekli verin, kenarlara çırpılmış yumurta sürün.",
+   "230 derece fırında 12-15 dakika pişirin; sıcakken tereyağı sürüp servis edin."
   ],
   "tip": "Kaşarı iri rendeleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ka%C5%9Farl%C4%B1_pide_in_Ankara.jpg/500px-Ka%C5%9Farl%C4%B1_pide_in_Ankara.jpg",
@@ -546,7 +607,7 @@
   "cuisine": "İtalyan",
   "cal": 400,
   "price": 80,
-  "prepTime": 20,
+  "prepTime": 15,
   "cookTime": 15,
   "servings": 2,
   "difficulty": "Kolay",
@@ -563,22 +624,35 @@
     "amount": "0.5 su bardağı"
    },
    {
-    "name": "kaşar",
-    "amount": "100 gram"
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kabartma tozu",
+    "amount": "1 çay kaşığı"
    },
    {
     "name": "salça",
     "amount": "1 yemek kaşığı"
    },
    {
-    "name": "kabartma tozu",
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kaşar",
+    "amount": "100 gram"
+   },
+   {
+    "name": "kekik",
     "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Un, yoğurt, kabartma tozu ve tuzla hamuru yoğurun.",
-   "Tavaya yayıp salça sürün.",
-   "Kaşar serpip kapağı kapatarak pişirin."
+   "Un, yoğurt, yağ, kabartma tozu ve tuzla ele yapışmayan bir hamur yoğurup 10 dakika dinlendirin.",
+   "Hamuru tava büyüklüğünde açıp hafif yağlanmış tavaya yerleştirin.",
+   "Salçayı rendelenmiş domatesle karıştırıp hamura sürün, kekik ve rendelenmiş kaşarı serpin.",
+   "Kapağı kapalı en kısık ateşte tabanı kızarıp peynir eriyene kadar 12-15 dakika pişirin."
   ],
   "tip": "Kısık ateşte pişirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pizza_pan.jpg/500px-Pizza_pan.jpg",
@@ -593,7 +667,7 @@
   "cal": 240,
   "price": 55,
   "prepTime": 20,
-  "cookTime": 35,
+  "cookTime": 40,
   "servings": 8,
   "difficulty": "Kolay",
   "tags": [
@@ -627,13 +701,17 @@
    {
     "name": "kabartma tozu",
     "amount": "1 paket"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Yumurta, süt ve yağı çırpın.",
-   "Un ve kabartma tozunu ekleyin.",
-   "Ispanak ve peyniri katın.",
-   "180 derecede 35 dakika pişirin."
+   "Ispanağı yıkayıp ince doğrayın ve kurulayın; fırını 180 dereceye ısıtın.",
+   "Yumurta, süt, yağ ve az tuzu çırpın; eleyerek un ve kabartma tozunu ekleyip pürüzsüz olana kadar karıştırın.",
+   "Ispanak, ufalanmış peynir ve kıyılmış dereotunu spatulayla karışıma katın.",
+   "Yağlanmış kek kalıbına döküp 180 derece fırında kürdan temiz çıkana kadar 35-40 dakika pişirin."
   ],
   "tip": "Ispanağı iyice süzün."
  },
@@ -644,7 +722,7 @@
   "cuisine": "Türk",
   "cal": 260,
   "price": 25,
-  "prepTime": 90,
+  "prepTime": 100,
   "cookTime": 20,
   "servings": 10,
   "difficulty": "Orta",
@@ -669,15 +747,23 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "tereyağı",
+    "amount": "50 gram"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
     "name": "şeker",
     "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Tüm malzemeyi yoğurup mayalandırın.",
-   "Bezelere ayırıp açın.",
-   "Rulo yapıp halka şekli verin.",
-   "180 derecede 20 dakika pişirin."
+   "Ilık süt, maya, şeker, yağ, yumurta beyazı ve tuzu karıştırıp unu azar azar ekleyerek yumuşak bir hamur yoğurun; 1 saat mayalandırın.",
+   "Hamuru 10 bezeye ayırıp her birini ince açın, yumuşak tereyağı sürüp rulo yapın.",
+   "Ruloları uzatıp ikiye katlayarak burun ve uçları birleştirip halka şekli verin; tepside 20 dakika daha mayalandırın.",
+   "Üzerine yumurta sarısı sürüp 180 derece fırında kızarana kadar 20 dakika pişirin."
   ],
   "tip": "Üzerine yumurta sarısı sürün.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Peynirli_a%C3%A7ma_in_Ankara.jpg/500px-Peynirli_a%C3%A7ma_in_Ankara.jpg",
@@ -725,10 +811,10 @@
    }
   ],
   "steps": [
-   "Un, yoğurt, yağ, yumurta ve kabartma tozunu yoğurun.",
-   "Bezeleri açıp içine peynir koyun.",
-   "Kapatıp üzerine yumurta sürün.",
-   "180 derecede 25 dakika pişirin."
+   "Un, yoğurt, yağ, yumurta beyazı, kabartma tozu ve tuzu ele yapışmayan yumuşak bir hamur olana kadar yoğurun.",
+   "Hamurdan ceviz büyüklüğünde bezeler alıp avucunuzda yayın, ortasına ezilmiş peynir koyup kapatın.",
+   "Kapanan yüzü alta gelecek şekilde yağlı kağıt serili tepsiye dizip üzerine yumurta sarısı sürün.",
+   "180 derece fırında üzeri kızarana kadar 25 dakika pişirin."
   ],
   "tip": "Hamuru fazla yoğurmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Po%C4%9Fa%C3%A7a_%28boradja%29_en_France_en_f%C3%A9vrier_2020_%282%29.jpg/500px-Po%C4%9Fa%C3%A7a_%28boradja%29_en_France_en_f%C3%A9vrier_2020_%282%29.jpg",
@@ -742,7 +828,7 @@
   "cuisine": "Türk",
   "cal": 330,
   "price": 20,
-  "prepTime": 60,
+  "prepTime": 70,
   "cookTime": 20,
   "servings": 6,
   "difficulty": "Orta",
@@ -760,23 +846,27 @@
     "amount": "1 paket"
    },
    {
-    "name": "pekmez",
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "üzüm pekmezi",
     "amount": "3 yemek kaşığı"
    },
    {
     "name": "susam",
     "amount": "1 su bardağı"
-   },
-   {
-    "name": "su",
-    "amount": "1 su bardağı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Uzun şeritler yapıp bükün.",
-   "Pekmezli suya batırıp susama bulayın.",
-   "220 derecede 20 dakika pişirin."
+   "Un, maya, şeker, tuz ve ılık suyla sıkıca bir hamur yoğurup 45 dakika mayalandırın.",
+   "Hamuru 12 eşit parçaya bölüp her birini 40 cm uzunluğunda şerit yapın; ikişer şeridi birbirine burup halka şeklinde uçlarını birleştirin.",
+   "Pekmezi bir su bardağı suyla seyreltin; simitleri pekmezli suya batırıp susama bulayın.",
+   "Tepsiye dizip 15 dakika dinlendirin ve 220 derece fırında kızarana kadar 18-20 dakika pişirin."
   ],
   "tip": "Pekmezli suyu fazla sulandırmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%C4%B0zmir_gevre%C4%9Fi.jpg/500px-%C4%B0zmir_gevre%C4%9Fi.jpg",
@@ -790,8 +880,8 @@
   "cuisine": "Türk",
   "cal": 520,
   "price": 150,
-  "prepTime": 30,
-  "cookTime": 15,
+  "prepTime": 40,
+  "cookTime": 10,
   "servings": 2,
   "difficulty": "Zor",
   "tags": [
@@ -801,6 +891,10 @@
    {
     "name": "un",
     "amount": "2 su bardağı"
+   },
+   {
+    "name": "su",
+    "amount": "0.75 su bardağı"
    },
    {
     "name": "kaymak",
@@ -820,9 +914,10 @@
    }
   ],
   "steps": [
-   "Hamuru ince açın.",
-   "Kaymak, fıstık ve şekeri serpin.",
-   "Katlayıp tereyağında kızartın."
+   "Un, su ve bir tutam tuzla yumuşak bir hamur yoğurup 2 bezeye ayırın, üzerlerine tereyağı sürüp 30 dakika dinlendirin.",
+   "Yağlanmış tezgahta bezeleri elinizle gererek kağıt inceliğinde açın.",
+   "Ortaya kaymağı yayın, toz şeker ve iri çekilmiş fıstığı serpin; dört kenarı ortaya katlayarak kare zarf yapın.",
+   "Tereyağı sürülmüş tavada ya da 220 derece fırında iki yüzü kızarana kadar 6-8 dakika pişirip sıcak servis edin."
   ],
   "tip": "Fıstığı iri kırın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Turkish_katmer.jpg/500px-Turkish_katmer.jpg",
@@ -836,7 +931,7 @@
   "cuisine": "Türk",
   "cal": 330,
   "price": 75,
-  "prepTime": 20,
+  "prepTime": 25,
   "cookTime": 35,
   "servings": 6,
   "difficulty": "Orta",
@@ -863,13 +958,17 @@
    {
     "name": "süt",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Pırasaları soteleyin.",
-   "Peynirle karıştırın.",
-   "Yufkalarla katlayarak dizin.",
-   "Süt-yumurta döküp pişirin."
+   "Pırasaları ince halka doğrayıp yıkayın; 2 kaşık yağda yumuşayana kadar 10 dakika soteleyip soğutun.",
+   "Pırasayı ufalanmış peynir ve karabiberle karıştırın; süt, yumurta ve kalan yağı çırpıp sos yapın.",
+   "Yağlanmış tepsiye yufkaları sosla ıslatarak serin, aralarına pırasalı harcı yayın.",
+   "Kalan sosu üzerine sürüp 190 derece fırında 35 dakika, üzeri kızarana kadar pişirin."
   ],
   "tip": "Pırasanın suyunu iyice çektirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pirasali_b%C3%B6rek.jpg/500px-Pirasali_b%C3%B6rek.jpg",
@@ -883,7 +982,7 @@
   "cuisine": "Türk",
   "cal": 430,
   "price": 110,
-  "prepTime": 40,
+  "prepTime": 75,
   "cookTime": 10,
   "servings": 2,
   "difficulty": "Orta",
@@ -900,6 +999,10 @@
     "amount": "1 paket"
    },
    {
+    "name": "su",
+    "amount": "1 su bardağı"
+   },
+   {
     "name": "kıyma",
     "amount": "250 gram"
    },
@@ -908,7 +1011,7 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
@@ -918,13 +1021,17 @@
    {
     "name": "maydanoz",
     "amount": "1 demet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Kıyma, soğan, biber, domates ve maydanozu çekip baharatlayın.",
-   "Hamuru uzun ve ince açıp harcı yayın.",
-   "Çok sıcak fırında 8-10 dakika pişirin."
+   "Un, maya, tuz ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Soğan, biber, domates ve maydanozu ince kıyıp suyunu süzün; kıyma, tuz ve karabiberle yoğurun.",
+   "Hamuru 2 parçaya bölüp yaklaşık 60 cm uzunluğunda çok ince şeritler halinde açın ve harcı kenarlara kadar ince yayın.",
+   "En yüksek ısıdaki (250 derece) fırında 8-10 dakika pişirin; tereyağı sürüp dilimleyerek servis edin."
   ],
   "tip": "Harcı ince yayın; hamur çıtır çıksın."
  },
@@ -1071,7 +1178,7 @@
   "cuisine": "Türk",
   "cal": 450,
   "price": 60,
-  "prepTime": 30,
+  "prepTime": 35,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Orta",
@@ -1101,10 +1208,10 @@
    }
   ],
   "steps": [
-   "Un, su ve tuzla yumuşak bir hamur yoğurun.",
-   "Peyniri ezip maydanozla karıştırın.",
-   "Hamuru ince açıp yarısına peynir koyun ve kapatın.",
-   "Tavada pişirip tereyağı sürün."
+   "Un, su ve tuzla yumuşak bir hamur yoğurup üzerini örterek 20 dakika dinlendirin.",
+   "Peyniri ezip kıyılmış maydanozla karıştırın.",
+   "Hamuru 4 bezeye ayırıp oklavayla çok ince açın, yarısına peynirli harcı yayıp diğer yarıyı üzerine kapatın ve kenarlarını bastırın.",
+   "Kızgın tavada iki yüzünü 3-4 dakika pişirin, sıcakken tereyağı sürüp dilimleyin."
   ],
   "tip": "Hazır yufkayla da pratik gözleme yapabilirsiniz."
  },
@@ -1163,7 +1270,7 @@
   "cuisine": "Türk",
   "cal": 620,
   "price": 160,
-  "prepTime": 30,
+  "prepTime": 80,
   "cookTime": 15,
   "servings": 4,
   "difficulty": "Orta",
@@ -1215,7 +1322,7 @@
   "cuisine": "Türk",
   "cal": 520,
   "price": 60,
-  "prepTime": 30,
+  "prepTime": 70,
   "cookTime": 15,
   "servings": 4,
   "difficulty": "Kolay",
@@ -1249,10 +1356,10 @@
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Bezelere ayırıp uzun açın, ortasına kaşar serpin.",
-   "Kenarlarını kıvırıp fırında 8 dakika pişirin.",
-   "Ortasına yumurta kırıp 4-5 dakika daha pişirin."
+   "Un, maya, tuz ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Hamuru 4 bezeye ayırıp uzun oval açın, ortasına rendelenmiş kaşar serpin ve kenarlarını kıvırarak kayık şekli verin.",
+   "Pideleri 230 derece fırında 8 dakika pişirin.",
+   "Fırından çıkarıp ortalarına birer yumurta kırın, tuzlayın ve yumurta beyazı pişene kadar 4-5 dakika daha pişirip tereyağı sürün."
   ],
   "tip": "Yumurtanın sarısı akışkan kalsın isterseniz fırında az tutun."
  },
@@ -1416,7 +1523,7 @@
   "cuisine": "Türk",
   "cal": 330,
   "price": 60,
-  "prepTime": 20,
+  "prepTime": 25,
   "cookTime": 35,
   "servings": 8,
   "difficulty": "Kolay",
@@ -1454,10 +1561,10 @@
    }
   ],
   "steps": [
-   "Kabakları rendeleyip suyunu sıkın.",
-   "Peynir ve dereotuyla karıştırın.",
-   "Yufkaları sosla ıslatıp araya harç koyarak tepsiye serin.",
-   "180 derece fırında 35 dakika pişirin."
+   "Kabakları rendeleyip tuzlayın, 10 dakika bekletip suyunu iyice sıkın.",
+   "Kabağı ufalanmış peynir ve kıyılmış dereotuyla karıştırın; süt, yumurta ve yağı çırpıp sos hazırlayın.",
+   "Yağlanmış tepsiye yufkaları sosla ıslatarak serin, aralarına kabaklı harcı eşit yayın.",
+   "Kalan sosu üzerine sürüp 180 derece fırında üzeri kızarana kadar 35 dakika pişirin."
   ],
   "tip": "Kabağın suyunu iyice sıkmazsanız börek sulanır."
  },
@@ -1468,7 +1575,7 @@
   "cuisine": "Türk",
   "cal": 300,
   "price": 40,
-  "prepTime": 30,
+  "prepTime": 35,
   "cookTime": 20,
   "servings": 15,
   "difficulty": "Orta",
@@ -1493,19 +1600,27 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "kabartma tozu",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "beyaz peynir",
     "amount": "200 gram"
    },
    {
     "name": "maydanoz",
     "amount": "0.5 demet"
+   },
+   {
+    "name": "kızartma yağı",
+    "amount": "2 su bardağı"
    }
   ],
   "steps": [
-   "Un, yoğurt, süt ve yağla yumuşak hamur yoğurun.",
-   "Hamuru açıp bardakla yuvarlaklar kesin.",
-   "Ortasına peynirli harç koyup yarım ay şeklinde kapatın.",
-   "Kızgın yağda kabarana kadar kızartın."
+   "Yoğurt, süt, yağ, kabartma tozu ve tuzu karıştırıp unu azar azar ekleyerek yumuşak bir hamur yoğurun; 15 dakika dinlendirin.",
+   "Hamuru 3 mm kalınlıkta açıp bardakla yuvarlaklar kesin.",
+   "Ortalarına ezilmiş peynir ve maydanozlu harçtan koyup yarım ay şeklinde kapatın, kenarlarını çatalla bastırın.",
+   "Orta ısıdaki bol yağda börekler kabarıp altın rengi olana kadar iki yüzünü kızartın."
   ],
   "tip": "Kenarlarını çatalla bastırırsanız kızarırken açılmaz."
  },
@@ -1622,7 +1737,7 @@
   "cuisine": "Türk",
   "cal": 410,
   "price": 70,
-  "prepTime": 40,
+  "prepTime": 100,
   "cookTime": 30,
   "servings": 10,
   "difficulty": "Orta",

@@ -57,7 +57,7 @@
   "cuisine": "Türk",
   "cal": 420,
   "price": 120,
-  "prepTime": 15,
+  "prepTime": 25,
   "cookTime": 15,
   "servings": 4,
   "difficulty": "Kolay",
@@ -72,7 +72,7 @@
     "amount": "1 adet"
    },
    {
-    "name": "ekmek",
+    "name": "bayat ekmek",
     "amount": "2 dilim"
    },
    {
@@ -80,14 +80,23 @@
     "amount": "0.5 demet"
    },
    {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Tüm malzemeyi yoğurun.",
-   "Yuvarlayıp hafifçe bastırın.",
-   "Kızgın yağda iki yüzü kızarana kadar pişirin."
+   "Bayat ekmeği suyla ıslatıp sıkın; soğanı rendeleyip suyunu süzün, maydanozu ince kıyın.",
+   "Kıyma, ekmek, soğan, maydanoz, yumurta, kimyon, tuz ve karabiberi 5 dakika yoğurup buzdolabında 20 dakika dinlendirin.",
+   "Harçtan ceviz büyüklüğünde parçalar alıp yuvarlayın ve avucunuzda hafifçe bastırarak yassılaştırın.",
+   "Tavada yağı kızdırın, köfteleri orta ateşte her yüzü 4-5 dakika kızarana kadar pişirip kağıt havluya alın."
   ],
   "tip": "Un bulamadan kızartırsanız daha hafif olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kuru_k%C3%B6fte_ve_pilav.jpg/500px-Kuru_k%C3%B6fte_ve_pilav.jpg",
@@ -151,7 +160,7 @@
   "cal": 380,
   "price": 130,
   "prepTime": 15,
-  "cookTime": 75,
+  "cookTime": 80,
   "servings": 5,
   "difficulty": "Orta",
   "tags": [],
@@ -175,13 +184,17 @@
    {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Fasulyeyi bir gece ıslatıp haşlayarak ilk suyunu dökün.",
-   "Eti soğanla kavurup salçayı ekleyin.",
-   "Fasulyeyi ve sıcak suyu ekleyip 60 dakika pişirin.",
-   "Pilav ve turşu ile servis edin."
+   "Fasulyeyi bir gece bol suda ıslatın; ertesi gün 10 dakika haşlayıp ilk suyunu dökün.",
+   "Tencerede yağı ısıtıp eti suyunu salıp çekene kadar kavurun, doğranmış soğanı ekleyip pembeleştirin.",
+   "Salça ve pul biberi ekleyip 2 dakika kavurun; fasulyeyi ve üzerini 3 parmak geçecek kadar sıcak su ekleyin.",
+   "Kaynayınca kısık ateşte fasulyeler yumuşayana kadar 60-70 dakika pişirin, tuzunu son 10 dakikada ekleyin."
   ],
   "tip": "Tuzu en sonda ekleyin; fasulye daha yumuşak olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Etli_kuru_fasulye.jpg/500px-Etli_kuru_fasulye.jpg",
@@ -195,8 +208,8 @@
   "cuisine": "Türk",
   "cal": 420,
   "price": 150,
-  "prepTime": 25,
-  "cookTime": 45,
+  "prepTime": 30,
+  "cookTime": 40,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -218,8 +231,16 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "4 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
    },
    {
     "name": "sıvı yağ",
@@ -227,10 +248,10 @@
    }
   ],
   "steps": [
-   "Patlıcanları alacalı soyup kızartın.",
-   "Kıymayı soğan, biber ve domatesle kavurup iç harcı yapın.",
-   "Patlıcanları yarıp harcı doldurun.",
-   "180 derece fırında 25 dakika pişirin."
+   "Patlıcanları alacalı soyup tuzlu suda 15 dakika bekletin, kurulayıp kızgın yağda her yüzünü çevirerek kızartın.",
+   "İki yemek kaşığı yağda soğan ve sarımsağı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin; doğranmış bir domates, iki biber, tuz ve karabiberi ekleyip 5 dakika çevirin.",
+   "Patlıcanları fırın kabına dizip ortalarını boydan yarın, iç harcı doldurun; üzerlerine domates dilimi ve birer biber koyun.",
+   "Salçayı bir su bardağı sıcak suyla açıp kaba dökün ve 180 derece fırında 25-30 dakika pişirin."
   ],
   "tip": "Kızartılmış patlıcanları kağıt havluda yağından arındırın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_%286421044715%29.jpg/500px-Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_%286421044715%29.jpg",
@@ -245,7 +266,7 @@
   "cal": 400,
   "price": 140,
   "prepTime": 25,
-  "cookTime": 40,
+  "cookTime": 35,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -267,8 +288,12 @@
     "amount": "3 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
    },
    {
     "name": "sıvı yağ",
@@ -276,10 +301,10 @@
    }
   ],
   "steps": [
-   "Patlıcanları dilimleyip kızartın.",
-   "Kıymayı soğan ve biberle kavurup domates ekleyin.",
-   "Kıymalı harcı patlıcanlarla katlayarak tencereye dizin.",
-   "Kısık ateşte 20 dakika pişirin."
+   "Patlıcanları alacalı soyup 1 cm kalınlığında dilimleyin, tuzlu suda 15 dakika bekletip kurulayın ve kızgın yağda iki yüzünü kızartın.",
+   "İki kaşık yağda soğanı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin; doğranmış biber, salça ve iki rendelenmiş domatesi ekleyip 5 dakika pişirin.",
+   "Geniş tencereye ya da fırın kabına patlıcanları dizin, üzerine kıymalı harcı yayın ve kalan domatesi dilimleyip en üste koyun.",
+   "Bir su bardağı sıcak su ekleyip kapağı kapalı kısık ateşte ya da 180 derece fırında 25 dakika pişirin."
   ],
   "tip": "Patlıcanları tuzlu suda bekletmek acılığını alır.",
   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lamb_moussaka_at_the_Vine_Inn%2C_Ower_-_geograph.org.uk_-_184213.jpg",
@@ -312,6 +337,10 @@
     "amount": "1 adet"
    },
    {
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
     "name": "salça",
     "amount": "1 yemek kaşığı"
    },
@@ -321,10 +350,10 @@
    }
   ],
   "steps": [
-   "Soğanı ve kıymayı kavurun.",
-   "Salçayı ekleyip çevirin.",
-   "Küp patatesleri ekleyin.",
-   "Sıcak su ile yumuşayana kadar pişirin."
+   "Patatesleri soyup küp doğrayın, kararmaması için suda bekletin; soğanı ve biberi ince doğrayın.",
+   "Yağda soğanı pembeleştirin, kıymayı ekleyip suyunu çekene kadar kavurun ve biberi ekleyin.",
+   "Salçayı ekleyip kokusu çıkana kadar 1-2 dakika çevirin; süzdüğünüz patatesi, tuz ve karabiberi ekleyin.",
+   "Patateslerin üzerini hafif geçecek kadar sıcak su ekleyip kapağı kapalı kısık ateşte patatesler yumuşayana kadar 25 dakika pişirin."
   ],
   "tip": "Patatesi büyük doğrayın; dağılmasın."
  },
@@ -336,7 +365,7 @@
   "cal": 400,
   "price": 135,
   "prepTime": 15,
-  "cookTime": 60,
+  "cookTime": 75,
   "servings": 5,
   "difficulty": "Kolay",
   "tags": [],
@@ -358,14 +387,19 @@
     "amount": "1 yemek kaşığı"
    },
    {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Nohutu bir gece ıslatıp haşlayın.",
-   "Eti soğanla kavurun, salçayı ekleyin.",
-   "Nohutu ve sıcak suyu ekleyip 40 dakika pişirin."
+   "Nohutu bir gece ıslatın, ertesi gün yarı yumuşayana kadar 30 dakika haşlayıp süzün.",
+   "Tencerede yağı ısıtıp eti suyunu salıp çekene kadar kavurun, doğranmış soğanı ekleyip pembeleştirin.",
+   "Tereyağı ve salçayı ekleyip 2 dakika kavurun; nohudu ve 4 su bardağı sıcak suyu ekleyin.",
+   "Kaynayınca kısık ateşte nohut ve et yumuşayana kadar 40-45 dakika pişirin, tuzunu sonda ekleyin."
   ],
   "tip": "Nohudun haşlama suyunu dökmeyin."
  },
@@ -377,7 +411,7 @@
   "cal": 430,
   "price": 160,
   "prepTime": 15,
-  "cookTime": 60,
+  "cookTime": 65,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -399,18 +433,27 @@
     "amount": "1 adet"
    },
    {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
     "name": "salça",
     "amount": "1 yemek kaşığı"
    },
    {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Eti yağda mühürleyin.",
-   "Soğan ve salçayı ekleyin.",
-   "Küp havuç ve patatesle sıcak su ekleyip yumuşayana kadar pişirin."
+   "Eti kuşbaşı doğrayın; tencerede yağı kızdırıp eti yüksek ateşte suyunu salıp çekene kadar mühürleyin.",
+   "Doğranmış soğanı ekleyip yumuşatın, salça ve rendelenmiş domatesi ekleyip 3 dakika kavurun.",
+   "İki su bardağı sıcak su ekleyip kapağı kapalı kısık ateşte et yumuşayana kadar 40 dakika pişirin.",
+   "Küp doğranmış havuç ve patatesi, tuz ve kekiği ekleyip sebzeler yumuşayana kadar 20 dakika daha pişirin."
   ],
   "tip": "Eti tencereye az az atın; suyunu salmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tas_kebabi.jpg/500px-Tas_kebabi.jpg",
@@ -425,7 +468,7 @@
   "cal": 650,
   "price": 320,
   "prepTime": 20,
-  "cookTime": 180,
+  "cookTime": 195,
   "servings": 4,
   "difficulty": "Zor",
   "tags": [
@@ -445,6 +488,10 @@
     "amount": "4 diş"
    },
    {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
    },
@@ -454,10 +501,10 @@
    }
   ],
   "steps": [
-   "Etleri baharat ve sarımsakla marine edin.",
-   "Soğan yatağı üzerine dizip üzerini folyoyla kapatın.",
-   "160 derece fırında 3 saat pişirin.",
-   "Son 15 dakika folyoyu açıp kızartın."
+   "İncikleri tuz, karabiber, kekik, ezilmiş sarımsak ve yağla ovup en az 1 saat marine edin.",
+   "Soğanları halka doğrayıp fırın kabına yayın, domatesi dilimleyip üzerine koyun ve incikleri yerleştirin.",
+   "Kaba bir su bardağı sıcak su ekleyip üzerini folyoyla sıkıca kapatın; 160 derece fırında 3 saat, et kemikten ayrılana kadar pişirin.",
+   "Folyoyu açıp 200 dereceye çıkarın ve üzeri kızarana kadar 15 dakika daha pişirin."
   ],
   "tip": "Düşük ısıda uzun pişirme etin lif lif ayrılmasını sağlar.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kuzu_tand%C4%B1r_%282%29.jpg/500px-Kuzu_tand%C4%B1r_%282%29.jpg",
@@ -472,7 +519,7 @@
   "cal": 380,
   "price": 180,
   "prepTime": 10,
-  "cookTime": 25,
+  "cookTime": 30,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [],
@@ -482,8 +529,8 @@
     "amount": "300 gram"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "3 adet"
    },
    {
     "name": "soğan",
@@ -494,14 +541,23 @@
     "amount": "2 adet"
    },
    {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Eti yüksek ateşte suyunu çekene kadar kavurun.",
-   "Soğan ve biberi ekleyin.",
-   "Domatesi ekleyip kısık ateşte pişirin."
+   "Eti küçük kuşbaşı doğrayın; tavada yağı kızdırıp eti yüksek ateşte suyunu salıp çekene kadar kavurun.",
+   "Yarım su bardağı sıcak su ekleyip kapağı kapalı kısık ateşte et yumuşayana kadar 15 dakika pişirin.",
+   "Doğranmış soğan, sarımsak ve biberi ekleyip ateşi açın ve sebzeler yumuşayana kadar 4-5 dakika çevirin.",
+   "Küp doğranmış domates, tuz, karabiber ve kekiği ekleyip domates suyunu çekene kadar 5 dakika pişirin."
   ],
   "tip": "Etin önce suyunu çekmesini bekleyin."
  },
@@ -513,7 +569,7 @@
   "cal": 420,
   "price": 150,
   "prepTime": 15,
-  "cookTime": 45,
+  "cookTime": 60,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -535,18 +591,23 @@
     "amount": "1 su bardağı"
    },
    {
-    "name": "soğan",
-    "amount": "1 adet"
+    "name": "arpacık soğan",
+    "amount": "8 adet"
    },
    {
     "name": "salça",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Eti soğanla kavurun.",
-   "Salça ve sebzeleri ekleyin.",
-   "Su ekleyip sebzeler yumuşayana kadar pişirin."
+   "Eti yağda yüksek ateşte suyunu salıp çekene kadar kavurun, bütün arpacık soğanları ekleyip pembeleşene kadar çevirin.",
+   "Salçayı ekleyip 2 dakika kavurun, iki su bardağı sıcak su ekleyip kapağı kapalı kısık ateşte 35 dakika pişirin.",
+   "Küp doğranmış havuç ve patatesi ekleyip 15 dakika pişirin.",
+   "Bezelyeyi, tuz ve karabiberi ekleyip sebzeler yumuşayana kadar 10 dakika daha pişirin."
   ],
   "tip": "Bezelyeyi en sona yakın ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Orman_kebab%C4%B1.jpg/500px-Orman_kebab%C4%B1.jpg",
@@ -613,7 +674,7 @@
   "cuisine": "Türk",
   "cal": 400,
   "price": 130,
-  "prepTime": 20,
+  "prepTime": 25,
   "cookTime": 35,
   "servings": 5,
   "difficulty": "Orta",
@@ -642,13 +703,21 @@
    {
     "name": "salça",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Kıyma, pirinç ve baharatla köfte harcı yapıp yuvarlayın.",
-   "Sebzeleri kavurup su ve salçayı ekleyin.",
-   "Köfteleri kaynayan suya bırakın.",
-   "25 dakika pişirin."
+   "Kıymayı rendelenmiş yarım soğan, yıkanmış pirinç, tuz ve karabiberle yoğurun; fındık büyüklüğünde köfteler yapıp una bulayın.",
+   "Kalan soğanı yağda kavurun, salçayı ekleyip 1 dakika çevirin ve küp doğranmış havuç ve patatesi ekleyin.",
+   "5 su bardağı sıcak su ekleyip kaynatın; köfteleri unu silkeleyerek kaynayan suya tek tek bırakın.",
+   "Kısık ateşte köfteler ve pirinç pişene kadar 25 dakika pişirin."
   ],
   "tip": "Köfteleri suya bırakırken kaynama çok olmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sulu_k%C3%B6fte.jpg/500px-Sulu_k%C3%B6fte.jpg",
@@ -662,7 +731,7 @@
   "cuisine": "Türk",
   "cal": 330,
   "price": 90,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 35,
   "servings": 4,
   "difficulty": "Kolay",
@@ -685,14 +754,23 @@
     "amount": "1 yemek kaşığı"
    },
    {
+    "name": "pirinç",
+    "amount": "2 yemek kaşığı"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Soğan ve kıymayı kavurun.",
-   "Salça ve doğranmış lahanayı ekleyin.",
-   "Su ekleyip lahana yumuşayana kadar pişirin."
+   "Lahananın kalın damarlarını çıkarıp ince şeritler halinde doğrayın ve yıkayın.",
+   "Yağda doğranmış soğanı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin; salça ve pul biberi ekleyip 2 dakika çevirin.",
+   "Lahanayı ekleyip sönene kadar 5 dakika karıştırarak kavurun, yıkanmış pirinci ekleyin.",
+   "Bir buçuk su bardağı sıcak su ve tuz ekleyip kapağı kapalı kısık ateşte lahana yumuşayana kadar 25 dakika pişirin."
   ],
   "tip": "Biraz pirinç eklerseniz daha doyurucu olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kapuska_%28Turkish_stew%29.jpg/500px-Kapuska_%28Turkish_stew%29.jpg",
@@ -706,8 +784,8 @@
   "cuisine": "Türk",
   "cal": 340,
   "price": 140,
-  "prepTime": 20,
-  "cookTime": 40,
+  "prepTime": 25,
+  "cookTime": 60,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -729,15 +807,27 @@
     "amount": "2 adet"
    },
    {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sirke",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Bamyaları limonlu suda bekletin.",
-   "Eti soğanla kavurun.",
-   "Bamya ve domatesi ekleyin.",
-   "Su ekleyip 30 dakika pişirin."
+   "Bamyaların şapkalarını sivri şekilde kesip yıkayın, bir limonun suyu ve az sirkeli suda 20 dakika bekletip süzün.",
+   "Eti yağda suyunu salıp çekene kadar kavurun, soğanı ekleyip pembeleştirin; iki su bardağı sıcak suyla et yumuşayana kadar 30 dakika pişirin.",
+   "Salça ve rendelenmiş domatesi ekleyip 5 dakika pişirin.",
+   "Bamyaları ekleyip karıştırmadan, tencereyi sallayarak kısık ateşte 25 dakika pişirin; kalan limon suyunu sonda ekleyin."
   ],
   "tip": "Bamyaları karıştırmayın; salyalanmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bamya_yemegi.jpg/500px-Bamya_yemegi.jpg",
@@ -776,12 +866,25 @@
    {
     "name": "salça",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
    }
   ],
   "steps": [
-   "Soğan ve kıymayı kavurun.",
-   "Salçayı ekleyin.",
-   "Doğranmış ıspanak ve pirinci ekleyip su ile pişirin."
+   "Ispanakları ayıklayıp bol suda birkaç kez yıkayın ve iri doğrayın.",
+   "Yağda doğranmış soğanı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin, salçayı ekleyip 1 dakika çevirin.",
+   "Ispanağı ekleyip sönene kadar karıştırın; yıkanmış pirinç, tuz ve yarım su bardağı sıcak suyu ekleyin.",
+   "Kapağı kapalı kısık ateşte pirinç pişene kadar 15-20 dakika pişirin; sarımsaklı yoğurtla servis edin."
   ],
   "tip": "Ispanağı yıkarken kumunu iyi temizleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/K%C4%B1ymal%C4%B1_%C4%B1spanak_%28k%C3%B6k%C3%BC%29_yeme%C4%9Fi.jpg/500px-K%C4%B1ymal%C4%B1_%C4%B1spanak_%28k%C3%B6k%C3%BC%29_yeme%C4%9Fi.jpg",
@@ -796,7 +899,7 @@
   "cal": 430,
   "price": 180,
   "prepTime": 15,
-  "cookTime": 90,
+  "cookTime": 95,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -810,8 +913,8 @@
     "amount": "1 adet"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "3 adet"
    },
    {
     "name": "domates",
@@ -819,18 +922,26 @@
    },
    {
     "name": "sarımsak",
-    "amount": "2 diş"
+    "amount": "3 diş"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
    },
    {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Eti yağda mühürleyin.",
-   "Sebzeleri doğrayıp güvece dizin.",
-   "Üzerine et ve su ekleyin.",
-   "180 derece fırında 90 dakika pişirin."
+   "Eti tavada yağla yüksek ateşte suyunu salıp çekene kadar mühürleyin.",
+   "Soğanı ve biberi iri doğrayın, domatesi küp kesin; sarımsakları bütün bırakın.",
+   "Güvece eti ve sebzeleri katlayın; salçayı bir buçuk su bardağı sıcak suyla açıp tuz ve kekikle birlikte üzerine dökün.",
+   "Güveci soğuk fırına koyun, 180 derecede kapağı kapalı 90 dakika, et yumuşayana kadar pişirin."
   ],
   "tip": "Güveç kapağı kapalı pişerse et daha yumuşak olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/G%C3%BCve%C3%A7_of_veal%2C_potatoes_etc.jpg/500px-G%C3%BCve%C3%A7_of_veal%2C_potatoes_etc.jpg",
@@ -844,7 +955,7 @@
   "cuisine": "Türk",
   "cal": 520,
   "price": 210,
-  "prepTime": 25,
+  "prepTime": 75,
   "cookTime": 12,
   "servings": 4,
   "difficulty": "Orta",
@@ -863,7 +974,11 @@
    },
    {
     "name": "acı biber",
-    "amount": "2 yemek kaşığı"
+    "amount": "2 adet"
+   },
+   {
+    "name": "kırmızı biber",
+    "amount": "1 adet"
    },
    {
     "name": "pul biber",
@@ -872,14 +987,21 @@
    {
     "name": "lavaş",
     "amount": "4 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "sumak",
+    "amount": "1 tatlı kaşığı"
    }
   ],
   "steps": [
-   "Kıyma ve kuyruk yağını iyice yoğurun.",
-   "Baharatları ekleyin.",
-   "Şişe yassı şekilde sarın.",
-   "Kor ateşte çevirerek pişirin.",
-   "Lavaş ve közlenmiş biberle servis edin."
+   "Kuyruk yağını, acı biberi ve kırmızı biberi zırhla ya da bıçakla çok ince kıyın.",
+   "Kıymayı kıydığınız malzeme, pul biber ve tuzla elinizi ıslatarak 10 dakika yoğurun, buzdolabında 1 saat dinlendirin.",
+   "Harcı 4 parçaya bölüp yassı şişlere elinizle bastırarak sarın, uçlarını iyice sıkıştırın.",
+   "Kor ateşte ya da kızgın ızgarada sık çevirerek 10-12 dakika pişirin; lavaş, sumaklı soğan ve közlenmiş biberle servis edin."
   ],
   "tip": "Yoğurma süresi kebabın dokusunu belirler.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Adana_Kebap.jpg/500px-Adana_Kebap.jpg",
@@ -893,7 +1015,7 @@
   "cuisine": "Türk",
   "cal": 500,
   "price": 200,
-  "prepTime": 25,
+  "prepTime": 75,
   "cookTime": 12,
   "servings": 4,
   "difficulty": "Orta",
@@ -908,12 +1030,16 @@
     "amount": "80 gram"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "4 adet"
    },
    {
     "name": "domates",
     "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
    },
    {
     "name": "lavaş",
@@ -921,10 +1047,10 @@
    }
   ],
   "steps": [
-   "Kıyma ve yağı baharatsız yoğurun.",
-   "Şişe sarıp ızgara yapın.",
-   "Biber ve domatesi közleyin.",
-   "Lavaşla servis edin."
+   "Kuyruk yağını ince kıyıp kıyma ve tuzla, acı katmadan 10 dakika yoğurun; buzdolabında 1 saat dinlendirin.",
+   "Harcı 4 parçaya bölüp elinizi ıslatarak yassı şişlere bastırarak sarın.",
+   "Biber ve domatesleri ayrı şişlere dizip közleyin.",
+   "Kebapları kor ateşte sık çevirerek 10-12 dakika pişirin; lavaş, közlenmiş sebze ve piyazlık soğanla servis edin."
   ],
   "tip": "Urfa'da kebap acısızdır; acıyı yanında servis edin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Urfa_kebap.jpg/500px-Urfa_kebap.jpg",
@@ -938,8 +1064,8 @@
   "cuisine": "Türk",
   "cal": 680,
   "price": 260,
-  "prepTime": 30,
-  "cookTime": 25,
+  "prepTime": 15,
+  "cookTime": 20,
   "servings": 2,
   "difficulty": "Zor",
   "tags": [
@@ -955,23 +1081,27 @@
     "amount": "1 adet"
    },
    {
-    "name": "domates sosu",
-    "amount": "1 su bardağı"
+    "name": "domates",
+    "amount": "3 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
    },
    {
     "name": "yoğurt",
-    "amount": "0.5 su bardağı"
+    "amount": "1 su bardağı"
    },
    {
     "name": "tereyağı",
-    "amount": "2 yemek kaşığı"
+    "amount": "3 yemek kaşığı"
    }
   ],
   "steps": [
-   "Pideyi küp doğrayıp tabağa dizin.",
-   "Dönerleri üzerine yerleştirin.",
-   "Domates sosunu ve yoğurdu ekleyin.",
-   "Üzerine kızgın tereyağı dökün."
+   "Domatesleri rendeleyin; bir kaşık tereyağında salçayı kavurup domates, tuz ve yarım su bardağı suyla 10 dakika sos kıvamına gelene kadar pişirin.",
+   "Pideyi küp doğrayıp tavada ya da fırında hafifçe ısıtın ve servis tabağına yayın.",
+   "Dönerleri tavada ısıtıp pidelerin üzerine dizin, sıcak domates sosunun yarısını gezdirin.",
+   "Yanına yoğurt koyun; kalan tereyağını köpürene kadar kızdırıp kalan sosla birlikte servis anında üzerine dökün."
   ],
   "tip": "Tereyağını servis anında dökün.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%C4%B0skender_kebap.JPG/500px-%C4%B0skender_kebap.JPG",
@@ -985,8 +1115,8 @@
   "cuisine": "Türk",
   "cal": 450,
   "price": 170,
-  "prepTime": 20,
-  "cookTime": 30,
+  "prepTime": 30,
+  "cookTime": 40,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -997,15 +1127,23 @@
    },
    {
     "name": "kıyma",
-    "amount": "300 gram"
+    "amount": "400 gram"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
    },
    {
     "name": "domates",
     "amount": "2 adet"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "4 adet"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
    },
    {
     "name": "sıvı yağ",
@@ -1013,10 +1151,10 @@
    }
   ],
   "steps": [
-   "Kıymayı baharatla yoğurup şişe dizin.",
-   "Aralara patlıcan dilimleri koyun.",
-   "Fırında pişirin.",
-   "Domates ve biberle servis edin."
+   "Patlıcanları kabuklu olarak 3 cm kalınlığında halka doğrayıp tuzlu suda 15 dakika bekletin ve kurulayın.",
+   "Kıymayı rendelenmiş soğan, pul biber, tuz ve karabiberle yoğurup patlıcan halkaları kadar yassı köfteler yapın.",
+   "Şişlere sırayla bir patlıcan, bir köfte dizin; şişleri yağlanmış tepsiye yatırın, aralarına domates ve biberleri koyun.",
+   "Üzerine yağ gezdirip 200 derece fırında 35-40 dakika, patlıcanlar yumuşayıp köfteler kızarana kadar pişirin."
   ],
   "tip": "Patlıcanları önceden hafifçe kızartın."
  },
@@ -1027,7 +1165,7 @@
   "cuisine": "Türk",
   "cal": 500,
   "price": 180,
-  "prepTime": 25,
+  "prepTime": 20,
   "cookTime": 40,
   "servings": 4,
   "difficulty": "Orta",
@@ -1038,27 +1176,35 @@
     "amount": "500 gram"
    },
    {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
     "name": "domates",
     "amount": "3 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "3 adet"
-   },
-   {
-    "name": "soğan",
-    "amount": "2 adet"
    },
    {
     "name": "salça",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tatlı kaşığı"
    }
   ],
   "steps": [
-   "Kıymayı soğanla yoğurup tepsiye yayın.",
-   "Üzerine domates ve biberi dizin.",
-   "Salçalı su ekleyin.",
-   "200 derece fırında 40 dakika pişirin."
+   "Soğan ve maydanozu çok ince kıyıp kıyma, pul biber, tuz ve karabiberle 5 dakika yoğurun.",
+   "Harcı yuvarlak tepsiye 1,5 cm kalınlığında eşit yayın ve bıçakla dilimlere bölün.",
+   "Üzerine domates halkaları ve biberleri dizin; salçayı bir su bardağı sıcak suyla açıp tepsiye gezdirin.",
+   "200 derece fırında kıyma pişip sos koyulaşana kadar 35-40 dakika pişirin."
   ],
   "tip": "Üzerine tereyağı gezdirirseniz daha lezzetli olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread%2C_ayran_and_bostana_salad.jpg/500px-%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread%2C_ayran_and_bostana_salad.jpg",
@@ -1091,19 +1237,31 @@
     "amount": "1 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
     "name": "soğan",
     "amount": "1 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Eti yağda mühürleyin.",
-   "Sebzeleri güvece dizin.",
-   "Eti ve suyu ekleyin.",
-   "200 derece fırında pişirin."
+   "Eti tavada yağla yüksek ateşte suyunu salıp çekene kadar mühürleyin.",
+   "Patates ve havucu iri küp, soğan ve biberi iri doğrayın, domatesi rendeleyin.",
+   "Güvece et ve sebzeleri karıştırarak yerleştirin; salça ve domatesi iki su bardağı sıcak su, tuz ve karabiberle karıştırıp üzerine dökün.",
+   "Güveci soğuk fırına koyup 200 derecede kapağı kapalı 75-90 dakika, et ve sebzeler yumuşayana kadar pişirin."
   ],
   "tip": "Sebzeleri iri doğrayın."
  },
@@ -1139,13 +1297,21 @@
    {
     "name": "salça",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "biberiye",
+    "amount": "1 dal"
    }
   ],
   "steps": [
-   "İncikleri mühürleyin.",
-   "Sebzelerle tepsiye dizin.",
-   "Salçalı su ekleyip folyoyla kapatın.",
-   "3 saat fırında pişirin."
+   "İncikleri tuz ve karabiberle ovup tencerede yağda her yüzü kızarana kadar mühürleyin.",
+   "İri doğranmış soğan, havuç ve bütün sarımsakları fırın kabına yayın, incikleri üzerine dizin.",
+   "Salçayı üç su bardağı sıcak suyla açıp kaba dökün, biberiyeyi ekleyip üzerini folyoyla sıkıca kapatın.",
+   "170 derece fırında 2,5-3 saat, et kemikten kolayca ayrılana kadar pişirin; son 15 dakika folyoyu açın."
   ],
   "tip": "Üzerine çıkan sosu etin üstüne gezdirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Olive%27s_lamb_shank_with_wine_sauce.jpg/500px-Olive%27s_lamb_shank_with_wine_sauce.jpg",
@@ -1160,7 +1326,7 @@
   "cal": 380,
   "price": 135,
   "prepTime": 10,
-  "cookTime": 20,
+  "cookTime": 25,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [],
@@ -1191,10 +1357,10 @@
    }
   ],
   "steps": [
-   "Tavukları küp doğrayıp zeytinyağında mühürleyin.",
-   "Soğan ve biberi ekleyip kavurun.",
-   "Domates ve salçayı ekleyin.",
-   "Yarım bardak su ile 15 dakika pişirin."
+   "Tavuk göğsünü küp doğrayıp zeytinyağında yüksek ateşte suyunu salıp çekene kadar mühürleyin.",
+   "Doğranmış soğan ve biberi ekleyip 4-5 dakika yumuşayana kadar kavurun.",
+   "Salçayı ve küp doğranmış domatesi ekleyip 2 dakika çevirin; tuz ve karabiberi ekleyin.",
+   "Yarım su bardağı sıcak su ekleyip kapağı kapalı orta ateşte 12-15 dakika pişirin."
   ],
   "tip": "Tavukları tavaya az az atın; suyunu salmasın."
  },
@@ -1206,7 +1372,7 @@
   "cal": 420,
   "price": 150,
   "prepTime": 15,
-  "cookTime": 40,
+  "cookTime": 50,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -1237,10 +1403,10 @@
    }
   ],
   "steps": [
-   "Tavukları ve sebzeleri iri doğrayın.",
-   "Zeytinyağı ve baharatlarla karıştırın.",
-   "Yağlı kağıt serili tepsiye yayın.",
-   "200 derece fırında 40 dakika pişirin."
+   "Fırını 200 dereceye ısıtın; tavuk butlarını, patatesleri ve havucu iri parçalar halinde, biberi şerit doğrayın.",
+   "Zeytinyağı, kekik, tuz, karabiber ve isteğe göre pul biberle hepsini bir kapta iyice harmanlayın.",
+   "Yağlı kağıt serili tepsiye sebzeleri yayın, tavukları derili tarafı üste gelecek şekilde yerleştirin.",
+   "200 derece fırında 45-50 dakika, tavuklar kızarıp patatesler yumuşayana kadar pişirin."
   ],
   "tip": "Tavuğun derisi üstte kalırsa daha çıtır olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Roast_Chicken_Legs_and_Thighs_%2831196736704%29.jpg/500px-Roast_Chicken_Legs_and_Thighs_%2831196736704%29.jpg",
@@ -1254,8 +1420,8 @@
   "cuisine": "Türk",
   "cal": 480,
   "price": 140,
-  "prepTime": 20,
-  "cookTime": 25,
+  "prepTime": 70,
+  "cookTime": 15,
   "servings": 3,
   "difficulty": "Orta",
   "tags": [],
@@ -1277,15 +1443,31 @@
     "amount": "1 yemek kaşığı"
    },
    {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "lavaş",
     "amount": "3 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Tavukları ince şeritler halinde kesin.",
-   "Yoğurt, salça ve sarımsakla marine edin.",
-   "Tavada yüksek ateşte pişirin.",
-   "Lavaşla servis edin."
+   "Tavuk göğsünü yatay olarak ince dilimleyip sonra ince şeritler halinde kesin.",
+   "Yoğurt, salça, ezilmiş sarımsak, zeytinyağı, kekik, tuz ve karabiberle karıştırıp en az 1 saat buzdolabında marine edin.",
+   "Döküm tavayı iyice kızdırıp tavukları küçük partiler halinde yüksek ateşte, kenarları kızarana kadar 6-8 dakika pişirin.",
+   "Lavaşları tavada ısıtın, tavukları domates, soğan ve turşuyla birlikte lavaşa sarıp servis edin."
   ],
   "tip": "En az 2 saat marine edin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tavuk_d%C3%B6neri.jpg/500px-Tavuk_d%C3%B6neri.jpg",
@@ -1300,7 +1482,7 @@
   "cal": 280,
   "price": 110,
   "prepTime": 10,
-  "cookTime": 35,
+  "cookTime": 50,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -1325,15 +1507,19 @@
     "amount": "1 adet"
    },
    {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
     "name": "maydanoz",
     "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Tavuğu soğanla haşlayın.",
-   "Havuç ve patatesi ekleyin.",
-   "Sebzeler yumuşayana kadar pişirin.",
-   "Maydanozla servis edin."
+   "Tavuğu yıkayıp tencereye alın, üzerini geçecek kadar soğuk su ve bütün soğanı ekleyip kaynatın.",
+   "Kaynarken çıkan köpüğü kepçeyle alın, kısık ateşte kapağı aralık 30 dakika pişirin.",
+   "İri doğranmış havuç ve patatesi ve tuzu ekleyip sebzeler yumuşayana kadar 20 dakika daha pişirin.",
+   "Limon suyu sıkıp kıyılmış maydanozla, suyuyla birlikte sıcak servis edin."
   ],
   "tip": "Haşlama suyunu çorba yapmak için saklayın."
  },
@@ -1345,7 +1531,7 @@
   "cal": 480,
   "price": 165,
   "prepTime": 10,
-  "cookTime": 25,
+  "cookTime": 20,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [],
@@ -1367,14 +1553,23 @@
     "amount": "2 diş"
    },
    {
+    "name": "soğan",
+    "amount": "0.5 adet"
+   },
+   {
     "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
     "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Tavukları tereyağında kızartın.",
-   "Mantar ve sarımsağı ekleyin.",
-   "Kremayı ekleyip koyulaşana kadar pişirin."
+   "Tavuğu şerit doğrayıp tuz ve karabiberle tatlandırın; tavada zeytinyağında yüksek ateşte kızarana kadar 6-7 dakika pişirip alın.",
+   "Aynı tavada tereyağını eritip doğranmış soğanı 2 dakika, dilimlenmiş mantar ve sarımsağı suyunu çekene kadar 5 dakika soteleyin.",
+   "Tavukları geri ekleyip kremayı dökün ve kaynamaya başlayınca ateşi kısın.",
+   "Sos koyulaşana kadar 5-6 dakika pişirip tuzunu ayarlayın; pilav ya da makarnayla servis edin."
   ],
   "tip": "Kremayı ekledikten sonra yüksek ateşte pişirmeyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Creamy_Chicken_Mussroom.jpg/500px-Creamy_Chicken_Mussroom.jpg",
@@ -1388,8 +1583,8 @@
   "cuisine": "Türk",
   "cal": 400,
   "price": 145,
-  "prepTime": 15,
-  "cookTime": 45,
+  "prepTime": 20,
+  "cookTime": 50,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -1403,8 +1598,8 @@
     "amount": "1 adet"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "3 adet"
    },
    {
     "name": "domates",
@@ -1413,12 +1608,21 @@
    {
     "name": "soğan",
     "amount": "1 adet"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Tavukları ve sebzeleri küp doğrayın.",
-   "Güvece dizip su ve salça ekleyin.",
-   "200 derece fırında 45 dakika pişirin."
+   "Tavuğu kuşbaşı doğrayın; patlıcanı küp kesip tuzlu suda 10 dakika bekletin ve süzün.",
+   "Soğan ve biberi iri doğrayın, domatesi küp kesin.",
+   "Güvece tavuk ve sebzeleri yerleştirin; salçayı bir su bardağı sıcak su, yağ, tuz ve karabiberle karıştırıp üzerine dökün.",
+   "Güveci soğuk fırına koyun, 200 derecede 45-50 dakika, tavuk pişip sebzeler yumuşayana kadar pişirin."
   ],
   "tip": "Sebzeleri tavukla aynı boyutta doğrayın."
  },
@@ -1430,7 +1634,7 @@
   "cal": 520,
   "price": 150,
   "prepTime": 20,
-  "cookTime": 20,
+  "cookTime": 15,
   "servings": 3,
   "difficulty": "Orta",
   "tags": [],
@@ -1452,14 +1656,23 @@
     "amount": "1 su bardağı"
    },
    {
+    "name": "süt",
+    "amount": "3 yemek kaşığı"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "toz kırmızı biber",
+    "amount": "1 tatlı kaşığı"
    }
   ],
   "steps": [
-   "Tavukları şeritler halinde kesin.",
-   "Sırasıyla un, yumurta ve galeta ununa bulayın.",
-   "Kızgın yağda altın rengi olana kadar kızartın."
+   "Tavuk göğsünü parmak kalınlığında şeritler halinde kesip tuz, karabiber ve kırmızı biberle tatlandırın.",
+   "Üç ayrı kaba un, sütle çırpılmış yumurta ve galeta unu koyun.",
+   "Tavukları sırasıyla una, yumurtaya ve galeta ununa bulayın; kaplama kalın olsun isterseniz yumurta ve galeta adımını tekrarlayın.",
+   "Yağı 170 dereceye ısıtıp tavukları partiler halinde her yüzü 3-4 dakika, altın rengi olana kadar kızartıp kağıt havluya alın."
   ],
   "tip": "Galeta ununu iyice bastırın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fried_chicken_and_sriracha.jpg/500px-Fried_chicken_and_sriracha.jpg",
@@ -1473,8 +1686,8 @@
   "cuisine": "Türk",
   "cal": 400,
   "price": 140,
-  "prepTime": 15,
-  "cookTime": 25,
+  "prepTime": 130,
+  "cookTime": 30,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [
@@ -1498,14 +1711,23 @@
     "amount": "2 diş"
    },
    {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
     "name": "kekik",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Tavukları yoğurt ve baharatlarla marine edin.",
-   "Izgarada iki yüzünü pişirin.",
-   "Dinlendirip servis edin."
+   "Butları kemiğe kadar birkaç yerinden çizin.",
+   "Yoğurt, zeytinyağı, salça, ezilmiş sarımsak, kekik, limon suyu, tuz ve karabiberi karıştırıp tavukları en az 2 saat marine edin.",
+   "Izgarayı iyice ısıtıp butları orta ateşte sık çevirerek 25-30 dakika, kemik dibi pembe kalmayana kadar pişirin.",
+   "Ateşten alınca 5 dakika dinlendirip közlenmiş sebzelerle servis edin."
   ],
   "tip": "Marinasyon süresi ne kadar uzun olursa o kadar yumuşar.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Grilled_Chicken_Thigh_at_2026_BIFC_20260905151848.jpg/500px-Grilled_Chicken_Thigh_at_2026_BIFC_20260905151848.jpg",
@@ -1544,12 +1766,25 @@
    {
     "name": "yoğurt",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Tavukları baharatla soteleyin.",
-   "Lavaşa marul ve domates serin.",
-   "Tavuk ve yoğurdu ekleyip sarın."
+   "Tavuğu ince şerit doğrayıp kimyon, tuz ve karabiberle tatlandırın.",
+   "Tavada zeytinyağında yüksek ateşte tavukları 6-7 dakika, kızarıp pişene kadar soteleyin.",
+   "Yoğurdu ezilmiş sarımsak ve tuzla karıştırarak sos yapın; lavaşları tavada iki yüzü 20 saniye ısıtın.",
+   "Lavaşa marul ve domates dilimlerini serip tavukları ve sosu ekleyin, kenarlarını içe kıvırıp sıkıca sarın ve ikiye kesin."
   ],
   "tip": "Lavaşı kuru tavada hafif ısıtın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Crunchy_Korean_Chicken_Wrap_-_Leon_2025-10-27.jpg/500px-Crunchy_Korean_Chicken_Wrap_-_Leon_2025-10-27.jpg",
@@ -1563,8 +1798,8 @@
   "cuisine": "Türk",
   "cal": 380,
   "price": 130,
-  "prepTime": 10,
-  "cookTime": 25,
+  "prepTime": 40,
+  "cookTime": 15,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [
@@ -1586,12 +1821,21 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Pirzolaları baharat ve limonla marine edin.",
-   "Önceden ısıtılmış ızgarada veya tavada iki yüzünü pişirin.",
-   "Birkaç dakika dinlendirip servis edin."
+   "Pirzolaları zeytinyağı, limon suyu, ezilmiş sarımsak, kekik, pul biber ve karabiberle karıştırıp en az 30 dakika marine edin.",
+   "Izgarayı ya da döküm tavayı iyice ısıtın; pişirmeden hemen önce pirzolaları tuzlayın.",
+   "Pirzolaları orta-yüksek ateşte her yüzü 6-8 dakika, içi pembe kalmayana kadar pişirin.",
+   "5 dakika dinlendirip limon dilimleri ve közlenmiş sebzeyle servis edin."
   ],
   "tip": "Fazla pişirmeyin; kuruyabilir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tavuk_pirzola.jpg/500px-Tavuk_pirzola.jpg",
@@ -1605,8 +1849,8 @@
   "cuisine": "Türk",
   "cal": 460,
   "price": 105,
-  "prepTime": 10,
-  "cookTime": 30,
+  "prepTime": 25,
+  "cookTime": 45,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [],
@@ -1621,18 +1865,22 @@
    },
    {
     "name": "tereyağı",
-    "amount": "1 yemek kaşığı"
+    "amount": "2 yemek kaşığı"
    },
    {
-    "name": "nohut",
+    "name": "haşlanmış nohut",
     "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "defne yaprağı",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Tavuğu haşlayıp didikleyin.",
-   "Pirinci tereyağında kavurun.",
-   "Tavuk suyuyla pişirin.",
-   "Didik tavuk ve nohutla servis edin."
+   "Tavuğu defne yaprağı ve tuzla 5 su bardağı suda 25 dakika haşlayın; tavuğu didikleyin, suyunu süzüp saklayın.",
+   "Pirinci ılık tuzlu suda 20 dakika bekletip berrak su akana kadar yıkayın.",
+   "Tereyağını eritip pirinci şeffaflaşana kadar 3-4 dakika kavurun; 2,5 su bardağı sıcak tavuk suyu ve nohudu ekleyin.",
+   "Kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirin, 10 dakika demlendirin; didiklenmiş tavukla servis edin."
   ],
   "tip": "Pilavı demlendirmeyi unutmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tavuklu_pilav.jpg/500px-Tavuklu_pilav.jpg",
@@ -1646,8 +1894,8 @@
   "cuisine": "Akdeniz",
   "cal": 330,
   "price": 155,
-  "prepTime": 10,
-  "cookTime": 20,
+  "prepTime": 40,
+  "cookTime": 12,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [
@@ -1670,12 +1918,17 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
    }
   ],
   "steps": [
-   "Hindiyi baharat ve zeytinyağıyla marine edin.",
-   "Tavada iki tarafını pişirin.",
-   "Limon sıkıp servis edin."
+   "Hindi filetoları eşit kalınlıkta olması için hafifçe dövün.",
+   "Zeytinyağı, kekik, ezilmiş sarımsak, yarım limonun suyu ve karabiberle 30 dakika marine edin; pişirmeden önce tuzlayın.",
+   "Döküm tavayı iyice ısıtıp filetoları orta ateşte her yüzü 5-6 dakika, içi beyazlaşana kadar pişirin.",
+   "3 dakika dinlendirip kalan limonu sıkarak servis edin."
   ],
   "tip": "Çok pişirilirse kurur."
  },
@@ -1686,7 +1939,7 @@
   "cuisine": "Türk",
   "cal": 420,
   "price": 230,
-  "prepTime": 20,
+  "prepTime": 140,
   "cookTime": 15,
   "servings": 4,
   "difficulty": "Orta",
@@ -1720,10 +1973,10 @@
    }
   ],
   "steps": [
-   "Eti kuşbaşı doğrayıp soğan suyu, yoğurt ve zeytinyağıyla 2 saat marine edin.",
-   "Şişlere dizin.",
-   "Kızgın ızgarada her yüzünü 4-5 dakika pişirin.",
-   "Közlenmiş biber ve domatesle servis edin."
+   "Eti 3 cm kuşbaşı doğrayın; soğanı rendeleyip suyunu süzün.",
+   "Eti soğan suyu, yoğurt, zeytinyağı ve karabiberle karıştırıp buzdolabında en az 2 saat marine edin.",
+   "Etleri şişlere sık dizin, biber ve domatesleri ayrı şişlere geçirin; pişirmeden önce tuzlayın.",
+   "Kızgın ızgarada her yüzünü 3-4 dakika çevirerek pişirin, közlenmiş biber ve domatesle servis edin."
   ],
   "tip": "Eti şişe sıkıştırmayın; eşit pişsin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%C5%9Ei%C5%9F_kebap_%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%AB%E3%83%90%E3%83%96.jpg/500px-%C5%9Ei%C5%9F_kebap_%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%AB%E3%83%90%E3%83%96.jpg",
@@ -1737,8 +1990,8 @@
   "cuisine": "Türk",
   "cal": 520,
   "price": 350,
-  "prepTime": 15,
-  "cookTime": 12,
+  "prepTime": 40,
+  "cookTime": 10,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [
@@ -1763,10 +2016,10 @@
    }
   ],
   "steps": [
-   "Pirzolaları kekik, sarımsak ve zeytinyağıyla marine edin.",
-   "Izgara veya tavayı iyice ısıtın.",
-   "Her yüzünü 4-5 dakika pişirin.",
-   "Pişince 5 dakika dinlendirip servis edin."
+   "Pirzolaları kekik, ezilmiş sarımsak, zeytinyağı ve karabiberle karıştırıp 30 dakika marine edin.",
+   "Izgarayı ya da döküm tavayı iyice ısıtın, pirzolaları pişirmeden hemen önce tuzlayın.",
+   "Her yüzünü 3-4 dakika pişirin; yağlı kenarlarını da maşayla tutup 1 dakika kızartın.",
+   "Ateşten alınca 5 dakika dinlendirip servis edin."
   ],
   "tip": "Tuzu pişirmeden hemen önce ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lamb_Chops_With_Guajillo_Chili_Sauce_and_Charro_Beans_%28cropped%29.jpg/500px-Lamb_Chops_With_Guajillo_Chili_Sauce_and_Charro_Beans_%28cropped%29.jpg",
@@ -1853,6 +2106,14 @@
     "amount": "1 adet"
    },
    {
+    "name": "un",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
     "name": "limon",
     "amount": "1 adet"
    },
@@ -1862,10 +2123,10 @@
    }
   ],
   "steps": [
-   "Köfte harcını hazırlayıp yuvarlayın.",
-   "Doğranmış havuç ve patatesi suda kaynatın.",
-   "Köfteleri ekleyip 25 dakika pişirin.",
-   "Limon suyu ve nane ekleyip son bir taşım kaynatın."
+   "Kıymayı rendelenmiş soğan, yıkanmış pirinç, tuz ve karabiberle yoğurup fındık büyüklüğünde köfteler yapın ve una bulayın.",
+   "Küp doğranmış havuç ve patatesi 6 su bardağı suda 10 dakika kaynatın; köfteleri tek tek ekleyip kısık ateşte 25 dakika pişirin.",
+   "Yumurtayı limon suyu ve bir kaşık unla çırpın, tencereden aldığınız sıcak suyla ılıtın.",
+   "Terbiyeyi karıştırarak tencereye ekleyin, naneyi serpip bir taşım kaynatın ve ocaktan alın."
   ],
   "tip": "Limonu pişirmenin sonunda ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eksili_kofte.jpg/500px-Eksili_kofte.jpg",
@@ -1912,6 +2173,10 @@
    {
     "name": "nane",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
@@ -1970,7 +2235,7 @@
   "cuisine": "Türk",
   "cal": 580,
   "price": 220,
-  "prepTime": 25,
+  "prepTime": 40,
   "cookTime": 20,
   "servings": 4,
   "difficulty": "Zor",
@@ -2004,10 +2269,10 @@
    }
   ],
   "steps": [
-   "Kıymayı baharatlayıp yoğurun, şişe sarın ve pişirin.",
-   "Köfteyi lavaşa sarıp dilimleyin.",
-   "Tepsiye dizin, domates sosu ve tereyağı gezdirin.",
-   "Yoğurt ve sarımsakla servis edin."
+   "Kıymayı ezilmiş sarımsak, tuz, karabiber ve pul biberle yoğurup buzdolabında 30 dakika dinlendirin; şişlere sarıp ızgarada 10-12 dakika pişirin.",
+   "Pişen kebabı şişten çıkarıp lavaşın kenarına koyun, sıkıca sarıp 3 cm dilimler halinde kesin.",
+   "Dilimleri ısıya dayanıklı tabağa dizin, domates sosunu üzerine gezdirip 180 derece fırında 5 dakika ısıtın.",
+   "Tereyağını köpürene kadar kızdırıp üzerine dökün, sarımsaklı yoğurtla servis edin."
   ],
   "tip": "Lavaşı çok ıslatmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Beyti_Kebap.jpg/500px-Beyti_Kebap.jpg",
@@ -2053,10 +2318,10 @@
    }
   ],
   "steps": [
-   "Patatesleri çok ince çıtır çıtır kızartın.",
-   "Eti ince dilimleyip tereyağında kavurun.",
-   "Tabağa patatesi, üstüne etleri dizin.",
-   "Sarımsaklı yoğurtla servis edin."
+   "Patatesleri kibrit çöpü inceliğinde doğrayıp suda 15 dakika bekletin, iyice kurulayın.",
+   "Kızgın yağda patatesleri partiler halinde çıtır çıtır kızartıp kağıt havluya alın.",
+   "Eti ince şeritler halinde kesip tereyağında yüksek ateşte 5-6 dakika kavurun, tuz ve karabiber ekleyin.",
+   "Servis tabağına patatesleri yayın, üzerine sarımsaklı yoğurdu ve etleri koyup sıcak servis edin."
   ],
   "tip": "Patatesleri sıcakken servis edin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg/500px-%C3%87%C3%B6kertme_kebab%C4%B1_%28cropped%29.jpg",
@@ -2115,8 +2380,8 @@
   "cuisine": "Türk",
   "cal": 320,
   "price": 140,
-  "prepTime": 15,
-  "cookTime": 10,
+  "prepTime": 20,
+  "cookTime": 8,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [],
@@ -2134,8 +2399,16 @@
     "amount": "0.5 su bardağı"
    },
    {
-    "name": "soğan",
+    "name": "kırmızı soğan",
     "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "sumak",
+    "amount": "1 tatlı kaşığı"
    },
    {
     "name": "pul biber",
@@ -2143,10 +2416,10 @@
    }
   ],
   "steps": [
-   "Ciğeri ince doğrayıp suda bekletin ve süzün.",
-   "Una bulayın.",
-   "Kızgın yağda 2-3 dakika kızartın.",
-   "Soğan ve pul biberle servis edin."
+   "Ciğerin zarını soyup küçük küpler halinde doğrayın, soğuk suda 10 dakika bekletip süzün ve kurulayın.",
+   "Kırmızı soğanı piyazlık doğrayıp sumak ve kıyılmış maydanozla harmanlayın.",
+   "Ciğerleri una bulayıp fazla ununu elekte silkeleyin.",
+   "Kızgın yağda ciğerleri 2-3 dakika, dışı kızarıp içi pembe kalmayana kadar kızartın; tuz ve pul biber serpip soğan salatasıyla servis edin."
   ],
   "tip": "Fazla pişirirseniz sertleşir."
  },
@@ -2158,7 +2431,7 @@
   "cal": 460,
   "price": 135,
   "prepTime": 30,
-  "cookTime": 20,
+  "cookTime": 25,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -2189,9 +2462,10 @@
    }
   ],
   "steps": [
-   "Kıyma, haşlanmış pirinç ve soğanla harç yapın.",
-   "Uzun köfteler şekillendirip una bulayın.",
-   "Çırpılmış yumurtaya batırıp kızgın yağda kızartın."
+   "Pirinci 10 dakika haşlayıp süzün; kıymanın yarısını rendelenmiş soğanla kavurup soğutun.",
+   "Kavrulmuş kıymayı çiğ kıyma, pirinç, bir yumurta, tuz ve karabiberle yoğurun.",
+   "Harçtan yumurta büyüklüğünde parçalar alıp oval ve yassı köfteler şekillendirin, una bulayın.",
+   "Köfteleri çırpılmış yumurtaya batırıp kızgın yağda her yüzü 3-4 dakika, altın rengi olana kadar kızartın."
   ],
   "tip": "Köfteleri kızartmadan önce dinlendirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kad%C4%B1nbudu_k%C3%B6fte.jpg/500px-Kad%C4%B1nbudu_k%C3%B6fte.jpg",
@@ -2206,7 +2480,7 @@
   "cal": 480,
   "price": 165,
   "prepTime": 15,
-  "cookTime": 30,
+  "cookTime": 35,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [
@@ -2239,10 +2513,10 @@
    }
   ],
   "steps": [
-   "Soğan ve sarımsağı kavurun.",
-   "Köriyi ekleyip 1 dakika çevirin.",
-   "Tavukları ekleyip mühürleyin, hindistan cevizi sütünü dökün.",
-   "20 dakika pişirin, pirinç pilavıyla servis edin."
+   "Pirinci yıkayıp 1,5 su bardağı sıcak suyla kısık ateşte 15 dakika pişirin ve demlendirin.",
+   "Tavada doğranmış soğanı 5 dakika, ezilmiş sarımsağı 1 dakika kavurun; köriyi ekleyip 1 dakika çevirin.",
+   "Küp doğranmış tavukları ekleyip 5 dakika mühürleyin, hindistan cevizi sütünü ve tuzu ekleyin.",
+   "Kısık ateşte sos koyulaşana kadar 15-20 dakika pişirip pilavla servis edin."
   ],
   "tip": "Köriyi yağda kavurmak aromasını açar.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coconut_Chicken_Curry.jpg/500px-Coconut_Chicken_Curry.jpg",
@@ -2256,8 +2530,8 @@
   "cuisine": "Meksika",
   "cal": 450,
   "price": 140,
-  "prepTime": 15,
-  "cookTime": 15,
+  "prepTime": 25,
+  "cookTime": 12,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [
@@ -2269,8 +2543,12 @@
     "amount": "400 gram"
    },
    {
-    "name": "biber",
-    "amount": "3 adet"
+    "name": "kapya biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "yeşil biber",
+    "amount": "1 adet"
    },
    {
     "name": "soğan",
@@ -2285,15 +2563,23 @@
     "amount": "1 tatlı kaşığı"
    },
    {
+    "name": "toz kırmızı biber",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Tavukları ince şeritler halinde kesip baharatlayın.",
-   "Soğan ve biberi şeritleyin.",
-   "Yüksek ateşte tavuğu, ardından sebzeleri pişirin.",
-   "Limon sıkıp lavaşa sararak servis edin."
+   "Tavukları ince şeritler halinde kesip kimyon, kırmızı biber, yarım limonun suyu, bir kaşık zeytinyağı, tuz ve karabiberle 15 dakika bekletin.",
+   "Biberleri ve soğanı ince şeritler halinde doğrayın.",
+   "Döküm tavayı iyice ısıtıp tavukları yüksek ateşte 6 dakika pişirip alın; aynı tavada kalan yağla sebzeleri diri kalacak şekilde 4 dakika soteleyin.",
+   "Tavukları geri ekleyip karıştırın, kalan limonu sıkın ve ısıtılmış lavaşlara sararak servis edin."
   ],
   "tip": "Yüksek ateş çıtır doku verir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flickr_elisart_324248450--Beef_and_chicken_fajitas.jpg/500px-Flickr_elisart_324248450--Beef_and_chicken_fajitas.jpg",
@@ -3155,10 +3441,10 @@
    }
   ],
   "steps": [
-   "Tavuğu kuşbaşı doğrayıp yağda suyunu çekene kadar kavurun.",
-   "Soğan ve biberi ekleyip yumuşatın.",
-   "Rendelenmiş domatesi ekleyip 10 dakika pişirin.",
-   "Tereyağını ekleyip ocaktan alın."
+   "Tavuğu kuşbaşı doğrayıp sıvı yağda yüksek ateşte suyunu salıp çekene kadar 8-10 dakika kavurun.",
+   "Doğranmış soğan ve biberi ekleyip 5 dakika yumuşayana kadar kavurun.",
+   "Rendelenmiş domatesi, tuz ve karabiberi ekleyip suyunu çekene kadar 8-10 dakika pişirin.",
+   "Tereyağını ekleyip eriyince ocaktan alın ve sıcak servis edin."
   ],
   "tip": "Pilav veya bulgur pilavıyla servis edin."
  },
@@ -4415,6 +4701,10 @@
    {
     "name": "kemik suyu",
     "amount": "2 su bardağı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [

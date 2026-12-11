@@ -17,7 +17,7 @@
   ],
   "ingredients": [
    {
-    "name": "nohut",
+    "name": "haşlanmış nohut",
     "amount": "1.5 su bardağı"
    },
    {
@@ -33,14 +33,23 @@
     "amount": "1 diş"
    },
    {
+    "name": "kimyon",
+    "amount": "0.5 çay kaşığı"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tutam"
    }
   ],
   "steps": [
-   "Haşlanmış nohudu blenderdan geçirin.",
-   "Tahin, limon ve sarımsağı ekleyin.",
-   "Zeytinyağı ile servis edin."
+   "Haşlanmış nohudun haşlama suyundan yarım su bardağı ayırın; nohutları sıcakken blendera alın.",
+   "Tahin, limon suyu, sarımsak, kimyon ve tuzu ekleyin.",
+   "Haşlama suyunu azar azar ekleyerek ipeksi ve pürüzsüz olana kadar 3-4 dakika çekin.",
+   "Tabağa yayıp ortasına zeytinyağı gezdirin ve pul biber serperek servis edin."
   ],
   "tip": "Nohut haşlama suyu püreyi yumuşatır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lebanon%2C_Baalbek%2C_Lebanese_Hummus.jpg/500px-Lebanon%2C_Baalbek%2C_Lebanese_Hummus.jpg",
@@ -83,12 +92,17 @@
    {
     "name": "zeytinyağı",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.25 demet"
    }
   ],
   "steps": [
-   "Patlıcanları közleyip soyun.",
-   "Ezin, tahin ve sarımsak ekleyin.",
-   "Limon ve zeytinyağı ile servis edin."
+   "Patlıcanları çatalla birkaç yerinden delip ocakta ya da 220 derece fırında kabukları kararıp içleri yumuşayana kadar 20 dakika közleyin.",
+   "Kapalı bir kapta 5 dakika bekletip kabuklarını soyun, süzgeçte acı suyunu akıtın.",
+   "Patlıcanı çatalla ezip tahin, ezilmiş sarımsak, limon suyu ve tuzla karıştırın.",
+   "Tabağa alıp zeytinyağı gezdirin ve kıyılmış maydanozla servis edin."
   ],
   "tip": "Közlenmiş patlıcan suyunu iyi süzün.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Baba_ghanoush_food.jpg/500px-Baba_ghanoush_food.jpg",
@@ -102,7 +116,7 @@
   "cuisine": "Türk",
   "cal": 90,
   "price": 35,
-  "prepTime": 10,
+  "prepTime": 20,
   "cookTime": 0,
   "servings": 4,
   "difficulty": "Kolay",
@@ -117,7 +131,7 @@
     "amount": "3 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
@@ -135,12 +149,21 @@
    {
     "name": "pul biber",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "isot",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Tüm malzemeyi çok ince doğrayın.",
-   "Nar ekşisi ve baharat ekleyin.",
-   "Dinlendirip servis edin."
+   "Domatesin kabuğunu soyup çekirdekli suyunu ayırın; domates, biber, soğan ve maydanozu satırla çok ince kıyın.",
+   "Karışımı süzgece alıp fazla suyunu akıtın.",
+   "Nar ekşisi, zeytinyağı, pul biber, isot ve tuzu ekleyip iyice karıştırın.",
+   "Buzdolabında 15 dakika dinlendirip servis edin."
   ],
   "tip": "Malzemeyi robotta fazla ezmeyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ac%C4%B1l%C4%B1_Ezme.jpg/500px-Ac%C4%B1l%C4%B1_Ezme.jpg",
@@ -154,7 +177,7 @@
   "cuisine": "Orta Doğu",
   "cal": 200,
   "price": 60,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 0,
   "servings": 4,
   "difficulty": "Kolay",
@@ -169,7 +192,7 @@
     "amount": "3 adet"
    },
    {
-    "name": "ceviz",
+    "name": "ceviz içi",
     "amount": "0.5 su bardağı"
    },
    {
@@ -183,12 +206,25 @@
    {
     "name": "zeytinyağı",
     "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "kimyon",
+    "amount": "0.5 çay kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Tüm malzemeyi robotta pürüzlü ezin.",
-   "Tuz, kimyon ve pul biberle tatlandırın.",
-   "Zeytinyağı gezdirerek servis edin."
+   "Közlenmiş biberlerin kabuk ve çekirdeklerini ayıklayıp kağıt havluyla suyunu alın.",
+   "Biber, ceviz, galeta unu, sarımsak, nar ekşisi ve 2 kaşık zeytinyağını robotta pürüzlü kalacak şekilde çekin.",
+   "Tuz, kimyon ve pul biberle tatlandırın; çok sulu olursa biraz daha galeta unu ekleyin.",
+   "Tabağa yayıp kalan zeytinyağını gezdirin ve ceviz parçalarıyla servis edin."
   ],
   "tip": "Soğuk servis edilebilir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tanoreen_muhammara.jpg/500px-Tanoreen_muhammara.jpg",
@@ -202,8 +238,8 @@
   "cuisine": "Türk",
   "cal": 170,
   "price": 50,
-  "prepTime": 10,
-  "cookTime": 40,
+  "prepTime": 15,
+  "cookTime": 45,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -231,13 +267,17 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Baklayı soğanla haşlayın.",
-   "Ezip zeytinyağı ekleyin.",
-   "Kalıba dökün, soğutun.",
-   "Dereotuyla servis edin."
+   "Kabuksuz kuru baklayı bir gece suda bekletip süzün.",
+   "Doğranmış soğanı 1 kaşık zeytinyağında çevirin, baklayı ve üzerini 2 parmak geçecek kadar su ekleyip dağılana kadar 40 dakika pişirin.",
+   "Şeker, tuz ve kalan zeytinyağını ekleyip blenderdan pürüzsüz geçirin; ıslatılmış kaba döküp buzdolabında 3 saat dondurun.",
+   "Ters çevirip dilimleyin, üzerine zeytinyağı, kıyılmış dereotu ve limon dilimleriyle servis edin."
   ],
   "tip": "Soğuyunca kıvam alır."
  },
@@ -248,7 +288,7 @@
   "cuisine": "Türk",
   "cal": 180,
   "price": 55,
-  "prepTime": 15,
+  "prepTime": 20,
   "cookTime": 15,
   "servings": 4,
   "difficulty": "Kolay",
@@ -277,14 +317,19 @@
     "amount": "0.5 demet"
    },
    {
+    "name": "yeşil soğan",
+    "amount": "2 dal"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Kabakları rendeleyip suyunu sıkın.",
-   "Yumurta, un, peynir ve dereotu ekleyin.",
-   "Kaşıkla yağda kızartın."
+   "Kabakları rendeleyip az tuzla 10 dakika bekletin ve suyunu avucunuzla iyice sıkın.",
+   "Yumurta, un, ufalanmış peynir, kıyılmış dereotu ve yeşil soğanı ekleyip karıştırın.",
+   "Tavada yağı kızdırıp karışımdan kaşıkla yassı parçalar halinde dökün.",
+   "Her yüzünü 2-3 dakika altın rengi olana kadar kızartıp kağıt havluya alın; yoğurtla servis edin."
   ],
   "tip": "Kabağın suyunu iyice sıkın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Turkish_fritters.jpg/500px-Turkish_fritters.jpg",
@@ -298,7 +343,7 @@
   "cuisine": "Amerikan",
   "cal": 260,
   "price": 40,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 10,
   "servings": 3,
   "difficulty": "Kolay",
@@ -319,6 +364,10 @@
     "amount": "1 adet"
    },
    {
+    "name": "süt",
+    "amount": "0.5 su bardağı"
+   },
+   {
     "name": "galeta unu",
     "amount": "1 su bardağı"
    },
@@ -328,9 +377,10 @@
    }
   ],
   "steps": [
-   "Soğanı halka kesin.",
-   "Un, yumurta ve galeta ununa bulayın.",
-   "Kızgın yağda kızartın."
+   "Soğanları 1 cm kalınlığında halka kesip halkaları birbirinden ayırın.",
+   "Halkaları önce una bulayın, sonra süt ve tuzla çırpılmış yumurtaya batırın.",
+   "Son olarak galeta ununa iyice bastırarak bulayın.",
+   "180 derece kızgın yağda altın rengi olana kadar 1-2 dakika kızartıp kağıt havluya alın."
   ],
   "tip": "Kızartmadan önce dondurucuda dinlendirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flickr_pancakejess_677476794--Onion_rings.jpg/500px-Flickr_pancakejess_677476794--Onion_rings.jpg",
@@ -344,8 +394,8 @@
   "cuisine": "Türk",
   "cal": 180,
   "price": 150,
-  "prepTime": 40,
-  "cookTime": 30,
+  "prepTime": 45,
+  "cookTime": 35,
   "servings": 4,
   "difficulty": "Zor",
   "tags": [
@@ -373,15 +423,35 @@
     "amount": "2 yemek kaşığı"
    },
    {
+    "name": "zeytinyağı",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "yenibahar",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "karabiber",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "limon",
     "amount": "1 adet"
    }
   ],
   "steps": [
-   "Midyeleri temizleyin.",
-   "Pirinç harcını soğan, fıstık ve baharatla hazırlayın.",
-   "Midyeleri doldurup dizin.",
-   "Su ile buharda pişirin."
+   "Midyelerin kabuklarını tel fırçayla temizleyip bıçakla aralayın, sakallarını çıkarıp ılık tuzlu suda bekletin.",
+   "Soğanı zeytinyağında pembeleşene kadar kavurun; fıstık, salça ve yıkanmış pirinci ekleyip 3 dakika çevirin. Kuş üzümü, baharatlar, tuz ve 1 su bardağı sıcak su ekleyip suyunu çekene kadar pişirin.",
+   "Her midyeye bir kaşık iç pilav doldurup kabuğunu kapatın ve tencereye sıkıca dizin.",
+   "Üzerine ters bir tabak kapatıp yarım su bardağı sıcak su ekleyin; kısık ateşte 25 dakika pişirip demlendirin ve soğuk olarak limonla servis edin."
   ],
   "tip": "Midyeleri taze alın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Midye_dolma_%286%29.JPG/500px-Midye_dolma_%286%29.JPG",
@@ -395,7 +465,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 60,
-  "prepTime": 45,
+  "prepTime": 50,
   "cookTime": 0,
   "servings": 6,
   "difficulty": "Orta",
@@ -418,23 +488,47 @@
     "amount": "2 adet"
    },
    {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
     "name": "isot",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "kimyon",
+    "amount": "1 tatlı kaşığı"
    },
    {
     "name": "maydanoz",
     "amount": "1 demet"
    },
    {
+    "name": "yeşil soğan",
+    "amount": "4 dal"
+   },
+   {
     "name": "nar ekşisi",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "marul",
+    "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Bulguru sıcak suyla ıslatın.",
-   "Soğanı salçayla kavurup ekleyin.",
-   "İsot ve baharatları ekleyip 30 dakika yoğurun.",
-   "Yeşillikle servis edin."
+   "Bulguru geniş bir kaba alıp 1 su bardağı sıcak suyla ıslatın, üzerini örtüp 15 dakika bekletin.",
+   "Soğan ve sarımsağı rendeleyip bulgura ekleyin; salça, isot, kimyon ve tuzla eldiven takarak 20-30 dakika, bulgur yumuşayıp macun kıvamına gelene kadar yoğurun.",
+   "Nar ekşisi, zeytinyağı, ince kıyılmış maydanoz ve yeşil soğanı ekleyip 5 dakika daha yoğurun.",
+   "Elinizle sıkarak parmak şekli verin, marul ve limonla servis edin."
   ],
   "tip": "Ne kadar yoğurulursa o kadar lezzetli olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%C3%87i%C4%9F_k%C3%B6fte_in_Fatih.jpg/500px-%C3%87i%C4%9F_k%C3%B6fte_in_Fatih.jpg",
@@ -483,6 +577,10 @@
    },
    {
     "name": "limon",
+    "amount": "1 adet"
+   },
+   {
+    "name": "marul",
     "amount": "1 adet"
    }
   ],
@@ -534,9 +632,10 @@
    }
   ],
   "steps": [
-   "Patatesleri haşlayıp ezin.",
-   "Yoğurt ve sarımsağı ekleyin.",
-   "Zeytinyağı ve dereotuyla karıştırın."
+   "Patatesleri kabuklarıyla yumuşayana kadar 20 dakika haşlayıp soyun.",
+   "Sıcakken çatalla ya da ezici ile ezin.",
+   "Ilıyınca yoğurt, ezilmiş sarımsak ve tuzu ekleyip karıştırın.",
+   "Kıyılmış dereotu ve zeytinyağıyla karıştırıp oda ısısında servis edin."
   ],
   "tip": "Patatesleri soğumadan ezin."
  },
@@ -620,10 +719,10 @@
    }
   ],
   "steps": [
-   "Ispanağı doğrayıp zeytinyağında suyunu çekene kadar soteleyin.",
-   "Soğumaya bırakın.",
-   "Sarımsaklı yoğurtla karıştırın.",
-   "Soğuk servis edin."
+   "Ispanağı ayıklayıp yıkayın ve iri doğrayın.",
+   "Zeytinyağında suyunu salıp çekene kadar 6-8 dakika soteleyin, tuzlayın.",
+   "Tamamen soğumaya bırakın.",
+   "Yoğurdu ezilmiş sarımsakla çırpıp ıspanakla karıştırın ve soğuk servis edin."
   ],
   "tip": "Üzerine kırmızı biberli tereyağı da gezdirebilirsiniz."
  },

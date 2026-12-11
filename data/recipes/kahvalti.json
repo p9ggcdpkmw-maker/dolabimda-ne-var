@@ -328,8 +328,8 @@
   "cuisine": "Türk",
   "cal": 240,
   "price": 55,
-  "prepTime": 2,
-  "cookTime": 6,
+  "prepTime": 3,
+  "cookTime": 8,
   "servings": 1,
   "difficulty": "Kolay",
   "tags": [
@@ -346,15 +346,23 @@
     "amount": "1 tatlı kaşığı"
    },
    {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "kaşar",
+    "amount": "30 gram"
+   },
+   {
     "name": "karabiber",
     "amount": "1 tutam"
    }
   ],
   "steps": [
-   "Sahanı tereyağıyla ısıtın.",
-   "Yumurtaları dikkatlice kırın.",
-   "Kısık ateşte beyazı tutana kadar pişirin.",
-   "Tuz ve karabiber ekleyip sıcak servis edin."
+   "Fırını 200 dereceye ısıtın; fırına girebilen küçük bir sahanı tereyağıyla yağlayın.",
+   "Sahana ince dilimlenmiş domatesi dizin, yumurtaları sarıları bozulmadan üzerine kırın.",
+   "Rendelenmiş kaşarı beyazların üzerine serpip fırında beyazlar tutup sarılar akışkan kalana kadar 6-8 dakika pişirin.",
+   "Tuz ve karabiber serpip sıcak servis edin."
   ],
   "tip": "Tuzu sarının üzerine değil beyazına serpin."
  },
@@ -482,12 +490,17 @@
    {
     "name": "muz",
     "amount": "1 adet"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 tutam"
    }
   ],
   "steps": [
-   "Yulaf ve sütü tencerede karıştırarak kaynatın.",
-   "Kıvam alana kadar 5-6 dakika pişirin.",
-   "Dilimlenmiş muz ve bal ile servis edin."
+   "Yulaf ve sütü küçük bir tencerede karıştırıp orta ateşte kaynatın.",
+   "Ateşi kısıp karıştırarak kıvam alana kadar 5-6 dakika pişirin.",
+   "Kaseye alıp dilimlenmiş muzu dizin.",
+   "Bal gezdirip tarçın serperek sıcak servis edin."
   ],
   "tip": "Sütün yarısı yerine su kullanarak daha hafif yapabilirsiniz.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Oatmeal_porridge_with_fruits_5.jpg/500px-Oatmeal_porridge_with_fruits_5.jpg",
@@ -740,7 +753,7 @@
     "amount": "3 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "1 adet"
    },
    {
@@ -752,15 +765,19 @@
     "amount": "3 adet"
    },
    {
+    "name": "yeşil soğan",
+    "amount": "1 dal"
+   },
+   {
     "name": "tereyağı",
     "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Sebzeleri küçük doğrayın.",
-   "Tereyağında sebzeleri çevirin.",
-   "Çırpılmış yumurtaları ekleyin.",
-   "Kapağı kapalı kısık ateşte pişirin."
+   "Biber, domates, mantar ve yeşil soğanı küçük doğrayın; yumurtaları tuzla çırpın.",
+   "Tereyağında mantar ve biberi 3 dakika çevirin, domates ve yeşil soğanı ekleyip 2 dakika daha pişirin.",
+   "Çırpılmış yumurtaları sebzelerin üzerine eşit dökün.",
+   "Kapağı kapalı kısık ateşte üstü tutana kadar 3-4 dakika pişirip servis edin."
   ],
   "tip": "Üzerine kaşar rendeleyebilirsiniz."
  },
@@ -815,8 +832,8 @@
   "cuisine": "Türk",
   "cal": 300,
   "price": 80,
-  "prepTime": 5,
-  "cookTime": 8,
+  "prepTime": 3,
+  "cookTime": 6,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [
@@ -839,10 +856,10 @@
    }
   ],
   "steps": [
-   "Tereyağını sahanda eritin.",
-   "Pastırmaları dizip hafifçe çevirin.",
-   "Yumurtaları üzerine kırın.",
-   "Beyazları pişince servis edin."
+   "Tereyağını sahanda kısık ateşte eritin.",
+   "Pastırma dilimlerini dizip 30 saniye çevirin; uzun pişirmek sertleştirir.",
+   "Yumurtaları sarıları bozulmadan üzerine kırın ve çok az tuz serpin (pastırma zaten tuzlu).",
+   "Kapağı kapalı kısık ateşte beyazlar tutana kadar 3-4 dakika pişirip servis edin."
   ],
   "tip": "Pastırmayı çok pişirmeyin, sertleşir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Past%C4%B1rmal%C4%B1_yumurta.jpg/500px-Past%C4%B1rmal%C4%B1_yumurta.jpg",
@@ -962,7 +979,7 @@
     "amount": "1 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "1 adet"
    },
    {
@@ -975,10 +992,10 @@
    }
   ],
   "steps": [
-   "Patatesleri küçük küp doğrayın.",
-   "Yağda kapağı kapalı yumuşayana kadar pişirin.",
-   "Soğan ve biberi ekleyip kızarana kadar çevirin.",
-   "Pul biberle servis edin."
+   "Patatesleri küçük küp doğrayın, soğanı ve biberi ince doğrayın.",
+   "Geniş tavada yağı ısıtıp patatesleri kapağı kapalı orta ateşte ara ara karıştırarak yumuşayana kadar 10 dakika pişirin.",
+   "Kapağı açıp soğan ve biberi ekleyin, patatesler kızarana kadar 5 dakika çevirin.",
+   "Tuz ve pul biber serpip sıcak servis edin."
   ],
   "tip": "Üzerine yumurta kırarak doyurucu bir kahvaltı yapabilirsiniz."
  },

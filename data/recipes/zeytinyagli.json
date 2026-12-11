@@ -56,7 +56,7 @@
   "cuisine": "Türk",
   "cal": 170,
   "price": 110,
-  "prepTime": 20,
+  "prepTime": 25,
   "cookTime": 35,
   "servings": 4,
   "difficulty": "Orta",
@@ -79,6 +79,14 @@
     "amount": "1 adet"
    },
    {
+    "name": "arpacık soğan",
+    "amount": "6 adet"
+   },
+   {
+    "name": "bezelye",
+    "amount": "0.5 su bardağı"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "4 yemek kaşığı"
    },
@@ -87,16 +95,23 @@
     "amount": "1 adet"
    },
    {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "un",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
     "name": "dereotu",
     "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Enginarları limonlu suda temizleyin.",
-   "Zeytinyağı, havuç ve patatesi tencereye dizin.",
-   "Enginarları ters yerleştirin.",
-   "Limonlu su ekleyip 30 dakika pişirin.",
-   "Dereotuyla servis edin."
+   "Enginarları temizleyip çanak haline getirin ve kararmaması için limon suyu ve un katılmış suda bekletin.",
+   "Tencerenin tabanına zeytinyağını koyun; küp doğranmış havuç, patates, bezelye ve arpacık soğanları yayıp tuz ve şekeri serpin.",
+   "Enginarları çanak kısmı yukarı gelecek şekilde sebzelerin üzerine dizin; kalan limon suyunu ve bir su bardağı sıcak suyu ekleyin.",
+   "Kapağı kapalı kısık ateşte enginarlar yumuşayana kadar 35 dakika pişirin, tencerede soğutup dereotuyla servis edin."
   ],
   "tip": "Enginarları limonlu suda tutun; kararmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Zeytinya%C4%9Fl%C4%B1_enginar.jpg/500px-Zeytinya%C4%9Fl%C4%B1_enginar.jpg",
@@ -110,8 +125,8 @@
   "cuisine": "Türk",
   "cal": 220,
   "price": 65,
-  "prepTime": 10,
-  "cookTime": 45,
+  "prepTime": 15,
+  "cookTime": 60,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -137,14 +152,27 @@
     "amount": "2 adet"
    },
    {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Soğan ve havucu zeytinyağında kavurun.",
-   "Domates ve barbunyayı ekleyin.",
-   "Su ekleyip 40 dakika pişirin."
+   "Barbunyayı bir gece ıslatıp 20 dakika haşlayın ve süzün (taze barbunyayı doğrudan kullanabilirsiniz).",
+   "Zeytinyağında doğranmış soğan ve sarımsağı pembeleştirin, küp havucu ekleyip 3 dakika çevirin.",
+   "Rendelenmiş domates, barbunya, tuz, şeker ve barbunyayı geçecek kadar sıcak su ekleyin.",
+   "Kısık ateşte barbunya yumuşayana kadar 40 dakika pişirin; tencerede soğutup kıyılmış maydanozla servis edin."
   ],
   "tip": "Barbunyayı önceden ıslatmak süreyi kısaltır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg/500px-Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg",
@@ -158,7 +186,7 @@
   "cuisine": "Türk",
   "cal": 240,
   "price": 95,
-  "prepTime": 45,
+  "prepTime": 60,
   "cookTime": 50,
   "servings": 8,
   "difficulty": "Zor",
@@ -185,7 +213,23 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "kuş üzümü",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "dolmalık fıstık",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "yenibahar",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "şeker",
     "amount": "1 tatlı kaşığı"
    },
    {
@@ -194,10 +238,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurup pirinç ve baharatları ekleyin.",
-   "Yaprakları haşlayıp harçtan koyarak sarın.",
-   "Tencereye dizip su ve limon ekleyin.",
-   "Üzerine tabak koyup 45 dakika pişirin."
+   "Salamura yaprakları birkaç kez suyunu değiştirerek haşlayıp tuzunu alın ve saplarını kesin.",
+   "Zeytinyağında ince doğranmış soğanı ve fıstığı kavurun; yıkanmış pirinci, kuş üzümünü, baharatları, şekeri ve yarım su bardağı suyu ekleyip suyunu çekene kadar pişirin.",
+   "Yaprakların damarlı yüzüne bir çay kaşığı harç koyup kenarlarını kapatarak sıkıca sarın ve tencereye sık sık dizin.",
+   "Üzerine ters bir tabak koyun, limon suyu ve sarmaları geçecek kadar sıcak su ekleyip kısık ateşte 45-50 dakika pişirin; tencerede soğutun."
   ],
   "tip": "Sarmaları sıkı sarın; açılmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Zeytinya%C4%9Fl%C4%B1_yaprak_sarma_ve_limon.jpg/500px-Zeytinya%C4%9Fl%C4%B1_yaprak_sarma_ve_limon.jpg",
@@ -211,7 +255,7 @@
   "cuisine": "Türk",
   "cal": 140,
   "price": 50,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 30,
   "servings": 4,
   "difficulty": "Kolay",
@@ -235,7 +279,11 @@
    },
    {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
    },
    {
     "name": "limon",
@@ -243,9 +291,10 @@
    }
   ],
   "steps": [
-   "Pırasaları halka doğrayıp yıkayın.",
-   "Zeytinyağında havuçla çevirin.",
-   "Pirinç ve su ekleyip 25 dakika pişirin."
+   "Pırasaların kök ve sert yeşil kısımlarını kesip 2 cm halka doğrayın ve aralarındaki toprak çıkana kadar yıkayın.",
+   "Zeytinyağında halka doğranmış havucu 3 dakika çevirin, pırasaları ekleyip 5 dakika kavurun.",
+   "Yıkanmış pirinç, tuz, şeker ve bir buçuk su bardağı sıcak su ekleyin.",
+   "Kapağı kapalı kısık ateşte pirinç pişene kadar 25 dakika pişirin; limon suyunu ekleyip soğuk servis edin."
   ],
   "tip": "Pırasanın kumunu iyi yıkayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Zeytinya%C4%9Fl%C4%B1_p%C4%B1rasa.jpg/500px-Zeytinya%C4%9Fl%C4%B1_p%C4%B1rasa.jpg",
@@ -259,8 +308,8 @@
   "cuisine": "Türk",
   "cal": 130,
   "price": 55,
-  "prepTime": 15,
-  "cookTime": 30,
+  "prepTime": 20,
+  "cookTime": 35,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -278,22 +327,39 @@
     "amount": "2 adet"
    },
    {
+    "name": "patates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "arpacık soğan",
+    "amount": "6 adet"
+   },
+   {
     "name": "portakal",
     "amount": "1 adet"
    },
    {
-    "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "name": "limon",
+    "amount": "1 adet"
    },
    {
-    "name": "patates",
-    "amount": "1 adet"
+    "name": "zeytinyağı",
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Kerevizi küp doğrayıp limonlu suda bekletin.",
-   "Zeytinyağında soğan ve havuçla çevirin.",
-   "Portakal suyu ve su ekleyip pişirin."
+   "Kerevizi soyup iri küp doğrayın ve kararmaması için limonlu suda bekletin.",
+   "Zeytinyağında arpacık soğanları ve küp havucu 5 dakika çevirin.",
+   "Kereviz ve küp patatesi ekleyin; portakal suyu, kalan limon suyu, şeker, tuz ve bir su bardağı sıcak su ilave edin.",
+   "Kapağı kapalı kısık ateşte kereviz yumuşayana kadar 30 dakika pişirin; soğuyunca dereotuyla servis edin."
   ],
   "tip": "Portakal suyu lezzeti dengeler.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Zeytinya%C4%9Fl%C4%B1_kereviz.jpg/500px-Zeytinya%C4%9Fl%C4%B1_kereviz.jpg",
@@ -307,8 +373,8 @@
   "cuisine": "Türk",
   "cal": 120,
   "price": 45,
-  "prepTime": 10,
-  "cookTime": 20,
+  "prepTime": 15,
+  "cookTime": 25,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -331,13 +397,26 @@
    },
    {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Pirinç ve ıspanağı ekleyin.",
-   "Az su ile 20 dakika pişirin."
+   "Ispanakları ayıklayıp bol suda birkaç kez yıkayın ve iri doğrayın.",
+   "Zeytinyağında doğranmış soğanı pembeleşene kadar kavurun.",
+   "Ispanağı ekleyip sönene kadar karıştırın; yıkanmış pirinç, tuz ve yarım su bardağı sıcak suyu ekleyin.",
+   "Kapağı kapalı kısık ateşte pirinç pişene kadar 15-20 dakika pişirin; limon sıkıp sarımsaklı yoğurtla servis edin."
   ],
   "tip": "Fazla su eklemeyin; ıspanak su salar."
  },
@@ -348,7 +427,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 85,
-  "prepTime": 30,
+  "prepTime": 35,
   "cookTime": 40,
   "servings": 6,
   "difficulty": "Orta",
@@ -379,15 +458,31 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "kuş üzümü",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "dolmalık fıstık",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "nane",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Soğanı kavurup pirinç ve baharatları ekleyin.",
-   "Biberleri iç harçla doldurun.",
-   "Tencereye dizip su ekleyin.",
-   "40 dakika pişirin."
+   "Biberlerin saplı kısmını kapak gibi kesip çekirdeklerini çıkarın; bir domatesi ince dilimleyip kapak için ayırın.",
+   "Zeytinyağında soğan ve fıstığı kavurun; pirinç, rendelenmiş bir domates, kuş üzümü, nane, şeker, tuz ve yarım su bardağı su ekleyip suyunu çekene kadar pişirin.",
+   "Biberleri harçla dörtte üçüne kadar doldurup domates dilimiyle kapatın ve tencereye dik dizin.",
+   "Limon suyu ve biberlerin yarısına gelecek kadar sıcak su ekleyip kısık ateşte 40 dakika pişirin; tencerede soğutun."
   ],
   "tip": "Biberleri 3/4 doldurun."
  },
@@ -399,7 +494,7 @@
   "cal": 210,
   "price": 80,
   "prepTime": 40,
-  "cookTime": 45,
+  "cookTime": 40,
   "servings": 6,
   "difficulty": "Orta",
   "tags": [
@@ -431,13 +526,21 @@
    {
     "name": "nane",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Kabakların iç kısmını oyun.",
-   "Pirinç, soğan ve baharatlarla iç harcı hazırlayın.",
-   "Kabakları doldurup dizin.",
-   "Su ile 40 dakika pişirin."
+   "Kabakları ikiye kesip oyacakla içlerini, kabuk kalınlığı yarım cm kalacak şekilde oyun.",
+   "Zeytinyağında soğanı kavurun; pirinç, rendelenmiş domates, nane, kıyılmış dereotu, tuz ve karabiberi ekleyip 5 dakika çevirin.",
+   "Kabakları harçla dörtte üçüne kadar doldurup tencereye dik dizin.",
+   "Limon suyu ve kabakların yarısına gelecek kadar sıcak su ekleyip üzerine tabak kapatarak kısık ateşte 40 dakika pişirin."
   ],
   "tip": "Kabak kabuğunu çok kalın bırakmayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kabak_dolma.jpg/500px-Kabak_dolma.jpg",
@@ -478,14 +581,23 @@
     "amount": "0.5 demet"
    },
    {
+    "name": "nane",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Domateslerin üstünü kesip içini boşaltın.",
-   "Soğan, pirinç ve baharatla harç yapın.",
-   "Domatesleri doldurup fırın veya tencerede pişirin."
+   "Sert domateslerin üst kısmını kapak gibi kesip içlerini kaşıkla boşaltın; içini doğrayıp ayırın.",
+   "Zeytinyağında soğanı kavurun; pirinç, domates içi, nane, şeker, tuz ve karabiberi ekleyip 5 dakika pişirin, kıyılmış maydanozu karıştırın.",
+   "Domatesleri harçla dörtte üçüne kadar doldurup kapaklarını kapatın ve fırın kabına dizin.",
+   "Kaba bir su bardağı sıcak su ekleyip 180 derece fırında pirinç pişene kadar 40 dakika pişirin."
   ],
   "tip": "Domateslerin içini suyuyla birlikte harca ekleyin."
  },
@@ -496,8 +608,8 @@
   "cuisine": "Türk",
   "cal": 260,
   "price": 95,
-  "prepTime": 25,
-  "cookTime": 45,
+  "prepTime": 30,
+  "cookTime": 50,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [
@@ -519,8 +631,12 @@
     "amount": "3 adet"
    },
    {
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
     "name": "sarımsak",
-    "amount": "3 diş"
+    "amount": "4 diş"
    },
    {
     "name": "zeytinyağı",
@@ -529,13 +645,17 @@
    {
     "name": "şeker",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Patlıcanları alacalı soyup kızartın.",
-   "Soğan, sarımsak ve domatesi kavurarak iç harcı yapın.",
-   "Patlıcanları yarıp harcı doldurun.",
-   "Tepsiye dizip su ekleyerek fırında pişirin."
+   "Patlıcanları alacalı soyup tuzlu suda 20 dakika bekletin; kurulayıp zeytinyağında her yüzünü çevirerek yumuşayana kadar kızartın.",
+   "Aynı yağda piyazlık soğan ve dilimlenmiş sarımsağı 8 dakika kavurun; doğranmış iki domates, şeker, tuz ve kıyılmış maydanozu ekleyip 5 dakika pişirin.",
+   "Patlıcanları fırın kabına dizip ortalarını yarın, harcı doldurun; üzerine domates dilimi ve biber koyun.",
+   "Yarım su bardağı sıcak su ekleyip 180 derece fırında 35-40 dakika pişirin; soğuk servis edin."
   ],
   "tip": "Soğuk servis daha lezzetlidir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG/500px-%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG",
@@ -549,8 +669,8 @@
   "cuisine": "Türk",
   "cal": 180,
   "price": 55,
-  "prepTime": 10,
-  "cookTime": 35,
+  "prepTime": 15,
+  "cookTime": 30,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -560,16 +680,20 @@
   ],
   "ingredients": [
    {
-    "name": "börülce",
-    "amount": "2 su bardağı"
+    "name": "taze börülce",
+    "amount": "500 gram"
    },
    {
     "name": "soğan",
     "amount": "1 adet"
    },
    {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
    },
    {
     "name": "limon",
@@ -581,10 +705,10 @@
    }
   ],
   "steps": [
-   "Börülceyi haşlayın.",
-   "Zeytinyağında soğanı kavurun.",
-   "Börülce ve su ekleyip pişirin.",
-   "Limon ve dereotu ekleyin."
+   "Börülcelerin uçlarını ayıklayıp ikiye kırın ve kaynar tuzlu suda 10 dakika haşlayıp süzün.",
+   "Zeytinyağında doğranmış soğan ve sarımsağı pembeleştirin.",
+   "Börülceyi, tuzu ve yarım su bardağı sıcak suyu ekleyip kapağı kapalı kısık ateşte yumuşayana kadar 15-20 dakika pişirin.",
+   "Limon suyunu ve kıyılmış dereotunu ekleyip karıştırın; soğuk servis edin."
   ],
   "tip": "Dereotunu en sona ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/B%C3%B6r%C3%BClce.jpg/500px-B%C3%B6r%C3%BClce.jpg",
@@ -598,7 +722,7 @@
   "cuisine": "Türk",
   "cal": 140,
   "price": 65,
-  "prepTime": 15,
+  "prepTime": 25,
   "cookTime": 30,
   "servings": 4,
   "difficulty": "Kolay",
@@ -622,17 +746,26 @@
    },
    {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
    },
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "sirke",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Bamyaları sirke ile bekletip yıkayın.",
-   "Soğanı kavurup domatesi ekleyin.",
-   "Bamyaları ekleyip 25 dakika pişirin."
+   "Bamyaların şapkalarını sivri şekilde kesin; sirkeli suda 20 dakika bekletip yıkayın ve süzün.",
+   "Zeytinyağında doğranmış soğanı kavurun, rendelenmiş domatesi ekleyip 5 dakika pişirin.",
+   "Bamyaları, tuz, şeker, limon suyu ve bir su bardağı sıcak suyu ekleyin.",
+   "Karıştırmadan, tencereyi arada sallayarak kısık ateşte 25-30 dakika pişirin; ılık ya da soğuk servis edin."
   ],
   "tip": "Sirkeli suda bekletmek salyayı azaltır."
  },
@@ -665,19 +798,27 @@
     "amount": "2 adet"
    },
    {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "0.5 su bardağı"
    },
    {
     "name": "nane",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Pazı yapraklarını haşlayın.",
-   "Pirinç harcını hazırlayın.",
-   "Yapraklara koyup sarın.",
-   "Su ile pişirin."
+   "Pazı yapraklarını kalın saplarından ayırıp kaynar suda 1 dakika haşlayın ve soğuk suya alın.",
+   "Zeytinyağında soğanı kavurun; pirinç, rendelenmiş domates, nane, tuz ve karabiberi ekleyip 5 dakika çevirin.",
+   "Yaprakları ortadan ikiye kesip harçtan koyun, kenarlarını kapatarak sarın ve sapları serili tencereye dizin.",
+   "Üzerine tabak kapatıp limon suyu ve sarmaları geçecek kadar sıcak suyla kısık ateşte 40 dakika pişirin."
   ],
   "tip": "Damarları ince kesin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Paz%C4%B1_sarma_and_yogurt.jpg/500px-Paz%C4%B1_sarma_and_yogurt.jpg",
@@ -691,7 +832,7 @@
   "cuisine": "Türk",
   "cal": 200,
   "price": 120,
-  "prepTime": 30,
+  "prepTime": 35,
   "cookTime": 35,
   "servings": 4,
   "difficulty": "Zor",
@@ -713,14 +854,31 @@
     "amount": "1 adet"
    },
    {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "nane",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Pirinç harcını hazırlayın.",
-   "Çiçekleri içini yıkayıp hafifçe doldurun.",
-   "Dizip su ile pişirin."
+   "Kabak çiçeklerinin içindeki pistilleri dikkatle koparıp çiçekleri hafifçe yıkayın.",
+   "Pirinci ince doğranmış soğan, rendelenmiş domates, kıyılmış dereotu, nane, 2 kaşık zeytinyağı, tuz ve karabiberle çiğ olarak karıştırın.",
+   "Çiçekleri harçla yarıya kadar doldurup yapraklarını kapatarak tencereye sık dizin.",
+   "Kalan zeytinyağı, limon suyu ve yarım su bardağı sıcak suyu ekleyip üzerine tabak koyarak kısık ateşte 30-35 dakika pişirin."
   ],
   "tip": "Çiçekleri çok doldurmayın; yırtılabilir."
  },
@@ -731,8 +889,8 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 70,
-  "prepTime": 40,
-  "cookTime": 45,
+  "prepTime": 45,
+  "cookTime": 40,
   "servings": 6,
   "difficulty": "Orta",
   "tags": [
@@ -757,15 +915,23 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "kuş üzümü",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "nane",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Lahana yapraklarını haşlayın.",
-   "Harç ile sarın.",
-   "Dizip su ekleyin.",
-   "40 dakika pişirin."
+   "Lahananın yapraklarını ayırıp kaynar tuzlu suda yumuşayana kadar haşlayın; kalın damarlarını çıkarıp yaprakları ikiye kesin.",
+   "Zeytinyağında soğanı kavurun; pirinç, kuş üzümü, nane, tuz, karabiber ve yarım su bardağı su ekleyip suyunu çekene kadar pişirin.",
+   "Yapraklara harç koyup sıkıca sarın, tabanı lahana damarlarıyla kaplı tencereye dizin.",
+   "Üzerine tabak koyup limon suyu ve sarmaları geçecek kadar sıcak suyla kısık ateşte 40 dakika pişirin."
   ],
   "tip": "Kalın damarları inceltin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lahana_sarma.JPG/500px-Lahana_sarma.JPG",
@@ -780,7 +946,7 @@
   "cal": 150,
   "price": 55,
   "prepTime": 15,
-  "cookTime": 30,
+  "cookTime": 40,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -807,14 +973,18 @@
    },
    {
     "name": "zeytinyağı",
-    "amount": "3 yemek kaşığı"
+    "amount": "4 yemek kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Fasulyeleri ince doğrayın.",
-   "Soğan ve sarımsağı kavurun.",
-   "Fasulye ve domatesi ekleyin.",
-   "Kısık ateşte pişirin."
+   "Fasulyelerin uçlarını ve kenar liflerini ayıklayıp verev olarak 3-4 cm doğrayın.",
+   "Zeytinyağında doğranmış soğan ve sarımsağı pembeleşene kadar kavurun.",
+   "Fasulyeyi ekleyip 5 dakika çevirin; küp doğranmış domates, tuz, şeker ve yarım su bardağı sıcak suyu ekleyin.",
+   "Kapağı kapalı kısık ateşte fasulyeler yumuşayana kadar 30-35 dakika pişirin; soğuk servis edin."
   ],
   "tip": "Pişerken suyunu çektirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Zeytinya%C4%9Fl%C4%B1_taze_fasulye_in_Ankara.jpg/500px-Zeytinya%C4%9Fl%C4%B1_taze_fasulye_in_Ankara.jpg",
@@ -829,7 +999,7 @@
   "cal": 240,
   "price": 70,
   "prepTime": 15,
-  "cookTime": 40,
+  "cookTime": 30,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -839,7 +1009,7 @@
   ],
   "ingredients": [
    {
-    "name": "barbunya",
+    "name": "haşlanmış barbunya",
     "amount": "2 su bardağı"
    },
    {
@@ -855,19 +1025,31 @@
     "amount": "1 adet"
    },
    {
+    "name": "sarımsak",
+    "amount": "2 diş"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "4 yemek kaşığı"
    },
    {
     "name": "şeker",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Soğan, havuç ve patatesi zeytinyağında çevirin.",
-   "Haşlanmış barbunya ve şekeri ekleyin.",
-   "Su ekleyip 30 dakika pişirin.",
-   "Soğuk servis edin."
+   "Soğanı piyazlık, havuç ve patatesi küp doğrayın.",
+   "Zeytinyağında soğan ve sarımsağı 3 dakika, havuç ve patatesi ekleyip 5 dakika çevirin.",
+   "Haşlanmış barbunya, şeker, tuz ve sebzeleri geçecek kadar sıcak su ekleyip kısık ateşte sebzeler yumuşayana kadar 25 dakika pişirin.",
+   "Limon suyunu ekleyip ocaktan alın; soğuyunca kıyılmış maydanozla servis edin."
   ],
   "tip": "Üzerine limon dilimleri ve maydanoz koyun.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg/500px-Barbunya_pilaki_%28amuse-bouche_on_the_house%29.jpg",
@@ -896,8 +1078,8 @@
     "amount": "3 adet"
    },
    {
-    "name": "biber",
-    "amount": "2 adet"
+    "name": "sivri biber",
+    "amount": "3 adet"
    },
    {
     "name": "domates",
@@ -905,18 +1087,26 @@
    },
    {
     "name": "sarımsak",
-    "amount": "2 diş"
+    "amount": "3 diş"
+   },
+   {
+    "name": "salça",
+    "amount": "1 tatlı kaşığı"
    },
    {
     "name": "sıvı yağ",
     "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Patlıcan ve biberi küp doğrayıp kızartın.",
-   "Sarımsağı yağda çevirip domatesi ekleyin.",
-   "Sosu 10 dakika pişirin.",
-   "Kızartmaları sosla birleştirin, soğuk veya ılık servis edin."
+   "Patlıcanları alacalı soyup küp doğrayın, tuzlu suda 15 dakika bekletip kurulayın.",
+   "Kızgın sıvı yağda patlıcanları, ardından halka doğranmış biberleri kızartıp kağıt havluya alın.",
+   "Zeytinyağında ezilmiş sarımsağı 30 saniye çevirin; salça, rendelenmiş domates ve tuzu ekleyip koyulaşana kadar 10 dakika pişirin.",
+   "Kızartmaları sosla harmanlayıp ılık ya da soğuk servis edin."
   ],
   "tip": "Patlıcanları kâğıt havluda yağından arındırın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Macaroni_and_%C5%9Fak%C5%9Fuka.jpg/500px-Macaroni_and_%C5%9Fak%C5%9Fuka.jpg",
@@ -930,7 +1120,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 75,
-  "prepTime": 20,
+  "prepTime": 25,
   "cookTime": 45,
   "servings": 6,
   "difficulty": "Kolay",
@@ -953,16 +1143,24 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
    },
    {
     "name": "domates",
     "amount": "3 adet"
    },
    {
-    "name": "bamya",
-    "amount": "100 gram"
+    "name": "taze fasulye",
+    "amount": "150 gram"
+   },
+   {
+    "name": "salça",
+    "amount": "1 yemek kaşığı"
    },
    {
     "name": "zeytinyağı",
@@ -970,10 +1168,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Sebzeleri iri doğrayıp tencereye dizin.",
-   "Domatesi ekleyip az su koyun.",
-   "Kısık ateşte 40 dakika pişirin."
+   "Patlıcanı küp doğrayıp tuzlu suda 10 dakika bekletin; kabak, patates ve biberi iri doğrayın, fasulyeyi ayıklayın.",
+   "Zeytinyağında doğranmış soğanı kavurun, salçayı ekleyip 1 dakika çevirin.",
+   "Sebzeleri sertten yumuşağa doğru tencereye katlayın, üzerine rendelenmiş domates, tuz ve bir su bardağı sıcak su ekleyin.",
+   "Kapağı kapalı kısık ateşte sebzeler yumuşayana kadar 40 dakika pişirin."
   ],
   "tip": "Sebzeleri karıştırmayın; tencereyi sallayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/T%C3%BCrl%C3%BC_at_an_esnaf_lokantas%C4%B1.jpg/500px-T%C3%BCrl%C3%BC_at_an_esnaf_lokantas%C4%B1.jpg",
@@ -1072,10 +1270,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Karnabahar çiçeklerini ve doğranmış havucu ekleyin.",
-   "Bir su bardağı sıcak su ve limon suyu ekleyip yumuşayana kadar pişirin.",
-   "Soğuyunca servis edin."
+   "Karnabaharı çiçeklerine ayırıp yıkayın, havucu halka doğrayın.",
+   "Zeytinyağında doğranmış soğanı pembeleştirin.",
+   "Karnabahar ve havucu ekleyip 3 dakika çevirin; tuz, bir su bardağı sıcak su ve limon suyunu ekleyin.",
+   "Kapağı kapalı kısık ateşte karnabahar yumuşayana kadar 20-25 dakika pişirin; soğuyunca servis edin."
   ],
   "tip": "Limon suyu karnabaharın beyaz kalmasını sağlar."
  },
@@ -1324,10 +1522,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında çevirin.",
-   "Brokoli çiçeklerini ve halka havucu ekleyin.",
-   "Yarım su bardağı sıcak su ekleyip kapağı kapalı 10 dakika pişirin.",
-   "Limon sıkıp ılık servis edin."
+   "Brokoliyi çiçeklerine ayırıp yıkayın, havucu ince halka doğrayın.",
+   "Zeytinyağında doğranmış soğanı 3 dakika çevirin, havucu ekleyip 3 dakika daha pişirin.",
+   "Brokoliyi, tuzu ve yarım su bardağı sıcak suyu ekleyip kapağı kapalı 8-10 dakika, diri kalacak şekilde pişirin.",
+   "Limon sıkıp ılık ya da soğuk servis edin."
   ],
   "tip": "Brokoliyi fazla pişirmeyin, rengi sararır."
  },
@@ -1390,7 +1588,7 @@
   "cal": 160,
   "price": 30,
   "prepTime": 10,
-  "cookTime": 20,
+  "cookTime": 25,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -1426,10 +1624,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Halka doğranmış havuçları ekleyip çevirin.",
-   "Pirinç, şeker ve bir su bardağı sıcak su ekleyip yumuşayana kadar pişirin.",
-   "Limon sıkıp soğuk servis edin."
+   "Havuçları soyup ince halka doğrayın.",
+   "Zeytinyağında doğranmış soğanı pembeleştirin, havuçları ekleyip 5 dakika çevirin.",
+   "Yıkanmış pirinç, şeker, tuz ve bir su bardağı sıcak su ekleyip kapağı kapalı kısık ateşte 15-20 dakika, havuçlar yumuşayana kadar pişirin.",
+   "Limon suyunu ekleyip ocaktan alın; soğuk servis edin."
   ],
   "tip": "Sarımsaklı yoğurtla birlikte meze gibi sunabilirsiniz."
  },
@@ -1524,6 +1722,10 @@
    {
     "name": "sarımsak",
     "amount": "2 diş"
+   },
+   {
+    "name": "yoğurt",
+    "amount": "1 su bardağı"
    }
   ],
   "steps": [

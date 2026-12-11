@@ -98,15 +98,23 @@
     "amount": "1 tatlı kaşığı"
    },
    {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurup salçayı ekleyin.",
-   "Mercimek, bulgur ve pirinci ekleyip karıştırın.",
-   "Sıcak su ekleyip 30 dakika pişirin.",
-   "Tuz ve nane ekleyip 5 dakika daha kaynatın."
+   "Mercimek, bulgur ve pirinci yıkayıp süzün.",
+   "İnce doğranmış soğanı zeytinyağında pembeleşene kadar kavurun, salçayı ekleyip 1 dakika çevirin.",
+   "Bakliyatı ekleyip 6 su bardağı sıcak su ilave edin; ara ara karıştırarak mercimekler dağılana kadar 30 dakika pişirin ve tuzlayın.",
+   "Tereyağını eritip nane ve pul biberi 30 saniye çevirin, çorbanın üzerine gezdirip servis edin."
   ],
   "tip": "Nane ve pul biberi yağda yakıp üzerine gezdirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20230430_Ezogelin_%C3%A7orbas%C4%B1.jpg/500px-20230430_Ezogelin_%C3%A7orbas%C4%B1.jpg",
@@ -219,8 +227,8 @@
   "cuisine": "Türk",
   "cal": 160,
   "price": 40,
-  "prepTime": 3,
-  "cookTime": 10,
+  "prepTime": 8,
+  "cookTime": 12,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -242,13 +250,17 @@
    {
     "name": "nane",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "su",
+    "amount": "4 su bardağı"
    }
   ],
   "steps": [
-   "Tarhanayı az soğuk suda açın.",
-   "Tencereye alıp sıcak su ve salçayı ekleyin.",
-   "Karıştırarak 10 dakika kaynatın.",
-   "Tereyağında yakılmış nane ile servis edin."
+   "Tarhanayı 1 su bardağı soğuk suda topaksız açıp 5 dakika bekletin.",
+   "Tencerede salçayı yarım kaşık tereyağında 1 dakika kavurun, kalan 3 su bardağı suyu ekleyip kaynatın.",
+   "Tarhanayı sürekli karıştırarak ekleyin ve kısık ateşte koyulaşana kadar 10 dakika pişirip tuzlayın.",
+   "Kalan tereyağında naneyi çevirip çorbanın üzerine gezdirin."
   ],
   "tip": "Sürekli karıştırın; tarhana dibe tutar."
  },
@@ -260,7 +272,7 @@
   "cal": 200,
   "price": 65,
   "prepTime": 10,
-  "cookTime": 30,
+  "cookTime": 45,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [],
@@ -274,6 +286,10 @@
     "amount": "1 adet"
    },
    {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
     "name": "pirinç",
     "amount": "0.25 su bardağı"
    },
@@ -284,13 +300,21 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "karabiber",
+    "amount": "1 tutam"
    }
   ],
   "steps": [
-   "Tavuğu havuçla birlikte haşlayıp didikleyin.",
-   "Pirinci suda haşlayıp tavuk suyuna ekleyin.",
-   "Yumurta ve limon suyunu çırpıp çorbayı ılıtarak ekleyin.",
-   "Didiklenmiş tavukla servis edin."
+   "Tavuğu bütün soğan ve 6 su bardağı suyla köpüğünü alarak 25 dakika haşlayın; tavuğu çıkarıp didikleyin, suyunu süzün.",
+   "Tavuk suyuna rendelenmiş havuç ve yıkanmış pirinci ekleyip pirinç yumuşayana kadar 15 dakika pişirin.",
+   "Yumurta, un ve limon suyunu çırpın, bir kepçe sıcak çorbayla ılıştırıp tencereye ekleyin ve 2 dakika kaynatın.",
+   "Didiklenmiş tavuğu katıp tuz ve karabiberle servis edin."
   ],
   "tip": "Terbiyeyi ilave ederken çorba kaynamasın."
  },
@@ -302,13 +326,13 @@
   "cal": 240,
   "price": 75,
   "prepTime": 15,
-  "cookTime": 40,
+  "cookTime": 60,
   "servings": 5,
   "difficulty": "Zor",
   "tags": [],
   "ingredients": [
    {
-    "name": "et",
+    "name": "kemikli et",
     "amount": "250 gram"
    },
    {
@@ -337,10 +361,10 @@
    }
   ],
   "steps": [
-   "Eti haşlayıp didikleyin.",
-   "Tereyağında unu kavurup et suyuyla açın.",
-   "Yumurta, yoğurt ve limonu çırpıp ılıtarak çorbaya ekleyin.",
-   "Didik eti ekleyin; üzerine pul biberli tereyağı gezdirin."
+   "Eti 6 su bardağı suyla düdüklüde 40 dakika (normal tencerede 1.5 saat) haşlayın; eti didikleyip suyunu süzün.",
+   "Bir kaşık tereyağında unu kokusu çıkana kadar kavurun, et suyunu azar azar ekleyerek topaksız açın ve 10 dakika pişirin.",
+   "Yumurta sarısı, yoğurt ve limon suyunu çırpıp bir kepçe sıcak çorbayla ılıştırarak tencereye ekleyin; kaynatmadan 2 dakika ısıtın.",
+   "Didik eti ekleyip tuzlayın; kalan tereyağında pul biberi kızdırıp üzerine gezdirin."
   ],
   "tip": "Terbiyeyi yavaş yavaş ekleyip sürekli karıştırın."
  },
@@ -384,13 +408,17 @@
    {
     "name": "zeytinyağı",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "kekik",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Küp doğranmış sebzeleri ekleyip 3 dakika çevirin.",
-   "Sıcak su ekleyip sebzeler yumuşayana kadar pişirin.",
-   "İsteğe göre blenderdan geçirin."
+   "Tüm sebzeleri küçük küp doğrayın.",
+   "Soğanı zeytinyağında 3 dakika kavurun, havuç ve patatesi ekleyip 3 dakika çevirin.",
+   "Kabak, domates ve 5 su bardağı sıcak suyu ekleyip sebzeler yumuşayana kadar 20 dakika pişirin; tuz ve kekik ekleyin.",
+   "İsterseniz blenderdan geçirip kıvamını suyla ayarlayın."
   ],
   "tip": "Mevsim sebzeleriyle çeşitlendirebilirsiniz.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vegetable_soup_7.jpg/500px-Vegetable_soup_7.jpg",
@@ -438,10 +466,10 @@
    }
   ],
   "steps": [
-   "Soğanı ve mantarı tereyağında soteleyin.",
-   "Unu ekleyip kokusu çıkana kadar kavurun.",
-   "Süt ve suyu ekleyip 10 dakika pişirin.",
-   "Blenderdan geçirip krema ekleyin."
+   "Mantarları dilimleyin, soğanı ince doğrayın.",
+   "Soğanı tereyağında yumuşatın, mantarı ekleyip suyunu çekene kadar yüksek ateşte soteleyin.",
+   "Unu ekleyip 1 dakika kavurun; süt ve 2 su bardağı sıcak suyu karıştırarak ekleyip 10 dakika pişirin.",
+   "Blenderdan geçirip kremayı ekleyin, tuz ve karabiberle tatlandırıp bir taşım kaynatın."
   ],
   "tip": "Birkaç mantarı ayırıp süs olarak soteleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mushroom_soup_at_S%C3%A4vel.jpg/500px-Mushroom_soup_at_S%C3%A4vel.jpg",
@@ -482,13 +510,17 @@
    {
     "name": "zeytinyağı",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.25 demet"
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Doğranmış kabak ve patatesi ekleyin.",
-   "Su ekleyip yumuşayana kadar pişirin.",
-   "Süt ekleyip blenderdan geçirin."
+   "Soğanı ince doğrayıp zeytinyağında 3 dakika kavurun.",
+   "Küp doğranmış kabak ve patatesi ekleyip 2 dakika çevirin.",
+   "4 su bardağı sıcak su ekleyip sebzeler yumuşayana kadar 15 dakika pişirin.",
+   "Sütü ekleyip blenderdan geçirin, tuzlayıp kıyılmış dereotuyla servis edin."
   ],
   "tip": "Kabağın suyunu sıkmayın; çorbanın tadı oradadır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zucchini_soup.JPG/500px-Zucchini_soup.JPG",
@@ -533,10 +565,10 @@
    }
   ],
   "steps": [
-   "Soğan ve havucu tereyağında kavurun.",
-   "Küp balkabağını ekleyip 3 dakika çevirin.",
-   "Su ekleyip balkabağı yumuşayana kadar pişirin.",
-   "Blenderdan geçirip krema ile servis edin."
+   "Soğan ve havucu doğrayıp tereyağında 4 dakika kavurun.",
+   "Küp doğranmış balkabağını ekleyip 3 dakika çevirin.",
+   "4 su bardağı sıcak su ekleyip balkabağı yumuşayana kadar 20 dakika pişirin ve tuzlayın.",
+   "Blenderdan geçirip kremayı ekleyin, bir taşım kaynatıp servis edin."
   ],
   "tip": "Üzerine kavrulmuş kabak çekirdeği yakışır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cremas_de_calabaza-2.jpg/500px-Cremas_de_calabaza-2.jpg",
@@ -580,9 +612,10 @@
    }
   ],
   "steps": [
-   "Soğanı tereyağında soteleyin.",
-   "Brokoli ve patatesi ekleyip su ile pişirin.",
-   "Süt ekleyip blenderdan geçirin."
+   "Brokoliyi küçük çiçeklere ayırın, patatesi küp doğrayın.",
+   "İnce doğranmış soğanı tereyağında yumuşayana kadar soteleyin.",
+   "Brokoli, patates ve 4 su bardağı sıcak suyu ekleyip yumuşayana kadar 15 dakika pişirin.",
+   "Sütü ekleyip blenderdan geçirin, tuz ve karabiberle tatlandırıp bir taşım kaynatın."
   ],
   "tip": "Brokoliyi fazla pişirmeyin; rengi solar.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Broccoli_Soup.JPG/500px-Broccoli_Soup.JPG",
@@ -597,7 +630,7 @@
   "cal": 230,
   "price": 90,
   "prepTime": 20,
-  "cookTime": 90,
+  "cookTime": 80,
   "servings": 5,
   "difficulty": "Zor",
   "tags": [],
@@ -615,6 +648,10 @@
     "amount": "2 adet"
    },
    {
+    "name": "limon",
+    "amount": "1 adet"
+   },
+   {
     "name": "sarımsak",
     "amount": "4 diş"
    },
@@ -628,10 +665,10 @@
    }
   ],
   "steps": [
-   "İşkembeyi uzun süre haşlayıp doğrayın.",
-   "Tereyağında unu kavurup işkembe suyunu ekleyin.",
-   "Yumurta sarısı ve limonlu terbiyeyi ilave edin.",
-   "Sirkeli sarımsakla servis edin."
+   "İşkembeyi iyice yıkayıp düdüklüde 8 su bardağı suyla 1 saat (normal tencerede 3 saat) yumuşayana kadar haşlayın; küçük doğrayın, suyunu saklayın.",
+   "Tereyağında unu 2 dakika kavurun, işkembe suyunu azar azar ekleyerek açın; doğranmış işkembeyi katıp 15 dakika pişirin.",
+   "Yumurta sarısı ve limon suyunu çırpıp bir kepçe çorbayla ılıştırarak tencereye ekleyin, kaynatmadan 2 dakika ısıtın.",
+   "Ezilmiş sarımsağı sirkeyle karıştırıp çorbayla birlikte servis edin."
   ],
   "tip": "Haşlama suyunun köpüğünü sürekli alın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tripe_soup_and_mezes_from_Turkey.jpg/500px-Tripe_soup_and_mezes_from_Turkey.jpg",
@@ -646,7 +683,7 @@
   "cal": 260,
   "price": 110,
   "prepTime": 20,
-  "cookTime": 120,
+  "cookTime": 130,
   "servings": 6,
   "difficulty": "Zor",
   "tags": [],
@@ -670,13 +707,21 @@
    {
     "name": "yumurta",
     "amount": "1 adet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Paçayı temizleyip yavaş ateşte 2 saat haşlayın.",
-   "Etleri kemiklerinden ayırıp doğrayın.",
-   "Un ve yumurta terbiyesini ekleyin.",
-   "Sarımsaklı sirke ile servis edin."
+   "Paçaları kaynar suda haşlayıp temizleyin, 10 su bardağı suyla kısık ateşte köpüğünü alarak 2 saat (düdüklüde 1 saat) pişirin.",
+   "Etleri kemiklerinden ayırıp doğrayın, suyunu süzüp tencereye geri koyun.",
+   "Yumurta, un ve limon suyunu çırpıp bir kepçe sıcak suyla ılıştırın, çorbaya ekleyip etleri katın ve 3 dakika kaynatın.",
+   "Ezilmiş sarımsağı sirkeyle karıştırın; çorbayı üzerine eritilmiş tereyağı gezdirip sarımsaklı sirkeyle servis edin."
   ],
   "tip": "Kısık ateşte uzun pişirme çorbayı lezzetlendirir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kelle_pa%C3%A7a_%C3%A7orbas%C4%B1_-_head_and_leg_soup.jpg/500px-Kelle_pa%C3%A7a_%C3%A7orbas%C4%B1_-_head_and_leg_soup.jpg",
@@ -699,7 +744,7 @@
   ],
   "ingredients": [
    {
-    "name": "şehriye",
+    "name": "arpa şehriye",
     "amount": "0.5 su bardağı"
    },
    {
@@ -713,12 +758,21 @@
    {
     "name": "salça",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.25 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Tereyağında şehriyeyi kavurun.",
-   "Salça ve rendelenmiş domatesi ekleyin.",
-   "Sıcak suyla 10 dakika pişirin."
+   "Tereyağında şehriyeyi hafif renk alana kadar 2 dakika kavurun.",
+   "Salça ve rendelenmiş domatesi ekleyip 2 dakika çevirin.",
+   "5 su bardağı sıcak su ve tuz ekleyip şehriye yumuşayana kadar 10 dakika pişirin.",
+   "Kıyılmış maydanoz ve limonla servis edin."
   ],
   "tip": "Şehriyeyi kızartarak çorbaya tat verebilirsiniz.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg/500px-Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg",
@@ -749,6 +803,10 @@
     "amount": "1 su bardağı"
    },
    {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
     "name": "un",
     "amount": "1 yemek kaşığı"
    },
@@ -758,9 +816,10 @@
    }
   ],
   "steps": [
-   "Tereyağında unu kavurun.",
-   "Mısır ve süt ekleyip 10 dakika pişirin.",
-   "Blenderdan yarı yarıya geçirip tuzlayın."
+   "İnce doğranmış soğanı tereyağında yumuşatın, unu ekleyip 1 dakika kavurun.",
+   "Mısır, süt ve 2 su bardağı sıcak suyu karıştırarak ekleyin.",
+   "Kısık ateşte ara ara karıştırarak 15 dakika pişirin.",
+   "Yarısını blenderdan geçirip kalan taneli kısımla karıştırın, tuz ve karabiberle servis edin."
   ],
   "tip": "Bir kısım mısır tanesi kalması dokusunu güzelleştirir.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%E3%82%AC%E3%82%B9%E3%83%88%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%97.jpg/500px-%E3%82%AC%E3%82%B9%E3%83%88%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%97.jpg",
@@ -774,8 +833,8 @@
   "cuisine": "Uzak Doğu",
   "cal": 90,
   "price": 60,
-  "prepTime": 5,
-  "cookTime": 10,
+  "prepTime": 8,
+  "cookTime": 5,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [
@@ -796,15 +855,19 @@
     "amount": "2 dal"
    },
    {
+    "name": "kurutulmuş wakame",
+    "amount": "1 yemek kaşığı"
+   },
+   {
     "name": "su",
     "amount": "3 su bardağı"
    }
   ],
   "steps": [
-   "Suyu ısıtın, kaynatmayın.",
-   "Misoyu azar su ile ezip tencereye ekleyin.",
-   "Küp tofuyu ekleyin.",
-   "Yeşil soğanla servis edin."
+   "Wakameyi 5 dakika suda bekletip süzün; tofuyu küçük küp doğrayın.",
+   "Suyu ısıtın; kaynamaya yaklaşınca ateşi kısın.",
+   "Misoyu bir kepçe sıcak suyla ezip topaksız açın ve tencereye ekleyin; misoyu kaynatmayın.",
+   "Tofu ve wakameyi ekleyip 2 dakika ısıtın, ince doğranmış yeşil soğanla servis edin."
   ],
   "tip": "Misoyu kaynatmayın; probiyotikleri ve aroması kaybolur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pholiota_microspora_miso_soup_001.jpg/500px-Pholiota_microspora_miso_soup_001.jpg",
@@ -867,7 +930,7 @@
   "cal": 200,
   "price": 40,
   "prepTime": 10,
-  "cookTime": 35,
+  "cookTime": 40,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -895,13 +958,21 @@
    {
     "name": "sıvı yağ",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "nane",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Soğanı yağda kavurup salçayı ekleyin.",
-   "Mercimeği ve küp doğranmış havucu ekleyin.",
-   "Beş su bardağı sıcak su ekleyip mercimekler dağılana kadar pişirin.",
-   "Nane ve pul biberle servis edin."
+   "Mercimeği yıkayın; soğanı ince, havucu küp doğrayın.",
+   "Soğanı yağda kavurup salçayı ekleyin ve 1 dakika çevirin.",
+   "Mercimek, havuç ve 5 su bardağı sıcak suyu ekleyip mercimekler dağılana kadar 35 dakika pişirin ve tuzlayın.",
+   "Nane ve pul biber serpip servis edin."
   ],
   "tip": "Mercimeği önceden ıslatırsanız daha çabuk pişer."
  },
@@ -1199,10 +1270,10 @@
    }
   ],
   "steps": [
-   "Soğanı zeytinyağında kavurun.",
-   "Doğranmış havuç ve patatesi ekleyin.",
-   "5 su bardağı sıcak su ve zencefili ekleyip 25 dakika pişirin.",
-   "Portakal suyunu ekleyip blenderdan geçirin."
+   "Havuç ve patatesi soyup küp doğrayın, soğanı ince doğrayın.",
+   "Soğanı zeytinyağında yumuşayana kadar kavurun, havuç ve patatesi ekleyip 3 dakika çevirin.",
+   "5 su bardağı sıcak su ve zencefili ekleyip havuçlar yumuşayana kadar 25 dakika pişirin, tuzlayın.",
+   "Portakalın suyunu sıkıp çorbaya ekleyin ve blenderdan geçirin."
   ],
   "tip": "Portakal suyu havucun tatlılığını dengeler."
  },
@@ -1340,12 +1411,16 @@
    {
     "name": "kimyon",
     "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Soğan ve havucu zeytinyağında kavurun.",
-   "Salça ve nohutu ekleyin.",
-   "5 su bardağı sıcak su ve kimyonu ekleyip 20 dakika pişirin.",
+   "Soğan ve havucu doğrayıp zeytinyağında 5 dakika kavurun.",
+   "Salçayı ekleyip 1 dakika çevirin, nohutu ekleyin.",
+   "5 su bardağı sıcak su ve kimyonu ekleyip 20 dakika pişirin ve tuzlayın.",
    "Blenderdan geçirip limonla servis edin."
   ],
   "tip": "Birkaç nohut ayırıp en son üzerine eklerseniz güzel görünür.",
@@ -1392,10 +1467,10 @@
    }
   ],
   "steps": [
-   "Soğanı tereyağında kavurun.",
-   "Karnabahar çiçeklerini ve patatesi ekleyin.",
-   "5 su bardağı sıcak su ekleyip yumuşayana kadar pişirin.",
-   "Blenderdan geçirip sütü ekleyin, bir taşım kaynatın."
+   "Karnabaharı küçük çiçeklere ayırın, patatesi küp doğrayın.",
+   "İnce doğranmış soğanı tereyağında yumuşayana kadar kavurun.",
+   "Karnabahar, patates ve 5 su bardağı sıcak suyu ekleyip yumuşayana kadar 20 dakika pişirin ve tuzlayın.",
+   "Blenderdan geçirip sütü ekleyin, bir taşım kaynatıp servis edin."
   ],
   "tip": "Üzerine kızarmış ekmek küpleri ekleyebilirsiniz."
  },
@@ -1437,9 +1512,9 @@
    }
   ],
   "steps": [
-   "Tereyağında salçayı ve rendelenmiş domatesi kavurun.",
-   "Yıkanmış pirinci ekleyin.",
-   "5 su bardağı sıcak su ekleyip pirinç yumuşayana kadar pişirin.",
+   "Pirinci yıkayıp süzün; domatesi rendeleyin.",
+   "Tereyağında salçayı 1 dakika kavurun, domatesi ekleyip 3 dakika pişirin.",
+   "Pirinci ve 5 su bardağı sıcak suyu ekleyip pirinç yumuşayana kadar 20 dakika pişirin, tuzlayın.",
    "Nane serpip servis edin."
   ],
   "tip": "Hasta olunca mideyi yormayan pratik bir çorbadır."
@@ -1488,6 +1563,10 @@
    {
     "name": "kuru nane",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
    }
   ],
   "steps": [

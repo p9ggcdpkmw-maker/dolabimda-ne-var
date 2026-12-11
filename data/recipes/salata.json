@@ -6,7 +6,7 @@
   "cuisine": "Türk",
   "cal": 110,
   "price": 45,
-  "prepTime": 8,
+  "prepTime": 10,
   "cookTime": 0,
   "servings": 2,
   "difficulty": "Kolay",
@@ -26,12 +26,16 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
     "name": "soğan",
     "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    },
    {
     "name": "zeytinyağı",
@@ -43,9 +47,10 @@
    }
   ],
   "steps": [
-   "Sebzeleri küçük küpler halinde doğrayın.",
-   "Zeytinyağı, limon ve tuzla karıştırın.",
-   "Soğuk servis edin."
+   "Soğanı ince doğrayıp bir tutam tuzla ovun ve acısı çıksın diye 5 dakika bekletin.",
+   "Domates, salatalık ve biberi küçük küpler halinde doğrayın, maydanozu kıyın.",
+   "Hepsini soğanla birleştirip zeytinyağı, limon suyu ve tuzla karıştırın.",
+   "Domatesler sulanmadan hemen servis edin."
   ],
   "tip": "Soğanı tuzla ovarak acılığını giderin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%C3%87oban_salata.jpg/500px-%C3%87oban_salata.jpg",
@@ -59,7 +64,7 @@
   "cuisine": "Türk",
   "cal": 160,
   "price": 65,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 0,
   "servings": 3,
   "difficulty": "Kolay",
@@ -77,7 +82,11 @@
     "amount": "1 adet"
    },
    {
-    "name": "ceviz",
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "ceviz içi",
     "amount": "0.25 su bardağı"
    },
    {
@@ -91,12 +100,21 @@
    {
     "name": "maydanoz",
     "amount": "0.5 demet"
+   },
+   {
+    "name": "sumak",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Tüm malzemeyi ince ince doğrayın.",
-   "Cevizi ekleyin.",
-   "Nar ekşisi ve zeytinyağı ile karıştırın."
+   "Soğanı ince doğrayıp sumak ve tuzla ovun.",
+   "Domatesin çekirdekli kısmını ayırıp domates, biber ve maydanozu çok ince kıyın.",
+   "Sebzeleri soğanla birleştirip iri kırılmış cevizi ekleyin.",
+   "Nar ekşisi, zeytinyağı ve pul biberle karıştırıp hemen servis edin."
   ],
   "tip": "Salatayı buzdolabında dinlendirmek lezzetini artırır."
  },
@@ -107,7 +125,7 @@
   "cuisine": "Türk",
   "cal": 280,
   "price": 55,
-  "prepTime": 15,
+  "prepTime": 25,
   "cookTime": 0,
   "servings": 4,
   "difficulty": "Kolay",
@@ -133,6 +151,10 @@
     "amount": "3 dal"
    },
    {
+    "name": "taze nane",
+    "amount": "0.25 demet"
+   },
+   {
     "name": "limon",
     "amount": "1 adet"
    },
@@ -143,13 +165,21 @@
    {
     "name": "nar ekşisi",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "marul",
+    "amount": "1 adet"
    }
   ],
   "steps": [
-   "Bulguru sıcak suyla ıslatıp 15 dakika bekletin.",
-   "Salça ve zeytinyağı ekleyip yoğurun.",
-   "İnce doğranmış yeşillikleri ekleyin.",
-   "Limon ve nar ekşisi ile tatlandırın."
+   "Bulguru 1 su bardağı sıcak suyla ıslatıp üzerini kapatarak 15 dakika bekletin.",
+   "Salça, zeytinyağı, pul biber ve tuzu ekleyip bulgur salçayı iyice emene kadar yoğurun.",
+   "İnce kıyılmış maydanoz, yeşil soğan ve naneyi ekleyin.",
+   "Limon suyu ve nar ekşisiyle tatlandırıp marul yapraklarıyla servis edin."
   ],
   "tip": "Marul yaprağı üzerinde servis edin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/K%C4%B1s%C4%B1r_in_Ankara.jpg/500px-K%C4%B1s%C4%B1r_in_Ankara.jpg",
@@ -163,7 +193,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 55,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 45,
   "servings": 4,
   "difficulty": "Kolay",
@@ -193,15 +223,23 @@
     "amount": "3 yemek kaşığı"
    },
    {
+    "name": "tahin",
+    "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "sumak",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "haşlanmış yumurta",
     "amount": "2 adet"
    }
   ],
   "steps": [
-   "Fasulyeyi haşlayıp soğutun.",
-   "Soğan ve maydanozu doğrayın.",
-   "Sirke ve zeytinyağı ile karıştırın.",
-   "Yumurtalarla servis edin."
+   "Fasulyeyi bir gece suda bekletip yumuşayana kadar 45 dakika haşlayın, süzüp soğutun.",
+   "Soğanı piyazlık doğrayıp sumak ve tuzla ovun, maydanozu kıyın.",
+   "Tahini sirke, zeytinyağı ve 2 kaşık suyla çırparak sos yapın.",
+   "Fasulye, soğan ve maydanozu sosla karıştırıp dilimlenmiş yumurtalarla servis edin."
   ],
   "tip": "Fasulyeyi sıcakken sosla karıştırın; lezzeti emer."
  },
@@ -234,18 +272,27 @@
     "amount": "0.5 demet"
    },
    {
+    "name": "dereotu",
+    "amount": "0.25 demet"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "3 yemek kaşığı"
    },
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Patatesleri haşlayıp küp doğrayın.",
-   "Yeşil soğan ve maydanoz ekleyin.",
-   "Zeytinyağı ve limonla karıştırın."
+   "Patatesleri kabuklarıyla yumuşayana ama dağılmayana kadar 20 dakika haşlayın.",
+   "Ilınınca soyup küp doğrayın.",
+   "İnce kıyılmış yeşil soğan, maydanoz ve dereotunu ekleyin.",
+   "Zeytinyağı, limon suyu, tuz ve pul biberle nazikçe karıştırıp servis edin."
   ],
   "tip": "Patatesleri sıcakken sosla buluşturun.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Warm_kipfler_potato_salad.jpg/500px-Warm_kipfler_potato_salad.jpg",
@@ -260,7 +307,7 @@
   "cal": 290,
   "price": 60,
   "prepTime": 20,
-  "cookTime": 25,
+  "cookTime": 12,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -280,7 +327,7 @@
     "amount": "0.5 su bardağı"
    },
    {
-    "name": "turşu",
+    "name": "salatalık turşusu",
     "amount": "3 adet"
    },
    {
@@ -290,12 +337,17 @@
    {
     "name": "yoğurt",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.25 demet"
    }
   ],
   "steps": [
-   "Sebzeleri haşlayıp küçük küpler yapın.",
-   "Turşuyu ince doğrayıp ekleyin.",
-   "Mayonez ve yoğurtla karıştırın."
+   "Patates ve havucu küçük küp doğrayıp bezelyeyle birlikte tuzlu suda diri kalacak şekilde 10-12 dakika haşlayın.",
+   "Süzüp tamamen soğumaya bırakın.",
+   "Turşuyu ve dereotunu ince doğrayıp sebzelere ekleyin.",
+   "Mayonez ve yoğurtla karıştırıp buzdolabında 30 dakika dinlendirerek servis edin."
   ],
   "tip": "Soğuk servis edin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Russian_salad.jpg/500px-Russian_salad.jpg",
@@ -310,7 +362,7 @@
   "cal": 330,
   "price": 95,
   "prepTime": 15,
-  "cookTime": 10,
+  "cookTime": 15,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [],
@@ -338,13 +390,25 @@
    {
     "name": "zeytinyağı",
     "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
+   },
+   {
+    "name": "hardal",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "mayonez",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Ekmeği küp doğrayıp kızartın.",
-   "Tavuğu pişirip dilimleyin.",
-   "Marulu sos ile karıştırın.",
-   "Tavuk, kruton ve parmesanla servis edin."
+   "Ekmeği küp doğrayıp 1 kaşık zeytinyağıyla tavada ya da fırında altın rengi olana kadar kızartın.",
+   "Tavuğu tuz ve karabiberle baharatlayıp kızgın tavada her yüzünü 5-6 dakika pişirin ve dilimleyin.",
+   "Sos için ezilmiş sarımsak, mayonez, hardal, limon suyu, kalan zeytinyağı ve rendelenmiş parmesanın yarısını çırpın.",
+   "Doğranmış marulu sosla harmanlayıp tavuk, kruton ve kalan parmesanla servis edin."
   ],
   "tip": "Sosu servis anında ekleyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Caesar_Salad_%28140491857%29.jpeg/500px-Caesar_Salad_%28140491857%29.jpeg",
@@ -372,7 +436,11 @@
     "amount": "1 su bardağı"
    },
    {
-    "name": "soğan",
+    "name": "kırmızı soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "domates",
     "amount": "1 adet"
    },
    {
@@ -386,12 +454,17 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "kimyon",
+    "amount": "0.5 çay kaşığı"
    }
   ],
   "steps": [
-   "Mercimeği haşlayıp süzün.",
-   "Soğan ve maydanozu ekleyin.",
-   "Zeytinyağı, limon ve baharatla karıştırın."
+   "Mercimeği yıkayıp dağılmadan diri kalacak şekilde 20 dakika haşlayın, süzüp soğutun.",
+   "Soğanı ve domatesi ince doğrayın, maydanozu kıyın.",
+   "Mercimekle birleştirin.",
+   "Zeytinyağı, limon suyu, kimyon ve tuzla karıştırıp servis edin."
   ],
   "tip": "Mercimeği fazla pişirmeyin; dağılır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mediterranean_Lentil_Salad_%2828876840122%29.jpg/500px-Mediterranean_Lentil_Salad_%2828876840122%29.jpg",
@@ -420,6 +493,14 @@
     "amount": "3 adet"
    },
    {
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
+    "name": "domates",
+    "amount": "1 adet"
+   },
+   {
     "name": "sarımsak",
     "amount": "2 diş"
    },
@@ -437,9 +518,10 @@
    }
   ],
   "steps": [
-   "Patlıcanları közleyip soyun.",
-   "Doğrayıp sarımsak ekleyin.",
-   "Zeytinyağı, limon ve maydanozla karıştırın."
+   "Patlıcan ve biberleri ocakta ya da 220 derece fırında kabukları kararana kadar 20 dakika közleyin.",
+   "Kapalı kapta 5 dakika bekletip kabuklarını soyun, patlıcanın acı suyunu süzün.",
+   "Patlıcan, biber ve domatesi doğrayıp ezilmiş sarımsağı ekleyin.",
+   "Zeytinyağı, limon suyu, tuz ve kıyılmış maydanozla karıştırıp servis edin."
   ],
   "tip": "Közleme dumanlı tat verir."
  },
@@ -450,8 +532,8 @@
   "cuisine": "Orta Doğu",
   "cal": 260,
   "price": 50,
-  "prepTime": 10,
-  "cookTime": 10,
+  "prepTime": 15,
+  "cookTime": 0,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -472,6 +554,14 @@
     "amount": "1 adet"
    },
    {
+    "name": "yeşil soğan",
+    "amount": "2 dal"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
     "name": "nane",
     "amount": "1 tutam"
    },
@@ -485,9 +575,10 @@
    }
   ],
   "steps": [
-   "Kuskusu sıcak suyla demleyin.",
-   "Doğranmış sebzeleri ekleyin.",
-   "Zeytinyağı, limon ve nane ile karıştırın."
+   "Kuskusu bir kaba alıp 1 kaşık zeytinyağı ve tuzla karıştırın, 1 su bardağı kaynar su döküp üzerini kapatarak 10 dakika demleyin.",
+   "Çatalla tanelendirip soğumaya bırakın.",
+   "Domates, salatalık, yeşil soğan ve maydanozu küçük doğrayıp ekleyin.",
+   "Kalan zeytinyağı, limon suyu ve naneyle karıştırıp servis edin."
   ],
   "tip": "Kuskusu çatalla ayırın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Couscous_salad_%288863796237%29.jpg/500px-Couscous_salad_%288863796237%29.jpg",
@@ -787,13 +878,17 @@
    {
     "name": "nar ekşisi",
     "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
    }
   ],
   "steps": [
-   "Karnabaharı çiçeklere ayırıp haşlayın.",
+   "Karnabaharı çiçeklere ayırıp tuzlu kaynar suda diri kalacak şekilde 8-10 dakika haşlayın.",
    "Süzüp soğumaya bırakın.",
-   "Limon, zeytinyağı ve nar ekşisiyle sos yapın.",
-   "Maydanozla birlikte harmanlayıp servis edin."
+   "Limon suyu, zeytinyağı, nar ekşisi, ezilmiş sarımsak ve tuzla sos yapın.",
+   "Karnabaharı sos ve kıyılmış maydanozla harmanlayıp servis edin."
   ],
   "tip": "Haşlama suyuna biraz limon eklerseniz beyaz kalır."
  },

@@ -32,10 +32,10 @@
    }
   ],
   "steps": [
-   "Hamsileri temizleyip yıkayın.",
-   "Mısır ununa bulayın.",
-   "Kızgın yağda iki yüzünü altın rengi olana kadar kızartın.",
-   "Limonla servis edin."
+   "Hamsilerin başını ve iç organlarını ayıklayıp kılçığıyla birlikte yıkayın ve süzdürün.",
+   "Hamsileri tuzlayıp mısır ununa bulayın, fazla ununu silkeleyin ve yelpaze gibi yan yana dizin.",
+   "Geniş tavada yağı iyice kızdırıp hamsilerin her yüzünü altın rengi olana kadar 2-3 dakika kızartın.",
+   "Kağıt havluya alıp limonla sıcak servis edin."
   ],
   "tip": "Yağ yeterince kızgın olsun; balık yağ çekmesin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Hamsi_tava%2C_roka%2C_lemon_and_red_onions.jpg/500px-Hamsi_tava%2C_roka%2C_lemon_and_red_onions.jpg",
@@ -49,8 +49,8 @@
   "cuisine": "Türk",
   "cal": 240,
   "price": 110,
-  "prepTime": 10,
-  "cookTime": 20,
+  "prepTime": 15,
+  "cookTime": 15,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [
@@ -66,6 +66,10 @@
     "amount": "2 adet"
    },
    {
+    "name": "sivri biber",
+    "amount": "2 adet"
+   },
+   {
     "name": "sarımsak",
     "amount": "2 diş"
    },
@@ -76,13 +80,17 @@
    {
     "name": "maydanoz",
     "amount": "0.5 demet"
+   },
+   {
+    "name": "limon",
+    "amount": "0.5 adet"
    }
   ],
   "steps": [
-   "Tavaya zeytinyağı ve sarımsağı koyun.",
-   "Dilimlenmiş domatesleri yerleştirin.",
-   "Hamsileri üzerine dizin.",
-   "Kapağı kapatıp 15 dakika pişirin."
+   "Hamsileri ayıklayıp yıkayın ve süzdürün.",
+   "Geniş bir tavaya zeytinyağını ve dilimlenmiş sarımsağı koyun, üzerine halka domates ve biberleri dizin.",
+   "Hamsileri sebzelerin üzerine yan yana dizip tuzlayın, limon suyunu gezdirin.",
+   "Kapağı kapalı kısık ateşte 12-15 dakika buğulayın; kıyılmış maydanoz serpip servis edin."
   ],
   "tip": "Kapağı çok açmayın."
  },
@@ -93,8 +101,8 @@
   "cuisine": "Türk",
   "cal": 450,
   "price": 130,
-  "prepTime": 30,
-  "cookTime": 40,
+  "prepTime": 40,
+  "cookTime": 45,
   "servings": 4,
   "difficulty": "Zor",
   "tags": [
@@ -118,8 +126,20 @@
     "amount": "2 yemek kaşığı"
    },
    {
+    "name": "dolmalık fıstık",
+    "amount": "2 yemek kaşığı"
+   },
+   {
     "name": "tarçın",
     "amount": "1 tutam"
+   },
+   {
+    "name": "yenibahar",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
    },
    {
     "name": "zeytinyağı",
@@ -127,10 +147,10 @@
    }
   ],
   "steps": [
-   "Pirinci ılık suda bekletin.",
-   "Soğanı yağda kavurup pirinç, kuş üzümü ve baharatı ekleyin.",
-   "Tencereye pilavı ve hamsileri sırayla dizin.",
-   "Üstüne sıcak su ekleyip pişirin ve demlendirin."
+   "Pirinci ılık tuzlu suda 20 dakika bekletip süzün; hamsileri kılçıksız açın.",
+   "Zeytinyağında soğanı ve fıstığı kavurun, pirinci ekleyip 3 dakika çevirin; kuş üzümü, baharatlar ve 2 su bardağı sıcak su ekleyip suyunu çekene kadar pişirin.",
+   "Pilava kıyılmış dereotunu karıştırın; yağlanmış kalıbın tabanını ve kenarlarını hamsiyle kaplayıp pilavı bastırarak doldurun ve üstünü hamsiyle kapatın.",
+   "200 derece fırında hamsiler kızarana kadar 25-30 dakika pişirin, 10 dakika dinlendirip ters çevirerek servis edin."
   ],
   "tip": "Hamsileri pilava dikkatli yerleştirin."
  },
@@ -141,7 +161,7 @@
   "cuisine": "Türk",
   "cal": 280,
   "price": 240,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 15,
   "servings": 2,
   "difficulty": "Kolay",
@@ -165,13 +185,17 @@
    {
     "name": "kekik",
     "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "roka",
+    "amount": "1 demet"
    }
   ],
   "steps": [
-   "Balıkları temizleyip tuzlayın.",
-   "Zeytinyağı ve kekik sürün.",
-   "Izgarada her yüzünü 6-7 dakika pişirin.",
-   "Limonla servis edin."
+   "Levreklerin pullarını ve içini temizleyip yıkayın, kağıt havluyla kurulayın.",
+   "İki yüzüne üçer çizik atıp içini ve dışını tuzlayın, zeytinyağı ve kekik sürün.",
+   "Kızgın ızgarada her yüzünü 6-7 dakika, eti kılçıktan kolayca ayrılana kadar pişirin.",
+   "Roka ve limonla servis edin."
   ],
   "tip": "Izgarayı önceden ısıtın; balık yapışmasın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Grilled_sea_bass_%287906690230%29.jpg/500px-Grilled_sea_bass_%287906690230%29.jpg",
@@ -202,8 +226,12 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
    },
    {
     "name": "limon",
@@ -212,13 +240,17 @@
    {
     "name": "zeytinyağı",
     "amount": "3 yemek kaşığı"
+   },
+   {
+    "name": "defne yaprağı",
+    "amount": "2 adet"
    }
   ],
   "steps": [
-   "Balıkları temizleyip tuzlayın.",
-   "Tepsiye sebzeleri dizin.",
-   "Balıkları üstüne yerleştirip zeytinyağı gezdirin.",
-   "200 derecede 25 dakika pişirin."
+   "Fırını 200 dereceye ısıtın; çipuraları temizleyip içini ve dışını tuzlayın, karnına limon dilimi ve defne yaprağı koyun.",
+   "Tepsiye halka soğan, domates ve biberleri dizip tuz ve 1 kaşık zeytinyağıyla harmanlayın.",
+   "Balıkları sebzelerin üzerine yerleştirip kalan zeytinyağını gezdirin.",
+   "Fırında balığın eti beyazlaşıp kolayca ayrılana kadar 25 dakika pişirin."
   ],
   "tip": "Karnına limon ve defne yaprağı koyun."
  },
@@ -230,7 +262,7 @@
   "cal": 360,
   "price": 290,
   "prepTime": 5,
-  "cookTime": 12,
+  "cookTime": 10,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [
@@ -255,10 +287,10 @@
    }
   ],
   "steps": [
-   "Somonu tuz ve karabiberle baharatlayın.",
-   "Zeytinyağı sürülmüş tavada derili tarafı aşağıda 5 dakika pişirin.",
-   "Çevirip 3-4 dakika daha pişirin.",
-   "Limon ve dereotuyla servis edin."
+   "Somonu kağıt havluyla kurulayıp tuz ve karabiberle baharatlayın.",
+   "Zeytinyağı sürülmüş tavayı iyice ısıtıp somonu derili tarafı aşağıda koyun ve derisi çıtırlaşana kadar 5 dakika pişirin.",
+   "Çevirip 3-4 dakika daha pişirin; ortası hafif pembe kalmalı.",
+   "Üzerine limon sıkıp kıyılmış dereotu serperek servis edin."
   ],
   "tip": "Somonu fazla pişirmeyin; kurur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Grilled_salmon.jpg/500px-Grilled_salmon.jpg",
@@ -297,13 +329,21 @@
    {
     "name": "limon",
     "amount": "0.5 adet"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 tutam"
    }
   ],
   "steps": [
-   "Balığı baharatlayıp tavada pişirin.",
-   "Ekmeği ikiye açıp hafif ısıtın.",
-   "Balığı, marul ve soğanı yerleştirin.",
-   "Limon sıkıp servis edin."
+   "Balığı tuz, karabiber ve pul biberle baharatlayın.",
+   "Az yağlı kızgın tavada her yüzünü 3-4 dakika pişirin.",
+   "Ekmeği ikiye açıp tavada ya da ızgarada hafif ısıtın.",
+   "Marul, ince doğranmış soğan ve balığı ekmeğe yerleştirip limon sıkarak servis edin."
   ],
   "tip": "Taze ekmek kullanın."
  },
@@ -314,7 +354,7 @@
   "cuisine": "Türk",
   "cal": 330,
   "price": 120,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 15,
   "servings": 2,
   "difficulty": "Kolay",
@@ -333,13 +373,21 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "soğan",
+    "amount": "1 adet"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Balığı temizleyip tuzlayın.",
-   "Zeytinyağı sürün.",
-   "Izgarada iki yüzünü pişirin.",
-   "Limonla servis edin."
+   "Palamutları temizleyip iki yüzüne çizik atın, içini ve dışını tuzlayın.",
+   "Zeytinyağı sürüp önceden kızdırılmış ızgarada her yüzünü 6-7 dakika pişirin.",
+   "Bu arada soğanı piyazlık doğrayıp tuzla ovun ve kıyılmış maydanozla karıştırın.",
+   "Balığı soğan salatası ve limonla servis edin."
   ],
   "tip": "Palamut yağlı bir balıktır; fazla yağ gerekmez."
  },
@@ -367,7 +415,7 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
@@ -381,13 +429,17 @@
    {
     "name": "kaşar",
     "amount": "60 gram"
+   },
+   {
+    "name": "pul biber",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Tereyağında sarımsağı ve biberi çevirin.",
-   "Domates ve karidesleri ekleyin.",
-   "Güvece alıp kaşar serpin.",
-   "220 derecede kaşar kızarana kadar pişirin."
+   "Fırını 220 dereceye ısıtın; karidesleri ayıklayıp yıkayın.",
+   "Tereyağında ince doğranmış sarımsak ve biberi 2 dakika çevirin, rendelenmiş domates, tuz ve pul biberi ekleyip 5 dakika pişirin.",
+   "Karidesleri ekleyip 1 dakika karıştırın ve karışımı güveç kaplarına paylaştırın.",
+   "Üzerine rendelenmiş kaşar serpip fırında kaşar kızarana kadar 8-10 dakika pişirin."
   ],
   "tip": "Karidesi uzun süre pişirmeyin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/500px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg",
@@ -402,7 +454,7 @@
   "cal": 390,
   "price": 180,
   "prepTime": 15,
-  "cookTime": 8,
+  "cookTime": 10,
   "servings": 2,
   "difficulty": "Orta",
   "tags": [],
@@ -416,6 +468,10 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "maden suyu",
+    "amount": "0.5 su bardağı"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "1 su bardağı"
    },
@@ -425,10 +481,10 @@
    }
   ],
   "steps": [
-   "Kalamarları halka doğrayıp kurulayın.",
-   "Una bulayın.",
-   "Kızgın yağda 2-3 dakika kızartın.",
-   "Limonla servis edin."
+   "Kalamarları halka doğrayıp kağıt havluyla iyice kurulayın.",
+   "Un, tuz ve maden suyunu çırpıp kıvamlı bir bulamaç hazırlayın.",
+   "Halkaları bulamaca batırıp 180 derece kızgın yağda altın rengi olana kadar en fazla 2-3 dakika kızartın; uzun kızartmak lastikleştirir.",
+   "Kağıt havluya alıp limon ve tarator ile servis edin."
   ],
   "tip": "Fazla kızartırsanız lastiksi olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kalamar_tava_in_Trilye_Restaurant.jpg/500px-Kalamar_tava_in_Trilye_Restaurant.jpg",
@@ -443,7 +499,7 @@
   "cal": 320,
   "price": 260,
   "prepTime": 5,
-  "cookTime": 8,
+  "cookTime": 6,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [
@@ -466,12 +522,17 @@
    {
     "name": "karabiber",
     "amount": "1 tutam"
+   },
+   {
+    "name": "susam",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Balığı baharatlayın.",
-   "Çok sıcak tavada her yüzünü 2-3 dakika mühürleyin.",
-   "Limonla servis edin."
+   "Ton balığını kağıt havluyla kurulayıp tuz ve karabiberle baharatlayın, susama bulayın.",
+   "Döküm tavayı dumanı tütene kadar ısıtıp zeytinyağını ekleyin.",
+   "Her yüzünü 2-3 dakika mühürleyin; ortası pembe kalmalı.",
+   "Kalın dilimler halinde kesip limonla servis edin."
   ],
   "tip": "İçi pembe kalırsa lezzetlidir."
  },
@@ -483,7 +544,7 @@
   "cal": 210,
   "price": 120,
   "prepTime": 15,
-  "cookTime": 30,
+  "cookTime": 35,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -511,13 +572,25 @@
    {
     "name": "yumurta",
     "amount": "1 adet"
+   },
+   {
+    "name": "un",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Balığı soğan ve sebzelerle haşlayın.",
-   "Balığı çıkarıp kılçıklarını ayıklayın.",
-   "Sebzeleri ezip balığı ekleyin.",
-   "Yumurta ve limonlu terbiyeyle bağlayın."
+   "Balığı bütün soğan ve 6 su bardağı suyla 15 dakika haşlayıp çıkarın; suyu süzün.",
+   "Balığın kılçık ve derisini ayıklayıp etini didikleyin.",
+   "Tereyağında küp doğranmış havuç ve patatesi 3 dakika çevirin, balık suyunu ekleyip sebzeler yumuşayana kadar 15 dakika pişirin ve balık etini katın.",
+   "Yumurta, un ve limon suyunu çırpıp bir kepçe sıcak çorbayla ılıştırın, çorbaya ekleyip 2 dakika kaynatın; maydanozla servis edin."
   ],
   "tip": "Kılçıkları iyice ayıklayın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bal%C4%B1k_%C3%A7orbasi.jpg/500px-Bal%C4%B1k_%C3%A7orbasi.jpg",
@@ -531,7 +604,7 @@
   "cuisine": "Türk",
   "cal": 380,
   "price": 140,
-  "prepTime": 20,
+  "prepTime": 25,
   "cookTime": 10,
   "servings": 2,
   "difficulty": "Orta",
@@ -552,12 +625,29 @@
    {
     "name": "sıvı yağ",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "ceviz içi",
+    "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "bayat ekmek",
+    "amount": "1 dilim"
+   },
+   {
+    "name": "sarımsak",
+    "amount": "1 diş"
+   },
+   {
+    "name": "sirke",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Una bira ve tuz ekleyip akışkan hamur yapın.",
-   "Midyeleri hamura bulayıp kızgın yağda kızartın.",
-   "Tarator sos ile servis edin."
+   "Midyeleri temizleyip etlerini çıkarın, yıkayıp kurulayın ve şişlere 4-5 tane dizin.",
+   "Un, bira ve tuzu çırpıp akışkan bir bulamaç yapın.",
+   "Tarator için ceviz, ıslatılıp sıkılmış ekmek, sarımsak, sirke ve az suyu robotta çekin.",
+   "Şişleri bulamaca batırıp kızgın yağda altın rengi olana kadar 2-3 dakika kızartın ve taratorla servis edin."
   ],
   "tip": "Taze midye kullanın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Midye_tava.jpg/500px-Midye_tava.jpg",
@@ -571,8 +661,8 @@
   "cuisine": "Türk",
   "cal": 400,
   "price": 90,
-  "prepTime": 15,
-  "cookTime": 20,
+  "prepTime": 25,
+  "cookTime": 30,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [],
@@ -594,15 +684,23 @@
     "amount": "2 dal"
    },
    {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
+   },
+   {
+    "name": "su",
+    "amount": "0.75 su bardağı"
+   },
+   {
     "name": "sıvı yağ",
     "amount": "0.5 su bardağı"
    }
   ],
   "steps": [
-   "Hamsileri temizleyin ve kılçıksız açın.",
-   "Mısır unu, soğan ve yeşil soğanla hamur yapın.",
-   "Hamura hamsileri dizin.",
-   "Tavada veya fırında pişirin."
+   "Hamsileri temizleyip kılçıksız açın; yarısını ince kıyın.",
+   "Mısır unu, rendelenmiş soğan, kıyılmış yeşil soğan ve maydanoz, kıyılmış hamsi, tuz, 3 kaşık yağ ve suyla koyu bir hamur karıştırın.",
+   "Yağlanmış tepsiye hamurun yarısını yayıp açılmış hamsileri dizin ve kalan hamurla kapatın; üstüne kalan yağı gezdirin.",
+   "200 derece fırında üzeri kızarana kadar 30 dakika pişirin."
   ],
   "tip": "Karadeniz mutfağının sevilen yemeğidir."
  },
@@ -614,7 +712,7 @@
   "cal": 240,
   "price": 90,
   "prepTime": 10,
-  "cookTime": 10,
+  "cookTime": 8,
   "servings": 2,
   "difficulty": "Kolay",
   "tags": [
@@ -639,9 +737,10 @@
    }
   ],
   "steps": [
-   "Balıkları temizleyip tuzlayın.",
-   "Zeytinyağı ve kekik sürün.",
-   "Izgarada iki yüzünü 4-5 dakika pişirin."
+   "Sardalyaların pullarını ve içini temizleyip yıkayın, kurulayın.",
+   "Tuzlayıp zeytinyağı ve kekik sürün.",
+   "Çok sıcak ızgarada her yüzünü 3-4 dakika, derisi kızarana kadar pişirin.",
+   "Limonla sıcak servis edin."
   ],
   "tip": "Küçük balıklar çabuk pişer."
  },
@@ -705,7 +804,7 @@
   "cuisine": "Türk",
   "cal": 320,
   "price": 120,
-  "prepTime": 10,
+  "prepTime": 15,
   "cookTime": 15,
   "servings": 3,
   "difficulty": "Kolay",
@@ -729,13 +828,17 @@
    {
     "name": "limon",
     "amount": "1 adet"
+   },
+   {
+    "name": "roka",
+    "amount": "1 demet"
    }
   ],
   "steps": [
-   "Balıkları temizleyip yıkayın ve tuzlayın.",
-   "Mısır ununa bulayın.",
-   "Kızgın yağda iki yüzünü kızartın.",
-   "Limon ve yeşillikle servis edin."
+   "Mezgitlerin başını ve içini temizleyip yıkayın, süzdürüp tuzlayın.",
+   "Mısır ununa bulayıp fazlasını silkeleyin.",
+   "Kızgın yağda her yüzünü altın rengi olana kadar 3-4 dakika kızartın.",
+   "Kağıt havluya alıp roka ve limonla servis edin."
   ],
   "tip": "Mısır unu daha çıtır bir kabuk verir."
  },
@@ -777,10 +880,10 @@
    }
   ],
   "steps": [
-   "İstavritleri temizleyip yıkayın.",
+   "İstavritlerin başını ve içini temizleyip yıkayın, süzdürün.",
    "Tuzlayıp mısır ununa bulayın.",
-   "Kızgın yağda kızartın.",
-   "Soğan salatası ve limonla servis edin."
+   "Kızgın yağda her yüzünü 3-4 dakika kızartıp kağıt havluya alın.",
+   "Soğanı piyazlık doğrayıp tuzla ovun; balığı soğan salatası ve limonla servis edin."
   ],
   "tip": "Yağın yeterince kızgın olması balığın yağ çekmesini önler."
  },
@@ -841,8 +944,8 @@
   "cuisine": "Türk",
   "cal": 290,
   "price": 120,
-  "prepTime": 25,
-  "cookTime": 15,
+  "prepTime": 30,
+  "cookTime": 25,
   "servings": 4,
   "difficulty": "Orta",
   "tags": [
@@ -879,10 +982,10 @@
    }
   ],
   "steps": [
-   "Balığı haşlayıp kılçıklarını ayıklayın ve ezin.",
-   "Haşlanmış patates, rendelenmiş soğan, yumurta, galeta unu ve dereotuyla yoğurun.",
-   "Köfte şekli verin.",
-   "Az yağda iki yüzünü kızartın."
+   "Balığı 10 dakika haşlayıp kılçıklarını ayıklayın ve çatalla ezin; patatesi ayrıca haşlayıp ezin.",
+   "Balık, patates, rendelenip suyu sıkılmış soğan, yumurta, galeta unu, kıyılmış dereotu, tuz ve karabiberi yoğurun.",
+   "Ceviz büyüklüğünde parçalar alıp yassı köfte şekli verin ve 15 dakika buzdolabında dinlendirin.",
+   "Az yağda her yüzünü altın rengi olana kadar 3-4 dakika kızartın."
   ],
   "tip": "Hamsiyle de yapılabilir, Karadeniz’de çok sevilir."
  },
@@ -894,7 +997,7 @@
   "cal": 260,
   "price": 200,
   "prepTime": 10,
-  "cookTime": 15,
+  "cookTime": 12,
   "servings": 3,
   "difficulty": "Kolay",
   "tags": [
@@ -912,7 +1015,7 @@
     "amount": "2 adet"
    },
    {
-    "name": "biber",
+    "name": "sivri biber",
     "amount": "2 adet"
    },
    {
@@ -926,13 +1029,17 @@
    {
     "name": "pul biber",
     "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "maydanoz",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [
-   "Karidesleri ayıklayıp yıkayın.",
-   "Sarımsak ve biberi tereyağında çevirin.",
-   "Domatesi ekleyip 5 dakika pişirin.",
-   "Karidesleri ekleyip pembeleşince ocaktan alın."
+   "Karidesleri ayıklayıp yıkayın ve süzdürün.",
+   "Tereyağında ince doğranmış sarımsak ve biberi 2 dakika çevirin.",
+   "Rendelenmiş domates, tuz ve pul biberi ekleyip 5 dakika pişirin.",
+   "Karidesleri ekleyip pembeleşene kadar 3-4 dakika pişirin; kıyılmış maydanozla servis edin."
   ],
   "tip": "Karidesi fazla pişirmeyin, lastik gibi olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg/500px-Turkish_Shrimp_Casserole_%28Karides_G%C3%BCve%C3%A7_or_Garlic_Butter_Shrimp%29.jpg",
@@ -1037,6 +1144,14 @@
    {
     "name": "sıvı yağ",
     "amount": "1 su bardağı"
+   },
+   {
+    "name": "tarçın",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "dereotu",
+    "amount": "0.5 demet"
    }
   ],
   "steps": [

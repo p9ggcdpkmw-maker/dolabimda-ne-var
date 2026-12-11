@@ -6,7 +6,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 20,
-  "prepTime": 20,
+  "prepTime": 110,
   "cookTime": 35,
   "servings": 10,
   "difficulty": "Orta",
@@ -34,13 +34,17 @@
    {
     "name": "şeker",
     "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "zeytinyağı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Un, maya, tuz ve şekeri karıştırın, ılık suyu ekleyip yoğurun.",
-   "Hamuru 1 saat mayalandırın.",
-   "Şekil verip 30 dakika dinlendirin.",
-   "220 derecede 35 dakika pişirin."
+   "Un, maya, tuz ve şekeri karıştırın; ılık suyu ve zeytinyağını ekleyip pürüzsüz ve elastik olana kadar 10 dakika yoğurun.",
+   "Üzerini örtüp ılık bir yerde iki katına çıkana kadar 1 saat mayalandırın.",
+   "Havasını alıp somun şekli verin, yağlı kağıt serili tepsiye koyun; üzerine çizik atıp 30 dakika daha dinlendirin.",
+   "Fırının altına bir kap su koyup 220 derecede, altına vurunca boş ses gelene kadar 35 dakika pişirin; telin üzerinde soğutun."
   ],
   "tip": "Fırının altına bir kap su koyun; kabuk çıtır olur.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Loaf_of_bread..jpg/500px-Loaf_of_bread..jpg",
@@ -54,7 +58,7 @@
   "cuisine": "Türk",
   "cal": 210,
   "price": 15,
-  "prepTime": 15,
+  "prepTime": 90,
   "cookTime": 20,
   "servings": 6,
   "difficulty": "Kolay",
@@ -78,12 +82,29 @@
    {
     "name": "tuz",
     "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
+    "name": "çörek otu",
+    "amount": "1 tatlı kaşığı"
+   },
+   {
+    "name": "susam",
+    "amount": "1 tatlı kaşığı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Yassı açıp parmakla çukur yapın.",
-   "220 derecede 15-20 dakika pişirin."
+   "Un, maya, tuz, şeker ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Hamuru yağlı kağıt serili tepsiye alıp elinizle 2 cm kalınlığında oval yayın, 15 dakika dinlendirin.",
+   "Yumurtayı 1 kaşık suyla çırpıp yüzeye sürün; parmak uçlarınızla çerçeve ve baklava desenli çukurlar yapın, çörek otu ve susam serpin.",
+   "220 derece fırında üzeri kızarana kadar 15-20 dakika pişirin."
   ],
   "tip": "Üzerine çörek otu serpebilirsiniz.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Traditional_Turkish_Ramadan_pide_25.03.2025_07.jpg/500px-Traditional_Turkish_Ramadan_pide_25.03.2025_07.jpg",
@@ -97,8 +118,8 @@
   "cuisine": "Türk",
   "cal": 180,
   "price": 10,
-  "prepTime": 15,
-  "cookTime": 5,
+  "prepTime": 30,
+  "cookTime": 10,
   "servings": 6,
   "difficulty": "Kolay",
   "tags": [
@@ -117,12 +138,17 @@
    {
     "name": "tuz",
     "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "sıvı yağ",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Un, su ve tuzu yoğurun.",
-   "İnce açın.",
-   "Sıcak tavada iki yüzünü pişirin."
+   "Un, ılık su, yağ ve tuzu yumuşak bir hamur olana kadar yoğurun; üzerini örtüp 20 dakika dinlendirin.",
+   "Hamuru 8 bezeye ayırın ve unlu tezgahta oklavayla çok ince açın.",
+   "Yağsız tavayı ya da sacı iyice kızdırıp her yüzünü kabarcıklar ve benekler oluşana kadar 30-40 saniye pişirin.",
+   "Pişenleri üst üste koyup temiz bir bezle örtün ki yumuşak kalsın."
   ],
   "tip": "Pişerken kuruması için nemli bezle örtün.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lavash%2C_Temple_Fortune%2C_London_%284444266714%29.jpg/500px-Lavash%2C_Temple_Fortune%2C_London_%284444266714%29.jpg",
@@ -136,8 +162,8 @@
   "cuisine": "Orta Doğu",
   "cal": 170,
   "price": 15,
-  "prepTime": 20,
-  "cookTime": 10,
+  "prepTime": 90,
+  "cookTime": 12,
   "servings": 6,
   "difficulty": "Kolay",
   "tags": [
@@ -158,14 +184,23 @@
     "amount": "1 su bardağı"
    },
    {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
+   },
+   {
     "name": "zeytinyağı",
     "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Yuvarlak açın.",
-   "Çok sıcak tavada kabarana kadar pişirin."
+   "Un, maya, şeker, tuz, zeytinyağı ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Hamuru 6 parçaya bölüp yuvarlayın ve 10 dakika dinlendirin.",
+   "Her parçayı 5 mm kalınlığında yuvarlak açın.",
+   "Çok sıcak tavada ilk yüzü kabarcıklanınca çevirin ve ortası balon gibi kabarana kadar her yüzünü 1-2 dakika pişirin."
   ],
   "tip": "Yassı açmayın; kabarması gerekir."
  },
@@ -176,8 +211,8 @@
   "cuisine": "Türk",
   "cal": 190,
   "price": 10,
-  "prepTime": 10,
-  "cookTime": 10,
+  "prepTime": 20,
+  "cookTime": 12,
   "servings": 4,
   "difficulty": "Kolay",
   "tags": [
@@ -193,14 +228,27 @@
     "amount": "0.5 su bardağı"
    },
    {
+    "name": "su",
+    "amount": "0.25 su bardağı"
+   },
+   {
     "name": "kabartma tozu",
     "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tereyağı",
+    "amount": "1 yemek kaşığı"
    }
   ],
   "steps": [
-   "Un, yoğurt ve kabartma tozunu yoğurun.",
-   "Parçalara ayırıp açın.",
-   "Yağsız tavada pişirin."
+   "Un, yoğurt, su, kabartma tozu ve tuzu ele yapışmayan yumuşak bir hamur olana kadar yoğurup 10 dakika dinlendirin.",
+   "Hamuru 4 parçaya ayırıp her birini 5 mm kalınlığında yuvarlak açın.",
+   "Yağsız tavayı orta ateşte ısıtıp her yüzünü kabarıp benekler oluşana kadar 2-3 dakika pişirin.",
+   "Sıcakken üzerine tereyağı sürüp servis edin."
   ],
   "tip": "Hamuru dinlendirin."
  },
@@ -211,7 +259,7 @@
   "cuisine": "Türk",
   "cal": 250,
   "price": 35,
-  "prepTime": 30,
+  "prepTime": 100,
   "cookTime": 25,
   "servings": 10,
   "difficulty": "Orta",
@@ -238,13 +286,25 @@
    {
     "name": "yumurta",
     "amount": "1 adet"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 yemek kaşığı"
+   },
+   {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "beyaz peynir",
+    "amount": "150 gram"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Bezelere bölün.",
-   "Üzerine yumurta sürün.",
-   "180 derecede 25 dakika pişirin."
+   "Ilık süt, maya, şeker, eritilmiş tereyağı, yumurta beyazı ve tuzu karıştırıp unu azar azar ekleyerek yumuşak bir hamur yoğurun; 1 saat mayalandırın.",
+   "Hamuru 10 bezeye bölüp elinizde yayın, ortasına ezilmiş peynir koyup kapatın.",
+   "Kapanan yüzü altta kalacak şekilde tepsiye dizip 20 dakika daha dinlendirin ve üzerine yumurta sarısı sürün.",
+   "180 derece fırında üzeri kızarana kadar 25 dakika pişirin."
   ],
   "tip": "Tereyağını oda sıcaklığında kullanın.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Expresso_et_po%C4%9Fa%C3%A7a_au_fromage_%28boradja%29_en_France_%28f%C3%A9vrier_2020%29.jpg/500px-Expresso_et_po%C4%9Fa%C3%A7a_au_fromage_%28boradja%29_en_France_%28f%C3%A9vrier_2020%29.jpg",
@@ -258,8 +318,8 @@
   "cuisine": "Fransız",
   "cal": 220,
   "price": 40,
-  "prepTime": 60,
-  "cookTime": 40,
+  "prepTime": 300,
+  "cookTime": 45,
   "servings": 10,
   "difficulty": "Zor",
   "tags": [
@@ -285,9 +345,10 @@
    }
   ],
   "steps": [
-   "Mayayı un ve suyla karıştırıp yoğurun.",
-   "Bir gece buzdolabında mayalandırın.",
-   "Şekil verip tencerede pişirin."
+   "Aktif (beslendikten 4-6 saat sonra kabarmış) ekşi mayayı ılık suda açın, unu ekleyip karıştırın ve 30 dakika dinlendirin; ardından tuzu ekleyin.",
+   "Oda ısısında 3-4 saat boyunca her 30 dakikada bir hamuru katlayın; sonra yuvarlayıp unlanmış kaba koyun ve bir gece buzdolabında bekletin.",
+   "Fırını içinde kapaklı döküm tencereyle 250 dereceye 45 dakika ısıtın; hamuru yağlı kağıtla tencereye alıp üzerine çizik atın.",
+   "Kapaklı 20 dakika, kapağı açıp 230 derecede 20-25 dakika daha pişirin; kesmeden önce en az 1 saat soğutun."
   ],
   "tip": "Kapalı kapta pişirmek buhar yaratır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/6312_sourdough_bread.jpg/500px-6312_sourdough_bread.jpg",
@@ -301,7 +362,7 @@
   "cuisine": "İtalyan",
   "cal": 120,
   "price": 20,
-  "prepTime": 20,
+  "prepTime": 70,
   "cookTime": 15,
   "servings": 12,
   "difficulty": "Kolay",
@@ -325,12 +386,21 @@
    {
     "name": "zeytinyağı",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "susam",
+    "amount": "2 yemek kaşığı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "İnce çubuklar yapın.",
-   "200 derecede 15 dakika pişirin."
+   "Un, maya, tuz, zeytinyağı ve ılık suyla sıkıca bir hamur yoğurup 45 dakika mayalandırın.",
+   "Hamuru 24 parçaya bölün ve her birini avuçlarınızla yuvarlayarak kalem inceliğinde 25 cm uzunluğunda çubuklar yapın.",
+   "Çubukları yağlı kağıt serili tepsiye dizip suyla nemlendirin ve susam serpin.",
+   "200 derece fırında çıtırlaşana kadar 15 dakika pişirin."
   ],
   "tip": "Üzerine susam serpin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bread_Sticks.jpg/500px-Bread_Sticks.jpg",
@@ -344,8 +414,8 @@
   "cuisine": "Türk",
   "cal": 200,
   "price": 15,
-  "prepTime": 15,
-  "cookTime": 10,
+  "prepTime": 85,
+  "cookTime": 15,
   "servings": 6,
   "difficulty": "Kolay",
   "tags": [
@@ -367,12 +437,21 @@
    {
     "name": "su",
     "amount": "0.5 su bardağı"
+   },
+   {
+    "name": "şeker",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Yuvarlak açın.",
-   "Kızgın tavada pişirin."
+   "Un, maya, şeker, tuz, yoğurt ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+   "Hamuru 6 bezeye bölüp 10 dakika dinlendirin.",
+   "Her bezeyi 1 cm kalınlığında yuvarlak açın.",
+   "Kızgın yağsız tavada kapağı kapalı her yüzünü kabarıp kızarana kadar 2-3 dakika pişirin."
   ],
   "tip": "Kapak kapatarak pişirin.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bazlama_tostu.jpg/500px-Bazlama_tostu.jpg",
@@ -386,7 +465,7 @@
   "cuisine": "Türk",
   "cal": 260,
   "price": 30,
-  "prepTime": 60,
+  "prepTime": 100,
   "cookTime": 25,
   "servings": 10,
   "difficulty": "Orta",
@@ -415,15 +494,27 @@
     "amount": "1 yemek kaşığı"
    },
    {
+    "name": "tuz",
+    "amount": "1 çay kaşığı"
+   },
+   {
+    "name": "yumurta",
+    "amount": "1 adet"
+   },
+   {
     "name": "susam",
     "amount": "2 yemek kaşığı"
+   },
+   {
+    "name": "çörek otu",
+    "amount": "1 tatlı kaşığı"
    }
   ],
   "steps": [
-   "Hamuru yoğurup mayalandırın.",
-   "Şekil verin.",
-   "Üzerine yumurta ve susam serpin.",
-   "180 derecede pişirin."
+   "Ilık süt, maya, şeker, yağ, tuz ve yumurta beyazını karıştırıp unu azar azar ekleyerek yumuşak bir hamur yoğurun; 1 saat mayalandırın.",
+   "Hamuru 10 parçaya bölüp her birini şerit yapın ve ikiye katlayıp burarak örgü şekli verin.",
+   "Tepsiye dizip 20 dakika dinlendirin, üzerine yumurta sarısı sürüp susam ve çörek otu serpin.",
+   "180 derece fırında üzeri kızarana kadar 25 dakika pişirin."
   ],
   "tip": "Süt ılık olsun.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%C3%87%C3%B6rek_in_Turkey.jpg/500px-%C3%87%C3%B6rek_in_Turkey.jpg",
@@ -437,7 +528,7 @@
   "cuisine": "Türk",
   "cal": 380,
   "price": 50,
-  "prepTime": 30,
+  "prepTime": 100,
   "cookTime": 25,
   "servings": 10,
   "difficulty": "Orta",
@@ -488,7 +579,7 @@
   "cuisine": "Türk",
   "cal": 230,
   "price": 25,
-  "prepTime": 20,
+  "prepTime": 110,
   "cookTime": 40,
   "servings": 10,
   "difficulty": "Orta",
@@ -571,10 +662,10 @@
    }
   ],
   "steps": [
-   "Tüm malzemeleri karıştırın.",
-   "Yağlı tepsiye yayın.",
-   "190 derece fırında üzeri kızarana kadar pişirin.",
-   "Ilıyınca dilimleyin."
+   "Fırını 190 dereceye ısıtın, 20x30 cm tepsiyi yağlayın.",
+   "Yumurta, yoğurt ve yağı çırpın; mısır unu, un, kabartma tozu ve bir çay kaşığı tuzu ekleyip koyu bir karışım elde edin.",
+   "Karışımı tepsiye 2 cm kalınlığında yayın.",
+   "Fırında üzeri kızarıp kürdan temiz çıkana kadar 35 dakika pişirin; ılıyınca dilimleyin."
   ],
   "tip": "Hamsi ve lahana yemeklerinin yanında çok yakışır.",
   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg/500px-M%C4%B1s%C4%B1r_ekme%C4%9Fi.jpg",

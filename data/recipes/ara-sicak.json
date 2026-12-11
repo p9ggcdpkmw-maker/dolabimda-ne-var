@@ -249,7 +249,7 @@
     "cuisine": "Türk",
     "cal": 310,
     "price": 75,
-    "prepTime": 15,
+    "prepTime": 30,
     "cookTime": 20,
     "servings": 4,
     "difficulty": "Kolay",
@@ -270,11 +270,17 @@
       {
         "name": "yumurta",
         "amount": "1 adet"
+      },
+      {
+        "name": "galeta unu",
+        "amount": "3 yemek kaşığı"
       }
     ],
     "steps": [
-      "Haşlanmış patatesleri ezip küp doğranmış sucuk, rendelenmiş kaşar ve yumurtayla yoğurun.",
-      "Ceviz büyüklüğünde toplar yapıp 200 derece fırında 20 dakika kızartın."
+      "Patatesleri haşlayıp soyun ve sıcakken ezin; fırını 200 dereceye ısıtın.",
+      "Ezilmiş patatese küp doğranmış sucuk, rendelenmiş kaşar, yumurta ve galeta ununu ekleyip yoğurun.",
+      "Ceviz büyüklüğünde toplar yapıp yağlı kağıt serili tepsiye dizin.",
+      "Fırında üzerleri kızarana kadar 20 dakika pişirin."
     ],
     "tip": "Sıcak servis edin."
   },
@@ -358,6 +364,10 @@
       {
         "name": "sıvı yağ",
         "amount": "1 su bardağı"
+      },
+      {
+        "name": "sumak",
+        "amount": "1 tatlı kaşığı"
       }
     ],
     "steps": [
@@ -551,7 +561,7 @@
     "cal": 210,
     "price": 35,
     "prepTime": 5,
-    "cookTime": 25,
+    "cookTime": 28,
     "servings": 3,
     "difficulty": "Kolay",
     "tags": [
@@ -563,7 +573,7 @@
     ],
     "ingredients": [
       {
-        "name": "nohut",
+        "name": "haşlanmış nohut",
         "amount": "2 su bardağı"
       },
       {
@@ -571,14 +581,23 @@
         "amount": "2 yemek kaşığı"
       },
       {
-        "name": "sarımsak",
-        "amount": "1 diş"
+        "name": "sarımsak tozu",
+        "amount": "0.5 çay kaşığı"
+      },
+      {
+        "name": "toz biber",
+        "amount": "1 çay kaşığı"
+      },
+      {
+        "name": "kimyon",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Haşlanmış nohutları kağıt havluyla iyice kurulayın.",
-      "Zeytinyağı, toz biber, kimyon ve tuzla harmanlayıp tepsiye yayın.",
-      "200 derece fırında 25 dakika çıtırlaşana kadar fırınlayın."
+      "Fırını 200 dereceye ısıtın; haşlanmış nohutları süzüp kağıt havluyla iyice kurulayın, gevşeyen kabukları ayıklayın.",
+      "Zeytinyağı, sarımsak tozu, toz biber, kimyon ve tuzla harmanlayın.",
+      "Tepsiye tek kat halinde yayın.",
+      "Yarısında karıştırarak 25-30 dakika, çıtırlaşana kadar fırınlayın; tepside soğuyunca daha da sertleşir."
     ],
     "tip": "Nohutların kabuklarını soyup kurularsanız çok daha çıtır olur."
   },
@@ -614,12 +633,25 @@
       {
         "name": "buğday unu",
         "amount": "2 yemek kaşığı"
+      },
+      {
+        "name": "toz biber",
+        "amount": "1 çay kaşığı"
+      },
+      {
+        "name": "sarımsak tozu",
+        "amount": "0.5 çay kaşığı"
+      },
+      {
+        "name": "kimyon",
+        "amount": "0.5 çay kaşığı"
       }
     ],
     "steps": [
-      "Karnabaharı çiçeklerine ayırın.",
-      "Yoğurt, zeytinyağı, un ve baharatları çırpıp karnabaharları sosa bulayın.",
-      "200 derece fırında 25 dakika üzeri kızarana kadar pişirin."
+      "Fırını 200 dereceye ısıtın; karnabaharı lokma büyüklüğünde çiçeklere ayırıp kurulayın.",
+      "Yoğurt, zeytinyağı, un, baharatlar ve tuzu çırpıp koyu bir sos yapın.",
+      "Karnabaharları sosa bulayıp yağlı kağıt serili tepsiye aralıklı dizin.",
+      "Yarısında çevirerek 25 dakika, üzeri kızarana kadar pişirin."
     ],
     "tip": "Kızartma yapmadan çıtır sebze atıştırmalığı elde edersiniz."
   },
@@ -719,8 +751,8 @@
     "cuisine": "Akdeniz",
     "cal": 210,
     "price": 35,
-    "prepTime": 10,
-    "cookTime": 30,
+    "prepTime": 20,
+    "cookTime": 32,
     "servings": 4,
     "difficulty": "Kolay",
     "tags": [
@@ -740,12 +772,21 @@
       {
         "name": "sarımsak",
         "amount": "2 diş"
+      },
+      {
+        "name": "kekik",
+        "amount": "1 tatlı kaşığı"
+      },
+      {
+        "name": "toz biber",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Patatesleri kabuklarıyla yıkayıp elma dilim doğrayın.",
-      "Zeytinyağı, ezilmiş sarımsak, kekik ve toz biberle harmanlayın.",
-      "200 derece fırında 30 dakika dışı çıtır olana dek pişirin."
+      "Fırını 200 dereceye ısıtın; patatesleri kabuklarıyla fırçalayarak yıkayıp elma dilim doğrayın.",
+      "Dilimleri 10 dakika soğuk suda bekletip nişastasını alın ve iyice kurulayın.",
+      "Zeytinyağı, ezilmiş sarımsak, kekik, toz biber ve tuzla harmanlayıp tepsiye tek kat yayın.",
+      "Yarısında çevirerek 30-35 dakika, dışı çıtır olana kadar pişirin."
     ],
     "tip": "Dilimleri pişirmeden önce 15 dakika soğuk suda bekletip kurularsanız dışı ekstra çıtır olur."
   },
@@ -756,8 +797,8 @@
     "cuisine": "İtalyan",
     "cal": 245,
     "price": 50,
-    "prepTime": 15,
-    "cookTime": 15,
+    "prepTime": 30,
+    "cookTime": 20,
     "servings": 4,
     "difficulty": "Kolay",
     "tags": [
@@ -786,8 +827,10 @@
       }
     ],
     "steps": [
-      "Süt ve irmiği koyulaşana kadar pişirip tereyağı, yumurta sarısı ve rendelenmiş kaşarı ekleyin.",
-      "Soğuyunca ceviz büyüklüğünde yuvarlayıp 200 derece fırında 15 dakika kızartın."
+      "Sütü ısıtıp irmiği ekleyin ve sürekli karıştırarak koyulaşana kadar 5-6 dakika pişirin.",
+      "Ocaktan alıp tereyağı, yumurta sarısı, rendelenmiş kaşar ve tuzu ekleyip karıştırın; tamamen soğutun.",
+      "Fırını 200 dereceye ısıtın; ıslak elle ceviz büyüklüğünde toplar yapıp yumurta beyazına bulayarak tepsiye dizin.",
+      "Fırında üzerleri kızarana kadar 15 dakika pişirin."
     ],
     "tip": "Üzerine domates sosu gezdirerek servis edebilirsiniz."
   },
@@ -807,7 +850,7 @@
     ],
     "ingredients": [
       {
-        "name": "karides",
+        "name": "kalamar",
         "amount": "400 gram"
       },
       {
@@ -823,18 +866,23 @@
         "amount": "1 adet"
       },
       {
-        "name": "yoğurt",
+        "name": "süzme yoğurt",
         "amount": "3 yemek kaşığı"
       },
       {
         "name": "sarımsak",
         "amount": "2 diş"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "1 su bardağı"
       }
     ],
     "steps": [
-      "Deniz ürünlerini limon suyuyla marine edin.",
-      "Mısır unu ve beyaz un karışımına bulayıp pişirin.",
-      "Sarımsaklı süzme yoğurt sosla sıcak servis edin."
+      "Kalamarları halka doğrayıp yarım limonun suyuyla 10 dakika marine edin ve kağıt havluyla kurulayın.",
+      "Beyaz un, mısır unu ve tuzu karıştırıp halkaları bu karışıma iyice bulayın.",
+      "Kızgın yağda altın rengi olana kadar 2-3 dakika kızartın ya da yağlanmış tepside 220 derece fırında 12 dakika pişirin.",
+      "Süzme yoğurdu ezilmiş sarımsakla karıştırıp halkalarla ve kalan limonla sıcak servis edin."
     ],
     "tip": "Yüksek ısıda kısa süre pişirmek yumuşak kalmasını sağlar.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fried_Calamari_Rings.jpg/500px-Fried_Calamari_Rings.jpg",
@@ -848,8 +896,8 @@
     "cuisine": "Türk",
     "cal": 340,
     "price": 95,
-    "prepTime": 25,
-    "cookTime": 20,
+    "prepTime": 30,
+    "cookTime": 30,
     "servings": 6,
     "difficulty": "Orta",
     "tags": [
@@ -883,12 +931,21 @@
       {
         "name": "yumurta",
         "amount": "2 adet"
+      },
+      {
+        "name": "salça",
+        "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "sıvı yağ",
+        "amount": "2 yemek kaşığı"
       }
     ],
     "steps": [
-      "Kıyma ve soğanı kavurup ıslatılmış ince bulgur ve cevizi ekleyin.",
-      "Yufkaları dörde bölüp harçla rulo sarın.",
-      "Önce yumurtaya sonra galeta ununa bulayıp 190 derece fırında kızartın."
+      "Bulguru yarım su bardağı sıcak suyla ıslatın; kıymayı ve doğranmış soğanı yağda kavurup salçayı ekleyin.",
+      "Islanmış bulguru, iri kırılmış cevizi, tuz ve karabiberi harca karıştırıp soğutun.",
+      "Yufkaları dörde bölüp her parçaya harç koyarak kenarlarını içe katlayıp rulo sarın.",
+      "Önce çırpılmış yumurtaya sonra galeta ununa bulayıp yağlı kağıt serili tepside 190 derece fırında kızarana kadar 20 dakika pişirin."
     ],
     "tip": "İçindeki ince bulgur ve ceviz böreğe içli köfte lezzeti katar."
   },
@@ -900,7 +957,7 @@
     "cal": 155,
     "price": 55,
     "prepTime": 15,
-    "cookTime": 20,
+    "cookTime": 25,
     "servings": 4,
     "difficulty": "Kolay",
     "tags": [
@@ -932,9 +989,10 @@
       }
     ],
     "steps": [
-      "İnce doğranmış ıspanağı sarımsakla 3 dakika soteleyip lor peyniriyle karıştırın.",
-      "Temizlenmiş mantar çanaklarının içine harcı doldurun.",
-      "190 derece fırında 20 dakika pişirin."
+      "Fırını 190 dereceye ısıtın; mantarların saplarını çıkarıp çanaklarını nemli bezle silin.",
+      "İnce doğranmış ıspanağı ve ezilmiş sarımsağı zeytinyağında suyunu çekene kadar 3 dakika soteleyin.",
+      "Soğuyan ıspanağı lor peyniri, tuz ve karabiberle karıştırıp mantar çanaklarına doldurun.",
+      "Tepsiye dizip fırında mantarlar yumuşayana kadar 20 dakika pişirin."
     ],
     "tip": "Porsiyon başı 155 kcal ile diyet menülerine çok uygundur.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Stuffed_mushrooms%2C_2015-06-25.jpg/500px-Stuffed_mushrooms%2C_2015-06-25.jpg",
@@ -1284,7 +1342,7 @@
         "amount": "1 adet"
       },
       {
-        "name": "biber",
+        "name": "sivri biber",
         "amount": "2 adet"
       },
       {
@@ -1294,13 +1352,17 @@
       {
         "name": "zeytinyağı",
         "amount": "1 yemek kaşığı"
+      },
+      {
+        "name": "kekik",
+        "amount": "1 çay kaşığı"
       }
     ],
     "steps": [
-      "Mantarları silip dilimleyin.",
-      "Soğan ve biberi yağda kavurun.",
-      "Mantarları ekleyip yüksek ateşte suyunu salıp çekene kadar soteleyin.",
-      "Tuz ve karabiber ekleyip sıcak servis edin."
+      "Mantarları nemli bezle silip dilimleyin; soğan ve biberi doğrayın.",
+      "Geniş tavada tereyağı ve zeytinyağını ısıtıp soğan ve biberi 3 dakika kavurun.",
+      "Mantarları ekleyip yüksek ateşte suyunu salıp çekene kadar 8-10 dakika soteleyin.",
+      "Tuz, karabiber ve kekik ekleyip sıcak servis edin."
     ],
     "tip": "Mantarları yıkamak yerine nemli bezle silin, sulanmaz.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Funghi.champignon_cotti.JPG/500px-Funghi.champignon_cotti.JPG",
@@ -1341,6 +1403,10 @@
       {
         "name": "sıvı yağ",
         "amount": "1 su bardağı"
+      },
+      {
+        "name": "sarımsak",
+        "amount": "1 diş"
       }
     ],
     "steps": [
@@ -1406,7 +1472,7 @@
     "cuisine": "Türk",
     "cal": 280,
     "price": 30,
-    "prepTime": 20,
+    "prepTime": 30,
     "cookTime": 15,
     "servings": 4,
     "difficulty": "Kolay",
@@ -1440,10 +1506,10 @@
       }
     ],
     "steps": [
-      "Patatesleri haşlayıp ezin.",
-      "Rendelenmiş kaşar, yumurta, dereotu ve unla yoğurun.",
-      "Ceviz büyüklüğünde köfteler yapın.",
-      "Kızgın yağda kızartın ya da fırında pişirin."
+      "Patatesleri haşlayıp soyun ve sıcakken ezip ılımaya bırakın.",
+      "Rendelenmiş kaşar, yumurta, kıyılmış dereotu, un, tuz ve karabiberle yoğurun.",
+      "Ceviz büyüklüğünde parçalar alıp yassı köfteler yapın.",
+      "Kızgın yağda iki yüzünü 2-3 dakika kızartın ya da yağlanmış tepside 200 derece fırında 20 dakika pişirin."
     ],
     "tip": "Haşlanan patatesin suyunu iyice süzün, harç sulanmasın."
   }
