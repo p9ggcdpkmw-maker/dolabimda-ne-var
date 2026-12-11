@@ -55,6 +55,156 @@
   "text": "Yumurtanın taze olup olmadığını anlamak için bir bardak suya bırakın; dibe yatıyorsa tazedir, yüzüyorsa eskidir."
  },
  {
+  "id": 61,
+  "cat": "Saklama",
+  "text": "Avokadoyu olgunlaşana kadar oda sıcaklığında tutun; olgunlaşınca buzdolabına alırsanız birkaç gün daha dayanır."
+ },
+ {
+  "id": 62,
+  "cat": "Saklama",
+  "text": "Kesilmiş avokadonun açık yüzüne limon sürüp sıkıca sararsanız kararması yavaşlar."
+ },
+ {
+  "id": 63,
+  "cat": "Saklama",
+  "text": "Elmayı buzdolabının sebzeliğinde saklarsanız oda sıcaklığına göre çok daha uzun süre gevrek kalır."
+ },
+ {
+  "id": 64,
+  "cat": "Saklama",
+  "text": "Elma ve armut etilen salar; marul ve yeşilliklerin yanında durursa yeşillikler çabuk sararır."
+ },
+ {
+  "id": 65,
+  "cat": "Saklama",
+  "text": "Havucun yeşil yapraklarını kesip ayırın; yapraklar havucun nemini çekip çabuk pörsümesine yol açar."
+ },
+ {
+  "id": 66,
+  "cat": "Saklama",
+  "text": "Marulu yıkayıp iyice kuruttuktan sonra kâğıt havluya sarıp kapalı kapta saklarsanız daha uzun gevrek kalır."
+ },
+ {
+  "id": 67,
+  "cat": "Saklama",
+  "text": "Kuru soğanı file ya da hava alan bir sepette, serin ve kuru yerde saklayın; naylon poşette çabuk çürür."
+ },
+ {
+  "id": 68,
+  "cat": "Saklama",
+  "text": "Kesilmiş soğanı kapalı kapta buzdolabında saklayın; kokusu diğer yiyeceklere geçmez."
+ },
+ {
+  "id": 69,
+  "cat": "Saklama",
+  "text": "Sarımsağı serin, kuru ve hava alan bir yerde tutun; buzdolabında nemlenip filizlenebilir."
+ },
+ {
+  "id": 70,
+  "cat": "Saklama",
+  "text": "Limonları kapalı bir kapta buzdolabında saklarsanız haftalarca sulu kalır."
+ },
+ {
+  "id": 71,
+  "cat": "Saklama",
+  "text": "Çilek ve böğürtleni yemeden hemen önce yıkayın; yıkanıp saklanan meyve çabuk küflenir."
+ },
+ {
+  "id": 72,
+  "cat": "Saklama",
+  "text": "Küflenen tek bir meyveyi hemen ayırın; küf yakındaki meyvelere hızla yayılır."
+ },
+ {
+  "id": 73,
+  "cat": "Saklama",
+  "text": "Beyaz peyniri kendi salamura suyunda, kapalı kapta saklayın; kuruyup sertleşmez."
+ },
+ {
+  "id": 74,
+  "cat": "Saklama",
+  "text": "Kaşar peynirinin kesik yüzünü hava almayacak şekilde sarın; kurumaz ve çatlamaz."
+ },
+ {
+  "id": 75,
+  "cat": "Saklama",
+  "text": "Tereyağını buzdolabında kapalı kutuda saklayın; çevredeki kokuları kolayca çeker."
+ },
+ {
+  "id": 76,
+  "cat": "Saklama",
+  "text": "Açılmış salçanın yüzeyine ince bir kat zeytinyağı dökerseniz küflenmesi gecikir."
+ },
+ {
+  "id": 77,
+  "cat": "Saklama",
+  "text": "Un, bulgur ve pirinci kapaklı kavanozlarda saklayın; nemden ve böceklerden korunur."
+ },
+ {
+  "id": 78,
+  "cat": "Saklama",
+  "text": "Ceviz ve fındık gibi kuruyemişleri uzun süre saklayacaksanız buzdolabına ya da dondurucuya koyun; oda sıcaklığında yağları acılaşabilir."
+ },
+ {
+  "id": 79,
+  "cat": "Saklama",
+  "text": "Açılmış konserveyi kutusunda bırakmayın; cam ya da plastik kaba aktarıp buzdolabında saklayın."
+ },
+ {
+  "id": 80,
+  "cat": "Saklama",
+  "text": "Yumurtayı buzdolabının kapağına değil iç raflara koyun; kapak açılıp kapandıkça sıcaklık değişir."
+ },
+ {
+  "id": 81,
+  "cat": "Saklama",
+  "text": "Buzdolabında eski ürünleri öne, yenileri arkaya dizin; önce aldığınızı önce tüketirsiniz."
+ },
+ {
+  "id": 82,
+  "cat": "Saklama",
+  "text": "Çiğ eti buzdolabının en alt rafında, kapalı kapta saklayın; suyu diğer yiyeceklere damlamaz."
+ },
+ {
+  "id": 83,
+  "cat": "Saklama",
+  "text": "Taze fasulyeyi yıkamadan, delikli poşette sebzelikte saklayın; yıkanmış fasulye çabuk kararır."
+ },
+ {
+  "id": 84,
+  "cat": "Saklama",
+  "text": "Nar tanelerini ayıklayıp kapalı kapta buzdolabında birkaç gün, dondurucuda aylarca saklayabilirsiniz."
+ },
+ {
+  "id": 85,
+  "cat": "Saklama",
+  "text": "Kahveyi hava ve ışık almayan bir kapta, oda sıcaklığında saklayın; açık paketteki kahvenin aroması çabuk kaçar."
+ },
+ {
+  "id": 86,
+  "cat": "Saklama",
+  "text": "Çayı hava almayan bir kapta, nemden ve kokulu baharatlardan uzakta tutun; kokuları çabuk çeker."
+ },
+ {
+  "id": 87,
+  "cat": "Saklama",
+  "text": "Ekmeği buzdolabına koymayın; buzdolabında daha çabuk bayatlar. Birkaç gün içinde yenmeyecekse dondurun."
+ },
+ {
+  "id": 88,
+  "cat": "Saklama",
+  "text": "Yoğurdun üstünde biriken su peynir altı suyudur; bozulma işareti değildir, karıştırıp kullanabilirsiniz."
+ },
+ {
+  "id": 89,
+  "cat": "Saklama",
+  "text": "Taze otları nemli kâğıt havluya sarıp kapalı kapta buzdolabında saklarsanız daha uzun taze kalır; fesleğen ise soğuğu sevmez, oda sıcaklığında suda durmalı."
+ },
+ {
+  "id": 90,
+  "cat": "Saklama",
+  "text": "Salatalığı buzdolabının en soğuk köşesinden uzak tutun; fazla soğukta sulanıp yumuşar."
+ },
+ {
   "id": 12,
   "cat": "Güvenlik",
   "text": "Buzdolabı 4 derece veya altında, dondurucu eksi 18 derecede olmalı."
@@ -93,6 +243,96 @@
   "id": 19,
   "cat": "Güvenlik",
   "text": "Dondurulmuş eti oda sıcaklığında değil buzdolabında çözdürün; daha güvenli ve eşit çözülür."
+ },
+ {
+  "id": 111,
+  "cat": "Güvenlik",
+  "text": "Elektrik kesildiğinde buzdolabının kapağını açmayın; kapalı kalırsa içi yaklaşık 4 saat soğuk kalır."
+ },
+ {
+  "id": 112,
+  "cat": "Güvenlik",
+  "text": "Dolu bir dondurucu kapağı açılmazsa elektrik kesintisinde yaklaşık 48 saat, yarı dolu olan 24 saat soğuğu korur."
+ },
+ {
+  "id": 113,
+  "cat": "Güvenlik",
+  "text": "Şişmiş, ezilmiş ya da paslanmış konserveleri kullanmayın."
+ },
+ {
+  "id": 114,
+  "cat": "Güvenlik",
+  "text": "Yoğurt, reçel, ekmek ve yumuşak peynirde küf görürseniz ürünün tamamını atın; küf görünmeyen kısımlara yayılmış olabilir."
+ },
+ {
+  "id": 115,
+  "cat": "Güvenlik",
+  "text": "Sert peynirde küçük bir küf lekesi varsa çevresindeki 2-3 santimetreyi geniş keserek atın; kalanı kullanılabilir."
+ },
+ {
+  "id": 116,
+  "cat": "Güvenlik",
+  "text": "Artan yemekleri buzdolabında 3-4 gün içinde tüketin."
+ },
+ {
+  "id": 117,
+  "cat": "Güvenlik",
+  "text": "Artan yemeği yalnızca bir kez ısıtın; tekrar tekrar ısıtıp soğutmayın."
+ },
+ {
+  "id": 118,
+  "cat": "Güvenlik",
+  "text": "Büyük tencere yemeği soğutmak için küçük kaplara bölün; çok daha çabuk soğur."
+ },
+ {
+  "id": 119,
+  "cat": "Güvenlik",
+  "text": "Mutfak süngerini ve bezlerini sık değiştirin ya da kaynatın; mutfakta en çok bakteri biriken yerlerdir."
+ },
+ {
+  "id": 120,
+  "cat": "Güvenlik",
+  "text": "Patatesin yeşillenmiş ve filizlenmiş kısımlarını geniş keserek atın; bu kısımlar zararlı bir madde içerir."
+ },
+ {
+  "id": 121,
+  "cat": "Güvenlik",
+  "text": "Kuru fasulye ve barbunyayı iyice pişirin; az pişmiş kuru baklagil mide rahatsızlığı yapabilir."
+ },
+ {
+  "id": 122,
+  "cat": "Güvenlik",
+  "text": "Kesme tahtasında derin çizikler oluşursa değiştirin; çiziklerde bakteri birikir."
+ },
+ {
+  "id": 123,
+  "cat": "Güvenlik",
+  "text": "Kızgın yağ tutuşursa üzerine asla su dökmeyin; ocağı kapatıp tencerenin kapağıyla üstünü kapatın."
+ },
+ {
+  "id": 124,
+  "cat": "Güvenlik",
+  "text": "Tencere saplarını ocağın dışına taşmayacak şekilde çevirin; çarpıp devrilmesi kazaya yol açabilir."
+ },
+ {
+  "id": 125,
+  "cat": "Güvenlik",
+  "text": "Donmuş yiyeceği hızlı çözdürmeniz gerekirse kapalı paketinde soğuk suda çözdürün, suyu yarım saatte bir değiştirin ve hemen pişirin."
+ },
+ {
+  "id": 126,
+  "cat": "Güvenlik",
+  "text": "Mikrodalgada çözdürdüğünüz eti bekletmeden hemen pişirin."
+ },
+ {
+  "id": 127,
+  "cat": "Güvenlik",
+  "text": "Keskin bıçak kör bıçaktan daha güvenlidir; daha az güç uygularsınız ve kayma riski azalır."
+ },
+ {
+  "id": 128,
+  "cat": "Güvenlik",
+  "text": "Meyve ve sebzeleri soyacak olsanız bile akan suyun altında yıkayın; bıçak kabuktaki kiri içe taşıyabilir."
  },
  {
   "id": 20,
@@ -225,6 +465,156 @@
   "text": "Limonu sıkmadan önce tezgâhta avucunuzla yuvarlayın; daha çok su verir."
  },
  {
+  "id": 129,
+  "cat": "Pişirme",
+  "text": "Haşlanmış yumurtanın sarısı yeşillenmişse fazla pişmiştir; su kaynadıktan sonra 9-10 dakika katı yumurta için yeterlidir."
+ },
+ {
+  "id": 130,
+  "cat": "Pişirme",
+  "text": "Krep ve gözleme hamurunu dinlendirirseniz daha kolay açılır ve yırtılmaz."
+ },
+ {
+  "id": 131,
+  "cat": "Pişirme",
+  "text": "Kurabiye hamurunu buzdolabında dinlendirirseniz fırında fazla yayılmaz."
+ },
+ {
+  "id": 132,
+  "cat": "Pişirme",
+  "text": "Kek hamuruna unu ekledikten sonra fazla karıştırmayın; kek sert ve sıkı olur."
+ },
+ {
+  "id": 133,
+  "cat": "Pişirme",
+  "text": "Tavayı yağ koymadan önce ısıtın; et ve sebze tavaya daha az yapışır."
+ },
+ {
+  "id": 134,
+  "cat": "Pişirme",
+  "text": "Eti tavaya koyduktan sonra hemen çevirmeyin; kabuk tutunca kendiliğinden tavadan kalkar."
+ },
+ {
+  "id": 135,
+  "cat": "Pişirme",
+  "text": "Kızartmalık patatesleri soğuk suda bekletip iyice kurularsanız daha çıtır olur."
+ },
+ {
+  "id": 136,
+  "cat": "Pişirme",
+  "text": "Patlıcanı kızartmadan önce tuzlu suda bekletip iyice kurularsanız acılığı gider ve daha az yağ çeker."
+ },
+ {
+  "id": 137,
+  "cat": "Pişirme",
+  "text": "Bulgur pilavını pişirdikten sonra mutlaka demlendirin; taneleri açılır."
+ },
+ {
+  "id": 138,
+  "cat": "Pişirme",
+  "text": "Mercimek çorbasına limonu pişirme bittikten sonra sıkın; asit baklagillerin yumuşamasını geciktirir."
+ },
+ {
+  "id": 139,
+  "cat": "Pişirme",
+  "text": "Yoğurtlu çorbalarda yoğurdu un ve yumurtayla çırpıp sıcak çorbadan kepçe kepçe ekleyerek ılıştırın; kesilmez."
+ },
+ {
+  "id": 140,
+  "cat": "Pişirme",
+  "text": "Kıymayı tavaya koyunca hemen karıştırmayın; önce suyunu salıp çekmesini bekleyin, sonra kavurun."
+ },
+ {
+  "id": 141,
+  "cat": "Pişirme",
+  "text": "Soğan doğrarken gözünüz yaşarmasın istiyorsanız soğanı önce buzdolabında soğutun ve keskin bıçak kullanın."
+ },
+ {
+  "id": 142,
+  "cat": "Pişirme",
+  "text": "Sarımsağı soymak için bıçağın düz yüzüyle hafifçe bastırın; kabuğu kolayca ayrılır."
+ },
+ {
+  "id": 143,
+  "cat": "Pişirme",
+  "text": "Mayadan emin değilseniz birazını ılık şekerli suya atın; 10 dakikada köpürmüyorsa maya ölmüştür."
+ },
+ {
+  "id": 144,
+  "cat": "Pişirme",
+  "text": "Kabartma tozunun etkisini görmek için biraz sıcak suya atın; köpürüyorsa kullanılabilir."
+ },
+ {
+  "id": 145,
+  "cat": "Pişirme",
+  "text": "Şerbetli tatlılarda kural şudur: sıcak tatlıya soğuk şerbet, soğuk tatlıya sıcak şerbet."
+ },
+ {
+  "id": 146,
+  "cat": "Pişirme",
+  "text": "Muhallebi ve pudingi sürekli karıştırarak pişirin; dibi tutmaz ve topaklanmaz."
+ },
+ {
+  "id": 147,
+  "cat": "Pişirme",
+  "text": "Sütlü tatlıların yüzeyine streç film değdirerek soğutursanız üstü kaymak bağlamaz."
+ },
+ {
+  "id": 148,
+  "cat": "Pişirme",
+  "text": "Fırında sebze pişirirken tepsiyi kalabalık doldurmayın; sebzeler buharlaşır ve kızarmaz."
+ },
+ {
+  "id": 149,
+  "cat": "Pişirme",
+  "text": "Tavuk göğsünü pişirmeden önce yoğurtlu bir sosta bekletirseniz daha yumuşak olur."
+ },
+ {
+  "id": 150,
+  "cat": "Pişirme",
+  "text": "Ispanağı yıkarken birkaç kez su değiştirin; yapraklarda kum kalabilir."
+ },
+ {
+  "id": 151,
+  "cat": "Pişirme",
+  "text": "Zeytinyağlı yemeklerin çoğu ılık ya da soğuk yenir ve ertesi gün daha lezzetli olur."
+ },
+ {
+  "id": 152,
+  "cat": "Pişirme",
+  "text": "Çorbanız fazla tuzlu olduysa su ya da tuzsuz et suyu ekleyerek inceltin."
+ },
+ {
+  "id": 153,
+  "cat": "Pişirme",
+  "text": "Kızartma yağını süzüp kapalı kapta saklayarak bir iki kez daha kullanabilirsiniz; koyulaşmış, köpüren ya da kötü kokan yağı atın."
+ },
+ {
+  "id": 154,
+  "cat": "Pişirme",
+  "text": "Sosu nişasta ya da pirinç unuyla koyulaştıracaksanız önce biraz soğuk suda açıp sonra sıcak sıvıya ekleyin; topaklanmaz."
+ },
+ {
+  "id": 155,
+  "cat": "Pişirme",
+  "text": "Köfteyi pişirirken sık sık çevirmeyin; dağılmasını ve suyunu kaybetmesini önlersiniz."
+ },
+ {
+  "id": 156,
+  "cat": "Pişirme",
+  "text": "Börek yufkasını sosla ıslattıktan sonra yarım saat dinlendirirseniz börek daha yumuşak olur."
+ },
+ {
+  "id": 157,
+  "cat": "Pişirme",
+  "text": "Hamsi ve istavrit gibi küçük balıkları kızartmadan önce iyice kurulayın; yağ sıçramaz ve un daha iyi tutunur."
+ },
+ {
+  "id": 158,
+  "cat": "Pişirme",
+  "text": "Balığın piştiğini, eti çatalla kolayca katmanlara ayrılıp donukluğu kaybolunca anlayabilirsiniz."
+ },
+ {
   "id": 46,
   "cat": "Tasarruf",
   "text": "Haftalık menü planı yapmak, hem alışveriş maliyetini hem gıda israfını azaltır."
@@ -258,6 +648,126 @@
   "id": 52,
   "cat": "Tasarruf",
   "text": "Alışverişe buzdolabını kontrol ederek çıkın; elinizdekini bu sitede Buzdolabı sekmesine yazıp menü önerisi alın."
+ },
+ {
+  "id": 159,
+  "cat": "Tasarruf",
+  "text": "Bayatlayan simit ve poğaçayı fırında birkaç dakika ısıtırsanız tazelenir."
+ },
+ {
+  "id": 160,
+  "cat": "Tasarruf",
+  "text": "Sertleşen ekmeğin dışını hafifçe ıslatıp fırında ısıtırsanız yumuşar."
+ },
+ {
+  "id": 161,
+  "cat": "Tasarruf",
+  "text": "Artan pilavı ertesi gün sebzeyle tavada çevirip yumurtayla karıştırarak yeni bir yemek yapabilirsiniz."
+ },
+ {
+  "id": 162,
+  "cat": "Tasarruf",
+  "text": "Artan haşlanmış patatesten patates köftesi ya da patates salatası yapın."
+ },
+ {
+  "id": 163,
+  "cat": "Tasarruf",
+  "text": "Pörsümüş sebzeleri atmayın; çorba ve soslarda tatları hâlâ iyidir."
+ },
+ {
+  "id": 164,
+  "cat": "Tasarruf",
+  "text": "Yumuşamış domatesler salata için değil ama sos, menemen ve çorba için idealdir."
+ },
+ {
+  "id": 165,
+  "cat": "Tasarruf",
+  "text": "Ekşiyen ama bozulmamış yoğurdu poğaça, kek ya da köfte harcında kullanabilirsiniz."
+ },
+ {
+  "id": 166,
+  "cat": "Tasarruf",
+  "text": "Peynirin kurumuş uçlarını rendeleyip makarna ve fırın yemeklerinde kullanın."
+ },
+ {
+  "id": 167,
+  "cat": "Tasarruf",
+  "text": "Brokoli ve karnabaharın saplarını atmayın; kabuğunu soyup doğrayarak çorba ve sotelerde kullanabilirsiniz."
+ },
+ {
+  "id": 168,
+  "cat": "Tasarruf",
+  "text": "Pancar ve turp yapraklarını zeytinyağında sote yapabilirsiniz."
+ },
+ {
+  "id": 169,
+  "cat": "Tasarruf",
+  "text": "Karpuz kabuğunun beyaz kısmından reçel yapılabilir."
+ },
+ {
+  "id": 170,
+  "cat": "Tasarruf",
+  "text": "Portakal ve limon kabuklarını rendeleyip dondurucuda saklayın; kek ve tatlılarda kullanabilirsiniz."
+ },
+ {
+  "id": 171,
+  "cat": "Tasarruf",
+  "text": "Alışveriş listesi yapın ve listeye bağlı kalın; plansız alınan ürünler çoğu zaman dolapta unutulur."
+ },
+ {
+  "id": 172,
+  "cat": "Tasarruf",
+  "text": "Aç karnına alışverişe çıkmayın; gereğinden fazla ürün alma eğilimi artar."
+ },
+ {
+  "id": 173,
+  "cat": "Tasarruf",
+  "text": "Fiyatları kilo ya da litre başına karşılaştırın; büyük paket her zaman daha ucuz değildir."
+ },
+ {
+  "id": 174,
+  "cat": "Tasarruf",
+  "text": "Tavuğu bütün alıp evde parçalayın; hem daha ucuza gelir hem kemiklerinden et suyu çıkar."
+ },
+ {
+  "id": 175,
+  "cat": "Tasarruf",
+  "text": "Tavuk kemiklerini haşlayıp et suyu yapın ve buz kalıbında dondurun; çorba ve pilavda kullanırsınız."
+ },
+ {
+  "id": 176,
+  "cat": "Tasarruf",
+  "text": "Fırını çalıştırdığınızda birkaç yemeği aynı anda pişirin; enerji tasarrufu sağlar."
+ },
+ {
+  "id": 177,
+  "cat": "Tasarruf",
+  "text": "Tencerenin kapağını kapalı pişirmek hem süreyi hem enerjiyi azaltır."
+ },
+ {
+  "id": 178,
+  "cat": "Tasarruf",
+  "text": "Tencere tabanına uygun büyüklükte ocak gözü kullanın; küçük tencereyle büyük göz ısıyı boşa harcar."
+ },
+ {
+  "id": 179,
+  "cat": "Tasarruf",
+  "text": "Düdüklü tencere kuru baklagil ve et pişirme süresini kısaltır, enerjiden tasarruf ettirir."
+ },
+ {
+  "id": 180,
+  "cat": "Tasarruf",
+  "text": "Ambalajdaki son kullanma tarihi (SKT) güvenlikle, tavsiye edilen tüketim tarihi (TETT) kaliteyle ilgilidir; TETT geçmiş makarna ve pirinç gibi kuru ürünler çoğu zaman hâlâ kullanılabilir, SKT geçmiş ürünleri tüketmeyin."
+ },
+ {
+  "id": 181,
+  "cat": "Tasarruf",
+  "text": "Haftanın bir gününü dolaptaki artanları değerlendirme günü yapın; israf belirgin şekilde azalır."
+ },
+ {
+  "id": 182,
+  "cat": "Tasarruf",
+  "text": "Kuru ekmekleri fırında kurutup rondodan geçirin; ev yapımı galeta unu olur."
  },
  {
   "id": 53,
@@ -298,5 +808,235 @@
   "id": 60,
   "cat": "Sağlık",
   "text": "Alerjisi olan kişiler için etiket seçeneklerini kullanın; tariflerdeki malzemeleri her zaman kendiniz de kontrol edin."
+ },
+ {
+  "id": 183,
+  "cat": "Sağlık",
+  "text": "Bal bir yaşından küçük bebeklere verilmemelidir."
+ },
+ {
+  "id": 184,
+  "cat": "Sağlık",
+  "text": "Kızartmak yerine fırında ya da hava fritözünde pişirmek yağ tüketimini azaltır."
+ },
+ {
+  "id": 185,
+  "cat": "Sağlık",
+  "text": "Beyaz ekmek yerine tam tahıllı ekmek tercih etmek lif alımını artırır."
+ },
+ {
+  "id": 186,
+  "cat": "Sağlık",
+  "text": "Kuru baklagilleri haftada birkaç kez menüye eklemek iyi bir protein ve lif kaynağıdır."
+ },
+ {
+  "id": 187,
+  "cat": "Sağlık",
+  "text": "Yemeklere tuz yerine baharat, limon ve taze otlarla tat verin."
+ },
+ {
+  "id": 188,
+  "cat": "Sağlık",
+  "text": "Hazır soslar ve işlenmiş etler çoğu zaman yüksek tuz içerir; etiketlerdeki tuz miktarına bakın."
+ },
+ {
+  "id": 189,
+  "cat": "Sağlık",
+  "text": "Meyveyi meyve suyu yerine bütün olarak yemek daha fazla lif almanızı sağlar."
+ },
+ {
+  "id": 190,
+  "cat": "Sağlık",
+  "text": "Kuruyemişler sağlıklı yağlar içerir ama kalorisi yüksektir; bir avuç çoğu zaman yeterlidir."
+ },
+ {
+  "id": 191,
+  "cat": "Sağlık",
+  "text": "Kızartmalarda kullanılan yağı tekrar tekrar kullanmamak, yanmış yağdan kaynaklanan zararlı maddeleri azaltır."
+ },
+ {
+  "id": 192,
+  "cat": "Sağlık",
+  "text": "Ara öğünde paketli atıştırmalık yerine meyve, yoğurt ya da bir avuç kuruyemiş seçebilirsiniz."
+ },
+ {
+  "id": 91,
+  "cat": "Dondurma",
+  "text": "Dondurucuya koyduğunuz her paketin üzerine ne olduğunu ve dondurduğunuz tarihi yazın."
+ },
+ {
+  "id": 92,
+  "cat": "Dondurma",
+  "text": "Pişmiş yemeği dondurmadan önce buzdolabında soğutun; sıcak yemek dondurucudaki diğer ürünleri de ısıtır."
+ },
+ {
+  "id": 93,
+  "cat": "Dondurma",
+  "text": "Kıymayı poşette yassı şekilde dondurursanız hem az yer kaplar hem çabuk çözülür."
+ },
+ {
+  "id": 94,
+  "cat": "Dondurma",
+  "text": "Eti dondurmadan önce bir yemeklik porsiyonlara bölün; ihtiyacınız kadarını çıkarırsınız."
+ },
+ {
+  "id": 95,
+  "cat": "Dondurma",
+  "text": "Oda sıcaklığında ya da suda çözdürülen çiğ eti pişirmeden yeniden dondurmayın; buzdolabında çözdürüleni yeniden dondurmak güvenlidir ama kalitesi düşer."
+ },
+ {
+  "id": 96,
+  "cat": "Dondurma",
+  "text": "Dondurucuda uzun kalan ette beyaz, kuru lekeler oluşur; zararlı değildir ama o kısım tatsızdır, kesip atabilirsiniz."
+ },
+ {
+  "id": 97,
+  "cat": "Dondurma",
+  "text": "Taze otları doğrayıp buz kalıbında zeytinyağıyla dondurun; yemeğe doğrudan ekleyebilirsiniz."
+ },
+ {
+  "id": 98,
+  "cat": "Dondurma",
+  "text": "Limon suyunu buz kalıbında dondurursanız ihtiyacınız kadarını kullanırsınız."
+ },
+ {
+  "id": 99,
+  "cat": "Dondurma",
+  "text": "Açılmış salçanın kalanını buz kalıbında dondurup küpleri poşette saklayabilirsiniz."
+ },
+ {
+  "id": 100,
+  "cat": "Dondurma",
+  "text": "Olgun muzları soyup dilimleyerek dondurun; kek, smoothie ya da muzlu dondurma için hazır olur."
+ },
+ {
+  "id": 101,
+  "cat": "Dondurma",
+  "text": "Çilek ve böğürtlen gibi meyveleri önce tepside tek tek dondurup sonra poşete alırsanız birbirine yapışmaz."
+ },
+ {
+  "id": 102,
+  "cat": "Dondurma",
+  "text": "Sebzeleri dondurmadan önce birkaç dakika haşlayıp buzlu suya alırsanız rengi ve dokusu daha iyi korunur."
+ },
+ {
+  "id": 103,
+  "cat": "Dondurma",
+  "text": "Patates parçalı yemekler dondurulunca patates sulanıp unlu bir dokuya geçebilir; bu yemekleri taze tüketin."
+ },
+ {
+  "id": 104,
+  "cat": "Dondurma",
+  "text": "Yoğurtlu ve mayonezli yemekler donunca ayrışır; bunları dondurmayın."
+ },
+ {
+  "id": 105,
+  "cat": "Dondurma",
+  "text": "Marul ve salatalık gibi suyu çok olan sebzeler donunca yumuşar; dondurmaya uygun değildir."
+ },
+ {
+  "id": 106,
+  "cat": "Dondurma",
+  "text": "Çorba ve sulu yemekleri kaba doldururken üstte biraz boşluk bırakın; donarken genleşir."
+ },
+ {
+  "id": 107,
+  "cat": "Dondurma",
+  "text": "Yumurtayı kabuğuyla dondurmayın, çatlar; çırpıp küçük kaplarda dondurabilirsiniz."
+ },
+ {
+  "id": 108,
+  "cat": "Dondurma",
+  "text": "Poğaça ve börekleri pişirmeden tepside dondurup poşete alın; çözdürmeden fırına verebilirsiniz."
+ },
+ {
+  "id": 109,
+  "cat": "Dondurma",
+  "text": "Pilavı küçük porsiyonlar halinde dondurabilirsiniz; çözdükten sonra her yeri buharı tütecek kadar ısıtın."
+ },
+ {
+  "id": 110,
+  "cat": "Dondurma",
+  "text": "Rendelenmiş kaşarı poşette dondurabilirsiniz; pizza ve fırın yemeklerinde donukken kullanılır."
+ },
+ {
+  "id": 193,
+  "cat": "Mutfak Düzeni",
+  "text": "Pişirmeye başlamadan önce tüm malzemeleri hazırlayıp doğrayın; ocak başında telaş olmaz."
+ },
+ {
+  "id": 194,
+  "cat": "Mutfak Düzeni",
+  "text": "Pişirirken boşalan kapları bir yandan yıkarsanız yemek sonunda bulaşık birikmez."
+ },
+ {
+  "id": 195,
+  "cat": "Mutfak Düzeni",
+  "text": "Kesme tahtasının altına nemli bir bez koyarsanız tahta kaymaz."
+ },
+ {
+  "id": 196,
+  "cat": "Mutfak Düzeni",
+  "text": "Sık kullandığınız baharatları ocağa yakın ama ısı almayan bir çekmecede tutun."
+ },
+ {
+  "id": 197,
+  "cat": "Mutfak Düzeni",
+  "text": "Buzdolabında tarihi yaklaşanlar için ayrı bir kutu ayırın; önce oradakileri kullanın."
+ },
+ {
+  "id": 198,
+  "cat": "Mutfak Düzeni",
+  "text": "Kavanozların üzerine içindekini ve aldığınız tarihi yazın."
+ },
+ {
+  "id": 199,
+  "cat": "Mutfak Düzeni",
+  "text": "Buzdolabını ayda bir boşaltıp silin; bozulanları ayıklarsınız, koku da oluşmaz."
+ },
+ {
+  "id": 200,
+  "cat": "Mutfak Düzeni",
+  "text": "Buzdolabındaki kokuyu azaltmak için açık bir kapta karbonat bekletin ve birkaç ayda bir değiştirin."
+ },
+ {
+  "id": 201,
+  "cat": "Mutfak Düzeni",
+  "text": "Mikrodalgayı temizlemek için bir kap suya limon dilimleri koyup birkaç dakika ısıtın; buhar kirleri yumuşatır."
+ },
+ {
+  "id": 202,
+  "cat": "Mutfak Düzeni",
+  "text": "Dibi tutan tencereye su ve karbonat koyup kaynatırsanız yanık daha kolay çıkar."
+ },
+ {
+  "id": 203,
+  "cat": "Mutfak Düzeni",
+  "text": "Tahta kesme tahtasını bulaşık makinesine koymayın; elde yıkayıp dik şekilde kurutun."
+ },
+ {
+  "id": 204,
+  "cat": "Mutfak Düzeni",
+  "text": "Bıçakları çekmeceye gelişigüzel koymayın; ağızları körelir ve elinizi kesebilirsiniz."
+ },
+ {
+  "id": 205,
+  "cat": "Mutfak Düzeni",
+  "text": "Döküm tavayı yıkadıktan sonra iyice kurulayıp ince bir kat yağ sürün; paslanmaz."
+ },
+ {
+  "id": 206,
+  "cat": "Mutfak Düzeni",
+  "text": "Yapışmaz kaplamalı tavada metal kaşık kullanmayın; kaplama çizilir."
+ },
+ {
+  "id": 207,
+  "cat": "Mutfak Düzeni",
+  "text": "Kullanılmış kızartma yağını lavaboya dökmeyin; bir şişede biriktirip atık yağ toplama noktasına verin."
+ },
+ {
+  "id": 208,
+  "cat": "Mutfak Düzeni",
+  "text": "Boşalan cam kavanozları yıkayıp bakliyat ve baharat saklamak için kullanın."
  }
 ]
