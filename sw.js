@@ -42,6 +42,7 @@ const CORE = [
  "js/varieties.js",
  "js/receipt-v23.js",
  "js/prices.js",
+ "js/harcama.js",
  "js/bulk-exp.js",
  "js/home-v22.js",
  "js/app.js",
