@@ -47,7 +47,10 @@
    "Zeytinyağı, limon ve tuzla karıştırın.",
    "Soğuk servis edin."
   ],
-  "tip": "Soğanı tuzla ovarak acılığını giderin."
+  "tip": "Soğanı tuzla ovarak acılığını giderin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%C3%87oban_salata.jpg/500px-%C3%87oban_salata.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C3%87oban_salata.jpg"
  },
  {
   "id": "mevsim-salata",
@@ -93,7 +96,10 @@
    "Domates ve salatalığı doğrayın.",
    "Sosla karıştırıp hemen servis edin."
   ],
-  "tip": "Salatayı servisten hemen önce karıştırın."
+  "tip": "Salatayı servisten hemen önce karıştırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Vegitarian_green_salad_from_india.jpg/500px-Vegitarian_green_salad_from_india.jpg",
+  "photoCredit": "Vinayakpatil1981 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Vegitarian_green_salad_from_india.jpg"
  },
  {
   "id": "gavurdagi-salatasi",
@@ -580,7 +586,10 @@
    "Limon, zeytinyağı ve tuzla hafifçe karıştırın.",
    "Hemen servis edin."
   ],
-  "tip": "Yaprakları kurulayın; sos daha iyi tutunur."
+  "tip": "Yaprakları kurulayın; sos daha iyi tutunur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tatte_Green_%26_Nutty_salad.jpg/500px-Tatte_Green_%26_Nutty_salad.jpg",
+  "photoCredit": "Sdkb · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tatte_Green_%26_Nutty_salad.jpg"
  },
  {
   "id": "roka-salatasi",
@@ -808,7 +817,10 @@
    "Peyniri ufalayıp ekleyin.",
    "Zeytinyağı ile karıştırıp servis edin."
   ],
-  "tip": "Peynirin tuzu yeterliyse ekstra tuz eklemeyin."
+  "tip": "Peynirin tuzu yeterliyse ekstra tuz eklemeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Choban_salata.jpg/500px-Choban_salata.jpg",
+  "photoCredit": "E4024 · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Choban_salata.jpg"
  },
  {
   "id": "semizotu-salatasi",
@@ -897,7 +909,10 @@
    "Doğranmış sebzeleri ekleyin.",
    "Zeytinyağı, limon ve nane ile karıştırın."
   ],
-  "tip": "Kuskusu çatalla ayırın."
+  "tip": "Kuskusu çatalla ayırın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Couscous_salad_%288863796237%29.jpg/500px-Couscous_salad_%288863796237%29.jpg",
+  "photoCredit": "Suzette - www.suzette.nu from Arnhem, Netherlands · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Couscous_salad_(8863796237).jpg"
  },
  {
   "id": "pancar-salatasi",
@@ -944,7 +959,10 @@
    "Sarımsak, limon ve zeytinyağıyla sosu hazırlayın.",
    "Pancarları sosla karıştırıp maydanozla servis edin."
   ],
-  "tip": "Yoğurtla karıştırırsanız pembe renkli bir meze olur."
+  "tip": "Yoğurtla karıştırırsanız pembe renkli bir meze olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Beetroot_Salad_%283862315693%29.jpg/500px-Beetroot_Salad_%283862315693%29.jpg",
+  "photoCredit": "Suzette - www.suzette.nu from Arnhem, Netherlands · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Beetroot_Salad_(3862315693).jpg"
  },
  {
   "id": "yogurtlu-kabak-salatasi",

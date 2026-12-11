@@ -77,7 +77,10 @@
    "Rendelenmiş domatesi ve bulguru ekleyin.",
    "Sıcak suyla pişirip demlendirin."
   ],
-  "tip": "1 ölçü bulgura 2 ölçü su koyun."
+  "tip": "1 ölçü bulgura 2 ölçü su koyun.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bulgur_pilav%C4%B1_from_Turkey.jpg/500px-Bulgur_pilav%C4%B1_from_Turkey.jpg",
+  "photoCredit": "E4024 · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bulgur_pilav%C4%B1_from_Turkey.jpg"
  },
  {
   "id": "sehriyeli-pilav",
@@ -112,7 +115,10 @@
    "Pirinç ve sıcak suyu ekleyin.",
    "Kısık ateşte pişirip demlendirin."
   ],
-  "tip": "Şehriyeyi koyu kızartmayın."
+  "tip": "Şehriyeyi koyu kızartmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%C5%9Eehriyeli_pilav.jpg/500px-%C5%9Eehriyeli_pilav.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C5%9Eehriyeli_pilav.jpg"
  },
  {
   "id": "nohutlu-pilav",
@@ -318,7 +324,10 @@
    "10 dakika kaynatıp tuzlayın.",
    "Makarnayı sosla karıştırıp fesleğenle servis edin."
   ],
-  "tip": "Makarna suyundan 2 kaşık sosa ekleyin."
+  "tip": "Makarna suyundan 2 kaşık sosa ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Liat_Portal_for_Foodie_Disorder_-_Spaghetti_with_Tomato_Sauce.jpg/500px-Liat_Portal_for_Foodie_Disorder_-_Spaghetti_with_Tomato_Sauce.jpg",
+  "photoCredit": "HaJunkiyada · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_with_Tomato_Sauce.jpg"
  },
  {
   "id": "spagetti-carbonara",
@@ -668,7 +677,10 @@
    "Makarna, sos ve yumurtayı karıştırıp tepsiye alın.",
    "Kaşar serpip 200 derece fırında 25 dakika pişirin."
   ],
-  "tip": "Beşamel akışkan olmalı; fırında kuruyacaktır."
+  "tip": "Beşamel akışkan olmalı; fırında kuruyacaktır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/A_Baked_Pasta_with_Double_Cheese_and_Ham.jpg/500px-A_Baked_Pasta_with_Double_Cheese_and_Ham.jpg",
+  "photoCredit": "Peachyeung316 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:A_Baked_Pasta_with_Double_Cheese_and_Ham.jpg"
  },
  {
   "id": "salcali-makarna",
@@ -708,7 +720,10 @@
    "Makarnayı ekleyip karıştırın.",
    "Kaşar serpin."
   ],
-  "tip": "Makarna suyunu bir kaşık sosa ekleyin."
+  "tip": "Makarna suyunu bir kaşık sosa ekleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sal%C3%A7al%C4%B1_makarna.JPG/500px-Sal%C3%A7al%C4%B1_makarna.JPG",
+  "photoCredit": "sayz · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Sal%C3%A7al%C4%B1_makarna.JPG"
  },
  {
   "id": "mac-and-cheese",
@@ -932,7 +947,10 @@
    "Bulgur ve mercimeği ekleyip karıştırın, üç su bardağı sıcak su ekleyin.",
    "Suyunu çekene kadar kısık ateşte pişirip 10 dakika demlendirin."
   ],
-  "tip": "Yanına cacık veya yoğurt yakışır."
+  "tip": "Yanına cacık veya yoğurt yakışır.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mercimekli_bulgur_pilav%C4%B1.jpg/500px-Mercimekli_bulgur_pilav%C4%B1.jpg",
+  "photoCredit": "Caria Sekirman · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mercimekli_bulgur_pilav%C4%B1.jpg"
  },
  {
   "id": "sebzeli-bulgur-pilavi",
@@ -981,7 +999,10 @@
    "Bulguru ekleyip karıştırın, üç su bardağı sıcak su ekleyin.",
    "Suyunu çekene kadar pişirip 10 dakika demlendirin."
   ],
-  "tip": "Domates yerine bir kaşık salça da kullanabilirsiniz."
+  "tip": "Domates yerine bir kaşık salça da kullanabilirsiniz.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bulgur_pilav%C4%B1.JPG/500px-Bulgur_pilav%C4%B1.JPG",
+  "photoCredit": "Maderibeyza · CC BY-SA 3.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Bulgur_pilav%C4%B1.JPG"
  },
  {
   "id": "kiymali-makarna",

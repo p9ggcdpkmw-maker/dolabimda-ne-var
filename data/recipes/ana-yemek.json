@@ -783,7 +783,10 @@
    "Salçayı ekleyin.",
    "Doğranmış ıspanak ve pirinci ekleyip su ile pişirin."
   ],
-  "tip": "Ispanağı yıkarken kumunu iyi temizleyin."
+  "tip": "Ispanağı yıkarken kumunu iyi temizleyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/K%C4%B1ymal%C4%B1_%C4%B1spanak_%28k%C3%B6k%C3%BC%29_yeme%C4%9Fi.jpg/500px-K%C4%B1ymal%C4%B1_%C4%B1spanak_%28k%C3%B6k%C3%BC%29_yeme%C4%9Fi.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:K%C4%B1ymal%C4%B1_%C4%B1spanak_(k%C3%B6k%C3%BC)_yeme%C4%9Fi.jpg"
  },
  {
   "id": "guvecte-et",
@@ -1057,7 +1060,10 @@
    "Salçalı su ekleyin.",
    "200 derece fırında 40 dakika pişirin."
   ],
-  "tip": "Üzerine tereyağı gezdirirseniz daha lezzetli olur."
+  "tip": "Üzerine tereyağı gezdirirseniz daha lezzetli olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread%2C_ayran_and_bostana_salad.jpg/500px-%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread%2C_ayran_and_bostana_salad.jpg",
+  "photoCredit": "Kutlusafa · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread,_ayran_and_bostana_salad.jpg"
  },
  {
   "id": "sebzeli-et-guvec",
@@ -1370,7 +1376,10 @@
    "Mantar ve sarımsağı ekleyin.",
    "Kremayı ekleyip koyulaşana kadar pişirin."
   ],
-  "tip": "Kremayı ekledikten sonra yüksek ateşte pişirmeyin."
+  "tip": "Kremayı ekledikten sonra yüksek ateşte pişirmeyin.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Creamy_Chicken_Mussroom.jpg/500px-Creamy_Chicken_Mussroom.jpg",
+  "photoCredit": "Justmen · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Creamy_Chicken_Mussroom.jpg"
  },
  {
   "id": "tavuk-guvec",
@@ -1584,7 +1593,10 @@
    "Önceden ısıtılmış ızgarada veya tavada iki yüzünü pişirin.",
    "Birkaç dakika dinlendirip servis edin."
   ],
-  "tip": "Fazla pişirmeyin; kuruyabilir."
+  "tip": "Fazla pişirmeyin; kuruyabilir.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tavuk_pirzola.jpg/500px-Tavuk_pirzola.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tavuk_pirzola.jpg"
  },
  {
   "id": "tavuklu-pilav",
@@ -1622,7 +1634,10 @@
    "Tavuk suyuyla pişirin.",
    "Didik tavuk ve nohutla servis edin."
   ],
-  "tip": "Pilavı demlendirmeyi unutmayın."
+  "tip": "Pilavı demlendirmeyi unutmayın.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tavuklu_pilav.jpg/500px-Tavuklu_pilav.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Tavuklu_pilav.jpg"
  },
  {
   "id": "hindi-fileto",
@@ -2229,7 +2244,10 @@
    "Tavukları ekleyip mühürleyin, hindistan cevizi sütünü dökün.",
    "20 dakika pişirin, pirinç pilavıyla servis edin."
   ],
-  "tip": "Köriyi yağda kavurmak aromasını açar."
+  "tip": "Köriyi yağda kavurmak aromasını açar.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coconut_Chicken_Curry.jpg/500px-Coconut_Chicken_Curry.jpg",
+  "photoCredit": "TheCulinaryGeek · CC BY 2.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Coconut_Chicken_Curry.jpg"
  },
  {
   "id": "tavuklu-fajita",
@@ -2495,7 +2513,10 @@
    "Fırın tepsisine yayıp yarım su bardağı su ekleyin.",
    "200 derece fırında tavuklar kızarana kadar 45-50 dakika pişirin."
   ],
-  "tip": "Tavukları sosla bir saat buzdolabında bekletirseniz daha lezzetli olur."
+  "tip": "Tavukları sosla bir saat buzdolabında bekletirseniz daha lezzetli olur.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Roasted_potatoes_chicken.jpg/500px-Roasted_potatoes_chicken.jpg",
+  "photoCredit": "P1898 · CC BY 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Roasted_potatoes_chicken.jpg"
  },
  {
   "id": "etli-biber-dolmasi",
@@ -2551,7 +2572,10 @@
    "Biberleri harçla doldurup ağızlarını domates dilimiyle kapatın.",
    "Tencereye dizip iki su bardağı sıcak su ve yağ ekleyin, kısık ateşte 45 dakika pişirin."
   ],
-  "tip": "Biberleri tam doldurmayın, pirinç pişerken şişer."
+  "tip": "Biberleri tam doldurmayın, pirinç pişerken şişer.",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Etli_biber_dolmas%C4%B1_in_Ankara.jpg/500px-Etli_biber_dolmas%C4%B1_in_Ankara.jpg",
+  "photoCredit": "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Etli_biber_dolmas%C4%B1_in_Ankara.jpg"
  },
  {
   "id": "etli-kabak-dolmasi",
